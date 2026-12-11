@@ -17,6 +17,7 @@ submission history or the companion laboratory's archives.
 | Current OEIS checklist and history lookup | [drafts/ARSENAL.md](drafts/ARSENAL.md) |
 | External citations of the preprints, OEIS state on 09-12 | [drafts/CITAS_EXTERNAS_20261209.md](drafts/CITAS_EXTERNAS_20261209.md) |
 | Zenodo deposits: procedure, files and DOIs | [zenodo/LEEME.md](zenodo/LEEME.md) |
+| Gao port to Lean v4.35 sent to the Palomar registry (29-09), with its history | [palomar/LEEME.md](palomar/LEEME.md) |
 
 ```text
 python verify/verify_merging_classes.py   # direct through n=20
