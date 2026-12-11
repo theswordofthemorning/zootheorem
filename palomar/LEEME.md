@@ -33,4 +33,6 @@ La alternativa que conserva todo es **archivarlo** en GitHub
 - El repositorio queda de solo lectura y los enlaces siguen vivos.
 - Basta añadir en su README una línea que remita a zootheorem.
 
-La decisión es del usuario.
+**Decisión del usuario (10-12):** el repositorio de GitHub sigue vivo, sin
+borrar, para no romper el envío a Palomar ni los enlaces de quienes lo
+citan. La copia de referencia, con su historia, es `gao-palomar/`.
