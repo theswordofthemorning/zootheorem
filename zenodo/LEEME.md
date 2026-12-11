@@ -63,10 +63,9 @@ carpeta los rehacen desde el commit del laboratorio.
 
 ### Pendiente (10-12, noche)
 
-1. **Recompilar el Lean de Ocelotas** (`ccedd6cfd3ff`) y auditar su tabla.
-   - Órbitas y Pandas ya están recompilados y auditados.
-   - Después, opcionalmente, los papers I–III del archivo 2.0.0.
-   - Detalle en [verificacion_lean/](verificacion_lean/LEEME.md).
+1. **Lean:** Órbitas, Pandas y Ocelotas están recompilados y auditados
+   desde el 10-12. Opcionalmente quedan los papers I–III del archivo 2.0.0.
+   Detalle en [verificacion_lean/](verificacion_lean/LEEME.md).
 2. **OEIS**, cada envío con autorización del usuario y como máximo tres
    borradores a la vez:
    - correcciones de A398795, con [análisis](../drafts/CORRECCIONES_OEIS_20261210.md);
@@ -97,8 +96,11 @@ tiene commit allí, citado por su hash.
     versión.
   - Es público y tiene cuatro ficheros; los MD5 se cotejaron en Zenodo.
 - **Pendiente:**
-  - Avisar a Research in Number Theory del preprint. Springer Nature pide
-    declarar el DOI y la licencia mientras dura la evaluación.
+  - **Hecho el 10-12** con autorización del usuario: se avisó a Research in
+    Number Theory (RNTB-D-26-00587) del preprint, con su DOI y licencias, y
+    de la referencia a Simons que falta. Fue respuesta a la confirmación de
+    envío. Springer Nature pide declarar los preprints mientras dura la
+    evaluación y no los considera publicación previa.
   - La versión 2 (Simons, 46 y 83 rachas) se publica como nueva versión del
     mismo concepto.
 - **PDF:** `said-duran-2026-ocelotas-cst-few-local-maxima.pdf`, idéntico byte
@@ -126,11 +128,14 @@ tiene commit allí, citado por su hash.
   - los teoremas citados existen;
   - no hay `sorry`;
   - en el código no hay correos ni secretos.
-  - Al publicar no se recompiló el Lean. Desde el 10-12 hay toolchain y la
-    recompilación de `ccedd6cfd3ff` está pendiente
-    ([verificacion_lean/](verificacion_lean/LEEME.md)). De la base de las 24
-    rachas (`OcelotasVeinticuatro`), la del commit `25eb691` ya compiló
-    entera, sin `sorry`, dentro del cierre del paper de órbitas.
+  - Al publicar no se recompiló el Lean. **Recompilado el 10-12**
+    ([verificacion_lean/](verificacion_lean/LEEME.md)):
+    - las 697 fuentes del cierre son idénticas a las de `25eb691`; 670 se
+      reutilizaron de la compilación de ese día y 27 se compilaron;
+    - todo dio rc=0, sin `sorry`;
+    - los 9 teoremas citados y los 26 308 `#print axioms` internos solo
+      muestran los tres axiomas estándar o un subconjunto;
+    - los enunciados coinciden con el texto del paper.
 - **Simons:** Rozier avisó después del envío de que J. L. Simons investigó lo
   mismo (survey del NAW de 2022). El PDF no lo cita. La descripción del
   registro lo dice, y la versión 2 lo integrará junto con las extensiones a

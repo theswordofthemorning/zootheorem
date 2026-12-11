@@ -67,8 +67,10 @@ uses [the documented submission procedure](drafts/PROCEDIMIENTO_OEIS.md).
     Lean archive 2.0.0, 10.5281/zenodo.25028395.
   - Published on 10-12: the Gao note crediting Leen, 25058809; the
     (qx+r)/2 maps, 25061681; and injective orbits, 25071970.
-  - The Lean behind the injective-orbits paper and the Gao note was
-    recompiled from scratch on 10-12: 718 modules, no `sorry`, standard
-    axioms only ([records](zenodo/verificacion_lean/LEEME.md)). Ocelotas is
-    still to be recompiled.
+  - The Lean behind the injective-orbits paper, the Gao note and Ocelotas
+    was recompiled on 10-12 with no `sorry` and standard axioms only
+    ([records](zenodo/verificacion_lean/LEEME.md)).
+    - 718 modules at `25eb691` were compiled from scratch.
+    - Ocelotas at `ccedd6cfd3ff` reused 670 byte-identical modules from
+      that build and compiled 27.
   - Nothing of `zenodo/` is committed yet.

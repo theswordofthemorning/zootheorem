@@ -1,0 +1,66 @@
+def Ocelotas.T : ℕ → ℕ :=
+fun n => if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+def Ocelotas.PrimerCruce : ℕ → ℕ → Prop :=
+fun n k => (∀ j < k, 1 ≤ j → 2 ^ j ≤ 3 ^ Ocelotas.S j n) ∧ 3 ^ Ocelotas.S k n < 2 ^ k
+def OcelotasContador.rachas : ℕ → ℕ → ℕ :=
+fun n x => Nat.brecOn x (OcelotasContador.rachas._f n)
+def OcelotasLMNFuente.LMN23 : Prop :=
+∀ (k q : ℕ),
+  0 < k →
+    0 < q →
+      -(24.34 * max (Real.log (↑q + ↑k / Real.log 3) + 0.14) (max 21 (1 / 2)) ^ 2 * Real.log 3) ≤
+        Real.log |↑k * Real.log 2 - ↑q * Real.log 3|
+def OcelotasOchentaYUno.RozierTerracol54 : Prop :=
+∀ {n k : ℕ}, 2 ≤ n → n ≤ 28000000000000000000 → Ocelotas.PrimerCruce n k → Ocelotas.T^[k] n < n
+def OcelotasCuarentaYDos.CensoPropio3e11 : Prop :=
+∀ {n k : ℕ}, 2 ≤ n → n ≤ 300000000000 → Ocelotas.PrimerCruce n k → Ocelotas.T^[k] n < n
+OcelotasVeinticuatro.cst_veinticuatro_corolario : OcelotasLMNFuente.LMN23 →
+  ∀ {n k : ℕ},
+    2 ≤ n →
+      Ocelotas.PrimerCruce n k →
+        OcelotasContador.rachas n k ≤ 24 → (∀ j < k, n ≤ Ocelotas.T^[j] n) ∧ Ocelotas.T^[k] n < n
+OcelotasOchentaYUno.cst_condicional : OcelotasLMNFuente.LMN23 →
+  OcelotasOchentaYUno.RozierTerracol54 →
+    ∀ {n k : ℕ},
+      2 ≤ n →
+        Ocelotas.PrimerCruce n k →
+          OcelotasContador.rachas n k ≤ 81 → (∀ j < k, n ≤ Ocelotas.T^[j] n) ∧ Ocelotas.T^[k] n < n
+OcelotasCuarentaYDos.cst_condicional : OcelotasLMNFuente.LMN23 →
+  OcelotasCuarentaYDos.CensoPropio3e11 →
+    ∀ {n k : ℕ},
+      2 ≤ n →
+        Ocelotas.PrimerCruce n k →
+          OcelotasContador.rachas n k ≤ 42 → (∀ j < k, n ≤ Ocelotas.T^[j] n) ∧ Ocelotas.T^[k] n < n
+OcelotasVeinticuatro.fallo_exige_veinticinco : OcelotasLMN.LMNDebil →
+  ∀ {n k : ℕ}, 2 ≤ n → Ocelotas.PrimerCruce n k → n ≤ Ocelotas.T^[k] n → 25 ≤ OcelotasContador.rachas n k
+OcelotasOchentaYUno.fallo_exige_ochenta_y_dos : OcelotasLMNFuente.LMN23 →
+  OcelotasOchentaYUno.RozierTerracol54 →
+    ∀ {n k : ℕ}, 2 ≤ n → Ocelotas.PrimerCruce n k → n ≤ Ocelotas.T^[k] n → 82 ≤ OcelotasContador.rachas n k
+OcelotasCuarentaYDos.fallo_exige_cuarenta_y_tres : OcelotasLMNFuente.LMN23 →
+  OcelotasCuarentaYDos.CensoPropio3e11 →
+    ∀ {n k : ℕ}, 2 ≤ n → Ocelotas.PrimerCruce n k → n ≤ Ocelotas.T^[k] n → 43 ≤ OcelotasContador.rachas n k
+OcelotasCotaGeneral.region_del_fallo : OcelotasLMN.LMNDebil →
+  ∀ {n k : ℕ},
+    2 ≤ n →
+      Ocelotas.PrimerCruce n k →
+        n ≤ Ocelotas.T^[k] n →
+          k < 2 ^ (2 * OcelotasContador.rachas n k + 32) ∧
+            n < 2 ^ (19 * (2 * OcelotasContador.rachas n k + 65) ^ 2 + OcelotasContador.rachas n k)
+@OcelotasColaParametrica.region_del_fallo : ∀ {R A c H n k : ℕ},
+  OcelotasLMN.LMNDebil →
+    R ≤ 2 ^ c →
+      5 * 8 ^ R ≤ (3 * A + 5) * 5 ^ R →
+        8 * A * (19 * (H + 33) ^ 2 + c + 1) + 5 < 5 * 2 ^ H →
+          2 ≤ n →
+            Ocelotas.PrimerCruce n k →
+              OcelotasContador.rachas n k ≤ R → n ≤ Ocelotas.T^[k] n → k < 2 ^ H ∧ n < 2 ^ (19 * (H + 32) ^ 2 + c)
+OcelotasLMNFuente.debil_de_corolario : OcelotasLMNFuente.LMN23 → OcelotasLMN.LMNDebil
+'OcelotasVeinticuatro.cst_veinticuatro_corolario' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasOchentaYUno.cst_condicional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasCuarentaYDos.cst_condicional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasVeinticuatro.fallo_exige_veinticinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasOchentaYUno.fallo_exige_ochenta_y_dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasCuarentaYDos.fallo_exige_cuarenta_y_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasCotaGeneral.region_del_fallo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasColaParametrica.region_del_fallo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OcelotasLMNFuente.debil_de_corolario' depends on axioms: [propext, Classical.choice, Quot.sound]
