@@ -1,0 +1,43 @@
+@PandasGao.pandas : ∀ {n h : ℕ},
+  GarnerEnunciado.altura n h →
+    GarnerEnunciado.altura (n + 1) h →
+      2 ^ GarnerEnunciado.mitades n h ≤ 6 * (3 ^ PandasGao.triples n h * n) →
+        2 ^ GarnerEnunciado.mitades (n + 1) h < 6 * (3 ^ PandasGao.triples (n + 1) h * n) →
+          GarnerEnunciado.mitades n h = GarnerEnunciado.mitades (n + 1) h ∧
+            PandasGao.triples n h = PandasGao.triples (n + 1) h
+PandasGao.gao_de_residuo : (∀ (m h : ℕ), GarnerEnunciado.altura m h → PandasGao.residuo m h < 4) → PandasGao.PreguntaGao
+PandasGao.gao_casi_siempre : Filter.Tendsto
+  (fun N =>
+    ↑{n ∈ Finset.range N |
+            ∃ h,
+              GarnerEnunciado.altura n h ∧
+                GarnerEnunciado.altura (n + 1) h ∧
+                  GarnerEnunciado.mitades n h ≠ GarnerEnunciado.mitades (n + 1) h}.card /
+      ↑N)
+  Filter.atTop (nhds 0)
+@PandasGao.gao_por_escalas : ∀ {B a b n h : ℕ},
+  1 ≤ B →
+    3 * a < 4 * b →
+      (∀ (m h' : ℕ),
+          m < B →
+            GarnerEnunciado.altura m h' → b * 2 ^ GarnerEnunciado.mitades m h' ≤ a * (3 ^ PandasGao.triples m h' * m)) →
+        GarnerEnunciado.altura n h →
+          GarnerEnunciado.altura (n + 1) h →
+            PandasGao.EntraPronto B n h →
+              PandasGao.EntraPronto B (n + 1) h → GarnerEnunciado.mitades n h = GarnerEnunciado.mitades (n + 1) h
+'PandasGao.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.residuo_ge_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.altura_cola' depends on axioms: [propext, Quot.sound]
+'PandasGao.mitades_add' depends on axioms: [propext, Quot.sound]
+'PandasGao.triples_add' depends on axioms: [propext, Quot.sound]
+'PandasGao.seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.dos_de_par' depends on axioms: [propext, Quot.sound]
+'PandasGao.pandas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.gao_de_residuo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.mitades_de_coalescencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.gao_casi_siempre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.transporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.potencia_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.residuo_por_escalas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.residuo_menor_cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PandasGao.gao_por_escalas' depends on axioms: [propext, Classical.choice, Quot.sound]

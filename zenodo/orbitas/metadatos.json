@@ -1,0 +1,114 @@
+{
+ "metadata": {
+  "resource_type": {
+   "id": "publication-preprint"
+  },
+  "title": "Injective Collatz orbits: an explicit collision count, a finite normalized limit, and a formally verified reduction to the coefficient stopping time",
+  "publication_date": "2026-12-10",
+  "creators": [
+   {
+    "person_or_org": {
+     "type": "personal",
+     "given_name": "Omar Javier",
+     "family_name": "Said Duran",
+     "identifiers": [
+      {
+       "scheme": "orcid",
+       "identifier": "0009-0009-1418-2558"
+      }
+     ]
+    },
+    "affiliations": [
+     {
+      "name": "Independent Researcher"
+     }
+    ]
+   }
+  ],
+  "description": "<p>Let T(n) = n/2 for even n and T(n) = (3n+1)/2 for odd n, let S<sub>k</sub>(n) count the odd terms among n, T(n), &hellip;, T<sup>k&minus;1</sup>(n), and let P<sub>k</sub>(n) = 3<sup>S<sub>k</sub>(n)</sup>/2<sup>k</sup>. This preprint studies a hypothetical positive orbit x<sub>j</sub> = T<sup>j</sup>(n) in which no value repeats; such orbits are exactly the unbounded ones. It does not claim that any exists.</p><p><strong>Proved and formally verified (Lean 4 with Mathlib, no external hypotheses).</strong> (A) For every m &ge; 0, T<sup>100m</sup> maps {0, &hellip;, 2<sup>100m</sup>&minus;1} onto at most 3&middot;2<sup>99m</sup> values; hence an injective orbit has at most 3&middot;2<sup>99m</sup> values below 2<sup>100m</sup>. (B) On an injective orbit, &sum; 1/x<sub>j</sub> &le; 3&middot;2<sup>100</sup>; the normalized size R<sub>k</sub> = x<sub>k</sub>/P<sub>k</sub> is nondecreasing and converges to a finite &xi; with n+1 &le; &xi; &le; n&middot;exp(2<sup>100</sup>); P<sub>k</sub> &rarr; &infin;; &sum; 1/P<sub>j</sub> = 4(&xi;&minus;n)&minus;1; the tail t<sub>k</sub> = &xi;P<sub>k</sub>&minus;x<sub>k</sub> satisfies t<sub>k</sub> &ge; 1, t<sub>k+1</sub> = t<sub>k</sub>/2 or (3t<sub>k</sub>&minus;1)/2, and t<sub>k</sub>/x<sub>k</sub> &rarr; 0; and there is an explicit bound for t<sub>k</sub> from a future floor. (C) A restart at a time where P attains its minimum over the future has infinite coefficient stopping time. Consequently, &lsquo;every n &ge; 2 has finite coefficient stopping time&rsquo; is equivalent to the absence of unbounded orbits, and the Collatz conjecture is equivalent to that statement together with the absence of nontrivial cycles. The axiom audit of every cited declaration shows only propext, Classical.choice and Quot.sound. The Lean code is in the archive 10.5281/zenodo.25028395 (commit 25eb691, 23 November 2026); it was not recompiled for this preprint.</p><p><strong>Priority.</strong> The collision principle is due to Garcia and Tal (Acta Arith. 90, 1999), and summability of reciprocals can be derived from their estimate; it is not claimed as new. The contribution is a self-contained count with explicit constants, its consequences and the formal proofs. The reduction in (C) is short once P<sub>k</sub> &rarr; &infin; is known; no priority is claimed.</p><p><strong>Limits.</strong> Two families of finite prefixes, with written proofs and exact checks but not formalized, show that these constraints do not give contradictions prefix by prefix. Nothing here excludes unbounded orbits or nontrivial cycles, and nothing here proves the Collatz conjecture.</p><p>Files: the PDF (11 pages), its LaTeX source, and comprobar_orbitas.py (Python standard library, about two seconds) with its output, which checks the identities, constants and examples with exact arithmetic. This preprint has not been peer reviewed. It was prepared with extensive assistance from large language models (Anthropic's Claude; OpenAI's ChatGPT and Codex).</p>",
+  "publisher": "Zenodo",
+  "languages": [
+   {
+    "id": "eng"
+   }
+  ],
+  "version": "1",
+  "rights": [
+   {
+    "id": "cc-by-4.0"
+   },
+   {
+    "id": "apache-2.0"
+   }
+  ],
+  "subjects": [
+   {
+    "subject": "Collatz problem"
+   },
+   {
+    "subject": "3x+1 problem"
+   },
+   {
+    "subject": "divergent trajectories"
+   },
+   {
+    "subject": "coefficient stopping time"
+   },
+   {
+    "subject": "formal verification"
+   },
+   {
+    "subject": "Lean 4"
+   }
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "10.4064/aa-90-3-245-250",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-article"
+    }
+   },
+   {
+    "identifier": "10.5281/zenodo.25028395",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "issupplementedby"
+    },
+    "resource_type": {
+     "id": "software"
+    }
+   },
+   {
+    "identifier": "arXiv:2611.14569",
+    "scheme": "arxiv",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-preprint"
+    }
+   },
+   {
+    "identifier": "10.1016/j.disc.2026.115167",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-article"
+    }
+   }
+  ]
+ },
+ "files": {
+  "enabled": true
+ },
+ "access": {
+  "record": "public",
+  "files": "public"
+ }
+}

@@ -1,0 +1,316 @@
+% Nota: la pregunta de Gao (1993) tras la respuesta de Leen (Zenodo 23427780, 16-10-2026).
+% Rehecha el 10-12-2026 a partir de articulo_pandas_gao.tex (borrador del 09-12, superado).
+% Fuente Lean: depuracion/pandas20260930/Pandas.lean en el commit 25eb691 del laboratorio,
+% que reproduce el archivo Lean 2.0.0 (doi:10.5281/zenodo.25028395).
+% Compilar con: tectonic nota_gao_leen.tex
+\documentclass[11pt]{amsart}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{fancyvrb}
+\usepackage{newunicodechar}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A formally verified balance criterion for Gao's question on consecutive integers of equal Collatz height},pdfauthor={Omar Javier Said Duran}}
+\usepackage{xurl}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{ℚ}{\ensuremath{\mathbb{Q}}}
+\newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
+\newunicodechar{𝓝}{\ensuremath{\mathcal{N}}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{≠}{\ensuremath{\ne}}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\lean}[1]{\nolinkurl{#1}}
+
+\raggedbottom
+
+\begin{document}
+
+\title[A formally verified balance criterion for Gao's question]{A formally verified balance criterion for Gao's question on consecutive integers of equal Collatz height}
+
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\email{omarsaid24@gmail.com}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+
+\date{10 December 2026}
+
+\begin{abstract}
+Let $C$ be the Collatz map, $C(n)=n/2$ for even $n$ and $C(n)=3n+1$ for odd $n$. For $n\ge1$ whose trajectory reaches $1$, let $h(n)$ be the number of steps, $\sigma_\infty(n)$ the number of halvings among them and $S(n)=h(n)-\sigma_\infty(n)$. In 1993 Gao asked whether $h(n)=h(n+1)$ implies $\sigma_\infty(n)=\sigma_\infty(n+1)$. Leen has answered this question affirmatively: he proved that Roosendaal's residue $\Res(n)=2^{\sigma_\infty(n)}/(3^{S(n)}n)$ is less than $(10/9)e^{5/3}<6$ for every $n$ that reaches $1$, and excluded the remaining case by an arithmetic argument. This note records a balance criterion, formally verified in Lean~4 and placed in the author's public repository in a commit dated 30 September 2026: if $h(n)=h(n+1)$, then $6^{\sigma_\infty(n)-\sigma_\infty(n+1)}=n\Res(n)/((n+1)\Res(n+1))$, so the two total stopping times agree whenever $\Res(n)\le6$ and $\Res(n+1)<6n/(n+1)$. Combined with Leen's residue bound, the criterion settles every pair with $n\ge51$, and a direct computation settles the pairs with $n\le50$. This gives a second proof of Leen's answer in which the arithmetic step is checked by the Lean kernel; Leen's analytic residue bound is used as stated and is not formalized here. We also record two formal results proved before Leen's answer: without any hypothesis the counterexamples have natural density zero, and residue bounds on an initial interval can be transported to larger integers.
+\end{abstract}
+
+\subjclass[2020]{Primary 11B83; Secondary 68V20, 11Y55}
+\keywords{Collatz problem, $3x+1$ problem, height, total stopping time, residue, Lean, formal verification}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+The Collatz map on the positive integers is
+\[
+C(n)=\begin{cases} n/2, & n\text{ even},\\ 3n+1, & n\text{ odd}.\end{cases}
+\]
+Following Gao \cite{Gao93}, the \emph{height} $h(n)$ of $n\ge1$ is the least $h\ge0$ with $C^{h}(n)=1$, if there is one, and the \emph{total stopping time} $\sigma_\infty(n)$ is the number of halvings among those $h$ steps \cite[p.~262]{Gao93}. We write $S(n)=h(n)-\sigma_\infty(n)$ for the number of steps $3n+1$. Each step of the shortcut map $T(x)=x/2$ or $(3x+1)/2$ contains exactly one halving, so $\sigma_\infty(n)$ is also the number of steps of $T$ needed to reach $1$ \cite{Lag85}. We assume nothing about the $3x+1$ conjecture: every statement below concerns integers whose trajectories reach $1$, or sets of such integers. Gao asked \cite[p.~266]{Gao93}:
+
+\begin{quote}
+\emph{Gao's question.} If $h(n)=h(n+1)$, is $\sigma_\infty(n)=\sigma_\infty(n+1)$?
+\end{quote}
+
+\noindent Since $h=\sigma_\infty+S$, the question asks whether equality of the sums forces equality of the summands. Gao found no counterexample with $n<2^{18}$, and there is none with $n<2^{24}$ \cite{SaidGao}.
+
+\subsection*{The residue and Leen's answer}
+For $n\ge1$ with a height, Roosendaal's \emph{residue} \cite{Roo} is
+\begin{equation}\label{eq:res}
+\Res(n)=\frac{2^{\sigma_\infty(n)}}{3^{S(n)}\,n}=\prod_{i=1}^{S(n)}\Bigl(1+\frac{1}{3y_i}\Bigr),
+\end{equation}
+where $y_1,\dots,y_{S(n)}$ are the odd terms of the trajectory of $n$ before it reaches $1$ (Lemma~\ref{lem:partial}); see \cite{OEIS} (A127789, A304174) and \cite{Luo25}. In particular $\Res(n)\ge1$, an inequality that Luo \cite{Luo25} attributes to Andrei, Kudlek and Niculescu \cite{AKN00} and to Monks \cite{Mon02}. The largest known residue is $\Res(993)=2^{61}/(3^{32}\cdot993)=1.2531\ldots$ \cite{OEIS}.
+
+Leen proved two results that bear directly on Gao's question. In a computational supplement dated 9 October 2026 he showed, with computer assistance, that $\Res(n)\le2.392260$ for every $n$ that reaches $1$ \cite{LeenSupp}. In a paper dated 16 October 2026 \cite{LeenGao} he proved, without computation, that
+\begin{equation}\label{eq:leen}
+1\le\Res(n)<\rho:=\tfrac{10}{9}\,e^{5/3}=5.88276\ldots
+\end{equation}
+for every $n$ that reaches $1$ \cite[Theorem~1]{LeenGao}, and deduced a positive answer to Gao's question \cite[Theorem~2]{LeenGao}. His deduction \cite[Proposition~4]{LeenGao} starts from the identity $2^{\sigma_\infty+S}=6^{S}\,n\Res(n)$, shows that a cap of six on both residues leaves only the possibility $\sigma_\infty(n+1)=\sigma_\infty(n)+1$, and excludes it with an integer deficit and a rational parity comparison. \textbf{The answer to Gao's question is due to Leen.}
+
+\subsection*{What this note adds}
+In September 2026, before Leen's papers, the author formalized in Lean~4 a balance criterion for Gao's question and its consequences. The commit that introduced them is dated 30 September 2026 \cite{Archive}. Leen's argument is independent of this work. We record the criterion here because it combines with Leen's bound~\eqref{eq:leen} in a short way, and because its arithmetic part is checked by the Lean kernel.
+
+\begin{mainthm}[balance]\label{thm:A}
+Let $n\ge1$ with $h(n)=h(n+1)<\infty$. Then $n\ge2$ and
+\begin{equation}\label{eq:balance}
+6^{\sigma_\infty(n)-\sigma_\infty(n+1)}=\frac{n\Res(n)}{(n+1)\Res(n+1)}.
+\end{equation}
+If $\Res(n)\le 6$ and $\Res(n+1)<6n/(n+1)$, then $\sigma_\infty(n)=\sigma_\infty(n+1)$ and $S(n)=S(n+1)$.
+\end{mainthm}
+
+\begin{maincor}\label{cor:B}
+If $\Res(m)<4$ for every $m\ge1$ that has a height, then Gao's question has a positive answer.
+\end{maincor}
+
+\begin{maincor}[a second route to Leen's answer]\label{cor:F}
+Gao's question has a positive answer. More precisely, if $h(n)=h(n+1)<\infty$ and $n\ge51$, then Theorem~\ref{thm:A} applies by~\eqref{eq:leen}; for $n\le50$ it applies with the exact residues, which are all at most $1.25$.
+\end{maincor}
+
+\noindent For $n\ge51$, Corollary~\ref{cor:F} shows that the bound~\eqref{eq:leen} alone excludes the case $\sigma_\infty(n+1)=\sigma_\infty(n)+1$ of \cite[Proposition~4]{LeenGao}, so that Leen's deficit argument is needed only for finitely many $n$. Corollary~\ref{cor:B}, which is formally verified, already gave the positive answer once Leen's computer-assisted bound $\Res\le2.392260<4$ appeared on 9 October 2026.
+
+Theorem~\ref{thm:A} and Corollary~\ref{cor:B} are formalized (Section~\ref{sec:formal}). The identity~\eqref{eq:balance} and the last step of Corollary~\ref{cor:F} are elementary and not formalized, and neither is Leen's bound~\eqref{eq:leen}. A complete formal proof of the answer to Gao's question would require a formalization of \cite[Theorem~1]{LeenGao}.
+
+Section~\ref{sec:early} records two formal results proved before Leen's answer. They are superseded as statements about Gao's question, but the transport of residue bounds (Proposition~\ref{prop:scales}) may be of use elsewhere.
+
+\section{The residue along a trajectory}\label{sec:residue}
+
+For $x\ge1$ and $k\ge0$ let $\sigma_k(x)$ and $S_k(x)$ be the numbers of halvings and of steps $3n+1$ among the first $k$ steps from $x$, so that $\sigma_k(x)+S_k(x)=k$, and define the \emph{partial residue}
+\[
+R_k(x)=\frac{2^{\sigma_k(x)}\,C^{k}(x)}{3^{S_k(x)}\,x}.
+\]
+If $x$ has height $h$, then $\sigma_h(x)=\sigma_\infty(x)$, $S_h(x)=S(x)$ and, since $C^{h}(x)=1$, $R_h(x)=\Res(x)$.
+
+\begin{lemma}\label{lem:partial}
+Let $x\ge1$ and $j,k\ge0$.
+\begin{enumerate}
+\item $R_k(x)=\prod_i\bigl(1+1/(3C^{i}(x))\bigr)$, the product over the $i<k$ with $C^{i}(x)$ odd.
+\item $1\le R_k(x)\le 1+2^k/(3x)$.
+\item $\sigma_{j+k}(x)=\sigma_j(x)+\sigma_k(C^{j}(x))$, $S_{j+k}(x)=S_j(x)+S_k(C^{j}(x))$ and $R_{j+k}(x)=R_j(x)\,R_k(C^{j}(x))$.
+\end{enumerate}
+If $x$ has height $h$ and $k\le h$, then $C^{k}(x)$ has height $h-k$ and $\Res(x)=R_k(x)\Res(C^{k}(x))$. In particular $\Res(x)\ge1$, that is, $3^{S(x)}x\le2^{\sigma_\infty(x)}$.
+\end{lemma}
+
+\begin{proof}
+Let $y=C^{k}(x)$. If $y$ is even, the step from $k$ to $k+1$ adds one halving and replaces $y$ by $y/2$, so $R_{k+1}(x)=R_k(x)$. If $y$ is odd, it adds one step $3n+1$ and replaces $y$ by $3y+1$, so $R_{k+1}(x)=R_k(x)(3y+1)/(3y)$. This proves (1) by induction on $k$, and the lower bound in (2) follows. For the upper bound we show $3\cdot2^{\sigma_k(x)}C^{k}(x)\le 3^{S_k(x)}(3x+2^k)$ by induction. It holds for $k=0$. A halving leaves the left side unchanged and does not decrease the right side. If $y=C^{k}(x)$ is odd, the left side becomes $3\cdot2^{\sigma_k(x)}(3y+1)$, which is at most $3\cdot3^{S_k(x)}(3x+2^k)+3\cdot2^{\sigma_k(x)}$ by the induction hypothesis, and $2^{\sigma_k(x)}\le 2^k\le 3^{S_k(x)}2^k$; the sum is at most $3^{S_k(x)+1}(3x+2^{k+1})$. The counts in (3) are additive because the steps $j,\dots,j+k-1$ from $x$ are the first $k$ steps from $C^{j}(x)$, and the formula for $R$ follows. Finally, $C^{h-k}(C^{k}(x))=1$ and $C^{i}(C^{k}(x))=C^{k+i}(x)\ne1$ for $i<h-k$, so $C^{k}(x)$ has height $h-k$, and (3) with $j=k$ and $k$ replaced by $h-k$ gives $\Res(x)=R_k(x)\Res(C^{k}(x))$.
+\end{proof}
+
+In Lean, (2) is \lean{PandasGao.cotas}, the inequality $\Res\ge1$ is \lean{PandasGao.residuo_ge_uno}, the tail is \lean{PandasGao.altura_cola}, and (3) appears as \lean{PandasGao.mitades_add} and \lean{PandasGao.triples_add}.
+
+\section{The balance criterion}\label{sec:balance}
+
+\begin{lemma}[\lean{PandasGao.seis}]\label{lem:six}
+Let $n,Y,t_1,s_1,t_2,s_2$ be nonnegative integers with $t_1+s_1=t_2+s_2$ and
+\begin{align*}
+3^{s_1}n&\le 2^{t_1}Y\le 6\cdot 3^{s_1}n, & 3^{s_2}(n+1)&\le 2^{t_2}Y<6\cdot3^{s_2}n.
+\end{align*}
+Then $t_1=t_2$.
+\end{lemma}
+
+\begin{proof}
+Suppose that $d=t_1-t_2\ge1$. Then $s_2=s_1+d$, and multiplying $3^{s_2}(n+1)\le2^{t_2}Y$ by $2^d$ gives $6^d\,3^{s_1}(n+1)\le2^{t_1}Y\le6\cdot3^{s_1}n$, so $6(n+1)\le6^d(n+1)\le6n$, which is absurd. Suppose that $e=t_2-t_1\ge1$. Then $s_1=s_2+e$, and multiplying $3^{s_1}n\le2^{t_1}Y$ by $2^e$ gives $6^e\,3^{s_2}n\le2^{t_2}Y<6\cdot3^{s_2}n$, so $6^e<6$, which is absurd.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Since $h(1)=0$ and $h(2)=1$, and $0$ has no height, $n\ge2$. Let $h=h(n)=h(n+1)$ and $d=\sigma_\infty(n)-\sigma_\infty(n+1)$. As $\sigma_\infty+S=h$ for both integers, $S(n+1)-S(n)=d$, and dividing the two instances of~\eqref{eq:res} gives
+\[
+\frac{\Res(n)}{\Res(n+1)}=2^{d}\,3^{S(n+1)-S(n)}\,\frac{n+1}{n}=6^{d}\,\frac{n+1}{n},
+\]
+which is~\eqref{eq:balance}. For the criterion, apply Lemma~\ref{lem:six} with $Y=1$, $t_1=\sigma_\infty(n)$, $s_1=S(n)$, $t_2=\sigma_\infty(n+1)$ and $s_2=S(n+1)$. The lower bounds are $\Res\ge1$ (Lemma~\ref{lem:partial}), and the upper bounds are the hypotheses $\Res(n)\le6$ and $(n+1)\Res(n+1)<6n$. Lemma~\ref{lem:six} gives $\sigma_\infty(n)=\sigma_\infty(n+1)$, hence $S(n)=S(n+1)$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:B}]
+Let $h(n)=h(n+1)<\infty$. Then $n\ge2$, so $\Res(n)<4\le6$ and $\Res(n+1)<4\le6n/(n+1)$, and Theorem~\ref{thm:A} applies.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:F}]
+Let $h(n)=h(n+1)<\infty$. By~\eqref{eq:leen}, $\Res(n)<\rho<6$ and $\Res(n+1)<\rho$. The inequality $\rho\le6n/(n+1)$ is equivalent to $n\ge\rho/(6-\rho)=50.180\ldots$, so for $n\ge51$ both hypotheses of Theorem~\ref{thm:A} hold. (For $n=50$ one has $6n/(n+1)=5.88235\ldots<\rho$, so the bound~\eqref{eq:leen} alone does not suffice.) For $n\le50$ there are fourteen pairs of equal height, namely $n=12,14,18,20,22,28,29,34,36,37,44,45,49,50$; the largest residue among $1\le m\le51$ is $\Res(36)=1.2486\ldots$, so Theorem~\ref{thm:A} applies to each of them, and a direct count of halvings confirms $\sigma_\infty(n)=\sigma_\infty(n+1)$.
+\end{proof}
+
+\begin{remark}\label{rem:size}
+The identity~\eqref{eq:balance} also bounds the possible imbalance. Let $d=\sigma_\infty(n)-\sigma_\infty(n+1)$. If $d\ge1$, then $\Res(n)\ge6^{d}(n+1)/n>6^{d}$; if $d\le-1$, then $\Res(n+1)\ge6^{|d|}n/(n+1)\ge4\cdot6^{|d|-1}$. Hence any bound $\Res\le K$ gives $|d|\le\log_6(3K/2)$; with $K=\rho$ this is $|d|\le1$, which is the starting point of \cite[Proposition~4]{LeenGao}.
+\end{remark}
+
+\begin{example}\label{ex:run}
+Gao lists the run $943,\dots,949$ of seven consecutive integers with height $36$ and total stopping time $26$ \cite[p.~262]{Gao93}. Here $S=10$, and the residues decrease from $\Res(943)=1.20519\ldots$ to $\Res(949)=1.19757\ldots$; consecutive residues differ by the factor $(n+1)/n$, as~\eqref{eq:balance} requires when $d=0$.
+\end{example}
+
+\section{Two results obtained before Leen's answer}\label{sec:early}
+
+\subsection*{Density zero}
+Following Gao \cite[p.~264]{Gao93}, the integers $n$ and $n+1$ \emph{coalesce at step $k$} if $C^{k}(n)=C^{k}(n+1)$, $\sigma_k(n)=\sigma_k(n+1)$, and $C^{i}(n)\ne1$ and $C^{i}(n+1)\ne1$ for $0\le i\le k$.
+
+\begin{theorem}[\lean{PandasGao.gao_casi_siempre}]\label{thm:C}
+The set of $n\ge1$ such that $h(n)=h(n+1)<\infty$ and $\sigma_\infty(n)\ne\sigma_\infty(n+1)$ has natural density zero.
+\end{theorem}
+
+\begin{proof}
+If $n$ and $n+1$ coalesce at step $k$ and $h=h(n)=h(n+1)$, then $k<h$, and with $Y=C^{k}(n)$ Lemma~\ref{lem:partial}(3) gives $\sigma_\infty(n)=\sigma_k(n)+\sigma_{h-k}(Y)=\sigma_\infty(n+1)$ (\lean{PandasGao.mitades_de_coalescencia}). By \cite[Theorem~B]{SaidGao}, the $n$ for which $n$ and $n+1$ coalesce have natural density one.
+\end{proof}
+
+\subsection*{Transport of residue bounds}
+For $B\ge2$ and $x\ge1$ with a height, let $k_B(x)$ be the least $k\ge0$ with $C^{k}(x)<B$, and $S_B(x)=S_{k_B(x)}(x)$.
+
+\begin{proposition}\label{prop:scales}
+Let $B\ge1$ and $\rho_B>0$ be such that $\Res(m)\le\rho_B$ for every $m<B$ that has a height. Let $x$ have height $h$, and let $k\le h$ be such that $C^{i}(x)\ge B$ for $i<k$ and $C^{k}(x)<B$. Then $\Res(x)\le\rho_B\,\bigl(1+1/(3B)\bigr)^{S_k(x)}$. If moreover $S_k(x)\le2B$, then $\Res(x)\le3\rho_B$.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:partial}, $\Res(x)=R_k(x)\Res(C^{k}(x))$ with $\Res(C^{k}(x))\le\rho_B$, and $R_k(x)$ is a product of $S_k(x)$ factors $1+1/(3y)$ with $y\ge B$. If $S_k(x)\le2B$, put $N=3B$ and $u=1/N$: Bernoulli's inequality gives $(1+u)^{S}(1-Su)\le(1-u^2)^{S}\le1$ and $1-Su\ge1/3$, so $(1+1/(3B))^{S_k(x)}\le3$.
+\end{proof}
+
+In Lean these are \lean{PandasGao.transporte}, \lean{PandasGao.potencia_tres}, \lean{PandasGao.residuo_por_escalas} and \lean{PandasGao.residuo_menor_cuatro}.
+
+With the largest residue below $2^{20}$, $\Res(993)<4/3$ (Section~\ref{sec:computations}), Proposition~\ref{prop:scales} and Theorem~\ref{thm:A} gave the positive answer for every pair $n,n+1$ of equal height whose trajectories both fall below $2^{20}$ after at most $2^{21}$ steps $3n+1$ made at values at least $2^{20}$ (\lean{PandasGao.gao_por_escalas}). Leen's results make this partial statement unnecessary for Gao's question.
+
+\section{Computations}\label{sec:computations}
+
+Three independent programs compute the residues of all $n<2^{20}$: \lean{pandas_gao.py} counts with the map $C$ and compares exact fractions; \lean{verificar_pandas.py} propagates the product~\eqref{eq:res} backwards along trajectories and compares by cross-multiplication; \lean{comprobar_pandas.py}, deposited with this note, counts with the shortcut map $T$. All three find that no residue is less than $1$ and that the largest residue on $[1,2^{20})$ is
+\[
+\frac{2^{61}}{3^{32}\cdot993}=\frac{2\,305\,843\,009\,213\,693\,952}{1\,840\,049\,047\,529\,878\,113}=1.253142144395\ldots,
+\]
+attained exactly at $993\cdot2^i$, $0\le i\le10$. They also find $500\,898$ pairs $n,n+1<2^{20}$ with $h(n)=h(n+1)$, none with $\sigma_\infty(n)\ne\sigma_\infty(n+1)$. Corollary~\ref{cor:F} uses only the pairs with $n\le50$, which are also easily checked by hand. Inside the Lean file, \texttt{\#guard} commands recompute the residue of $993$ and the hypotheses of Theorem~\ref{thm:A} along Gao's run $943,\dots,949$; no theorem depends on them.
+
+\section{Formalization}\label{sec:formal}
+
+The formal proofs are in the file \path{depuracion/pandas20260930/Pandas.lean} of the archive \cite{Archive}, which reproduces commit \texttt{25eb691} of the public repository \url{https://github.com/theswordofthemorning/conjeturadecollazpython}; the file was introduced in commit \texttt{f4ebd56}, dated 30 September 2026. It uses the namespace \lean{PandasGao}, imports definitions and results of \cite{SaidGao,SaidGarner}, and is checked with Lean~4.32.2 \cite{Lean4} and Mathlib \cite{Mathlib} (commit \texttt{905b95818eb3}) by \texttt{lake env lean ../../pandas20260930/Pandas.lean} from \path{depuracion/gao20260920/formal}. The definitions and main statements read as follows (line breaks adjusted).
+
+\begin{Verbatim}[fontsize=\footnotesize]
+def C (n : ℕ) : ℕ := if n % 2 = 0 then n / 2 else 3 * n + 1
+def altura (n h : ℕ) : Prop := C^[h] n = 1 ∧ ∀ k, k < h → C^[k] n ≠ 1
+def mitades (n h : ℕ) : ℕ :=
+  ((Finset.range h).filter (fun k => C^[k] n % 2 = 0)).card
+def triples (n h : ℕ) : ℕ :=
+  ((Finset.range h).filter (fun k => C^[k] n % 2 = 1)).card
+def residuo (n h : ℕ) : ℚ := 2 ^ mitades n h / (3 ^ triples n h * n)
+def PreguntaGao : Prop :=
+  ∀ n h, altura n h → altura (n + 1) h → mitades n h = mitades (n + 1) h
+
+theorem pandas {n h : ℕ} (a : altura n h) (b : altura (n + 1) h)
+    (U1 : 2 ^ mitades n h ≤ 6 * (3 ^ triples n h * n))
+    (U2 : 2 ^ mitades (n + 1) h < 6 * (3 ^ triples (n + 1) h * n)) :
+    mitades n h = mitades (n + 1) h ∧ triples n h = triples (n + 1) h
+theorem gao_de_residuo (hR : ∀ m h, altura m h → residuo m h < 4) :
+    PreguntaGao
+theorem gao_casi_siempre :
+    Tendsto (fun N : ℕ => (((Finset.range N).filter (fun n =>
+      ∃ h, altura n h ∧ altura (n + 1) h ∧
+        mitades n h ≠ mitades (n + 1) h)).card : ℝ) / N)
+      atTop (𝓝 0)
+\end{Verbatim}
+
+\noindent Here \texttt{altura n h} says that $n$ has height $h$, \texttt{mitades n h} is $\sigma_\infty(n)$, \texttt{triples n h} is $S(n)$ and \texttt{residuo n h} is $\Res(n)$. The hypotheses \texttt{U1} and \texttt{U2} of \lean{pandas} are $\Res(n)\le6$ and $(n+1)\Res(n+1)<6n$ written in integers, so \lean{pandas} is the criterion of Theorem~\ref{thm:A}, and \lean{gao_de_residuo} is Corollary~\ref{cor:B}. Table~\ref{tab:lean} lists the other formal names.
+
+\begin{table}[ht]
+\caption{Results and their formal names, all in the namespace \lean{PandasGao}.}\label{tab:lean}
+\begin{tabular}{l>{\raggedright\arraybackslash}p{0.55\textwidth}}
+\toprule
+Result & Lean \\
+\midrule
+Lemma~\ref{lem:partial} & \lean{cotas}, \lean{residuo_ge_uno}, \lean{altura_cola}, \lean{mitades_add}, \lean{triples_add} \\
+Lemma~\ref{lem:six} & \lean{seis} \\
+Theorem~\ref{thm:A} (criterion) & \lean{dos_de_par}, \lean{pandas} \\
+Corollary~\ref{cor:B} & \lean{gao_de_residuo} \\
+Theorem~\ref{thm:C} & \lean{mitades_de_coalescencia}, \lean{gao_casi_siempre} \\
+Proposition~\ref{prop:scales} & \lean{transporte}, \lean{potencia_tres}, \lean{residuo_por_escalas}, \lean{residuo_menor_cuatro}, \lean{gao_por_escalas} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Not formalized: the identity~\eqref{eq:balance} (a few lines of algebra), the deduction of Corollary~\ref{cor:F} from~\eqref{eq:leen}, and Leen's bound~\eqref{eq:leen} itself. The command \texttt{\#print axioms} reports, for \lean{pandas}, \lean{gao_de_residuo}, \lean{gao_casi_siempre}, \lean{residuo_por_escalas} and \lean{gao_por_escalas}, only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; the record is the file \path{lean_local.txt} next to the source. The file contains no \texttt{sorry}, declares no axiom and does not use \texttt{native\_decide}.
+
+\section{Remarks}\label{sec:remarks}
+
+\begin{enumerate}
+\item A complete formal proof of the answer to Gao's question needs \cite[Theorem~1]{LeenGao} in Lean. Given that bound as a hypothesis $\Res<\rho$, the remaining formal step is the inequality $\rho\le6n/(n+1)$ for $n\ge51$ together with a finite check for $n\le50$; alternatively one may formalize \cite[Lemma~3 and Proposition~4]{LeenGao}, which need no finite check.
+\item The identity~\eqref{eq:balance} appears independently in \cite[(3) and (6)]{LeenGao}.
+\item Roosendaal's conjecture that $\Res(993)$ is the largest residue, and Luo's weaker conjecture $\Res<2$ \cite{Luo25}, remain open; Leen's bounds~\eqref{eq:leen} and $\Res\le2.392260$ are the best proved so far that we know of.
+\end{enumerate}
+
+\section*{Use of AI tools}
+The formalization, the numerical checks and the text were produced with extensive assistance from large language models used as programming and proof assistants: Anthropic's Claude and OpenAI's ChatGPT and Codex, between August and December 2026. The author directed the work and is responsible for the content.
+
+\section*{Data availability}
+The Lean source, the program \lean{verificar_pandas.py} with its output and the record of axioms are in \path{depuracion/pandas20260930} of the archive \cite{Archive}; \lean{pandas_gao.py} is in \path{depuracion/transversal20260927} of the same commit. The program \lean{comprobar_pandas.py} and its output are deposited with this note.
+
+\section*{Statements and declarations}
+\emph{Funding.} No funding was received for conducting this study. \emph{Competing interests.} The author has no relevant financial or non-financial interests to disclose.
+
+\begin{thebibliography}{99}
+
+\bibitem{AKN00} \c{S}.~Andrei, M.~Kudlek and R.~Niculescu, \emph{Some results on the Collatz problem}, Acta Inform.\ 37 (2000), 145--160. doi:10.1007/s002360000039.
+
+\bibitem{Lean4} L.~de~Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in: Automated Deduction -- CADE~28, Lecture Notes in Comput.\ Sci.\ 12699, Springer, 2021, 625--635.
+
+\bibitem{Gao93} G.-G.~Gao, \emph{On consecutive numbers of the same height in the Collatz problem}, Discrete Math.\ 112 (1993), 261--267. doi:10.1016/0012-365X(93)90240-T.
+
+\bibitem{Lag85} J.~C.~Lagarias, \emph{The $3x+1$ problem and its generalizations}, Amer.\ Math.\ Monthly 92 (1985), 3--23.
+
+\bibitem{LeenSupp} D.~Leen, \emph{Supplement to ``Gaussian but not locally Gaussian'': a computer-assisted bound for the terminal residue}, preprint, Zenodo, 2026. doi:10.5281/zenodo.23252399.
+
+\bibitem{LeenGao} D.~Leen, \emph{A question of Gao on neighboring Collatz trajectories}, preprint, Zenodo, 2026. doi:10.5281/zenodo.23427780.
+
+\bibitem{Luo25} Y.~Luo, \emph{Iteration steps of $3x+1$ problem}, arXiv:2506.23070, version~3, 2026.
+
+\bibitem{Mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proc.\ 9th ACM SIGPLAN Int.\ Conf.\ on Certified Programs and Proofs (CPP 2020), 367--381.
+
+\bibitem{Mon02} K.~G.~Monks, \emph{$3x+1$ minus the $+$}, Discrete Math.\ Theor.\ Comput.\ Sci.\ 5 (2002), 47--54. doi:10.46298/dmtcs.297.
+
+\bibitem{OEIS} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer Sequences}, \url{https://oeis.org}, sequences A127789 and A304174.
+
+\bibitem{Roo} E.~Roosendaal, \emph{On the $3x+1$ problem}, web pages, \url{http://www.ericr.nl/wondrous/}. Cited through \cite{OEIS}, \cite{Luo25} and \cite{LeenGao}.
+
+\bibitem{SaidGao} O.~J.~Said Duran, \emph{Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao}, preprint, Zenodo, 2026. doi:10.5281/zenodo.23003524.
+
+\bibitem{SaidGarner} O.~J.~Said Duran, \emph{Arbitrarily long runs of consecutive integers with the same Collatz height}, preprint, Zenodo, 2026. doi:10.5281/zenodo.23003526.
+
+\bibitem{Archive} O.~J.~Said Duran, \emph{Formal proofs in Lean~4 on the Collatz problem: snapshot of 23 November 2026}, software, version~2.0.0, Zenodo, 2026. doi:10.5281/zenodo.25028395.
+
+\end{thebibliography}
+
+\end{document}

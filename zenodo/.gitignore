@@ -1,0 +1,5 @@
+*.zip
+*.tar.xz
+# Borrador detenido el 10-12: afirma que la pregunta de Gao sigue abierta
+# (Leen la respondió el 16-10). Se conserva solo en local.
+pandas/articulo_pandas_gao.tex

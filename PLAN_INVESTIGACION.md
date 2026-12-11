@@ -10,7 +10,7 @@ control of first arrival at 1. This is not a proof of Collatz.
 
 | Step | Status and completion criterion |
 |---|---|
-| P0: coherence | Repository corrections and verifiers completed; four OEIS corrections prepared, pending an edit slot |
+| P0: coherence | Repository corrections and verifiers completed; OEIS corrections rewritten on 10-12; A398792–A398794 submitted (`proposed`), A398795 waits for a slot |
 | **P1: full clock, next** | Add k=0,1 boundary segments to the interior excursion bound; specify entrance, exit and restart times and prove a global bound |
 | P2: exit window | For `u_tau=Pi_tau*u0+W_tau`, u0=c/9, prove `P(abs(W_tau)<=M given tau>T(c))>=p>0` uniformly on a declared domain, with fixed M and declared logarithmic horizon; or exhibit a family refuting uniformity |
 | P3: absorption | Control actual starts and prove divergence of conditional success probabilities; justify strong Markov and conditional Borel–Cantelli without circularity |
@@ -31,25 +31,44 @@ separate survival, exit and censoring, and include signed and adversarial starts
 
 ## Publication handoff
 
-A398792–A398795 are published and unchanged. A399819–A399821 were
-**rejected on 24-09** by Sean A. Irvine (NOGI, insufficient general
-interest; the objection named is the arbitrary fixed count of
-opposite-parity positions) and their numbers were recycled, so they will
-be reassigned and must not be cited. The 17-09 replies to Howroyd and
-Marcus fixed the exposition, not that objection.
-[Analysis and delivery](drafts/REVISION_20260917_TARDE.md).
-No number, offset, example or program was disputed: the strata data and
-their verifiers remain valid as own material without an A-number.
-[Corrections to the four published entries](drafts/CORRECCIONES_PUBLICADAS_20260917.md)
-are prepared but unsubmitted: OEIS refused to open A398792 because the
-account had three active edits, a limit now free after the rejections.
-They concern density qualifications, the ratio argument, the Conejas
-meeting value and the shared-step law.
-Submit when a slot becomes available; no pending draft was withdrawn.
-OEIS acceptance does not establish the asymptotic argument.
+**OEIS on 09-12:** My Drafts (0), so all three edit slots are free.
+A398792–A398795 are published; A398792 is still at revision #11 (23-08).
+Published since, all with `%A _Omar Said_`:
+
+- A400486 and A400487 (27-09).
+- A400983 (11-10), the meeting time of A078417 pairs. Its 10 000-term
+  b-file was added on 10-12 (#12).
+- A400985 (11-10).
+
+A399819–A399821 were **rejected on 24-09** (NOGI; arbitrary fixed count of
+opposite-parity positions) and recycled: never cite them. Their strata data
+remain valid without an A-number
+([analysis](drafts/REVISION_20260917_TARDE.md)).
+The corrections to A398792–A398795 were rewritten on 10-12 after
+Corollary C of preprint I
+([CORRECCIONES_OEIS_20261210.md](drafts/CORRECCIONES_OEIS_20261210.md)).
+A398792–A398794 are `proposed` and A398795 waits for a slot; state in
+[ARSENAL](drafts/ARSENAL.md).
+
+**External citations of the 27-09 preprints:** 12 works by Leen,
+Petojević–Tamura, Ladin, Cerdá Bennassar and Frinkle–Nikzad, plus Lean ports
+in open-math-agents: [register](drafts/CITAS_EXTERNAS_20261209.md). These are
+attributions, not audits. OEIS acceptance does not establish the asymptotic
+argument.
 
 Keep this plan short: replace outdated status and link detailed work.
 The [previous full plan](archivo/contexto_20260913/PLAN_INVESTIGACION.md.txt)
 is preserved for lookup. Both repos matched origin/main at session start.
 The user requested commit and push to close this review. Future OEIS work
 uses [the documented submission procedure](drafts/PROCEDIMIENTO_OEIS.md).
+- Zenodo series from this repository: status, files, pending work and the
+  split from Codex's laboratory are in [zenodo/LEEME.md](zenodo/LEEME.md).
+  - Published on 09-12: Ocelotas (IV), 10.5281/zenodo.25028197, and the
+    Lean archive 2.0.0, 10.5281/zenodo.25028395.
+  - Published on 10-12: the Gao note crediting Leen, 25058809; the
+    (qx+r)/2 maps, 25061681; and injective orbits, 25071970.
+  - The Lean behind the injective-orbits paper and the Gao note was
+    recompiled from scratch on 10-12: 718 modules, no `sorry`, standard
+    axioms only ([records](zenodo/verificacion_lean/LEEME.md)). Ocelotas is
+    still to be recompiled.
+  - Nothing of `zenodo/` is committed yet.

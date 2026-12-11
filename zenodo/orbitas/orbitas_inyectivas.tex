@@ -1,0 +1,346 @@
+% Paper 5 de la cartera (Orbitas divergentes: Perdices y Casa), redactado el 10-12-2026 en zootheorem.
+% Fuentes, solo lectura, en conjeturadecollazpython, commit 25eb691 (23-11-2026, ultimo push):
+%   depuracion/perdices20261007/{COLISIONES,COLA,MINIMOS}.md y PerdicesColisiones/Cola/Minimos/Tamano.lean
+%   depuracion/casa20261004/{LEEME.md,CasaPlano.lean,CasaTablero.lean,CasaRetrato.lean}
+% El Lean citado esta archivado en Zenodo 10.5281/zenodo.25028395 (archivo Lean 2.0.0).
+% Pandas-fuga (09-12, sin commit) queda fuera.
+% Comprobaciones finitas: comprobar_orbitas.py. Compilar con: tectonic orbitas_inyectivas.tex
+\documentclass[11pt]{amsart}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Injective Collatz orbits: an explicit collision count, a finite normalized limit, and a formally verified reduction},pdfauthor={Omar Javier Said Duran}}
+\usepackage{xurl}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\numberwithin{equation}{section}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\lean}[1]{\texttt{#1}}
+
+\raggedbottom
+
+\begin{document}
+
+\title[Injective Collatz orbits]{Injective Collatz orbits: an explicit collision count, a finite normalized limit, and a formally verified reduction to the coefficient stopping time}
+
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+
+\date{10 December 2026}
+
+\begin{abstract}
+Let $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$, let $S_k(n)$ be the number of odd terms among $n,T(n),\dots,T^{k-1}(n)$, and let $P_k(n)=3^{S_k(n)}/2^k$. We study a hypothetical positive orbit $x_j=T^j(n)$ in which no value repeats; such orbits are exactly the unbounded ones. Weighting each parity pattern of length $k$ by $2^{s}$, where $s$ is its number of odd steps, we prove that $T^{100m}$ maps $\{0,1,\dots,2^{100m}-1\}$ onto at most $3\cdot2^{99m}$ values, for every $m\ge0$. Because $T^k$ is injective on the set of values of an injective orbit, at most $3\cdot2^{99m}$ of these values lie below $2^{100m}$, and so $\sum_j 1/x_j\le3\cdot2^{100}$. Summability can also be derived from an estimate of Garcia and Tal (1999); our contribution is a self-contained count with explicit constants, its consequences, and a formal proof. The normalized size $R_k=x_k/P_k$ is nondecreasing and converges to a finite limit $\xi$ with $n+1\le\xi\le n\,e^{2^{100}}$; hence $P_k\to\infty$, the inverse forecasts satisfy $\sum_j P_j^{-1}=4(\xi-n)-1$, and the tail $t_k=\xi P_k-x_k$ satisfies $t_k\ge1$, $t_{k+1}=t_k/2$ or $(3t_k-1)/2$, and $t_k/x_k\to0$. A restart at a time where $P$ attains its minimum over the future gives a point whose coefficient stopping time is infinite. Consequently, the statement ``every $n\ge2$ has finite coefficient stopping time'' is equivalent to the absence of unbounded orbits, and the Collatz conjecture is equivalent to that statement together with the absence of nontrivial cycles. All of these results are formalized in Lean~4 with Mathlib, without external hypotheses; the axiom audit shows only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Two families of finite prefixes show what these constraints cannot do on their own. Nothing here excludes unbounded orbits or cycles.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $T\colon\N\to\N$ be the shortcut Collatz map,
+\[
+T(n)=\begin{cases} n/2, & n \text{ even},\\ (3n+1)/2, & n \text{ odd}.\end{cases}
+\]
+For $n\in\N$ and $k\ge0$ let $S_k(n)=\#\{j<k: T^j(n)\text{ odd}\}$ and
+\[
+P_k(n)=\frac{3^{S_k(n)}}{2^k},\qquad I_k(n)=\frac1{P_k(n)}.
+\]
+We call $P_k(n)$ the \emph{forecast} of $n$ at time $k$: it is the factor by which $T^k$ would multiply $n$ if the additive constants were ignored. The \emph{coefficient stopping time} $\tau(n)$ of Terras \cite{Ter76} is the least $k$ with $P_k(n)<1$ (or $\infty$), and the \emph{stopping time} $\sigma(n)$ is the least $k\ge1$ with $T^k(n)<n$ (or $\infty$). Always $\tau(n)\le\sigma(n)$ (Section~\ref{sec:reduction}); see \cite{Lag85} for background. Terras conjectured that $\tau(n)=\sigma(n)$ for all $n\ge2$; it is known that both are finite for almost all $n$ in the sense of density \cite{Ter76,Eve77}.
+
+If the Collatz conjecture fails, some orbit either enters a cycle other than $1\to2\to1$ or is unbounded. An orbit of a map is unbounded exactly when no value repeats: a repetition makes the orbit eventually periodic, hence bounded, and infinitely many distinct natural numbers are unbounded. This paper is about such \emph{injective} orbits, that is, $n\ge1$ for which $j\mapsto x_j=T^j(n)$ is injective on $\N$. We do not claim that any exists.
+
+\subsection*{Results}
+We separate proofs, finite checks and remarks. Every numbered theorem below is formally verified (Section~\ref{sec:lean}); two families in Section~\ref{sec:limits} have written proofs and exact checks only, and are marked as such.
+
+\begin{mainthm}[Image count]\label{thm:A}
+For every $m\ge0$,
+\[
+\#\,T^{100m}\bigl(\{0,1,\dots,2^{100m}-1\}\bigr)\le 3\cdot2^{99m}.
+\]
+Consequently, if the orbit of $n$ is injective, then for every $m\ge0$ at most $3\cdot2^{99m}$ of its values are smaller than $2^{100m}$.
+\end{mainthm}
+
+\begin{mainthm}[Injective orbits]\label{thm:B}
+Let $n\ge1$ have an injective orbit $x_j=T^j(n)$, and write $P_k=P_k(n)$, $I_k=I_k(n)$ and $R_k=x_k I_k$.
+\begin{enumerate}
+\item $\sum_{j<k}1/x_j\le 3\cdot2^{100}$ for every $k$; in particular $\sum_{j\ge0}1/x_j<\infty$.
+\item $R_k$ is nondecreasing and converges to a real number $\xi$ with $n+1\le\xi\le n\,e^{2^{100}}$.
+\item $P_k\to\infty$; equivalently $I_k\to0$.
+\item $\sum_{j\ge0}I_j=4(\xi-n)-1$.
+\item The tail $t_k=\xi P_k-x_k$ satisfies $t_k\ge1$, $t_{k+1}=t_k/2$ if $x_k$ is even and $t_{k+1}=(3t_k-1)/2$ if $x_k$ is odd, and $t_k/x_k\to0$. If $x_k,\dots,x_{k+a-1}$ are all even, then $t_k\ge2^a$.
+\item If $x_{k+j}\ge2^{100m}$ for all $j\ge0$, then $\sum_{j\ge k}1/x_j\le3\cdot2^{100}/2^m$ and $t_k\le x_k\bigl(e^{2^{100}/2^m}-1\bigr)$.
+\end{enumerate}
+\end{mainthm}
+
+\begin{mainthm}[Reduction]\label{thm:C}
+Consider the statements
+\begin{itemize}
+\item[(A)] for every $n\ge2$, if $\tau(n)<\infty$ then $\sigma(n)<\infty$;
+\item[(B)] $\tau(n)<\infty$ for every $n\ge2$.
+\end{itemize}
+Then:
+\begin{enumerate}
+\item every injective orbit contains points $x_u$, with $u$ and $x_u$ arbitrarily large, such that $\tau(x_u)=\infty$;
+\item (B) holds if and only if no positive integer has an injective (equivalently, unbounded) orbit;
+\item the Collatz conjecture holds if and only if (B) holds and there is no nontrivial cycle;
+\item the Collatz conjecture holds if and only if (A) and (B) hold, and (A) alone excludes nontrivial cycles.
+\end{enumerate}
+\end{mainthm}
+
+Part~(4) is elementary and part~(3) is a reformulation of the classical dichotomy between cycles and unbounded orbits; we include them because they are part of the same formal development. The content of Theorem~\ref{thm:C} is part~(1), whose proof needs $P_k\to\infty$ from Theorem~\ref{thm:B}. Without it, the forecasts along an injective orbit could return infinitely often to a bounded level, and the infimum of $P$ over the future need not be attained.
+
+\subsection*{Relation to earlier work}
+The principle behind Theorem~\ref{thm:A}, that the values of an infinite orbit cannot collide in the future, is due to Garcia and Tal \cite{GT99}, who work with generalized $3n+1$ maps. Their estimate \cite[(6), p.~249]{GT99} is a power bound, with a logarithmic factor, for translated intervals, and their Corollary~1 uses the absence of collisions on an infinite orbit; the corollary they state is that such an orbit has Banach density zero. Banach density zero alone does not imply summability (Remark~\ref{rem:banach}), but their quantitative estimate does. We therefore do not claim Theorem~\ref{thm:B}(1) as new. We learned of \cite{GT99} through a MathOverflow question on this exact consequence \cite{MO}. Our proof uses intervals starting at zero, the weight $2^s$ and explicit constants, and it does not import \cite{GT99} as a hypothesis.
+
+Parts (2)--(6) of Theorem~\ref{thm:B} follow from part (1) and elementary identities; we record them because they are used for Theorem~\ref{thm:C} and because they are formally verified. We have not found Theorem~\ref{thm:C}(1)--(2) stated in the literature. Since the argument is short once Theorem~\ref{thm:B}(3) is available, we make no priority claim. Tao \cite{Tao22} proved that almost all orbits attain almost bounded values. Verger-Gaugry \cite{VG26} recently studied the prime factors of local minima of a hypothetical divergent trajectory by means of $S$-unit equations; his methods and conclusions are different from ours.
+
+The formal proofs belong to the author's Lean archive \cite{SDLean}, version 2.0.0, which fixes the commit \texttt{25eb691} of 23 November 2026. This paper explains that part of the archive.
+
+\section{Notation and two finite facts}\label{sec:notation}
+
+Fix $n\in\N$ and write $x_j=T^j(n)$, $S_k=S_k(n)$, $P_k$, $I_k$ and, for $n\ge1$, $R_k=x_kI_k$ (the \emph{normalized size}). A \emph{step} is one application of $T$; it is \emph{odd} or \emph{even} according to the parity of its input.
+
+\begin{lemma}[Parity patterns]\label{lem:patterns}
+For each $k\ge0$ the map sending $n\in\{0,\dots,2^k-1\}$ to its parity word $(x_0\bmod2,\dots,x_{k-1}\bmod2)$ is a bijection onto $\{0,1\}^k$.
+\end{lemma}
+
+This is the classical fact of Terras \cite{Ter76} and Everett \cite{Eve77}.
+
+\begin{lemma}[Affine bound]\label{lem:affine}
+For all $n,k\in\N$ one has $2^kx_k=3^{S_k}n+B_k$ with $0\le B_k\le 3^k-2^k$. In particular
+\begin{equation}\label{eq:affine}
+2^k(x_k+1)\le 3^{S_k}n+3^k .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+$B_0=0$. An even step leaves $B$ unchanged, since $2^{k+1}(x_k/2)=2^kx_k$. An odd step gives $2^{k+1}\cdot\frac{3x_k+1}{2}=3(3^{S_k}n+B_k)+2^k$, so $B_{k+1}=3B_k+2^k$. By induction $0\le B_k\le3^k-2^k$, because $3(3^k-2^k)+2^k=3^{k+1}-2^{k+1}$ and $3^k-2^k\le3^{k+1}-2^{k+1}$. Adding $2^k$ gives \eqref{eq:affine}.
+\end{proof}
+
+The Lean theorem \lean{cota\_afin} proves \eqref{eq:affine} directly, by induction on the number of steps.
+
+\begin{lemma}[Product and additive identities]\label{lem:identities}
+For $n\ge1$ and every $k$,
+\begin{equation}\label{eq:product}
+R_k=n\prod_{\substack{j<k\\ x_j\text{ odd}}}\Bigl(1+\frac1{3x_j}\Bigr)
+= n+\frac13\sum_{\substack{j<k\\ x_j\text{ odd}}}I_j ,
+\end{equation}
+\begin{equation}\label{eq:augmented}
+A_k:=R_k+I_k=\frac{x_k+1}{P_k}=n+1+\sum_{\substack{j<k\\ x_j\text{ even}}}I_j ,
+\end{equation}
+\begin{equation}\label{eq:total}
+\sum_{j<k}I_j=4(R_k-n)+I_k-1 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On an even step $P$ and $x$ are both halved, so $R$ is unchanged and $A$ increases by $I_k$. On an odd step $P_{k+1}=\tfrac32P_k$ and $x_{k+1}=\tfrac{3x_k+1}2$, so $R_{k+1}=R_k(1+\tfrac1{3x_k})=R_k+\tfrac13I_k$ and $A_{k+1}=\frac{(3x_k+3)/2}{3P_k/2}=A_k$. Induction from $R_0=n$, $A_0=n+1$ gives \eqref{eq:product} and \eqref{eq:augmented}. Adding three times the odd sum and the even sum gives \eqref{eq:total}.
+\end{proof}
+
+In particular $R_k$ and $A_k$ are nondecreasing, and $R_k\ge n$. These identities need no hypothesis on the orbit. The script \path{comprobar_orbitas.py} checks Lemmas~\ref{lem:patterns}--\ref{lem:identities} exactly for $k\le14$ (all residues) and for $n\le200$, $k\le120$ respectively.
+
+\section{The image count}\label{sec:count}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Fix $m\ge0$, put $k=100m$ and $N=2^k$, and split the inputs $n<N$ according to whether $S_k(n)\ge60m$.
+
+\emph{Many odd steps.} By Lemma~\ref{lem:patterns} the number $B$ of such inputs equals the number of words in $\{0,1\}^k$ with at least $60m$ ones. Giving a word with $s$ ones the weight $2^s$, the total weight is $(1+2)^k=3^k$, so
+\[
+B\cdot2^{60m}\le\sum_{s}\binom ks2^s=3^{100m}<2^{159m},\qquad\text{hence}\qquad B\le2^{99m},
+\]
+using $3^{100}<2^{159}$. This is an exact count of residues; no distribution is attributed to the parities of a fixed integer.
+
+\emph{Few odd steps.} If $S_k(n)<60m$ then $3^{S_k(n)}\le3^{60m}\le2^{96m}$, by $3^5<2^8$. With $n<2^{100m}$, inequality \eqref{eq:affine} gives
+\[
+x_k+1\le 2^{96m}+(3/2)^{100m}\le2^{96m}+2^{59m}\le2\cdot2^{96m},
+\]
+since $(3/2)^{100}<2^{59}$ is again $3^{100}<2^{159}$. So these inputs are sent into $\{0,\dots,2\cdot2^{96m}-1\}$.
+
+Together, $\#T^k(\{0,\dots,N-1\})\le2\cdot2^{96m}+2^{99m}\le3\cdot2^{99m}$. The case $m=0$ is included.
+
+For the consequence, suppose the orbit of $n$ is injective. If $T^k(x_i)=T^k(x_j)$ then $x_{i+k}=x_{j+k}$, so $i=j$. Thus $T^k$ is injective on the set of values of the orbit, and for any finite set $A$ of orbit values below $N$,
+\[
+\#A=\#T^k(A)\le\#T^k(\{0,\dots,N-1\})\le3\cdot2^{99m}. \qedhere
+\]
+\end{proof}
+
+\begin{remark}
+The argument uses more than the absence of repetitions among the values in $A$: it uses that they never coalesce later. The prefix $4,2,1$ has distinct values, but its image under $T^2$ is $1,2,1$.
+\end{remark}
+
+\begin{remark}\label{rem:banach}
+Some quantitative input of this kind is necessary. The set
+\[
+E=\bigcup_{r\ge2}\bigl\{2^r+jr: 0\le j<\lfloor2^r/r\rfloor\bigr\}
+\]
+has Banach density zero, since consecutive elements beyond $2^r$ are at distance at least $r$. Its block $r$ lies in $[2^r,2^{r+1})$ and has $\lfloor2^r/r\rfloor$ elements, so it contributes at least $\frac1{2r}-\frac1{2^{r+1}}\ge\frac1{4r}$ to $\sum_{e\in E}1/e$, which therefore diverges.
+\end{remark}
+
+\section{Injective orbits}\label{sec:injective}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+(1) By Theorem~\ref{thm:A}, the values of the orbit in the ring $[2^{100m},2^{100(m+1)})$ are at most $3\cdot2^{99(m+1)}$ in number and each is at least $2^{100m}$; they contribute at most $3\cdot2^{99}\cdot2^{-m}$ to the sum of reciprocals. Summing over $m\ge0$ gives $3\cdot2^{100}$. The Lean proof first bounds sums over finite sets of positive values ring by ring, keeping the geometric remainder, and only then passes to orbit indices using injectivity.
+
+(2) By \eqref{eq:product} and $1+u\le e^u$, $n\le R_k\le n\exp\bigl(\tfrac13\sum_j1/x_j\bigr)\le n\,e^{2^{100}}$. A bounded nondecreasing sequence converges; call the limit $\xi$. Part (3) gives $I_k\to0$, so $A_k=R_k+I_k$ also tends to $\xi$. Since $A_k$ is nondecreasing, $\xi\ge A_0=n+1$.
+
+(3) An injective orbit of natural numbers eventually leaves every finite set, so $x_k\to\infty$. As $x_k=P_kR_k$ and $R_k\le n\,e^{2^{100}}$, we get $P_k\to\infty$.
+
+(4) Let $k\to\infty$ in \eqref{eq:total}, using $R_k\to\xi$ and $I_k\to0$.
+
+(5) Since $A_k\le\xi$, we have $\xi-R_k\ge I_k$, that is, $t_k=(\xi-R_k)/I_k\ge1$. On an even step $t_{k+1}=\xi P_k/2-x_k/2=t_k/2$; on an odd step $t_{k+1}=\tfrac32\xi P_k-\tfrac{3x_k+1}2=\tfrac{3t_k-1}2$. Iterating the even case gives $t_k=2^at_{k+a}\ge2^a$ before $a$ consecutive even steps. Finally $t_k/x_k=(\xi-R_k)/R_k\to0$.
+
+(6) The restarted orbit of $x_k$ is injective. Its normalized sizes satisfy $R_{k+j}(n)=I_k(n)\,R_j(x_k)$, so its limit is $\xi(x_k)=P_k\xi$ and $t_k=\xi(x_k)-x_k$. Summing the ring bounds from the ring $m$ on gives $\sum_{j\ge k}1/x_j\le3\cdot2^{100}/2^m$, and then $\xi(x_k)\le x_k\,e^{2^{100}/2^m}$ by the argument of (2).
+\end{proof}
+
+\begin{remark}\label{rem:tail}
+By the identities \eqref{eq:product} and \eqref{eq:augmented}, the even and odd parts of the series in Theorem~\ref{thm:B}(4) are $\xi-n-1$ and $3(\xi-n)$, and
+\[
+t_k=\frac13\sum_{\substack{j\ge k\\ x_j\text{ odd}}}\frac{P_k}{P_j}=1+\sum_{\substack{j\ge k\\ x_j\text{ even}}}\frac{P_k}{P_j}.
+\]
+These two expansions are written consequences; they are not separate Lean statements. Theorem~\ref{thm:B}(5) says that $t_k$ is small relative to $x_k$, not that $t_k$ is bounded.
+\end{remark}
+
+\begin{remark}
+In the language of the formal development, an \emph{intermittent glider} is a positive integer with $\tau=\infty$ whose forecast returns infinitely often below a fixed level $3^c$. Theorem~\ref{thm:B}(3) excludes it. The Lean theorem
+\[
+\lean{sin\_planeador\_intermitente}
+\]
+states that for every $c$ one eventually has $3^{S_k(n)}>3^c2^k$.
+\end{remark}
+
+\begin{remark}\label{rem:sublinear}
+For $n$ with $\tau(n)=\infty$ the floor $n$ is never crossed, because $x_k\ge P_kn\ge n$, and Theorem~\ref{thm:B}(6) with the largest admissible $m$ gives $\xi-n\le n\bigl(e^{2^{100}/2^m}-1\bigr)$, which is $O(n^{99/100})$ uniformly in such hypothetical $n$. The inequality is formalized (\lean{fuga\_piso}); its asymptotic form is a written remark.
+\end{remark}
+
+\section{The reduction}\label{sec:reduction}
+
+Recall that $\tau(n)\le\sigma(n)$: if $P_k(n)\ge1$ for all $k\le K$, then $x_k\ge P_k(n)\,n\ge n$ for $k\le K$, by Lemma~\ref{lem:affine}. In particular a number with $\tau(n)=\infty$ never goes below itself, and for $n\ge2$ never reaches $1$.
+
+\begin{lemma}\label{lem:noncycle}
+If $n\ge1$ and $\tau(n)=\infty$, the orbit of $n$ is injective.
+\end{lemma}
+
+\begin{proof}
+If $x_i=x_{i+p}$ with $p\ge1$, then the orbit is periodic from time $i$. Over one period, with $s$ odd steps through values $y_1,\dots,y_s$, the identity \eqref{eq:product} applied to the cycle gives $1=\frac{3^s}{2^p}\prod_{l}(1+\frac1{3y_l})$, so $3^s<2^p$ (the product is at least $1$ and $3^s\neq2^p$). Then $P_{i+rp}=P_i(3^s/2^p)^r<1$ for large $r$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}]
+(1) Let the orbit of $n$ be injective and let $K,M\in\N$. Since $I_j>0$ and $I_j\to0$ (Theorem~\ref{thm:B}(3)), the maximum of $I_j$ over $j\ge K$ is attained, at some $u\ge K$. Then $I_{u+j}(n)=I_u(n)I_j(x_u)\le I_u(n)$, so $I_j(x_u)\le1$, that is $P_j(x_u)\ge1$, for every $j$: $\tau(x_u)=\infty$. Since $x_k\to\infty$, we may take $K$ so large that also $x_u>M$.
+
+(2) If some $n\ge2$ has $\tau(n)=\infty$, its orbit is injective by Lemma~\ref{lem:noncycle}. Conversely, an injective orbit yields by (1) a point $x_u\ge2$ with $\tau(x_u)=\infty$, contradicting (B). The orbit of $1$ is not injective.
+
+(3) If the Collatz conjecture holds there is no nontrivial cycle, and every $n\ge2$ reaches $1$, hence goes below itself, so $\tau(n)\le\sigma(n)<\infty$. Conversely, assume (B) and no nontrivial cycle. An orbit that never reaches $1$ cannot repeat a value (that would produce a nontrivial cycle), so it is injective, contradicting (2).
+
+(4) Under (A) and (B) every $n\ge2$ goes below itself, and strong induction brings every $n\ge1$ to $1$. The converse is as in (3). If $x$ lies on a nontrivial cycle of length $p$ and $m$ is the least value of that cycle, then $m\ge2$ because the cycle avoids $1$, and $\tau(m)\le p$ by the computation in Lemma~\ref{lem:noncycle}, while $\sigma(m)=\infty$; so (A) fails at $m$.
+\end{proof}
+
+Part (4) shows that the Coefficient Stopping Time conjecture, which implies (A), would exclude nontrivial cycles; this is well known (see, e.g., \cite{RT26}). Statement (A) depends on the arithmetic of $3$: for the map $n\mapsto n/2$ or $(5n+1)/2$, the integer $13$ runs through the cycle $13,33,83,208,104,52,26,13$, has $5^3<2^7$ at step $7$, and never goes below $13$. This is the Lean statement \lean{vecino\_grieta}.
+
+Statement (B) and the absence of nontrivial cycles are both open, and Theorem~\ref{thm:C} does not prove either. It says that a divergent orbit cannot avoid producing numbers $x_u$ with $\tau(x_u)=\infty$, arbitrarily far out, each of which satisfies Theorem~\ref{thm:B} and the floor bound of Remark~\ref{rem:sublinear} as a starting point.
+
+\section{What finite prefixes cannot decide}\label{sec:limits}
+
+The constraints above are statements about whole infinite orbits. The following two families, with written proofs and exact checks but not formalized in Lean, show that their finite versions do not give contradictions on their own, prefix by prefix. Neither family is an orbit with $\tau=\infty$; each member is a different integer.
+
+\begin{example}[Finite tails are not uniformly bounded]\label{ex:tails}
+For $q\ge1$ consider the parity word $w_q=1^{2q}0^q11$ of length $K=3q+2$. By Lemma~\ref{lem:patterns} it is realized by exactly one $n_q\in(0,2^K)$, namely
+\[
+n_q\equiv-B_q\,(3^{2q+2})^{-1}\pmod{2^{3q+2}},\qquad B_q=9\bigl(3^{2q}-2^{2q}\bigr)+5\cdot2^{3q},
+\]
+and $2^Kx_K=3^{2q+2}n_q+B_q$. All forecasts along the prefix are at least $1$: after the $q$ even steps the forecast is $(9/8)^q$. The finite tail at $k=2q$ with cut $K$,
+\[
+t^{(K)}_k=\frac{R_K-R_k}{I_k}=\frac13\sum_{\substack{k\le j<K\\ x_j\text{ odd}}}\frac{P_k}{P_j}=\frac{2^q}3+\frac{2^{q+1}}9=\frac59\,2^q ,
+\]
+is unbounded in $q$. So no absolute bound on tails follows from the fact that a prefix does not cross. The infinite floor $t_k\ge1$ also fails for finite cuts: for $n=1$, $k=0$, $K=1$ the finite tail is $1/3$.
+\end{example}
+
+\begin{example}[Width and congruence are compatible on each prefix]\label{ex:allones}
+Let $n_L=2^L-1$ with $L\ge2$. By induction $T^j(n_L)=3^j2^{L-j}-1$ for $0\le j\le L$, so the first $L$ steps are odd and $P_j=(3/2)^j\ge1$. Put $\theta_L=1+(2/3)^L$ and $\xi_L=n_L+\theta_L$. Then for every $j\le L$,
+\[
+\xi_LP_j-T^j(n_L)=1+(2/3)^{L-j}\in[1,2],
+\]
+so the prefix is consistent with a tail floor of $1$ and with the width $\theta_L\le n_L^{99/100}$; even the exponential bound of Theorem~\ref{thm:B}(6) is satisfied. Here $\xi_L$ is a parameter of the prefix, not the limit of an orbit, and the representatives $2^L-1$ of the infinite word $1^\infty$ converge $2$-adically to $-1$, not to a natural number.
+\end{example}
+
+Any contradiction derived from these constraints must therefore use many cuts of one and the same seed, not each length separately.
+
+\section{Formal verification}\label{sec:lean}
+
+The map \lean{T} and the counter \lean{S} come from \path{Ocelotas.lean}; the other definitions are those of \path{CasaPlano.lean}: \lean{Cruza n} ($\exists k,\ 3^{S_k(n)}<2^k$, i.e.\ $\tau(n)<\infty$), \lean{Desciende n} ($\sigma(n)<\infty$), \lean{MuroA} and \lean{MuroB} (statements (A) and (B)), \lean{FugaPura n} ($\tau(n)=\infty$), \lean{Circuito x} (a positive periodic point whose orbit never contains $1$) and \lean{Collatz} (stated for the classical map $n\mapsto n/2$, $3n+1$). In \path{PerdicesTamano.lean}, \lean{inverso n k}${}=I_k$ and \lean{normalizado n k}${}=R_k$; in \path{PerdicesCola.lean}, \lean{estatura n} is the supremum of $R_k$ (which equals $\xi$ under the hypotheses of Theorem~\ref{thm:B}) and \lean{cola n k}${}=t_k$. Injectivity of the orbit is the hypothesis \lean{Function.Injective (fun j => T\^{}[j] n)}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.69\textwidth}@{}}
+\toprule
+Result & Lean declarations (module) \\
+\midrule
+Lemma~\ref{lem:affine}, Thm~\ref{thm:A} & \lean{cota\_afin}, \lean{patrones\_sesenta}, \lean{entradas\_sesenta}, \lean{imagen\_pocas\_subidas}, \lean{cuenta\_imagen}, \lean{inyectiva\_en\_orbita}, \lean{cuenta\_orbita} (\path{PerdicesColisiones}) \\
+Lemma~\ref{lem:identities} & \lean{identidad\_producto}, \lean{identidad\_afin} (\path{PerdicesTamano}); \lean{identidad\_pares}, \lean{identidad\_todos} (\path{PerdicesCola}) \\
+Thm~\ref{thm:B}(1)--(3) & \lean{suma\_finita}, \lean{suma\_orbital}, \lean{reciprocos\_sumables}, \lean{normalizado\_acotado}, \lean{normalizado\_monotono}, \lean{normalizado\_limite}, \lean{orbita\_supera}, \lean{pronostico\_supera}, \lean{sin\_planeador\_intermitente} (\path{PerdicesColisiones}); \lean{estatura\_al\_menos}, \lean{inverso\_limite} (\path{PerdicesCola}) \\
+Thm~\ref{thm:B}(4)--(5) & \lean{inversos\_sumables}, \lean{suma\_inversos\_total}, \lean{cola\_identidad}, \lean{cola\_al\_menos\_uno}, \lean{cola\_paso}, \lean{cola\_antes\_ceros}, \lean{cola\_relativa\_limite} (\path{PerdicesCola}) \\
+Thm~\ref{thm:B}(6) & \lean{inyectiva\_reinicio}, \lean{suma\_infinita\_piso} (applied to the restarted orbit), \lean{normalizado\_traslado}, \lean{estatura\_traslado}, \lean{cola\_traslado}, \lean{cola\_piso}, \lean{fuga\_piso} (\path{PerdicesMinimos}) \\
+Lemma~\ref{lem:noncycle} & \lean{rasgo\_sin\_repetir} (\path{CasaRetrato}) \\
+Thm~\ref{thm:C}(1)--(3) & \lean{maximo\_futuro}, \lean{fuga\_del\_maximo}, \lean{reinicio\_grande}, \lean{muroB\_iff\_sin\_inyectivas}, \lean{collatz\_iff\_cruce\_sin\_circuitos} (\path{PerdicesMinimos}) \\
+Thm~\ref{thm:C}(4) & \lean{techo}, \lean{collatz\_iff\_muros}, \lean{muroA\_sin\_circuitos}, \lean{muroA\_de\_cst} (\path{CasaPlano}); \lean{vecino\_grieta}, \lean{collatz\_iff\_sin\_intrusos} (\path{CasaTablero}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+
+The modules are in the folders \path{depuracion/perdices20261007} and \path{depuracion/casa20261004} of the archive \cite{SDLean} (commit \texttt{25eb691}). They were compiled with Lean~4.32.2 \cite{Lean4} and Mathlib \cite{Mathlib} commit \texttt{905b95818eb3}, in the Lake project described in the archive's README. The records \path{evidencia_tamano.txt}, \path{evidencia_colisiones.txt}, \path{evidencia_cola.txt}, \path{evidencia_minimos.txt} and \path{evidencia_casa.txt}, kept next to the modules, contain the output of \lean{\#print axioms} for each listed declaration of those modules: only \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}, with no \lean{sorryAx}. The source files contain no \lean{sorry}, \lean{admit}, \lean{axiom} or \lean{native\_decide}. None of the results above uses a bibliographic hypothesis; in particular the linear forms in logarithms bound used elsewhere in the archive is not involved. The proofs were not recompiled for this paper; the records above are those of the original compilation.
+
+The formal statements certify the mathematics as stated; the interpretation in this paper (for example ``unbounded'' for ``injective'', and the asymptotic Remark~\ref{rem:sublinear}) consists of the short written arguments given here.
+
+\section*{Computations}
+The program \path{comprobar_orbitas.py}, deposited with this paper together with its output, uses only the Python standard library and runs in about two seconds. With exact integer and rational arithmetic it checks: the constants $3^{100}<2^{159}$ and $3^5<2^8$; the weighted count of Theorem~\ref{thm:A} exactly for $m\le8$; Lemmas~\ref{lem:patterns} and~\ref{lem:affine} for all residues with $k\le14$; the identities of Lemma~\ref{lem:identities} for $n\le200$ and $k\le120$ ($24\,200$ cases); the finite-tail identity behind Example~\ref{ex:tails} for $n\le128$ ($19\,200$ cases); Example~\ref{ex:tails} for $q\le64$; the formula of Example~\ref{ex:allones} for $L\le256$; and the $(5n+1)/2$ cycle through $13$. These are finite controls. They do not test any infinite orbit.
+
+\section*{Use of AI tools}
+The formal proofs, the computations and the text were produced with extensive assistance from large language models used as programming and proof assistants: Anthropic's Claude and OpenAI's ChatGPT and Codex, between August and December 2026. The author directed the work and is responsible for the content.
+
+\section*{Statements and declarations}
+\emph{Funding.} No funding was received for conducting this study. \emph{Competing interests.} The author has no relevant financial or non-financial interests to disclose.
+
+\begin{thebibliography}{99}
+
+\bibitem{Eve77} C.~J.~Everett, \emph{Iteration of the number-theoretic function $f(2n)=n$, $f(2n+1)=3n+2$}, Adv.\ Math.\ 25 (1977), 42--45.
+
+\bibitem{GT99} M.~V.~P.~Garcia and F.~A.~Tal, \emph{A note on the generalized $3n+1$ problem}, Acta Arith.\ 90 (1999), 245--250. doi:10.4064/aa-90-3-245-250.
+
+\bibitem{Lag85} J.~C.~Lagarias, \emph{The $3x+1$ problem and its generalizations}, Amer.\ Math.\ Monthly 92 (1985), 3--23.
+
+\bibitem{Lean4} L.~de Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in: Automated Deduction -- CADE 28, Lecture Notes in Comput.\ Sci.\ 12699, Springer, 2021, 625--635.
+
+\bibitem{Mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), ACM, 2020, 367--381.
+
+\bibitem{MO} MathOverflow, question 513539, \emph{Is it known that a divergent Collatz trajectory must have summable reciprocals?}, \url{https://mathoverflow.net/questions/513539}.
+
+\bibitem{RT26} O.~Rozier and C.~Terracol, \emph{Paradoxical behavior in Collatz sequences}, Discrete Math.\ 349 (2026), Article 115167. doi:10.1016/j.disc.2026.115167. arXiv:2502.00948.
+
+\bibitem{SDLean} O.~J.~Said Duran, \emph{Formal proofs in Lean~4 on the Collatz problem: snapshot of 23 November 2026}, version 2.0.0, Zenodo, 2026. doi:10.5281/zenodo.25028395.
+
+\bibitem{Tao22} T.~Tao, \emph{Almost all orbits of the Collatz map attain almost bounded values}, Forum Math.\ Pi 10 (2022), e12.
+
+\bibitem{Ter76} R.~Terras, \emph{A stopping time problem on the positive integers}, Acta Arith.\ 30 (1976), 241--252.
+
+\bibitem{VG26} J.-L.~Verger-Gaugry, \emph{Divergent trajectories in the $3x+1$ problem and a $S$-units equation}, arXiv:2611.14569, 2026.
+
+\end{thebibliography}
+
+\end{document}

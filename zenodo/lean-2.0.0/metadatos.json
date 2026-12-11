@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "software"
+    },
+    "title": "Formal proofs in Lean 4 on the Collatz problem: snapshot of 23 November 2026",
+    "publication_date": "2026-12-09",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0009-1418-2558"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "description": "<p>Version 2.0.0, 9 December 2026. A snapshot of every Lean 4 file of the author's public working repository <a href=\"https://github.com/theswordofthemorning/conjeturadecollazpython\">conjeturadecollazpython</a> at commit 25eb691dae7656cbe6a4b02f99a95d189d6af314 (23 November 2026), together with the folders that contain them: notes, certificates, generators, independent checkers and build records. Version 1.0.0 contained only the formalization of papers I–III; its files are included unchanged, apart from the new module AlturaT. One folder of private correspondence was left out.</p><p><strong>Main results.</strong> The README lists the Lean declarations and their hypotheses.</p><ul><li>Papers I–III: the conjectures of Gao, Garner and Wu on consecutive integers (doi:10.5281/zenodo.23003524, 10.5281/zenodo.23003526, 10.5281/zenodo.23003528). New in this version: the conjectures of Garner and Wu stated with the height defined by the shortcut map T.</li><li>Paper IV, Terras's coefficient stopping time conjecture for orbits with few runs of odd terms (doi:10.5281/zenodo.25028197). It covers at most 24 runs under the bound of Laurent, Mignotte and Nesterenko (LMN). Adding the author's computations up to 3·10<sup>11</sup> and 7·10<sup>11</sup> gives 42 runs and, after submission, 46. Adding the verification of Rozier and Terracol gives 81. After submission, LMN or Rhin's bound together with Roosendaal's record gives 83. There is also an explicit finite region for each number of runs, and the consequence for cycles.</li><li>Gao's question (1993) on equal heights and equal numbers of halvings. The answer is positive in three cases: if the residue 2<sup>σ∞(n)</sup>/(3<sup>S(n)</sup>n) always stays below 4; for almost all n, without hypotheses; and for every pair whose orbits fall below 2<sup>20</sup> after at most 2<sup>21</sup> steps 3n+1 above 2<sup>20</sup>, with a base bound computed outside Lean. <em>Note added on 10 December 2026:</em> D. Leen has since answered the question positively for all n, without computation, by proving that the residue of every integer that reaches 1 is less than 6 (<a href=\"https://doi.org/10.5281/zenodo.23427780\">doi:10.5281/zenodo.23427780</a>, October 2026). The three formal results above remain valid as stated, but the question is no longer open.</li><li>A formalization of the published bound of Hicks, Mullen, Yucas and Zavislak for the carry-less Collatz map on F<sub>2</sub>[x].</li></ul><p>The other folders hold working material: hypothetical divergent orbits, the reduction of a counterexample to two open \"walls\", early files without Mathlib, and exploratory work. Their notes, in Spanish, separate what is proved in Lean, what is proved under explicit hypotheses, what has only a written proof, what is measured and what is open. Only the results listed in the README are claimed; for instance, the module for 47 runs is not a result. Nothing in this archive proves the Collatz conjecture.</p><p>For the listed theorems the audit records report only the axioms propext, Classical.choice and Quot.sound, with external theorems and finite computations as explicit hypotheses. Lean 4.32.2 and Mathlib 905b95818eb3 are pinned. The snapshot was not rebuilt as a whole for this deposit; the records describe the original builds. The work was produced with extensive assistance from large language models (Anthropic's Claude; OpenAI's ChatGPT and Codex).</p><p><strong>Correction (10 December 2026).</strong> The README.md inside the four parts names four theorems with the prefix <code>Pandas.</code>; the namespace in the Lean file is <code>PandasGao</code>. The correct names are <code>PandasGao.residuo_ge_uno</code>, <code>PandasGao.gao_de_residuo</code>, <code>PandasGao.gao_casi_siempre</code> and <code>PandasGao.gao_por_escalas</code>. The files themselves are unchanged.</p><p><strong>Files.</strong> Four .tar.xz parts, to be extracted into the same folder; the README in each part describes the contents. License: Apache 2.0.</p>",
+    "publisher": "Zenodo",
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "version": "2.0.0",
+    "rights": [
+      {
+        "id": "apache-2.0"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "Collatz problem"
+      },
+      {
+        "subject": "3x+1 problem"
+      },
+      {
+        "subject": "Lean 4"
+      },
+      {
+        "subject": "Mathlib"
+      },
+      {
+        "subject": "formal verification"
+      },
+      {
+        "subject": "coefficient stopping time"
+      },
+      {
+        "subject": "consecutive integers"
+      },
+      {
+        "subject": "natural density"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.23003524",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "issupplementto"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.23003526",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "issupplementto"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.23003528",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "issupplementto"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25028197",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "issupplementto"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "https://github.com/theswordofthemorning/conjeturadecollazpython/tree/25eb691dae7656cbe6a4b02f99a95d189d6af314",
+        "scheme": "url",
+        "relation_type": {
+          "id": "issupplementto"
+        }
+      }
+    ]
+  }
+}

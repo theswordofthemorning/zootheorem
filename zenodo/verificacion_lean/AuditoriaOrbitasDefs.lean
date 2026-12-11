@@ -1,0 +1,14 @@
+import PerdicesMinimos
+import CasaTablero
+#print Ocelotas.T
+#print Ocelotas.S
+#print CasaPlano.Desciende
+#print CasaPlano.C
+#print PerdicesCola.estatura
+#print CasaTablero.T5
+#print CasaTablero.S5
+#check @CasaTablero.collatz_iff_sin_intrusos
+#check @CasaRetrato.rasgo_sin_repetir
+#check @PerdicesMinimos.inyectiva_reinicio
+#check @PerdicesMinimos.fuga_del_maximo
+#check @CasaPlano.muroA_de_cst

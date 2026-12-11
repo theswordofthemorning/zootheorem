@@ -1,0 +1,116 @@
+def CasaPlano.Cruza : ℕ → Prop :=
+fun n => ∃ k, 3 ^ Ocelotas.S k n < 2 ^ k
+def CasaPlano.MuroA : Prop :=
+∀ (n : ℕ), 2 ≤ n → CasaPlano.Cruza n → CasaPlano.Desciende n
+def CasaPlano.MuroB : Prop :=
+∀ (n : ℕ), 2 ≤ n → CasaPlano.Cruza n
+def CasaPlano.FugaPura : ℕ → Prop :=
+fun n => ¬CasaPlano.Cruza n
+def CasaPlano.Circuito : ℕ → Prop :=
+fun x => 1 ≤ x ∧ (∃ p, 1 ≤ p ∧ Ocelotas.T^[p] x = x) ∧ ∀ (k : ℕ), Ocelotas.T^[k] x ≠ 1
+def CasaPlano.Collatz : Prop :=
+∀ (n : ℕ), 1 ≤ n → ∃ h, CasaPlano.C^[h] n = 1
+def PerdicesTamano.inverso : ℕ → ℕ → ℝ :=
+fun n k => 2 ^ k / 3 ^ Ocelotas.S k n
+def PerdicesTamano.normalizado : ℕ → ℕ → ℝ :=
+fun n k => PerdicesTamano.inverso n k * ↑(Ocelotas.T^[k] n)
+def PerdicesCola.cola : ℕ → ℕ → ℝ :=
+fun n k => (PerdicesCola.estatura n - PerdicesTamano.normalizado n k) / PerdicesTamano.inverso n k
+PerdicesColisiones.cuenta_imagen : ∀ (m : ℕ),
+  (Finset.image Ocelotas.T^[100 * m] (Finset.range (2 ^ (100 * m)))).card ≤ 3 * 2 ^ (99 * m)
+@PerdicesColisiones.cuenta_orbita : ∀ {n : ℕ},
+  (Function.Injective fun j => Ocelotas.T^[j] n) →
+    ∀ (A : Finset ℕ),
+      (∀ a ∈ A, a ∈ Set.range fun j => Ocelotas.T^[j] n) →
+        ∀ (m : ℕ), {a ∈ A | a < 2 ^ (100 * m)}.card ≤ 3 * 2 ^ (99 * m)
+@PerdicesColisiones.suma_orbital : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∀ (k : ℕ), ∑ j ∈ Finset.range k, 1 / ↑(Ocelotas.T^[j] n) ≤ 3 * 2 ^ 100
+@PerdicesColisiones.normalizado_limite : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∃ ξ, ↑n ≤ ξ ∧ ξ ≤ ↑n * Real.exp (2 ^ 100) ∧ Filter.Tendsto (PerdicesTamano.normalizado n) Filter.atTop (nhds ξ)
+@PerdicesColisiones.pronostico_supera : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∀ (C : ℝ), 0 < C → ∃ K, ∀ (k : ℕ), K ≤ k → C < 3 ^ Ocelotas.S k n / 2 ^ k
+@PerdicesCola.estatura_al_menos : ∀ {n : ℕ},
+  0 < n → (Function.Injective fun j => Ocelotas.T^[j] n) → ↑n + 1 ≤ PerdicesCola.estatura n
+@PerdicesCola.suma_inversos_total : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∑' (j : ℕ), PerdicesTamano.inverso n j = 4 * (PerdicesCola.estatura n - ↑n) - 1
+@PerdicesCola.cola_al_menos_uno : ∀ {n : ℕ},
+  0 < n → (Function.Injective fun j => Ocelotas.T^[j] n) → ∀ (k : ℕ), 1 ≤ PerdicesCola.cola n k
+PerdicesCola.cola_paso : ∀ (n k : ℕ),
+  PerdicesCola.cola n (k + 1) =
+    if Ocelotas.T^[k] n % 2 = 1 then (3 * PerdicesCola.cola n k - 1) / 2 else PerdicesCola.cola n k / 2
+@PerdicesCola.cola_relativa_limite : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      Filter.Tendsto (fun k => PerdicesCola.cola n k / ↑(Ocelotas.T^[k] n)) Filter.atTop (nhds 0)
+@PerdicesMinimos.cola_piso : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∀ (k m : ℕ),
+        (∀ (j : ℕ), 2 ^ (100 * m) ≤ Ocelotas.T^[k + j] n) →
+          PerdicesCola.cola n k ≤ ↑(Ocelotas.T^[k] n) * (Real.exp (2 ^ 100 / 2 ^ m) - 1)
+@PerdicesMinimos.reinicio_grande : ∀ {n : ℕ},
+  0 < n →
+    (Function.Injective fun j => Ocelotas.T^[j] n) →
+      ∀ (K M : ℕ), ∃ k, K ≤ k ∧ M < Ocelotas.T^[k] n ∧ CasaPlano.FugaPura (Ocelotas.T^[k] n)
+PerdicesMinimos.muroB_iff_sin_inyectivas : CasaPlano.MuroB ↔
+  ∀ (n : ℕ), 0 < n → ¬Function.Injective fun j => Ocelotas.T^[j] n
+PerdicesMinimos.collatz_iff_cruce_sin_circuitos : CasaPlano.Collatz ↔ CasaPlano.MuroB ∧ ∀ (x : ℕ), ¬CasaPlano.Circuito x
+CasaPlano.collatz_iff_muros : CasaPlano.Collatz ↔ CasaPlano.MuroA ∧ CasaPlano.MuroB
+CasaPlano.muroA_sin_circuitos : CasaPlano.MuroA → ∀ (x : ℕ), ¬CasaPlano.Circuito x
+CasaTablero.vecino_grieta : 5 ^ CasaTablero.S5 7 13 < 2 ^ 7 ∧ ∀ (k : ℕ), 13 ≤ CasaTablero.T5^[k] 13
+'PerdicesColisiones.cota_afin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.patrones_sesenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.entradas_sesenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.imagen_pocas_subidas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.cuenta_imagen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.inyectiva_en_orbita' depends on axioms: [propext, Quot.sound]
+'PerdicesColisiones.cuenta_orbita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.suma_finita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.suma_orbital' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.reciprocos_sumables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.normalizado_acotado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.normalizado_monotono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.normalizado_limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.orbita_supera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.pronostico_supera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesColisiones.sin_planeador_intermitente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesTamano.identidad_producto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesTamano.identidad_afin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.identidad_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.identidad_todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.estatura_al_menos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.inverso_limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.inversos_sumables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.suma_inversos_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.cola_identidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.cola_al_menos_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.cola_paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.cola_antes_ceros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesCola.cola_relativa_limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.inyectiva_reinicio' depends on axioms: [propext, Quot.sound]
+'PerdicesMinimos.suma_infinita_piso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.normalizado_traslado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.estatura_traslado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.cola_traslado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.cola_piso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.fuga_piso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.maximo_futuro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.fuga_del_maximo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.reinicio_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.muroB_iff_sin_inyectivas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PerdicesMinimos.collatz_iff_cruce_sin_circuitos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CasaRetrato.rasgo_sin_repetir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CasaPlano.techo' depends on axioms: [propext, Quot.sound]
+'CasaPlano.collatz_iff_muros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CasaPlano.muroA_sin_circuitos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CasaPlano.muroA_de_cst' depends on axioms: [propext]
+'CasaTablero.vecino_grieta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CasaTablero.collatz_iff_sin_intrusos' depends on axioms: [propext, Classical.choice, Quot.sound]

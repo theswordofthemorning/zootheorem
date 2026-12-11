@@ -15,6 +15,8 @@ submission history or the companion laboratory's archives.
 | Fractional moments under explicit hypotheses | [Paper 03](papers/03-uniform-fractional-moment-bound.md) |
 | Integer data | `seqs/` |
 | Current OEIS checklist and history lookup | [drafts/ARSENAL.md](drafts/ARSENAL.md) |
+| External citations of the preprints, OEIS state on 09-12 | [drafts/CITAS_EXTERNAS_20261209.md](drafts/CITAS_EXTERNAS_20261209.md) |
+| Zenodo deposits: procedure, files and DOIs | [zenodo/LEEME.md](zenodo/LEEME.md) |
 
 ```text
 python verify/verify_merging_classes.py   # direct through n=20

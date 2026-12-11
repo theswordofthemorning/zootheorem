@@ -1,5 +1,8 @@
 # Correcciones preparadas para A398792–A398795 — 17-09-2026
 
+> **Sustituido el 10-12 por [CORRECCIONES_OEIS_20261210.md](CORRECCIONES_OEIS_20261210.md).**
+> Este texto es anterior al Corolario C del preprint I, que prueba φ = 1.
+
 **No enviadas.** Al intentar editar A398792, OEIS respondió
 «You have too many active edits pending». Las tres solicitudes actuales
 ocupan el límite de la cuenta. No retirar ninguna para sortearlo.

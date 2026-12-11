@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "A formally verified balance criterion for Gao's question on consecutive integers of equal Collatz height",
+    "publication_date": "2026-12-10",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0009-1418-2558"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "description": "<p>Gao (1993) asked whether consecutive integers n, n+1 with the same Collatz height must have the same total stopping time &sigma;<sub>&infin;</sub>. D. Leen answered this question affirmatively (<a href=\"https://doi.org/10.5281/zenodo.23427780\">doi:10.5281/zenodo.23427780</a>, October 2026), by proving that Roosendaal's residue Res(n) = 2<sup>&sigma;<sub>&infin;</sub>(n)</sup>/(3<sup>S(n)</sup>n) is less than (10/9)e<sup>5/3</sup> &lt; 6 for every n that reaches 1. <strong>The answer is due to Leen.</strong></p><p>This note records a balance criterion, formally verified in Lean 4 and placed in the author's public repository in a commit dated 30 September 2026: if h(n) = h(n+1), then 6<sup>&sigma;<sub>&infin;</sub>(n)&minus;&sigma;<sub>&infin;</sub>(n+1)</sup> = n Res(n)/((n+1) Res(n+1)), and the two total stopping times agree whenever Res(n) &le; 6 and Res(n+1) &lt; 6n/(n+1). Combined with Leen's bound, the criterion settles every pair with n &ge; 51; the fourteen pairs with n &le; 50 are checked directly. This gives a second route to Leen's answer in which the arithmetic step is checked by the Lean kernel; Leen's analytic bound is used as stated and is not formalized. The formally verified implication &ldquo;every residue below 4 gives a positive answer&rdquo;, combined with Leen's computer-assisted bound Res &le; 2.392260 (<a href=\"https://doi.org/10.5281/zenodo.23252399\">doi:10.5281/zenodo.23252399</a>), also gives the answer. Two formal results proved before Leen's answer are recorded: without hypotheses the counterexamples have natural density zero, and residue bounds on an initial interval transport to larger integers.</p><p>The Lean source is in the archive <a href=\"https://doi.org/10.5281/zenodo.25028395\">doi:10.5281/zenodo.25028395</a>, folder depuracion/pandas20260930; its audit record shows only the axioms propext, Classical.choice and Quot.sound. Files: the PDF (9 pages), its LaTeX source, and an independent Python check of the residues below 2<sup>20</sup> with its output. This preprint has not been peer reviewed. It was prepared with extensive assistance from large language models (Anthropic's Claude; OpenAI's ChatGPT and Codex). Nothing here proves the Collatz conjecture.</p>",
+    "publisher": "Zenodo",
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "version": "1",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      },
+      {
+        "id": "apache-2.0"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "Collatz problem"
+      },
+      {
+        "subject": "3x+1 problem"
+      },
+      {
+        "subject": "total stopping time"
+      },
+      {
+        "subject": "height"
+      },
+      {
+        "subject": "residue"
+      },
+      {
+        "subject": "formal verification"
+      },
+      {
+        "subject": "Lean 4"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.23427780",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.23252399",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25028395",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "issupplementedby"
+        },
+        "resource_type": {
+          "id": "software"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.23003524",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.1016/0012-365X(93)90240-T",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        },
+        "resource_type": {
+          "id": "publication-article"
+        }
+      }
+    ]
+  },
+  "files": {
+    "enabled": true
+  },
+  "access": {
+    "record": "public",
+    "files": "public"
+  }
+}

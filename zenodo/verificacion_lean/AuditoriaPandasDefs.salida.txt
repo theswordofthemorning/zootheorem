@@ -1,0 +1,15 @@
+def GarnerEnunciado.altura : ℕ → ℕ → Prop :=
+fun n h => GarnerEnunciado.C^[h] n = 1 ∧ ∀ k < h, GarnerEnunciado.C^[k] n ≠ 1
+def GarnerEnunciado.mitades : ℕ → ℕ → ℕ :=
+fun n h => {k ∈ Finset.range h | GarnerEnunciado.C^[k] n % 2 = 0}.card
+def PandasGao.triples : ℕ → ℕ → ℕ :=
+fun n h => {k ∈ Finset.range h | GarnerEnunciado.C^[k] n % 2 = 1}.card
+def PandasGao.residuo : ℕ → ℕ → ℚ :=
+fun n h => 2 ^ GarnerEnunciado.mitades n h / (3 ^ PandasGao.triples n h * ↑n)
+def PandasGao.PreguntaGao : Prop :=
+∀ (n h : ℕ),
+  GarnerEnunciado.altura n h →
+    GarnerEnunciado.altura (n + 1) h → GarnerEnunciado.mitades n h = GarnerEnunciado.mitades (n + 1) h
+def PandasGao.EntraPronto : ℕ → ℕ → ℕ → Prop :=
+fun B x h =>
+  ∃ k ≤ h, (∀ i < k, B ≤ GarnerEnunciado.C^[i] x) ∧ GarnerEnunciado.C^[k] x < B ∧ PandasGao.triples x k ≤ 2 * B

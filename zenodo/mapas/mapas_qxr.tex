@@ -1,0 +1,371 @@
+% Paper de mapas (qx+r)/2, redactado el 10-12-2026 y publicado en Zenodo con la autorizacion del autor.
+% Parte del Paper 02 de zootheorem (commit 0cbb7b6, 09-08-2026) y lo cotejamos con
+% Petojevic-Tamura (arXiv:2611.39424v1, 29-11-2026, secciones 13.12-13.14), Leen
+% (zenodo 23268751, Teorema 7.3) y Ladin (zenodo 24901908 y 24910598).
+% Las tablas se generan desde conteo_mapas_salida.txt con llenar_tablas.py.
+% Compilar con: tectonic mapas_qxr.tex
+\documentclass[11pt]{amsart}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Balanced merging of consecutive integers under the maps (qx+r)/2},pdfauthor={Omar Javier Said Duran}}
+\usepackage{xurl}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+
+\raggedbottom
+
+\begin{document}
+
+\title[Balanced merging under the maps $(qx+r)/2$]{Balanced merging of consecutive integers under the maps $(qx+r)/2$: the merging equation, single-step families and exact counts beyond negative drift}
+
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\email{omarsaid24@gmail.com}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+
+\date{10 December 2026}
+
+\begin{abstract}
+For odd integers $q\ge3$ and $r$, let $T(x)=x/2$ for even $x$ and $T(x)=(qx+r)/2$ for odd $x$. Two integers merge in the balanced sense if their trajectories meet at a common time after the same number of odd steps. This event is decided by residues modulo powers of two, so the number $a_{q,r}(n)$ of residues $x_0$ modulo $2^n$ for which $x_0$ and $x_0+1$ merge within $n$ steps is well defined for every $q$, whether or not trajectories converge. For $q=3$ the limiting density is known: it is one when $r=\pm3^a$ and zero otherwise (Said Duran for $r=1$; Petojevi\'c--Tamura and Leen in general). For $q\ge5$, where the drift is positive and those methods do not apply, we prove elementary facts and report exact counts. A balanced merge at time $t$ with $s$ odd steps forces the identity $q^s=r(C_x-C_y)$ between two sums of the form $\sum_i q^{s-i}2^{\tau_i}$. This identity gives the obstruction by primes dividing $r$ but not $q$, which we stated in August 2026 and which is the case $\ell=2$ of a theorem of Petojevi\'c and Tamura. It also gives the lower bound $2^{t-1}>1+(q-1)/|r|$ on the merging time. For $r>0$, a merge with a single odd step on each side exists exactly when $r\mid q$ and $q/r=2^a-1$; it is then the class $x_0\equiv2^a \pmod{2^{a+1}}$, and the limiting density is at least $2^{-a-1}$. A meet-in-the-middle algorithm on the pair chain computes $a_{5,1}(n)$ and $a_{7,1}(n)$ for $n\le40$. It agrees with the $29$ published terms of OEIS A398794 and A398795, the last seven of which were computed independently by S.~A.~Irvine, and adds eleven new terms to each. The densities at $n=40$ are $0.00701$ and $0.10842$, and they grow ever more slowly. For $q=15$ and $q=31$ the single-step class accounts for $82\%$ and $91\%$ of the density at $n=36$. We conjecture that the limiting density is less than one for $q\ge5$; by a rigidity theorem of Petojevi\'c and Tamura, this would imply that no nonzero integer shift merges almost surely.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Fix odd integers $q\ge3$ and $r$, and let
+\[
+T(x)=T_{q,r}(x)=\begin{cases} x/2, & x \text{ even},\\ (qx+r)/2, & x \text{ odd},\end{cases}
+\]
+acting on $\Z$. The Collatz map in its shortcut form is $T_{3,1}$. Write $x_t=T^t(x_0)$, and let $s_t(x_0)$ be the number of odd terms among $x_0,\dots,x_{t-1}$. We say that $x_0$ and $y_0$ \emph{merge in the balanced sense at time $t$} if $x_t=y_t$ and $s_t(x_0)=s_t(y_0)$. Let $a_{q,r}(n)$ be the number of residues $0\le x_0<2^n$ such that $x_0$ and $x_0+1$ merge in the balanced sense at some time $t\le n$.
+
+Two remarks make this count meaningful for every $q$. First, the event is decided by the parity vector of length $n$ of $x_0$, hence by $x_0 \bmod 2^n$ (Lemma~\ref{lem:terras}). No convergence of trajectories is assumed: $a_{5,1}(n)$ is well defined although trajectories of $5x+1$ are believed to diverge. Second, a class that merges by time $n$ splits into two classes modulo $2^{n+1}$ that merge by time $n+1$. So $a_{q,r}(n+1)\ge2a_{q,r}(n)$, and the density $a_{q,r}(n)/2^n$ is nondecreasing. Its limit
+\[
+L_{q,r}=\lim_{n\to\infty}a_{q,r}(n)/2^n
+\]
+is the Haar measure of the set of $2$-adic integers $x$ such that $x$ and $x+1$ merge in the balanced sense.
+
+\subsection*{What is known}
+For $q=3$ the picture is complete. The author proved $L_{3,1}=1$ \cite[Corollary~C]{SaidI}, as a consequence of formally verified theorems that answer a conjecture of Gao \cite{Gao93}. Leen determined the rate of convergence \cite{LeenRates}. Petojevi\'c and Tamura \cite{PT} study balanced coalescence for maps with coprime moduli $\ell,m\ge2$. In the binary case $\ell=2$ their maps are exactly the $T_{q,r}$, with $m=q$. They classify the maps $3x+r$ \cite[Corollary~13.41]{PT}: balanced merging of $x$ and $x+c$ is almost sure if $d_r\mid c$ and impossible otherwise, where $d_r=|r|/3^{v_3(r)}$. In particular $L_{3,r}=1$ if $r=\pm3^a$ and $a_{3,r}\equiv0$ otherwise. They note that this also follows from Leen's theorem on admissible offsets \cite[Theorem~7.3]{LeenRates}.
+
+Their absorption theorems assume negative drift, $m^{\ell-1}<\ell^\ell$ \cite[(13.21)]{PT}. For $\ell=2$ this means $q<4$, so it leaves only $q=3$. Ladin's work on synchronization constants and exact rates \cite{LadinC,LadinR} is in the same negative-drift setting. For $q\ge5$ the expected logarithmic change of the difference on a step where both points have the same parity is $\tfrac12\log_2(q/4)>0$. Neither the methods nor the conclusions of these works apply there. Some structural statements of \cite[Section~13.14]{PT} need no drift hypothesis, and we use them below.
+
+\subsection*{Results}
+We separate three kinds of statements: proofs, exact finite counts, and measurements or extrapolations from those counts.
+
+\begin{mainthm}[The merging equation]\label{thm:A}
+Let $q\ge3$ and $r$ be odd. If $x_0$ and $x_0+1$ merge in the balanced sense at time $t$ with $s$ odd steps each, then
+\begin{equation}\label{eq:merging}
+q^s=r\,(C_x-C_y),\qquad C_x=\sum_{i=1}^{s}q^{s-i}2^{\tau_i},\quad C_y=\sum_{i=1}^{s}q^{s-i}2^{\sigma_i},
+\end{equation}
+where $0\le\tau_1<\dots<\tau_s\le t-1$ and $0\le\sigma_1<\dots<\sigma_s\le t-1$ are the times of the odd steps of the two trajectories. Consequently:
+\begin{enumerate}
+\item[(a)] \textup{(obstruction)} if an odd prime divides $r$ but not $q$, then $a_{q,r}(n)=0$ for every $n$;
+\item[(b)] \textup{(merging time)} every balanced merge of consecutive integers satisfies $|r|(2^{t-1}-1)>q-1$; for $r=\pm1$ this means $t\ge1+\lceil\log_2(q+1)\rceil$;
+\item[(c)] \textup{(single-step merges)} let $r>0$. A balanced merge of $x_0$ and $x_0+1$ with exactly one odd step on each trajectory exists if and only if $r\mid q$ and $q/r=2^a-1$ for some $a\ge1$. The $x_0$ with this property are exactly those with $x_0\equiv2^a \pmod{2^{a+1}}$, and they merge at time $a+1$.
+\end{enumerate}
+\end{mainthm}
+
+\begin{maincor}\label{cor:B}
+If $r>0$, $r\mid q$ and $q/r=2^a-1$, then the first nonzero term of $a_{q,r}$ is at $n=a+1$, and $L_{q,r}\ge2^{-a-1}$. This applies to $(q,r)=(2^j-1,1)$, where the bound of \textup{(b)} is attained, and to $(q,q)$ and $(9,3)$. For every other $q$ with $r=1$, every balanced merge of consecutive integers uses at least two odd steps on each trajectory.
+\end{maincor}
+
+Part (a) is the obstruction stated in zootheorem Paper~02 and in OEIS A398795, both in August 2026 \cite{Repo,OEIS}. It is the case $\ell=2$ of Petojevi\'c and Tamura's obstruction \cite[Proposition~13.37]{PT}, which they prove for general $\ell,m$ with an obstruction index $d_r$. For $\ell=2$ this index is the largest divisor of $r$ coprime to $q$. We include it because the merging equation gives it in one line, together with (b) and (c).
+
+We also record that $a_{q,-r}(n)=a_{q,r}(n)$ for every $n$ (Proposition~\ref{prop:mirror}).
+
+The rest of the paper is computational. The pair $(x_t,y_t)$, with $y_0=x_0+1$, is described by a deterministic chain driven by the fresh parity bits of $x_t$ (Section~\ref{sec:chain}). It is the case $\ell=2$ of the pair chain of \cite{PT}, and for $q=3$ it is the chain of \cite{SaidI}. Counting first passages by meeting in the middle gives the exact values of $a_{q,r}(n)$ far beyond brute force. For $q=3$ the program reproduces the $36$ published terms of A398792, which were computed by other methods. For $q=5$ and $q=7$ it agrees with the $29$ published terms and extends them to $n=40$ (Table~\ref{tab:new}).
+
+The measurements in Section~\ref{sec:data} suggest the following.
+
+\begin{conjecture}\label{conj}
+For every odd $q\ge5$, $L_{q,1}<1$.
+\end{conjecture}
+
+By the one-shift rigidity theorem of Petojevi\'c and Tamura \cite[Theorem~13.46]{PT}, which needs no drift hypothesis, Conjecture~\ref{conj} for a given $q$ implies that no nonzero integer shift $c$ has $x$ and $x+c$ merging almost surely (Remark~\ref{rem:rigidity}).
+
+\section{Definitions and class-exactness}
+
+\begin{lemma}[Terras]\label{lem:terras}
+For odd $q,r$ and $n\ge1$, the map sending $x_0\bmod 2^n$ to the parity vector $(x_0\bmod2,\dots,x_{n-1}\bmod2)$ is a well-defined bijection from $\Z/2^n\Z$ to $\{0,1\}^n$.
+\end{lemma}
+
+\begin{proof}
+This is Terras's argument \cite{Ter76}, which uses only the form of $T$. If $x_0\equiv x_0'\pmod{2^n}$, induction shows $x_t\equiv x_t'\pmod{2^{n-t}}$ for $t\le n$, because $T$ halves the modulus on both branches. So the parity vector is well defined. It is injective: if two classes have the same parity vector, write $x_0'=x_0+2^kw$ with $w$ odd and $k<n$. Then $x_t'=x_t+q^{s_t}2^{k-t}w$ for $t\le k$, so $x_k$ and $x'_k$ have different parities, a contradiction. Both sets have $2^n$ elements.
+\end{proof}
+
+\begin{lemma}\label{lem:affine}
+If $x_0,\dots,x_{t-1}$ have odd terms exactly at times $\tau_1<\dots<\tau_s$, then
+\[
+2^tx_t=q^sx_0+r\sum_{i=1}^{s}q^{s-i}2^{\tau_i}.
+\]
+\end{lemma}
+
+\begin{proof}
+Induction on $t$. If $x_t$ is even, $2^{t+1}x_{t+1}=2^tx_t$. If $x_t$ is odd, $2^{t+1}x_{t+1}=q\,2^tx_t+r2^t$: the right side is multiplied by $q$ and the term $r2^t$ is added, which is the term of the new odd step at time $t$.
+\end{proof}
+
+Balanced merging at time $t$ depends only on the two parity vectors of length $t$. These are determined by $x_0\bmod 2^t$ by Lemma~\ref{lem:terras} applied to $x_0$ and to $x_0+1$. Once $x_t=y_t$ and $s_t(x_0)=s_t(y_0)$, both hold at all later times. Hence the set counted by $a_{q,r}(n)$ is a union of classes modulo $2^n$. If $N_t$ denotes the number of classes modulo $2^t$ that merge first at time $t$, then
+\begin{equation}\label{eq:recursion}
+a_{q,r}(n)=\sum_{t=1}^{n}N_t2^{n-t},\qquad a_{q,r}(n+1)=2a_{q,r}(n)+N_{n+1}.
+\end{equation}
+
+\section{The merging equation}\label{sec:equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Apply Lemma~\ref{lem:affine} to $x_0$ and $y_0=x_0+1$ at the merging time, where both have $s$ odd steps. Equality $x_t=y_t$ gives $q^sx_0+rC_x=q^s(x_0+1)+rC_y$, which is \eqref{eq:merging}.
+
+(a) If $p$ is an odd prime with $p\mid r$ and $p\nmid q$, the right side of \eqref{eq:merging} is divisible by $p$ and the left side is not.
+
+(b) For $0\le\tau,\sigma\le t-1$ we have $|2^\tau-2^\sigma|\le2^{t-1}-1$. Therefore
+\begin{align*}
+q^s=|r|\,|C_x-C_y|&\le|r|(2^{t-1}-1)\sum_{i=1}^{s}q^{s-i}\\
+&=|r|(2^{t-1}-1)\frac{q^s-1}{q-1}<|r|(2^{t-1}-1)\frac{q^s}{q-1},
+\end{align*}
+so $q-1<|r|(2^{t-1}-1)$. For $r=\pm1$ the inequality $2^{t-1}-1>q-1$ means $2^{t-1}\ge q+1$, since $q+1$ is even.
+
+(c) If $s=1$, \eqref{eq:merging} reads $q=r(2^{\tau_1}-2^{\sigma_1})$. Since $r>0$, $\tau_1>\sigma_1$. Since $q$ and $r$ are odd, $2^{\tau_1}-2^{\sigma_1}$ is odd, so $\sigma_1=0$ and $q/r=2^{\tau_1}-1$. Put $a=\tau_1$. The parity vector of $x_0$ up to time $a$ is then $0^a1$, so $x_0\equiv2^a\pmod{2^{a+1}}$ by Lemma~\ref{lem:terras}. Conversely, let $x_0=2^a(2u+1)$. Then $x_a=2u+1$ and $x_{a+1}=(q(2u+1)+r)/2$. The point $y_0=x_0+1$ is odd, and $q+r=2^ar$ gives
+\[
+y_1=\frac{q2^a(2u+1)+q+r}{2}=2^{a-1}\bigl(q(2u+1)+r\bigr).
+\]
+The factor $q(2u+1)+r$ is even, so $y_1$ is divisible by $2^a$, and $y_{a+1}=y_1/2^a=x_{a+1}$. Both trajectories used one odd step.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:B}]
+By (c), the class $2^a\bmod2^{a+1}$ merges at time $a+1$, so $a_{q,r}(a+1)\ge1$ and $L_{q,r}\ge2^{-a-1}$ by \eqref{eq:recursion}. By (b), a merge at time $t$ needs $2^{t-1}-1>(q-1)/r=2^a-1-1/r$, that is $2^{t-1}>2^a-1/r\ge2^a-1$. Hence $2^{t-1}\ge2^a$ and $t\ge a+1$. For $r=1$ and $q=2^j-1$ the bound of (b) is $t\ge j+1$, which is attained. If $r=1$ and $q$ is not of the form $2^j-1$, (c) excludes $s=1$.
+\end{proof}
+
+\begin{remark}
+For $q=3$, (c) gives the classes $4\bmod8$ for $r=1$ and $2\bmod4$ for $r=3$. For $q=2^j-1$ and $j=2,\dots,12$ we checked numerically that $a_{q,1}(j)=0$ and $a_{q,1}(j+1)=1$. Among the odd $q\le39$ with $r=1$, the bound of (b) is attained exactly for $q=3,7,15,31$, each time by a single class; for the other $q$ in this range, $a_{q,1}(1+\lceil\log_2(q+1)\rceil)=0$ (output of \path{conteo_mapas.py}).
+\end{remark}
+
+\begin{remark}[Relation to the literature]
+In the notation of \cite{PT}, \eqref{eq:merging} is the statement that a finite word of the pair chain reaches absorption from the displacement $1$. Leen's necessity argument for offsets outside $\Z[1/3]$ \cite[proof of Theorem~7.3]{LeenRates} has the same shape for $q=3$. The obstruction (a) is the case $\ell=2$ of \cite[Proposition~13.37]{PT}. For $q=3$, \cite[Corollary~13.41]{PT} gives the converse: when no such prime exists, merging is almost sure. For $q\ge5$ we know no converse.
+\end{remark}
+
+\section{Mirror symmetry}
+
+\begin{proposition}\label{prop:mirror}
+For all odd $q,r$ and all $n$, $a_{q,-r}(n)=a_{q,r}(n)$.
+\end{proposition}
+
+\begin{proof}
+On $\Z$ we have $T_{q,-r}(-x)=-T_{q,r}(x)$, and the parities of $x$ and $-x$ agree. So $x_0$ and $x_0+1$ merge in the balanced sense under $T_{q,-r}$ if and only if $-x_0-1$ and $-x_0$ do under $T_{q,r}$. The map $x_0\mapsto-x_0-1$ is a bijection of $\Z/2^n\Z$.
+\end{proof}
+
+For $q=3$ this is the mirror theorem of zootheorem Paper~01, formalized in Lean in the repository \cite{Repo}. At the level of Haar measure it is the case $v=-1$ of the scaling lemma \cite[Lemma~13.39]{PT}. The same lemma shows that $T_{q,r}(rx)=rT_{q,1}(x)$. Thus all maps with a given $q$ are conjugate on $\Z_2$, but consecutive integers for $T_{q,r}$ correspond to the shift $1/r$ for $T_{q,1}$. That is why the densities in Table~\ref{tab:r} depend on $r$.
+
+\section{The pair chain and the exact count}\label{sec:chain}
+
+Let $x=x_t$ and $y=y_t$ with odd counts $s_x,s_y$, put $k=s_x-s_y$, and define
+\[
+E=q^ky-x\quad(k\ge0),\qquad E=y-q^{-k}x\quad(k<0).
+\]
+At $t=0$ the state is $(k,E)=(0,1)$. By Lemma~\ref{lem:affine}, $E$ is determined by the two parity histories and not by $x_0$. Since $q$ is odd, $y\equiv x+E\pmod2$. The parity $b$ of $x_t$ is a fresh bit by Lemma~\ref{lem:terras}, and it determines the parity $c=b\oplus(E\bmod2)$ of $y_t$. The next state is then determined; Table~\ref{tab:chain} lists the transitions. Balanced merging means reaching $(0,0)$, which is absorbing. Absorption can occur only from $(1,-r)$ with $b=0$ or from $(-1,r)$ with $b=1$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}llll@{}}
+\toprule
+$(b,c)$ & $k\ge1$ & $k=0$ & $k\le-1$, $j=-k$\\
+\midrule
+$(0,0)$ & $(k,E/2)$ & $(0,E/2)$ & $(k,E/2)$\\
+$(1,1)$ & $(k,(qE+r(q^k-1))/2)$ & $(0,qE/2)$ & $(k,(qE+r(1-q^j))/2)$\\
+$(1,0)$ & $(k+1,(qE-r)/2)$ & $(1,(qE-r)/2)$ & $(k+1,(E-q^{j-1}r)/2)$\\
+$(0,1)$ & $(k-1,(E+q^{k-1}r)/2)$ & $(-1,(qE+r)/2)$ & $(k-1,(qE+r)/2)$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{One step of the pair chain. Here $b$ and $c$ are the parities of $x_t$ and $y_t$, and $c=b\oplus(E\bmod 2)$.}\label{tab:chain}
+\end{table}
+
+So $N_t$ in \eqref{eq:recursion} is the number of bit strings of length $t$ that drive the chain from $(0,1)$ to $(0,0)$ for the first time at step $t$. We compute it by meeting in the middle. Let $F_m(S)$ be the number of strings of length $m$ that lead from $(0,1)$ to the state $S$ without absorption. Let $B_j(S)$ be the number of strings of length $j$ that lead from $S$ to $(0,0)$, reaching it for the first time at the last step. $B_j$ is obtained by inverting Table~\ref{tab:chain}: each transition is affine in $E$ with coefficient $1$ or $q$, and the inverse needs divisibility by $q$ in the second case. Then $N_{m+j}=\sum_SF_m(S)B_j(S)$. For $q\ge3$ the backward tree grows roughly like $(2+2/q)^j$ and the forward one like $2^m$; when $q\mid r$ the divisibility conditions prune less, and we use shorter horizons. With $m=22$ and $j\le18$, all of $N_1,\dots,N_{40}$ take less than a minute per map in Python.
+
+The program \path{conteo_mapas.py} first checks that the predecessor map inverts the step map on a grid of states. It then checks that the chain reproduces direct simulation for $n\le13$ on eight maps and four splits $m+j$. For $q=3$ its output agrees with the $36$ terms of the b-file of A398792, which were obtained by two other methods. For $q=5,7$ it agrees with the $29$ published terms. Of these, $a(1),\dots,a(22)$ come from \cite{Repo}, where they were checked by brute force for $n\le18$, and $a(23),\dots,a(29)$ were computed independently by Sean A.~Irvine in August 2026 \cite{OEIS}.
+
+\section{Computations}\label{sec:data}
+
+All numbers in this section are exact finite counts, except where a measurement or an extrapolation is stated.
+
+%BEGIN TABLE_NEW
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$n$ & $a_{5,1}(n)$ & $a_{5,1}(n)/2^n$ & $a_{7,1}(n)$ & $a_{7,1}(n)/2^n$\\
+\midrule
+23 & 38\,859 & 0.004632 & 901\,415 & 0.107457\\
+24 & 81\,609 & 0.004864 & 1\,805\,400 & 0.107610\\
+25 & 170\,522 & 0.005082 & 3\,615\,145 & 0.107740\\
+26 & 354\,345 & 0.005280 & 7\,237\,666 & 0.107850\\
+27 & 734\,214 & 0.005470 & 14\,487\,753 & 0.107942\\
+28 & 1\,514\,485 & 0.005642 & 28\,996\,767 & 0.108021\\
+29 & 3\,116\,549 & 0.005805 & 58\,029\,789 & 0.108089\\
+30 & 6\,394\,013 & 0.005955 & 116\,121\,365 & 0.108146\\
+31 & 13\,089\,015 & 0.006095 & 232\,349\,206 & 0.108196\\
+32 & 26\,742\,649 & 0.006227 & 464\,881\,043 & 0.108239\\
+33 & 54\,529\,224 & 0.006348 & 930\,074\,897 & 0.108275\\
+34 & 111\,035\,574 & 0.006463 & 1\,860\,692\,853 & 0.108307\\
+35 & 225\,718\,722 & 0.006569 & 3\,722\,319\,414 & 0.108334\\
+36 & 458\,331\,793 & 0.006670 & 7\,446\,256\,070 & 0.108357\\
+37 & 929\,472\,415 & 0.006763 & 14\,895\,322\,453 & 0.108378\\
+38 & 1\,883\,000\,874 & 0.006850 & 29\,795\,502\,677 & 0.108395\\
+39 & 3\,811\,200\,390 & 0.006933 & 59\,599\,471\,805 & 0.108411\\
+40 & 7\,706\,794\,664 & 0.007009 & 119\,213\,694\,884 & 0.108424\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{Terms of $a_{5,1}$ (A398794) and $a_{7,1}$ (A398795) for $23\le n\le40$. The terms with $n\le29$ are published (those with $23\le n\le29$ by S.~A.~Irvine) and agree with ours; the terms with $30\le n\le40$ are new. Densities are rounded.}\label{tab:new}
+\end{table}
+%END TABLE_NEW
+
+The increments $N_n/2^n$ of the density decrease steadily for both maps. Over $n=30,\dots,40$ the ratio $N_n/(2N_{n-1})$ of consecutive increments lies between $0.918$ and $0.947$ for $q=5$ and between $0.852$ and $0.872$ for $q=7$; at $n=40$ it is $0.934$ and $0.871$. \emph{Extrapolation, not a result:} if the increments kept decreasing geometrically at these last ratios, the limits would be $L_{5,1}\approx0.0081$ and $L_{7,1}\approx0.1085$. The ratios are still drifting, so these values are only indicative.
+
+%BEGIN TABLE_Q
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$q$ & bound & first $n$ & $a_{q,1}(36)$ & $a_{q,1}(36)/2^{36}$\\
+\midrule
+3$^*$ & 3 & 3 & 30\,516\,174\,184 & 0.444068780\\
+5 & 4 & 11 & 458\,331\,793 & 0.006669605\\
+7$^*$ & 4 & 4 & 7\,446\,256\,070 & 0.108357287\\
+9 & 5 & 11 & 154\,213\,653 & 0.002244104\\
+11 & 5 & 18 & 1\,650\,678 & 0.000024021\\
+13 & 5 & 23 & 76\,439 & 0.000001112\\
+15$^*$ & 5 & 5 & 2\,631\,694\,705 & 0.038296198\\
+17 & 6 & 13 & 14\,568\,902 & 0.000212005\\
+19 & 6 & 33 & 35 & 0.000000001\\
+21 & 6 & 8 & 365\,666\,297 & 0.005321145\\
+23 & 6 & 18 & 347\,509 & 0.000005057\\
+25 & 6 & -- & 0 & 0.000000000\\
+27 & 6 & 29 & 166 & 0.000000002\\
+29 & 6 & -- & 0 & 0.000000000\\
+31$^*$ & 6 & 6 & 1\,183\,098\,547 & 0.017216350\\
+33 & 7 & 19 & 191\,409 & 0.000002785\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The maps $(qx+1)/2$ for odd $3\le q\le33$ at $n=36$. ``Bound'' is $1+\lceil\log_2(q+1)\rceil$ from Theorem~\ref{thm:A}(b); ``first $n$'' is the least $n$ with $a_{q,1}(n)>0$, and -- means none up to $36$. The asterisk marks $q=2^j-1$. Densities are rounded.}\label{tab:q}
+\end{table}
+%END TABLE_Q
+
+Table~\ref{tab:q} shows that the density is far from monotone in $q$. The maps $q=2^j-1$ stand out, as Corollary~\ref{cor:B} explains. The single-step class contributes $2^{-j-1}$ to the density: $0.0625$ of $0.1084$ for $q=7$, $0.03125$ of $0.0383$ for $q=15$ and $0.015625$ of $0.0172$ for $q=31$. For the other $q$ the first merge happens later than the bound of Theorem~\ref{thm:A}(b), sometimes much later: at $n=29$ for $q=27$ and at $n=33$ for $q=19$. For $q=25$ and $q=29$ there is no balanced merge of consecutive integers up to $n=36$.
+
+%BEGIN TABLE_R
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$q$ & $r$ & $d$ & $a_{q,r}(30)$ & $a_{q,r}(30)/2^{30}$\\
+\midrule
+3 & 1 & 1 & 462\,857\,658 & 0.431070\\
+3 & -1 & 1 & 462\,857\,658 & 0.431070\\
+3 & 3 & 1 & 461\,365\,259 & 0.429680\\
+3 & -3 & 1 & 461\,365\,259 & 0.429680\\
+3 & 9 & 1 & 311\,577\,718 & 0.290179\\
+3 & 5 & 5 & 0 & 0.000000\\
+3 & 15 & 5 & 0 & 0.000000\\
+5 & 1 & 1 & 6\,394\,013 & 0.005955\\
+5 & -1 & 1 & 6\,394\,013 & 0.005955\\
+5 & 5 & 1 & 272\,846\,348 & 0.254108\\
+5 & 25 & 1 & 88\,592\,810 & 0.082508\\
+5 & 3 & 3 & 0 & 0.000000\\
+7 & 1 & 1 & 116\,121\,365 & 0.108146\\
+7 & -1 & 1 & 116\,121\,365 & 0.108146\\
+7 & 7 & 1 & 287\,768\,163 & 0.268005\\
+7 & 3 & 3 & 0 & 0.000000\\
+9 & 1 & 1 & 2\,393\,986 & 0.002230\\
+9 & 3 & 1 & 135\,876\,023 & 0.126544\\
+9 & 5 & 5 & 0 & 0.000000\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{Other offsets at $n=30$. Here $d$ is the largest divisor of $r$ coprime to $q$; Theorem~\ref{thm:A}(a) gives $a_{q,r}\equiv0$ when $d>1$. Densities are rounded.}\label{tab:r}
+\end{table}
+%END TABLE_R
+
+Table~\ref{tab:r} agrees with Theorem~\ref{thm:A}(a), Proposition~\ref{prop:mirror} and Corollary~\ref{cor:B}. The rows with $d>1$ vanish. Each row with $-r$ equals the row with $r$. The single-step families $(q,q)$ and $(9,3)$ have densities above $1/4$ and $1/8$. For $q=3$, the rows with $r=1,\pm3,9$ tend to one by \cite[Corollary~13.41]{PT}; the slower growth for $r=9$ is visible.
+
+\section{Remarks and open questions}
+
+\begin{remark}[Multipliers on shared steps]
+If $x_t$ and $y_t$ have the same parity, the difference $y_t-x_t$ is multiplied by $1/2$ or by $q/2$. Condition on a finite parity history after which the next step is shared. Under the uniform law on residue classes the next parity bit is fair, so the conditional mean of the multiplier is $(1+q)/4$. It equals one exactly when $q=3$. The conditional mean of its logarithm is $\tfrac12\log_2(q/4)$, which is negative only for $q=3$. This is the drift that \cite[(13.21)]{PT} measures. These are identities about single shared steps under the stated conditioning. They say nothing directly about $L_{q,r}$ or about conditioning on future survival.
+\end{remark}
+
+\begin{remark}[Rigidity]\label{rem:rigidity}
+Let $G_r$ be the set of integers $c$ such that $x$ and $x+c$ merge in the balanced sense for Haar-almost every $x\in\Z_2$. Petojevi\'c and Tamura prove, without any drift hypothesis, that either $G_r=\{0\}$ or $G_r=d_r\Z$ \cite[Theorem~13.46]{PT}. Suppose $d_r=1$. If $L_{q,r}<1$, then $1\notin G_r$, so $G_r=\{0\}$: no nonzero shift merges almost surely. Conjecture~\ref{conj} would therefore give this conclusion for every $q\ge5$ with $r=1$. Note that $L_{q,r}<1$ does not follow from any finite count: it needs a bound on the absorption that happens after time $n$.
+\end{remark}
+
+\begin{question}
+Is there an odd $q\ge5$ with $a_{q,1}\equiv0$? Equivalently, by Theorem~\ref{thm:A}, is there an odd $q\ge5$ for which no solution of \eqref{eq:merging} with $r=1$ is realized by two consecutive integers? Up to $n=36$ the candidates are $q=25$ and $q=29$.
+\end{question}
+
+\begin{question}
+For $q=2^j-1$, is $L_{q,1}=2^{-j-1}(1+o(1))$ as $j\to\infty$? The measurements for $j=3,4,5$ point in this direction.
+\end{question}
+
+\begin{question}
+Can $L_{5,1}<1$ be proved by a Lyapunov function for the pair chain, in the spirit of the drift arguments of \cite{PT} with the sign reversed?
+\end{question}
+
+\section*{Computations and data}
+The program \path{conteo_mapas.py} uses only the Python standard library. With its default arguments it runs the self-tests, the Mersenne check and every computation in Section~\ref{sec:data} in under two minutes and about $1$~GB of memory. Its complete output, including $a_{3,1}(n)$, $a_{5,1}(n)$ and $a_{7,1}(n)$ for $n\le40$, is deposited with this paper as \path{conteo_mapas_salida.txt}.
+
+\section*{Use of AI tools}
+The computations and the text were produced with extensive assistance from large language models used as programming and proof assistants: Anthropic's Claude and OpenAI's ChatGPT and Codex, between August and December 2026. The author directed the work and is responsible for the content.
+
+\section*{Statements and declarations}
+\emph{Funding.} No funding was received for conducting this study. \emph{Competing interests.} The author has no relevant financial or non-financial interests to disclose.
+
+\begin{thebibliography}{99}
+
+\bibitem{Gao93} G.-G.~Gao, \emph{On consecutive numbers of the same height in the Collatz problem}, Discrete Math.\ 112 (1993), 261--267. doi:10.1016/0012-365X(93)90240-T.
+
+\bibitem{LadinC} Z.~S.~Ladin, \emph{Synchronization constants of Collatz-type maps: a numerical value of $E[M]$, a $\sqrt{\log}$ law in the offset, and a universal leading-order law for generalized maps}, preprint, Zenodo, 2026. doi:10.5281/zenodo.24901908.
+
+\bibitem{LadinR} Z.~S.~Ladin, \emph{Exact synchronization rates for Collatz-type maps with prime-power modulus}, preprint, Zenodo, 2026. doi:10.5281/zenodo.24910598.
+
+\bibitem{Lag85} J.~C.~Lagarias, \emph{The $3x+1$ problem and its generalizations}, Amer.\ Math.\ Monthly 92 (1985), 3--23.
+
+\bibitem{LeenRates} D.~Leen, \emph{Exact rates in Collatz synchronization}, preprint, Zenodo, version~1, 9 October 2026. doi:10.5281/zenodo.23268751.
+
+\bibitem{OEIS} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer Sequences}, \url{https://oeis.org}, sequences A398792, A398794 and A398795.
+
+\bibitem{PT} A.~Petojevi\'c and S.~Tamura, \emph{Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps}, arXiv:2611.39424v1 [math.DS], 29 November 2026.
+
+\bibitem{Repo} O.~J.~Said Duran, \emph{zootheorem: balanced merging of consecutive integers for $(qx+r)/2$}, \url{https://github.com/theswordofthemorning/zootheorem}. Paper~02 first appeared in the commit of 9 August 2026.
+
+\bibitem{SaidI} O.~J.~Said Duran, \emph{Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao}, preprint, Zenodo, 2026. doi:10.5281/zenodo.23003524.
+
+\bibitem{Ter76} R.~Terras, \emph{A stopping time problem on the positive integers}, Acta Arith.\ 30 (1976), 241--252.
+
+\end{thebibliography}
+
+\end{document}

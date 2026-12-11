@@ -1,0 +1,20 @@
+Independent check, M = 20: 1 <= n < 2^20 = 1048576
+1. n with Res(n) < 1: 0
+2. largest residue at n = 993: h = 93, sigma = 61, S = 32
+   Res = 2305843009213693952/1840049047529878113 = 1.253142144395
+   attained at [993, 1986, 3972, 7944, 15888, 31776, 63552, 127104, 254208, 508416, 1016832]
+   3^32 * 993 = 1840049047529878113; 2^61 = 2305843009213693952; equal to Res(993): True
+   3 * 2^61 < 4 * 3^32 * 993 (base below 4/3): True; 3 * Res = 3.759426
+3. pairs n, n+1 < 2^20 with h(n) = h(n+1): 500898; with sigma(n) != sigma(n+1): 0
+4. first meeting at a step j with 2^j + 3 < 15n: 399979; other pairs: 100919
+   largest j - log2(n): 222.306 at n = 424043, j = 241; h = 249, sigma = 160, S = 89, Res(n) = 1.184671, Res(n+1) = 1.184668
+   largest residue among members of these pairs: 1.253142 at 1986
+5. Gao's run 943..949:
+   n = 943: h = 36, sigma = 26, S = 10, Res = 1.205190
+   n = 944: h = 36, sigma = 26, S = 10, Res = 1.203914
+   n = 945: h = 36, sigma = 26, S = 10, Res = 1.202640
+   n = 946: h = 36, sigma = 26, S = 10, Res = 1.201368
+   n = 947: h = 36, sigma = 26, S = 10, Res = 1.200100
+   n = 948: h = 36, sigma = 26, S = 10, Res = 1.198834
+   n = 949: h = 36, sigma = 26, S = 10, Res = 1.197571
+Time: 8.1 s

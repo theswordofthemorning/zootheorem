@@ -1,0 +1,100 @@
+{
+ "metadata": {
+  "resource_type": {
+   "id": "publication-preprint"
+  },
+  "title": "On Terras's coefficient stopping time conjecture for Collatz sequences with few local maxima",
+  "publication_date": "2026-12-09",
+  "creators": [
+   {
+    "person_or_org": {
+     "type": "personal",
+     "given_name": "Omar Javier",
+     "family_name": "Said Duran",
+     "identifiers": [
+      {
+       "scheme": "orcid",
+       "identifier": "0009-0009-1418-2558"
+      }
+     ]
+    },
+    "affiliations": [
+     {
+      "name": "Independent Researcher"
+     }
+    ]
+   }
+  ],
+  "description": "<p>Preprint, manuscript version of 12 October 2026.</p><p>Let T(n)=n/2 for even n and T(n)=(3n+1)/2 for odd n. The coefficient stopping time τ(n) is the least k≥1 with 3<sup>q</sup>&lt;2<sup>k</sup>, where q is the number of odd terms among n, T(n), …, T<sup>k−1</sup>(n). Terras conjectured in 1976 that T<sup>τ(n)</sup>(n)&lt;n for all n≥2. Following a suggestion recorded by Rozier and Terracol, we study this coefficient stopping time (CST) conjecture according to the number of runs of odd terms, equivalently of local maxima, in the first τ(n) steps. We prove that T<sup>τ(n)</sup>(n)&lt;n whenever τ(n) is finite and there are at most 24 runs. Adding the verification up to 2.8·10<sup>19</sup> by Rozier and Terracol, the same holds with at most 81 runs; adding instead our own computation up to 3·10<sup>11</sup>, with at most 42 runs. For every fixed number of runs we give an explicit finite region containing all possible counterexamples. The method transfers that of Simons and de Weger for m-cycles to the first crossing: congruences along the runs, the bound of Laurent, Mignotte and Nesterenko for linear forms in two logarithms, one-sided approximations of log<sub>2</sub>3, exact certificates organized as trees of residue classes, and a weighting of the runs adapted from Hercher. The proofs are formalized in Lean 4 with Mathlib, with the external bound and the finite verifications as explicit hypotheses and only the standard axioms. Nothing is proved about the finiteness of τ(n).</p><p><strong>Note added on deposit (9 December 2026).</strong> After submission, O. Rozier pointed out that J. L. Simons had investigated closely related questions. Simons's survey <em>Het 3x+1-probleem, recente ontwikkelingen en oplossingsrichtingen</em>, Nieuw Archief voor Wiskunde 5/23 (2022), 147–152, discusses m-nykels (segments between minima) and restrictions on their concatenation and on divergent orbits. The manuscript below does not cite it yet; a revised version will discuss this antecedent. Extensions obtained after submission, up to 83 runs under the bound of Rhin or of Laurent–Mignotte–Nesterenko together with Roosendaal's delay records, are in the public repository and will appear in that revision.</p><p><strong>Files.</strong> The PDF of the manuscript, and three .tar.xz archives, to be extracted into the same folder, with the Lean 4 sources, the JSON certificates, their generators, the independent checkers and the build and audit records. They come from directory depuracion/cst20260930 of https://github.com/theswordofthemorning/conjeturadecollazpython at commit ccedd6cfd3ff, the commit cited in the Data availability statement, together with the Lean project files that pin Lean 4.32.2 and Mathlib 905b95818eb3. The README in each archive describes the contents. The manuscript is licensed CC BY 4.0 and the code under Apache 2.0.</p>",
+  "publisher": "Zenodo",
+  "languages": [
+   {
+    "id": "eng"
+   }
+  ],
+  "version": "1",
+  "rights": [
+   {
+    "id": "cc-by-4.0"
+   },
+   {
+    "id": "apache-2.0"
+   }
+  ],
+  "subjects": [
+   {
+    "subject": "Collatz problem"
+   },
+   {
+    "subject": "3x+1 problem"
+   },
+   {
+    "subject": "stopping time"
+   },
+   {
+    "subject": "coefficient stopping time"
+   },
+   {
+    "subject": "Terras conjecture"
+   },
+   {
+    "subject": "linear forms in logarithms"
+   },
+   {
+    "subject": "formal verification"
+   },
+   {
+    "subject": "Lean 4"
+   }
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "https://github.com/theswordofthemorning/conjeturadecollazpython/tree/ccedd6cfd3ff/depuracion/cst20260930",
+    "scheme": "url",
+    "relation_type": {
+     "id": "issupplementedby"
+    },
+    "resource_type": {
+     "id": "software"
+    }
+   },
+   {
+    "identifier": "10.1016/j.disc.2026.115167",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    }
+   },
+   {
+    "identifier": "https://www.nieuwarchief.nl/serie5/pdf/naw5-2022-23-3-147.pdf",
+    "scheme": "url",
+    "relation_type": {
+     "id": "references"
+    }
+   }
+  ]
+ },
+ "files": {
+  "enabled": true
+ }
+}

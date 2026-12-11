@@ -1,0 +1,131 @@
+{
+ "metadata": {
+  "resource_type": {
+   "id": "publication-preprint"
+  },
+  "title": "Balanced merging of consecutive integers under the maps (qx+r)/2: the merging equation, single-step families and exact counts beyond negative drift",
+  "publication_date": "2026-12-10",
+  "creators": [
+   {
+    "person_or_org": {
+     "type": "personal",
+     "given_name": "Omar Javier",
+     "family_name": "Said Duran",
+     "identifiers": [
+      {
+       "scheme": "orcid",
+       "identifier": "0009-0009-1418-2558"
+      }
+     ]
+    },
+    "affiliations": [
+     {
+      "name": "Independent Researcher"
+     }
+    ]
+   }
+  ],
+  "description": "<p>For odd integers q &ge; 3 and r, let T(x) = x/2 for even x and T(x) = (qx+r)/2 for odd x. Two integers merge in the balanced sense if their trajectories meet at a common time after the same number of odd steps. The number a<sub>q,r</sub>(n) of residues x<sub>0</sub> modulo 2<sup>n</sup> for which x<sub>0</sub> and x<sub>0</sub>+1 merge within n steps is well defined for every q, whether or not trajectories converge. For q = 3 the limiting density is known (Said Duran for r = 1; Petojevi&#263;&ndash;Tamura and Leen in general). This paper concerns q &ge; 5, where the drift is positive and those methods do not apply.</p><p><strong>Proved (elementary).</strong> A balanced merge at time t with s odd steps forces q<sup>s</sup> = r(C<sub>x</sub> &minus; C<sub>y</sub>), where C = &sum; q<sup>s&minus;i</sup>2<sup>&tau;<sub>i</sub></sup>. This gives the obstruction by odd primes dividing r but not q (stated by the author in August 2026; it is the case &ell; = 2 of Petojevi&#263;&ndash;Tamura, Proposition 13.37), the bound |r|(2<sup>t&minus;1</sup>&minus;1) &gt; q&minus;1 on the merging time, and, for r &gt; 0, the characterization of merges with one odd step on each side: they exist exactly when r | q and q/r = 2<sup>a</sup>&minus;1, they form the class x<sub>0</sub> &equiv; 2<sup>a</sup> (mod 2<sup>a+1</sup>), and the limiting density is at least 2<sup>&minus;a&minus;1</sup>. Also a<sub>q,&minus;r</sub>(n) = a<sub>q,r</sub>(n) for all n.</p><p><strong>Exact counts.</strong> A meet-in-the-middle count on the pair chain gives a<sub>5,1</sub>(n) and a<sub>7,1</sub>(n) for n &le; 40. It agrees with the 29 published terms of OEIS A398794 and A398795 (the last seven computed independently by S. A. Irvine) and with the 36 terms of the b-file of A398792 for q = 3. The densities at n = 40 are 0.00701 and 0.10842. Tables cover odd q &le; 33 at n = 36 and several offsets r at n = 30.</p><p><strong>Measured, not proved.</strong> The density increments decrease roughly geometrically; extrapolation suggests limits near 0.0081 and 0.1085. For q = 15 and 31 the single-step class carries 82% and 91% of the density at n = 36. We conjecture that the limiting density is less than one for every q &ge; 5; by the one-shift rigidity theorem of Petojevi&#263; and Tamura (Theorem 13.46), this would imply that no nonzero integer shift merges almost surely.</p><p>Files: the PDF (10 pages), its LaTeX source, the program conteo_mapas.py (Python standard library; about two minutes and 1 GB) with its complete output, and llenar_tablas.py, which fills the tables of the LaTeX source from that output. This preprint has not been peer reviewed. It was prepared with extensive assistance from large language models (Anthropic's Claude; OpenAI's ChatGPT and Codex). Nothing here proves the Collatz conjecture.</p>",
+  "publisher": "Zenodo",
+  "languages": [
+   {
+    "id": "eng"
+   }
+  ],
+  "version": "1",
+  "rights": [
+   {
+    "id": "cc-by-4.0"
+   },
+   {
+    "id": "apache-2.0"
+   }
+  ],
+  "subjects": [
+   {
+    "subject": "Collatz problem"
+   },
+   {
+    "subject": "3x+1 problem"
+   },
+   {
+    "subject": "generalized Collatz maps"
+   },
+   {
+    "subject": "5x+1"
+   },
+   {
+    "subject": "balanced merging"
+   },
+   {
+    "subject": "coalescence"
+   },
+   {
+    "subject": "OEIS"
+   }
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "arXiv:2611.39424",
+    "scheme": "arxiv",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-preprint"
+    }
+   },
+   {
+    "identifier": "10.5281/zenodo.23268751",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-preprint"
+    }
+   },
+   {
+    "identifier": "10.5281/zenodo.23003524",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-preprint"
+    }
+   },
+   {
+    "identifier": "10.5281/zenodo.24901908",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    }
+   },
+   {
+    "identifier": "10.5281/zenodo.24910598",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    }
+   },
+   {
+    "identifier": "10.1016/0012-365X(93)90240-T",
+    "scheme": "doi",
+    "relation_type": {
+     "id": "references"
+    },
+    "resource_type": {
+     "id": "publication-article"
+    }
+   }
+  ]
+ },
+ "files": {
+  "enabled": true
+ },
+ "access": {
+  "record": "public",
+  "files": "public"
+ }
+}
