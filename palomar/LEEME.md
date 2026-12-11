@@ -36,3 +36,10 @@ La alternativa que conserva todo es **archivarlo** en GitHub
 **Decisión del usuario (10-12):** el repositorio de GitHub sigue vivo, sin
 borrar, para no romper el envío a Palomar ni los enlaces de quienes lo
 citan. La copia de referencia, con su historia, es `gao-palomar/`.
+
+El mismo 10-12, el commit `ff09874` de gao-palomar añadió a su README la
+sección «Related repositories and records». Enlaza zootheorem,
+conjeturadecollazpython y el ORCID, y quita la mención a Qeios, que se
+retiró el 01-10. El envío a Palomar sigue apuntando a `c621ea4`. La copia
+`gao-palomar/` de aquí se quedó en `c621ea4`, y el clon de trabajo está en
+`~/Escritorio/gao-palomar`.

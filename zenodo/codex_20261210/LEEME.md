@@ -18,6 +18,9 @@ registro de Zenodo.
 Los `deposito.json` guardan los MD5 y SHA-256 cotejados por Codex contra
 Zenodo.
 
+Los cuatro están en ORCID como preprint, con visibilidad pública, desde el
+10-12; comprobado en la API pública, que ahora lista 12 trabajos.
+
 ## Comprobado por Claude el 10-12
 
 - **Lean:**
