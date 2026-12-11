@@ -60,14 +60,19 @@ carpeta los rehacen desde el commit del laboratorio.
 | 6 | Archivo Lean 2.0.0 | `lean-2.0.0/` | **Publicado** el 09-12: [10.5281/zenodo.25028395](https://doi.org/10.5281/zenodo.25028395) |
 | 7 | Auditoría de matemática con IA | — | Por redactar |
 | 8 | Obstrucciones | — | Por redactar |
+| 9 | Tres vecinos menores antes del primer descenso (Codex) | `codex_20261210/vecinos/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075274](https://doi.org/10.5281/zenodo.25075274) |
+| 10 | Cota afín para visitantes desde 3 mod 24 (Codex) | `codex_20261210/coste/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075358](https://doi.org/10.5281/zenodo.25075358) |
+| 11 | Imágenes etiquetadas en el bloque diádico inicial (Codex) | `codex_20261210/oeis/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075500](https://doi.org/10.5281/zenodo.25075500) |
+| 12 | Máxima imagen etiquetada de un intervalo trasladado (Codex) | `codex_20261210/oeis/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075511](https://doi.org/10.5281/zenodo.25075511) |
 
 ### Pendiente (10-12, noche)
 
 1. **Lean:** Órbitas, Pandas y Ocelotas están recompilados y auditados
    desde el 10-12. Opcionalmente quedan los papers I–III del archivo 2.0.0.
    Detalle en [verificacion_lean/](verificacion_lean/LEEME.md).
-2. **OEIS**, cada envío con autorización del usuario y como máximo tres
-   borradores a la vez:
+2. **OEIS:** la cola es común con Codex; ver
+   [../drafts/COLA_OEIS.md](../drafts/COLA_OEIS.md). Cada envío necesita
+   autorización del usuario, con un máximo de tres borradores a la vez:
    - correcciones de A398795, con [análisis](../drafts/CORRECCIONES_OEIS_20261210.md);
    - b-files de A398792, A398794 y A398795;
    - la secuencia nueva del primer encuentro de A078417.
@@ -83,9 +88,12 @@ carpeta los rehacen desde el commit del laboratorio.
    - Los HTML de Codex y su párrafo en el plan quedan fuera, sin commit.
    - El borrador detenido de Pandas solo existe en local.
 
-Lo de esta carpeta es trabajo de Claude en zootheorem. El laboratorio
-(`conjeturadecollazpython`) es de Codex ("Astra") y aquí solo entra lo que
-tiene commit allí, citado por su hash.
+Lo de esta carpeta es trabajo de Claude en zootheorem, salvo
+`codex_20261210/`, que trajo Claude: son los cuatro preprints que Codex
+publicó el 11-12 y cuyas fuentes solo existían sin commit en el
+laboratorio. El 10-12 por la noche el usuario detuvo a Codex ("Astra"):
+desde entonces Claude es el único que trabaja, y zootheorem es el
+repositorio de referencia.
 
 ## Ocelotas
 
