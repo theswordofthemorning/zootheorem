@@ -77,8 +77,12 @@ carpeta los rehacen desde el commit del laboratorio.
    - Órbitas, con Pandas–fuga cuando Codex lo commitee;
    - Ocelotas, con Simons y las extensiones a 46 y 83 rachas.
 4. **Papers por redactar:** 4, 7 y 8 de la tabla.
-5. **Git:** nada de `zenodo/` ni de los drafts del 09 y el 10-12 tiene commit
-   ni push. Se espera aviso del usuario.
+5. **Git:** `zenodo/` y los drafts del 09 y el 10-12 tienen commit y push
+   desde el 10-12, con autorización del usuario.
+   - `drafts/oeis_20261210/` tiene commit local sin push hasta que se envíe
+     a OEIS.
+   - Los HTML de Codex y su párrafo en el plan quedan fuera, sin commit.
+   - El borrador detenido de Pandas solo existe en local.
 
 Lo de esta carpeta es trabajo de Claude en zootheorem. El laboratorio
 (`conjeturadecollazpython`) es de Codex ("Astra") y aquí solo entra lo que
@@ -455,8 +459,9 @@ Pendiente, en este orden:
    el `.tex`, `comprobar_pandas.py` y su salida. Hay que relacionarlo con el
    archivo Lean 25028395 y con el artículo I (23003524).
 
-Estado de git: nada de `zenodo/` está commiteado. El usuario pidió no hacer
-commit ni push hasta nuevo aviso; el orden es DOI, luego OEIS y luego push.
+Estado de git en ese momento: nada de `zenodo/` tenía commit. El orden es
+DOI, luego OEIS y luego push. El commit y el push llegaron el 10-12: ver el
+punto 5 de «Pendiente».
 
 Ya comprobado: LaDue (2018) y Luo (arXiv:2506.23070) no tratan la pregunta de
 Gao ni la identidad `6^d`. `Res ≥ 1` se atribuye a Andrei–Kudlek–Niculescu
