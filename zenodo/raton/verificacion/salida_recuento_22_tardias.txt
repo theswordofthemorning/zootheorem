@@ -1,0 +1,31 @@
+depth 22 | rules: late | descent, visits, ancestors; D <= 3
+a= 2 M=       36 open=      5  13.8889 % of integers  83.333 % of rebels
+a= 3 M=       72 open=     10  13.8889 % of integers  83.333 % of rebels
+a= 4 M=      144 open=     15  10.4167 % of integers  62.500 % of rebels
+a= 5 M=      288 open=     20  6.9444 % of integers  41.667 % of rebels
+a= 6 M=      576 open=     35  6.0764 % of integers  36.458 % of rebels
+a= 7 M=     1152 open=     55  4.7743 % of integers  28.646 % of rebels
+a= 8 M=     2304 open=     80  3.4722 % of integers  20.833 % of rebels
+a= 9 M=     4608 open=    135  2.9297 % of integers  17.578 % of rebels
+a=10 M=     9216 open=    230  2.4957 % of integers  14.974 % of rebels
+a=11 M=    18432 open=    400  2.1701 % of integers  13.021 % of rebels
+a=12 M=    36864 open=    720  1.9531 % of integers  11.719 % of rebels
+a=13 M=    73728 open=   1210  1.6412 % of integers  9.847 % of rebels
+a=14 M=   147456 open=   2180  1.4784 % of integers  8.870 % of rebels
+a=15 M=   294912 open=   4010  1.3597 % of integers  8.158 % of rebels
+a=16 M=   589824 open=   6815  1.1554 % of integers  6.933 % of rebels
+a=17 M=  1179648 open=  12495  1.0592 % of integers  6.355 % of rebels
+a=18 M=  2359296 open=  23015  0.9755 % of integers  5.853 % of rebels
+a=19 M=  4718592 open=  42370  0.8979 % of integers  5.388 % of rebels
+a=20 M=  9437184 open=  79510  0.8425 % of integers  5.055 % of rebels
+a=21 M= 18874368 open= 141105  0.7476 % of integers  4.486 % of rebels
+a=22 M= 37748736 open= 261750  0.6934 % of integers  4.160 % of rebels
+conquered classes: 52671 (descent 22260, visit 30410, ancestor 1)
+density conquered, in percent of all integers: descent 9.999408 %, visit 3.196081 %, ancestor 2.777778 %
+members checked one by one: 0 | without descent: []
+final modulus 37748736, open residues 261750, smallest: [27, 91, 111, 447, 495, 639, 667, 703, 871, 1263, 1383, 1695]
+time 19.3 s
+
+real	0m19,324s
+user	3m17,933s
+sys	0m0,700s

@@ -1,0 +1,70 @@
+# A398792: texto del borrador #18 en OEIS — 12-12-2026
+
+Copia del borrador vigente, leída el 12-12-2026 a las 21:00 (UTC−3) en la
+página pública <https://oeis.org/draft/A398792>. Estado `proposed`,
+revisión #18 de Jason Yuen (Sat Dec 12 18:03:32 EST 2026).
+[Correcciones enviadas el 10-12](../CORRECCIONES_OEIS_20261210.md#1-a398792) ·
+[Estado OEIS](../ARSENAL.md)
+
+## Qué cambió Jason Yuen
+
+- **#16:** quitó de REFERENCES las líneas de Barina, Gao, Garner y Terras,
+  que repetían LINKS. Queda la de Wu y Huang, que no tiene enlace propio.
+- **#17:** añadió «, 2006-2012» al enlace de Lagarias y un punto final al
+  enlace a zootheorem.
+- **Nota del 12-12, 18:03 EST:** «No need to mention the same article twice».
+- **#18:** devolvió la ficha a `proposed`.
+
+No pide respuesta. Editar ahora devolvería la ficha a `editing`.
+
+## Cómo se obtuvo
+
+La página pública muestra todos los campos en «All edits since published
+version». Se eliminaron los fragmentos `<del>`, se conservaron los `<ins>`
+y el texto sin cambios, y los enlaces que genera la página se devolvieron
+al formato interno (`A014682`, `_Omar Said_`). DATA procede de las líneas
+`%S`/`%T`/`%U` publicadas (#11), tras comprobar que coinciden. Los campos
+sin cambios coinciden carácter a carácter con la versión publicada. Falta
+la línea `%I`; `edit internal format` exige sesión y no se leyó.
+
+```text
+%S A398792 0,0,1,3,8,18,39,82,170,351,721,1476,3012,6130,12450,25241,51105,
+%T A398792 103358,208840,421643,850737,1715546,3457791,6966495,14030369,
+%U A398792 28247507,56854178,114400435,230136995,462857658,930718308,1871137623,3761106610,7558807251,15188796435,30516174184
+%N A398792 Number of values 0 <= r < 2^n such that the trajectories of r and r+1 under the Collatz map f (A014682), satisfy f^(n)(r) = f^(n)(r+1) and contain the same number of odd terms among the first n iterates.
+%C A398792 By Terras's theorem, the first n input parities depend only on the residue modulo 2^n, and f^n(2^n*m+r) = 3^s*m+f^n(r), where s counts the odd inputs f^i(r), 0 <= i < n. Thus every counted residue represents pairs (2^n*m+r,2^n*m+r+1) meeting with equal odd-input counts for every m >= 0. For m >= 1, neither path reaches 1 before step n; if the common tail reaches 1, their finite classical total stopping times are equal. Barina verified convergence for positive starting values below 2^71; this finite verification does not prove convergence for all lifts.
+%C A398792 a(n+1) >= 2*a(n): with m = 1 in Terras's identity, both r and r+2^n inherit the counted property, so a(n)/2^n is nondecreasing. Let F_n be the periodic set of nonnegative integers x such that x and x+1 have equal images and equal odd-input counts after n iterations. Then F_n has density a(n)/2^n and is contained in F_(n+1).
+%C A398792 a(n)/2^n -> 1: this is Corollary C of Said Duran's preprint (see links), whose proof is formally verified in Lean 4. Hence F = union_n F_n has natural density 1. Leen proved a(n) = 2^n*(1 - kappa/sqrt(n) + o(n^(-1/2))) for a constant kappa > 0, so the convergence is slow: a(36)/2^36 = 0.444068...
+%C A398792 The class r = 4 mod 8 (n = 3) is Garner's pair (8k+4, 8k+5); the class r = 5 mod 32 (n = 5) is the family (32m+5, 32m+6) of Wu and Huang.
+%C A398792 The map (3x-1)/2 yields the identical sequence for all n: negation conjugates the two maps, and the reflection r -> 2^n - 1 - r maps one counted set onto the other (machine-checked proof in Lean 4 at the link).
+%C A398792 Relation to the 3x+1 problem: the sequence counts finite meeting patterns of consecutive integers; the classes at n = 3 and n = 5 are the families of Garner and of Wu and Huang. By the first comment, the members of a counted pair have equal finite total stopping times whenever their common trajectory reaches 1. A density-one statement for pairs of equal height therefore needs in addition that almost all positive integers reach 1, which is open. The sequence is not evidence for or against the Collatz conjecture: the map (3x-1)/2 gives the same values (see the comment above).
+%D A398792 J.-B. Wu and G.-L. Huang, Family of consecutive integer pairs of the same height in the Collatz conjecture, Mathematica Applicata (Wuhan) 14 (2001), suppl., 21-25. MR 1885838.
+%H A398792 David Barina, <a href="https://doi.org/10.1007/s11227-025-07337-0">Improved verification limit for the convergence of the Collatz conjecture</a>, J. Supercomputing 81 (2025), 810.
+%H A398792 Guo-Gang Gao, <a href="https://doi.org/10.1016/0012-365X(93)90240-T">On consecutive numbers of the same height in the Collatz problem</a>, Discrete Math. 112 (1993), 261-267.
+%H A398792 Lynn E. Garner, <a href="https://doi.org/10.1016/S0012-365X(85)80020-0">On heights in the Collatz 3n+1 problem</a>, Discrete Math. 55 (1985), 57-64.
+%H A398792 Jeffrey C. Lagarias, <a href="https://arxiv.org/abs/math/0608208">The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)</a>, arXiv:math/0608208 [math.NT], 2006-2012; entry 125 is the paper of Wu and Huang.
+%H A398792 David Leen, <a href="https://doi.org/10.5281/zenodo.23268751">Exact rates in Collatz synchronization</a>, Zenodo, 2026.
+%H A398792 Omar Said, <a href="https://github.com/theswordofthemorning/zootheorem">Statements, proofs, sequence data and verification scripts</a>.
+%H A398792 Omar Javier Said Duran, <a href="https://doi.org/10.5281/zenodo.23003524">Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao</a>, Zenodo, 2026.
+%H A398792 Riho Terras, <a href="https://doi.org/10.4064/aa-30-3-241-252">A stopping time problem on the positive integers</a>, Acta Arith. 30 (1976), 241-252.
+%F A398792 a(n+1) >= 2*a(n).
+%e A398792 a(3) = 1: the residue r = 4 satisfies f^(3)(4) = f^(3)(5) = 2 with one odd step on each side (4 -> 2 -> 1 -> 2 and 5 -> 8 -> 4 -> 2), so every pair (8m+4, 8m+5) with m >= 1 merges in 3 steps.
+%o A398792 (Python)
+%o A398792 def a(n):
+%o A398792     c = 0
+%o A398792     for r in range(2**n):
+%o A398792         x, y, sx, sy = r, r+1, 0, 0
+%o A398792         for _ in range(n):
+%o A398792             sx += x & 1; sy += y & 1
+%o A398792             x = (3*x+1)//2 if x & 1 else x//2
+%o A398792             y = (3*y+1)//2 if y & 1 else y//2
+%o A398792             if x == y:
+%o A398792                 c += sx == sy
+%o A398792                 break
+%o A398792     return c
+%Y A398792 Cf. A398793 (new classes a(n+1)-2*a(n)), A398794 and A398795 (analogs for the maps (5x+1)/2 and (7x+1)/2), A076227, A100982, A006877.
+%K A398792 nonn
+%O A398792 1,4
+%A A398792 _Omar Said_, Aug 09 2026
+%E A398792 Comments extensively edited by _Omar Said_, Dec 10 2026
+```

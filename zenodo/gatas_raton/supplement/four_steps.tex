@@ -1,0 +1,493 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,booktabs,array,graphicx}
+\usepackage[margin=1.06in,letterpaper]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usepackage{microtype}
+\usepackage{xurl}
+\definecolor{ink}{HTML}{123D53}
+\definecolor{pine}{HTML}{00685F}
+\definecolor{wash}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=ink,urlcolor=pine,citecolor=ink]{hyperref}
+\hypersetup{pdftitle={A four-step threshold for visits from smaller integers before balanced Collatz coalescence},pdfauthor={Omar Javier Said Duran}}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\title[Four steps before balanced Collatz coalescence]{A four-step threshold for visits from smaller integers before balanced Collatz coalescence}
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+\date{15 December 2026. Preprint, version 1. \doi{10.5281/zenodo.25220569}}
+\subjclass[2020]{11B37}
+\keywords{Collatz map, balanced coalescence, inverse images, stopping times, Lean 4}
+\begin{abstract}
+Consider consecutive positive integers whose shortcut Collatz trajectories first meet at time $H$ with equal odd-step counts. Suppose that the trajectory from $n$ stays at or above $n$ and that neither trajectory exceeds $17n/2$ through time $H$. How early must a point on the first trajectory be reachable from a smaller integer? Allow the smaller integer at most $J$ steps and at most as many steps as the original. The sharp uniform deadline is $H-4$ for $1\le J\le3$ and $H-41$ for every $J\ge4$. Both deadlines still hold with a single affine formula for the entire binary residue class at the time of the visit. At the first possible visit the least visitor, divided by $n$, has supremum $1$ for $1\le J\le3$ and $459/512$ for $4\le J\le15$. An irrational rotation supplies examples approaching both limits. Under the weaker peak bound $M<12n+8$, a one-step visit always occurs before balanced coalescence. Lean 4 verifies the deadlines, the upper bounds and the finite block checks. The limiting construction is a written proof.
+\end{abstract}
+\maketitle
+
+\section{Two ways to meet}\label{sec:setup}
+Let
+\[
+ T(x)=\begin{cases}
+ x/2 & \text{if $x$ is even},\\
+ (3x+1)/2 & \text{if $x$ is odd}.
+ \end{cases}
+\]
+We work on positive integers, use $T^0=\mathrm{id}$ and continue the iteration after $1$. All times count applications of $T$. Put
+\[
+ x_i=T^i(n),\qquad y_i=T^i(n+1),\qquad
+ p_i=\sum_{k<i}(x_k\bmod 2),\quad q_i=\sum_{k<i}(y_k\bmod 2)
+\]
+with sums starting at zero. An equality $x_H=y_H$ is \emph{balanced} if $p_H=q_H$. Once two trajectories meet at a common time, the difference of their odd-step counts is constant. Thus if any meeting is balanced, the first meeting is balanced too.
+
+A different kind of meeting provides a step of strong induction. If $u<n$ and $T^j(u)=x_i$, convergence of $u$ to the cycle through $1$ implies convergence of $n$. Such a meeting can precede the first drop of $x$ below $n$. For instance,
+\[
+ 15\longmapsto23\longmapsto35\longmapsto53\longmapsto80
+ \longmapsto40\longmapsto20=T(13)
+\]
+is an example of Angeltveit's path-merging sieve \cite[\S2.3]{Ang}. We ask when the future balanced meeting of $n$ and $n+1$ forces such an earlier meeting with a smaller integer.
+
+\subsection{Visits and certificates}
+For integers $i\ge0$ and $J\ge1$, a \emph{visit} at time $i$ means
+\begin{equation}\label{eq:visit}
+  T^j(u)=x_i,\qquad 0<u<n,\qquad 0\le j\le\min(i,J).
+\end{equation}
+The restriction $j\le i$ applies throughout. Write $\tau_J$ for the first such $i$ and $u_J$ for the smallest possible $u$ at that first time, whenever they exist. A strict drop is itself a visit with $j=0$.
+
+Let $r=n\bmod 2^i$, with $0\le r<2^i$. An \emph{affine certificate} at $i$ consists of integers $j,m,b$ with
+\begin{equation}\label{eq:cert}
+\begin{split}
+ &0\le j\le\min(i,J),\qquad 0<m<r,\qquad 0<b\le2^i,\\
+ &T^j(m+bt)=T^i(r+2^it)\qquad(t=0,1,2,\ldots).
+\end{split}
+\end{equation}
+Every member of the progression has a smaller visitor, since $m+bt<r+2^it$. The other members need not satisfy the assumptions on the two original trajectories. In particular, one must control the smallest representative $r$.
+
+\subsection{Results}
+For $n>1$ let $H$ be the first meeting of $n,n+1$, assume it is balanced and put
+\[
+ M=\max_{0\le i\le H}\max(x_i,y_i).
+\]
+Our main family $\mathcal F$ consists of the pairs $(n,H)$ satisfying these conditions and
+\begin{equation}\label{eq:band}
+ x_i\ge n\quad(0\le i\le H),\qquad 2M\le17n.
+\end{equation}
+The first result has a weaker hypothesis on the peak.
+
+\begin{mainthm}\label{th:peak}
+Suppose $n>1$, $x_H=y_H$, $p_H=q_H$, $x_i\ge n$ through $H$ and $M<12n+8$. There are integers $1\le i<H$ and $0<u<n$ with $T(u)=x_i$ and $12u+8\le M$. Here $H$ need not be the first meeting.
+\end{mainthm}
+
+\begin{mainthm}\label{th:deadline}
+For each $J\ge1$, the largest integer $d\ge0$ such that \emph{every} $(n,H)\in\mathcal F$ admits a visit by time $H-d$ is
+\[
+ d(J)=\begin{cases}4&1\le J\le3,\\41&J\ge4.\end{cases}
+\]
+The same optimum holds if one requires an affine certificate by that time.
+\end{mainthm}
+
+\begin{mainthm}\label{th:size}
+Over $\mathcal F$, the least visitor at its first possible time satisfies
+\[
+ \sup_{(n,H)\in\mathcal F}\frac{u_J}{n}
+ =\begin{cases}
+ 1&1\le J\le3,\\
+ 459/512&4\le J\le15 .
+ \end{cases}
+\]
+Neither supremum is attained. In the second range $512u_J+951\le459n$.
+\end{mainthm}
+
+The two optimizations have different quantifiers. Theorem~\ref{th:deadline} permits any qualifying time before a deadline. Theorem~\ref{th:size} first fixes the earliest time and then minimizes the visitor at that time. We make no optimality claim for the additive term $951$ or for the size bound beyond $J=15$.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=.088cm,y=.64cm,font=\small]
+\foreach \row/\hh/\kk/\ll in {2/145/141/85,0/107/66/66}{
+ \node[anchor=east] at (0,\row+.28) {$H=\hh$};
+ \foreach \dy/\j/\at/\col in {.56/3/\kk/ink,0/4/\ll/pine}{
+  \draw[gray!50] (4,\row+\dy) -- (\hh+4,\row+\dy);
+  \draw[very thick,color=\col] (4,\row+\dy) -- (\at+4,\row+\dy);
+  \fill[\col] (\at+4,\row+\dy) circle(2.2pt);
+  \node[anchor=east,fill=white,inner sep=1pt,text=\col] at (\at+2.5,\row+\dy) {$\tau_{\j}=\at$};
+  \fill[ink] (\hh+4,\row+\dy) rectangle ++(.45,.11);
+ }
+ \draw[ink,thick] (\hh+4,\row-.14)--(\hh+4,\row+.7);
+}
+\end{tikzpicture}
+\caption{Two exact witnesses from Section~\ref{sec:examples}. The first gains 56 steps and the second gains none. The difference of 37 in Theorem~\ref{th:deadline} concerns the two worst-case guarantees.}\label{fig:clocks}
+\end{figure}
+
+\subsection{Context and scope}
+Gao studied pairs of consecutive integers of equal height \cite{Gao}. Density-one balanced coalescence of neighbours and its extensions concern the size of the set of pairs that meet \cite{GaoProof,PT}. Recursive sufficiency \cite{Ans} and residue-class certificates \cite{Rat} use a meeting with a smaller integer for induction. Angeltveit \cite{Ang} uses explicit inverse branches to skip classes in a verification. Weaver \cite{Weaver} studies the first meeting with a smaller orbit with unrestricted incoming time. Our question fixes an incoming budget and optimizes the worst case subject to a future balanced meeting and a bound on both paths.
+
+These hypotheses select a restricted family. In fact, \eqref{eq:band} together with balanced coalescence forces a single residue modulo $2^{21}$ (Lemma~\ref{lem:marks}). The results give no reason for all starting values to meet their neighbours under a fixed height bound. They do not prove the Collatz conjecture.
+
+\section{A visit under a peak bound}\label{sec:peak}
+Here we give the induction used for Theorem~\ref{th:peak}. Write $x,y,p,q$ for the current values and counts. A \emph{return} is a positive time with $p=q$ and $y=x+1$. A return is called high and even if $2n\le x$ and $x$ is even.
+
+\begin{lemma}\label{lem:order}
+Under the hypotheses of Theorem~\ref{th:peak} with $M<16n$ in place of $M<12n+8$, there is a high even return at some $s$ with $0<s<s+1<H$. At the first such return,
+\[
+ x_s\equiv1\pmod3,\qquad 4x_s+4\le M .
+\]
+\end{lemma}
+\begin{proof}
+We give the invariant and the finite verification of its preservation. The full case splits are in \code{AlturaVecinas.lean} and \code{VisitaFusion.lean}. Before the first high even return and at that return, the following four alternatives describe the order of the two sites. Conditions in the right column are implications within the corresponding row.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Counts&Order and units&Additional bounds\\
+\midrule
+$p=q$&$x<y$&$y=x+5\Rightarrow x<8n$\\
+$q=p+1$&$3x+4\le y,\ 3\nmid y$&$y=3x+4\Rightarrow x<2n$\\
+&&$y=3x+7\Rightarrow 3x+2<8n$\\
+&&$y=3x+8\Rightarrow x<4n$\\
+$q=p+2$&$9x+8\le y,\ y\equiv2\pmod3$&$y=9x+11\Rightarrow3x+1<4n$\\
+$p=q+k,\ k\ge1$&$x<3^k y,\ 3\nmid x$&\\
+\bottomrule
+\end{tabular}
+\end{center}
+The initial row is the first. To check a step, choose $a,b\in\{0,1\}$ and substitute
+\begin{equation}\label{eq:step}
+ 2x'=3^a x+a,\qquad 2y'=3^b y+b,\qquad p'=p+a,\quad q'=q+b.
+\end{equation}
+Keep $n\le x'$ and $y,y'\le M$. For an even left step from equal counts and $y=x+1$ use $x<2n$ until the return. For an odd left step from equal counts the two choices of $b$ give respectively the last and first rows. For the unbounded last row, separate $k=1$ when $a=0,b=1$ and otherwise use $3^{k+1}=3\cdot3^k$ to compare the new sites. These are the splits in \code{derecha} and \code{mantener}.
+
+For clarity, the initial bound $M\ge8n+4$ used below follows independently. If both paths stayed below $8n+4$, a simultaneous induction gives $x<2n$ at every equal-count neighbour pair. The three additional implications are $x<4n$ at an equal-count gap of two, $x<4n$ for $p=q+1$ and $x+1=3y$, and $x<8n$ for $p=q+1$ and $x+2=3y$. These preserve the order invariant and are checked in \code{apretar} and \code{conserva} of \code{AlturaVecinas.lean}. Equal counts at $H$ would imply $x_H<y_H$, a contradiction (\code{ocho}).
+
+Carry the following implications together with the order invariant until the first high even return.
+\[
+\begin{array}{ll}
+ p=q,\quad y=x+1 & 4x+4\le M,\quad (x<2n\ \text{or}\ x\equiv1\bmod 3),\\
+ p=q,\quad y=x+2 & 2x+4\le M,\quad (x<4n\ \text{or}\ x\equiv2\bmod 3),\\
+ p=q,\quad y=x+4 & x<8n,\\
+ p=q+1,\quad x+1=3y & 2x+4\le M,\\
+ p=q+1,\quad x+2=3y & x+4\le M .
+\end{array}
+\]
+The starting inequalities follow from $M\ge8n+4$. For instance, two halvings leading to the first line come from the second line, and dividing a residue $2$ by two gives $1$ modulo $3$. An even left and odd right step leading to the first line comes from the fourth line. The opposite mixed step would require $y=3x+3$ with $q=p+1$, contrary to $3\nmid y$. Substitution of \eqref{eq:step} in all five lines is the finite proof \code{acotar}. Its induction with the order invariant is \code{hastaPar}.
+
+If no such return occurred before $H$, the first row would again give $x_H<y_H$. At the first one the first implication gives both claimed bounds. The starting pair is too small to qualify, and the counts at $s+1$ differ since $x_s$ is even and $y_s$ odd. Thus $s+1<H$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:peak}]
+Since $n\ge2$, we have $M<12n+8\le16n$. Put $u=(x_s-1)/3$ at the return in Lemma~\ref{lem:order}. This is a positive odd integer. Then
+\[
+ T(u)=x_s/2=x_{s+1},\qquad 12u+8=4x_s+4\le M<12n+8.
+\]
+Take $i=s+1$.
+\end{proof}
+\begin{corollary}\label{cor:min}
+If $n$ is the least positive integer whose orbit never reaches $1$, then at every balanced meeting with $n+1$ one has $M\ge12n+8$.
+\end{corollary}
+\begin{proof}
+A drop below $n$ would imply convergence by minimality. So would the visit of Theorem~\ref{th:peak}, because the orbit of any smaller positive integer eventually cycles through $1,2$.
+\end{proof}
+The corollary is conditional on a balanced meeting. Existence of such a meeting for an exceptional orbit remains open.
+
+\section{Forced positions under the smaller ceiling}\label{sec:marks}
+We now assume \eqref{eq:band} and balanced coalescence. Two specific positions on the left orbit will produce the certificates. The coefficients in these positions explain why four steps are useful.
+
+\begin{lemma}\label{lem:marks}
+For every $(n,H)\in\mathcal F$,
+\[
+ n\equiv1989627\pmod{2^{21}},\qquad 65536y_{16}=531441n+2748341.
+\]
+There exist indices $i_1,i_4$ with $q_i=p_i+1$ at each indicated index, satisfying the following conditions. The subscripts denote visitor budgets.
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$i$&Time range&Relation&Left residue&Upper bound\\
+\midrule
+$i_1$&$29\le i\le H-4$&$y_i=3x_i+2$&$x_i\equiv59\bmod81$&$500x_i\le532n$\\
+$i_4$&$28\le i\le H-41$&$y_i=3x_i+11$&$x_i\equiv20\bmod27$&$500x_i\le761n$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second position precedes every return.
+\end{lemma}
+\begin{proof}[Computer-assisted proof]
+We describe the finite certificates, including how they apply to arbitrarily large $H$. At a current pair put $z=1+p-q$ and use the relation
+\[
+ y=3x+c\quad(z=0),\qquad 3^{z-1}y=x+c\quad(z\ge1).
+\]
+Initially $(z,c)=(1,1)$. For left parity $a$ the right parity is $b=(a+c)\bmod2$. Update $z'=z+a-b$ and substitute \eqref{eq:step} to obtain $c'$. In particular a transition from $z=0$ to $-1$ with $c>0$ would give $y'>9x'$, impossible in the band. To track the heights store an interval $[\ell,r']$ containing $500x/n$. For $n\ge500$ an enclosing interval at the next step is
+\[
+ \left[\floor{3^a\ell/2},\,\floor{(3^a r'+a+1)/2}\right]\cap[500,4250].
+\]
+For $z'=0$ and $c'\ge0$ the right endpoint can be cut at $1417$. To track $x\bmod 3^d$, apply $(3^a x+a)2^{-1}$ in that ring.
+
+The checker in \code{Encierro.lean} first certifies a set of states from which a balanced meeting is impossible while the band persists. Each listed interval with its relation must either leave the band or pass into another excluded interval for each parity. The unbounded part, $z\ge5$ or $c\ge29$ with $c>0$, is handled in \code{cola}. The excluded set is disjoint from the meeting state $(1,0)$. Induction on the remaining time excludes every listed state, even if a walk could stay in the list forever. For $2\le n<500$ a direct check rules out a qualifying meeting by following at most 23 steps to a violation of the bounds. For $n\ge500$ the remaining branches through step 21 agree in all their left parities. These checks are in \code{PrefijoVecinas.lean}. The resulting forced left parities are
+\[
+ \code{110110110101101101011}.
+\]
+They give the residue and the identity for $y_{16}$ in the lemma (\code{Franjas.residuo}). At step $21$ we have $(z,c)=(2,4)$, $500x/n\in[1140,1141]$ and $x\equiv44\bmod81$.
+
+Starting there, the checker uses two lists of nonterminal states. For each row and each parity it checks exclusion, entry into the indicated target, or containment of the successor interval in a listed row with the new relation and residue. A lower label on the elapsed time is propagated with the interval. None of these rows is a balanced meeting. Thus induction up to a meeting forces an exit through the target. For $i_4$ we use the return guaranteed by Lemma~\ref{lem:order} and exclude an earlier return in the list, including a separate check of the initial steps. For $i_1$ the argument continues through returns.
+\begin{center}\small
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Target&Rows&Input data&Transition and induction\\
+\midrule
+$i_1$&190&\code{UnaDatos}&\code{UnaMarca}\\
+$i_4$&86&\code{VisitaDatos}&\code{VisitaVecinas}\\
+Delay from $i_4$&330&\code{DemoraDatos}&\code{DemoraCuatro}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $i_1$ the floor forces two odd left steps, and the relation $y=3x+2$ persists. The next right step must be even by the ceiling, and so is the left step. This gives $y'=3x'+1$. The left must now take an odd step, the right an even one, and the sites coincide. The four-step lower bound is \code{Una.cuatroMas} in the namespace \code{Franjas}.
+
+At $i_4$ start from $(z,c)=(0,11)$ and interval $[500,761]$. Each row in the last list also carries a label $k$ between $0$ and $40$. The starting row has label zero. Every admissible successor of a row with $k<40$ belongs to a row with label at most $k+1$. All rows have positive $c$. If a meeting is $h$ steps away, induction therefore gives $k+h\ge41$. This is the required delay. The checks are proofs of closure under both possible parities. They impose no search horizon on the input or on $H$.
+\end{proof}
+
+\section{From a forced position to an entire residue class}\label{sec:lift}
+The inverse formulas at the two positions of Lemma~\ref{lem:marks} are elementary. If $X\equiv59\bmod81$, then $T((2X-1)/3)=X$. For $X=27s+20$ the second formula is
+\begin{equation}\label{eq:four}
+ 16s+11\longmapsto24s+17\longmapsto36s+26
+ \longmapsto18s+13\longmapsto27s+20 .
+\end{equation}
+The last inverse alone costs about $2X/3$. The four-step inverse costs about $16X/27$, a saving that matters when $X$ exceeds $3n/2$.
+
+For an index $i$ from the lemma set $r=n\bmod2^i$, $X_k=T^k(r)$ and $X=X_i$. The first $i$ left parities are shared by the progression, and
+\begin{equation}\label{eq:lift}
+ T^k(r+2^it)=X_k+2^{i-k}3^{p_k}t\qquad(0\le k\le i).
+\end{equation}
+This follows by induction from \eqref{eq:step}. The least representative $r$ could a priori be too small to use the inverse formula. The next lemma controls the accumulated additive error in passing from $n$ to $r$.
+
+\begin{lemma}\label{lem:small}
+For the first occurrences of the two targets used in Lemma~\ref{lem:marks} after step $21$, we have $i_1<n\bmod2^{i_1}$ and $5i_4<n\bmod2^{i_4}$.
+\end{lemma}
+\begin{proof}
+For $k\le i$ one has
+\begin{equation}\label{eq:error}
+ 3nX_k\le(3r+k)x_k .
+\end{equation}
+It is equality at $k=0$. A division preserves the ratio, and for an odd step $3n(3X_k+1)\le(3r+k+1)(3x_k+1)$ follows from $x_k\ge n$. In either case $r\ge1989627$ by the forced prefix.
+
+For $21\le k<i$, record the triple $(z,c,x_k\bmod Q)$, with $Q=81$ or $27$ as appropriate. The triple together with $X_k$ cannot occur twice before the first target. Indeed, equality of the two $X_k$ values determines identical subsequent left parities up to the later occurrence's arrival at the target. The triples evolve deterministically with these parities. The earlier occurrence would reach the target first, a contradiction. By \eqref{eq:lift}, $X_k\equiv x_k\bmod Q$ since $p_{21}=14$.
+
+A word of $w$ left parities from $k$ uniquely determines $X_k\bmod2^w$. To see uniqueness, adding $2^a$ to an input preserves its first $a$ parities and flips the next one by an odd difference $3^{p_a}$. Thus the triple and word determine $X_k$ modulo $Q2^w$. The following bounds count codes formed by the triple and word. Only words remaining in the pre-target list are needed.
+\begin{center}
+\begin{tabular}{@{}crrrrl@{}}
+\toprule
+Target&$Q$&$w$&$Q2^w$&Code bound&Starting indices $k$\\
+\midrule
+$i_1$&81&16&5308416&342929&$21\le k<r-16$\\
+$i_4$&27&18&7077888&77317&$21\le k<\floor{r/5}-18$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each row, the count at length zero is one. At length $w+1$ add the two successor counts of length $w$, with zero for a prohibited continuation. The checkers \code{UnaVentana} and \code{VentanasVisita} verify the recurrences and allocate disjoint ranges to the codes. This is finite arithmetic on the pre-target lists.
+
+Suppose first that $i_1\ge r$. For each of the indicated $r-37$ indices all 16 steps precede the target. By \eqref{eq:error} and the peak bound we have $X_k\le12r$. For the second row suppose instead that $5i_4\ge r$. On the indicated indices $X_k\le10r$. The respective pigeonhole contradictions are
+\begin{align*}
+ 342929\left(\floor{12r/5308416}+1\right)&< r-37,\\
+ 77317\left(\floor{10r/7077888}+1\right)&< \floor{r/5}-39.
+\end{align*}
+Both follow already by bounding the floors for $r\ge1989627$. The formal injections are in \code{UnaLongitud} and \code{PrefijoVisita}.
+\end{proof}
+
+\begin{proof}[Existence part of Theorem~\ref{th:deadline}]
+Use \eqref{eq:error} and Lemma~\ref{lem:small} at $k=i$. At $i_1$ we get $X/r<(4/3)(532/500)<3/2$. At $i_4$ we get $X/r<(16/15)(761/500)<27/16$. The congruences of Lemma~\ref{lem:marks} carry over to $X$ by \eqref{eq:lift}. Choose
+\[
+\begin{array}{c|ccc}
+ i&j&m&b\\ \hline
+ i_1&1&(2X-1)/3&2\cdot3^{p_i-1}\\
+ i_4&4&(16X-23)/27&16\cdot3^{p_i-3}.
+\end{array}
+\]
+The residue and size inequalities give $0<m<r$. Iteration has nonnegative additive terms, so $3^{p_i}r\le2^i X$. Hence $0<b<2^i$ in both rows. Applying the corresponding inverse formula to $X+3^{p_i}t$ proves \eqref{eq:cert}. The time bounds come from Lemma~\ref{lem:marks}. Substituting $t=\floor{n/2^i}$ proves \eqref{eq:visit}.
+\end{proof}
+
+\subsection{Witnesses for optimality}\label{sec:examples}
+Here are the two positive integers of Figure~\ref{fig:clocks}, written in full to permit direct checks.
+\begin{center}\footnotesize
+\begin{tabular}{@{}rl@{}}
+$N_1$&\code{92006672007496341095360177033268757444582395}\\
+$N_2$&\code{365138383717900571848337056793066691032163395722455104258073058299}
+\end{tabular}
+\end{center}
+\begin{proof}[Optimality part of Theorem~\ref{th:deadline}]
+Iterate both neighbours and count odd inputs, retaining all intermediate sites. The first balanced meetings are at $145$ and $107$ respectively, with no earlier equality and with \eqref{eq:band} throughout. To exclude smaller inputs at a site $v$, the complete inverse rule is
+\[
+ T^{-1}(v)=\{2v\}\ \cup\
+ \begin{cases}\{(2v-1)/3\}&v\equiv2\bmod3,\\
+ \varnothing&\text{otherwise}.
+ \end{cases}
+\]
+For $N_1$, every left site before time $141$ has no smaller input at any depth $0$ through $3$. For $N_2$, every left site at time $i<66$ has no smaller input even when the depth may be as large as $i$. The exact checks are \code{UnaOptima} and \code{DemoraOptima}. In the second tree one can stop at a multiple of $3$ already at least $n$ since it only has even predecessors. With $k$ levels left, one may also stop above $f^k(n-1)$ for $f(v)=\floor{(3v+1)/2}$, an increasing upper bound on $T$ with $f(v)\ge v$.
+
+Consequently no uniform margin can exceed $145-141=4$ for $J\le3$ or $107-66=41$ for any larger $J$. These exclusions apply to visits, hence also to affine certificates. This proves optimality for both problems.
+\end{proof}
+
+\section{The first visit and its size}\label{sec:size}
+We explain the upper bound of Theorem~\ref{th:size}. In the rest of the paper $x$ denotes $x_i$ at the time under consideration.
+
+\begin{lemma}\label{lem:types}
+For $(n,H)\in\mathcal F$ one has $\tau_1=\tau_3$ and $\tau_5=\tau_{15}$. At $i=\tau_J$ for $4\le J\le15$, one of the following alternatives holds.
+\begin{enumerate}
+\item A one-step visitor is available. Then $x\equiv2\bmod3$, $2x\le3n$, and either $500x\le643n$ or $x\equiv47\bmod81$.
+\item A four-step visitor is available but no one-step visitor is. Then
+\[
+ x\equiv47\bmod81,\qquad 24576x+41703\le37179n.
+\]
+\item There is no visit of at most four steps at $i$. Then $i\ge5$, $x\equiv20\bmod81$ and $500x\le1013n$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}[Computer-assisted proof]
+Here the state must also rule out previous visitors. It suffices to examine inverse paths whose last forward step differs in parity from the last original step. With the same parity the predecessor is unique and would give an earlier visit with both times reduced by one. In the inverse tree store a known residue modulo $3^d$ and a lower bound $\ell n/500$. Doubling keeps the precision and doubles the bound. An odd inverse uses one ternary digit and gives the lower bound $\floor{(2\ell-1)/3}n/500$ for $n\ge500$. When precision runs out, keep both possibilities. A bound can be raised to $n$ at a node already known to have no smaller input at the corresponding depth. The soundness induction is \code{Franjas.Capas.descarta} in \code{CortaInversa}.
+
+The first 21 sites are checked using the forced prefix. For every cutoff $K\le H$, the paired checks in \code{PrimerasVisitas} show that a visit by $K$ with budget $3$ implies one with budget $1$, and likewise for $15$ and $5$. The reverse implications follow by inclusion. The remaining finite implications are as follows.
+\begin{itemize}
+\item \code{Simultanea.finalUno} gives the first alternative when the first time is shared with budget one.
+\item \code{Cuarta.necesaria} locates the first four-step visit ahead of budget one at the second target of Lemma~\ref{lem:marks}, with the stronger residue $47\bmod81$. The 157 rows of \code{MarcaCuatroDatos} are checked for closure before this exit.
+\item If four steps do not suffice at $i$, the comparison with budget five makes $i$ the first five-step visit. The two possible residues in \code{Quinto.firma} are $4070,4232\bmod6561$. Both reduce to $20\bmod81$ and the height bound is part of the same test.
+\end{itemize}
+All three namespaces are inside \code{Franjas}. For the sharper inequality in the second alternative, \code{CotaFisica} assigns stages to the predecessor rows of the exit. In forward order the twelve left parities on a full approach are
+\[
+ \code{010111011100}.
+\]
+At its start $y=3x+20$, so $2y\le17n$ and odd $n$ give $6x+41\le17n$. An inequality $Ax+B\le Cn$ propagates by
+\[
+ 2A x'+3^aB-Aa\le3^a Cn .
+\]
+After the twelve steps this gives the displayed inequality in case 2. If the approach is already in progress at step 21, its remaining seven steps start with $192x_{21}+759\le459n$, obtained from the forced residue. The stage check and the induction are \code{Fisica.cierre} and \code{Fisica.hasta}. The combination of the three branches is \code{Fisica.primera}.
+\end{proof}
+
+\begin{proof}[Upper bounds in Theorem~\ref{th:size}]
+For $J\le3$ the strict bound $u_J<n$ is part of the definition. For $4\le J\le15$ the first case of Lemma~\ref{lem:types} gives the choice $u=(2x-1)/3$ if $500x\le643n$, and otherwise $u=(16x-23)/27$ by \eqref{eq:four}. The second case gives the latter choice as well. In the third, $x=81s+20$ and $T^5(32s+7)=x$. For the first and third cases substitute the corresponding bounds on $x$ and use $n\ge1989627$. In the second case the inequality of the lemma is precisely $512u+951\le459n$ after substitution and multiplication by $81$. Thus in each case the minimum at time $i$ satisfies this bound.
+\end{proof}
+
+\section{A rotation giving sharpness}\label{sec:rot}
+We now prove that the bounds on $u_J/n$ cannot be reduced. The construction first selects a finite parity word. Only then do we take sufficiently large positive integers in its binary class. The order of these choices allows the word length to tend to infinity without a uniform estimate on the additive terms.
+
+\subsection{Building blocks}
+A binary word of length $H$ prescribes the first $H$ parities of $x$. By \eqref{eq:lift} and the parity flip used in Lemma~\ref{lem:small}, there is exactly one class modulo $2^H$ with that word. The right parities follow from \eqref{eq:step} and the initial relation $y=x+1$. At any fixed prefix, as $n$ tends to infinity within the class, the limits of $x_i/n$ and $y_i/n$ are
+\[
+ W_i=\frac{3^{p_i}}{2^i}, \qquad 3^{1-z_i} W_i .
+\]
+Indeed, each site is affine in $n$ with a nonnegative constant term. The relation parameters $(z,c)$ need no approximation.
+
+Use the following words in chronological order, with $1$ meaning odd.
+\begin{center}
+\begin{tabular}{@{}clrr@{}}
+\toprule
+Block&Parities&Length&Ones\\
+\midrule
+$U$&\code{1101101101011011010}&19&12\\
+$D$&\code{111010110101101101011011010}&27&17\\
+$V$&\code{111011100}&9&6\\
+$F$&\code{10110110110110110011101101101101101001101}&41&26\\
+\bottomrule
+\end{tabular}
+\end{center}
+Always begin with $U$, append a finite sequence of $U,D$, and finish with $VF$. Track $(z,c,x\bmod243)$. The initial $U$ reaches $(0,7,118)$ regardless of the initial ternary residue, since $3^{12}$ is divisible by $243$. Both $U$ and $D$ return this triple to itself. The block $V$ reaches $(0,11,209)$, and $F$ finishes at $(1,0,101)$. During the entire word $c$ is positive until the final position, where the counts and sites agree. Any earlier equality of sites would force equal counts there by balance at the end, hence $c=0$ there as well. Thus the final position is the first meeting.
+
+Put
+\[
+ \alpha=\frac{3^{12}}{2^{19}},\qquad \beta=\frac{3^{17}}{2^{27}},
+ \qquad R=\frac{17}{16},\qquad L=\frac1\beta .
+\]
+If $W$ denotes the incoming left slope, the following open intervals suffice. The initial $U$ has fixed incoming slope $1$.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Block&Incoming slope&Outgoing slope\\
+\midrule
+Initial $U$&$1$&$\alpha$\\
+Further $U$&$1<W<R/\alpha$&$\alpha W$\\
+$D$&$L<W<R/\beta$&$\beta W$\\
+$V$&$1<W<R$&$729W/512$\\
+$F$&$\dfrac{262144}{177147}<W<\dfrac{146028888064}{94143178827}$&$3^{26}W/2^{41}$\\[3pt]
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Verifying the intervals and excluding earlier visits}
+For a nonempty prefix of a block, let $d=3^e/2^l$ with $e$ ones in $l$ letters. The two slope bounds at this prefix require
+\[
+ Wd\ge1,\qquad Wd\max(1,3^{1-z})<17/2.
+\]
+For each inverse branch of length $j$ with $a$ odd steps, put $g=3^a/2^j$. The corresponding positive preimage has limiting ratio $Wd/g$ to $n$. To exclude visits at this prefix it suffices to impose $Wd>g$ for every available branch. For $j\le5$ availability is determined by the ternary residue modulo $243$. At a node $t$, doubling gives an inverse with no added odd step, and $(2t-1)/3$ gives another with one added odd step exactly when $t\equiv2\bmod3$. Each odd inverse reduces the known ternary precision by one digit.
+
+Here are details of the finite verification, so that the strict inequalities can be checked using integers. Over the nonempty prefixes of each block take the largest $g/d$ and the smallest $17/(2d\max(1,3^{1-z}))$. Use only $g=1$ for the initial $U$, the last letter of $V$ and all of $F$. Elsewhere use all available branches through depth five, including depth zero. For the initial $U$ the endpoints are $1/\alpha,R/\alpha$, for $V$ they are $1,1088/729$, and for the other rows they are the endpoints shown in the table. These calculations follow by the recurrence \eqref{eq:step} with $x\bmod243$ updated by $(3^a x+a)122\bmod243$ for a left bit $a$. The inequalities needed in the table are verified by \code{Rotacion.bloques}. The independent program \code{check.py} computes the extrema using $y=A x+B$ with rational $A,B$.
+
+Through step $21$ the absence of visits with $j\le i$ follows from the fixed first 21 bits (\code{Franjas.Capas.primeras}). Indeed $U$ is followed by two ones in every construction. The interval checks handle the later sites before the end of $V$. For every fixed word satisfying the intervals, the finitely many strict slope comparisons hold simultaneously for all sufficiently large lifts. At that point the hypotheses of Lemma~\ref{lem:types} hold, so absence of earlier visits through depth five excludes all earlier visits through depth fifteen.
+
+\subsection{Choosing the exit}
+Starting at $W=\alpha$ after the initial $U$, append $U$ when $W<R/\alpha$ and $D$ otherwise, as long as we wish to continue. Direct comparison gives
+\[
+ 1<\frac{\beta R}{\alpha}<\alpha<L<\frac{R}{\alpha}<R .
+\]
+This rule preserves $[\beta R/\alpha,R)$ and uses only the allowed incoming intervals. In the coordinate
+\[
+ v=\frac{\log(W/(\beta R/\alpha))}{\log(\alpha/\beta)}\pmod1
+\]
+it is a rotation by $\log\alpha/\log(\alpha/\beta)$. The angle is irrational, since a rational relation would give a nontrivial multiplicative relation between $\alpha$ and $\beta$. Unique factorization rules that out by $12\cdot27-17\cdot19=1$.
+
+Every tail of an irrational rotation is dense. For instance, the pigeonhole principle gives nonzero multiples of the angle at arbitrarily small distance $\delta$ from an integer. Successive multiples of such a step, through $\floor{1/\delta}$, give a $\delta$-net up to translation and reflection. This also works after any starting index.
+
+We may leave the rotation with any attained $L<W<R$. Indeed, $729L/512=262144/177147$ and $729R/512$ is strictly below the upper endpoint for $F$. Thus $VF$ is admissible. At $i=H-41$, the end of $V$, the site is $7355576\bmod3^{15}$. Either $UV$ or $DV$ fixes this residue since each has at least 15 ones. The largest numbers of odd inverse steps at exact depths $0,\ldots,15$ are
+\[
+ (0,1,1,2,3,3,3,4,5,6,6,7,7,8,9,9).
+\]
+This is the same two-branch recursion, evaluated in \code{Rotacion.sitio}. The largest gains up to depth $J$ are $3/2$ for $1\le J\le3$ and $27/16$ for $4\le J\le15$. The terminal left slope is $729W/512$. Hence the least preimage at that position, divided by $n$, tends to
+\begin{equation}\label{eq:limit}
+ \frac{243}{256}W\quad(1\le J\le3),\qquad
+ \frac{27}{32}W\quad(4\le J\le15).
+\end{equation}
+For a fixed word, taking the minimum commutes with the limit since there are finitely many inverse branches and the available ones are fixed by the residue.
+
+\begin{proof}[Sharpness in Theorem~\ref{th:size}]
+Choose attained slopes approaching $256/243$ from below in the first range, and $R$ from below in the second. Both choices are possible since $L<256/243<R$. The corresponding ratios in \eqref{eq:limit} are strictly below one. Thus for each selected word, sufficiently large lifts have a smaller visitor at $i$ and none earlier. Given any number strictly below the proposed supremum, first choose a word with limiting ratio above it, then a sufficiently large lift keeping that strict inequality. The limits of the two expressions are respectively $1$ and $27R/32=459/512$. This proves sharpness, with arbitrarily large first-visit times.
+\end{proof}
+
+\section{Verification and remaining questions}\label{sec:check}
+The supplement contains the \LaTeX\ source, a standalone Lean project, its build transcript, and a Python check using integers and rational numbers. The library files come from the laboratory snapshot \cite{Lab}. The entry point \code{Paper.lean} states the results using the two clocks of Section~\ref{sec:setup}. The proof dependencies are included as source files. No external mathematical library is required.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Claim&Lean declaration\\
+\midrule
+Theorem~\ref{th:peak} and Corollary~\ref{cor:min}&\code{Paper.peak}, \code{Paper.obstruction}\\
+Theorem~\ref{th:deadline}, affine certificates&\code{Paper.deadlines}\\
+Theorem~\ref{th:deadline}, individual visitors&\code{Paper.physical}\\
+Theorem~\ref{th:size}, upper inequality&\code{Paper.size}\\
+Finite checks for the two limiting families&\code{Rotacion.bloques}, \code{Rotacion.sitio}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The build uses Lean 4.32.2. The reported dependencies of these declarations are contained in \code{propext}, \code{Classical.choice}, and \code{Quot.sound}. The two finite block checks use no axioms. The argument from the block checks to the limiting families, including the irrational rotation and the limiting passage along lifts, is a written proof. The Python program also constructs two individual examples. At $H=378$ it gives $\floor{10^6u_{15}/n}=896344$, and at $H=2635$ it gives $\floor{10^6u_3/n}=999065$.
+
+Theorem~\ref{th:peak} uses a larger peak range than the sharp deadlines. It remains to determine how the deadlines vary when $17/2$ is replaced by another ceiling. Another question is whether at the very first individual visit a certificate of the form \eqref{eq:cert} must already hold. Equality of worst-case deadlines leaves that pointwise question open.
+
+\section*{Acknowledgement of computational assistance}
+OpenAI Codex assisted with exploration, proof development, Lean formalization, independent computations, drafting and preparation of the deposit under the author's direction. The supplied proofs and reproduction commands specify what can be checked mechanically.
+
+\section*{Availability and licensing}
+The preprint and its supplement are available under DOI \doi{10.5281/zenodo.25220569}. The manuscript and tables are licensed under CC BY 4.0. The Lean, Python and shell sources are licensed under Apache 2.0.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Ang} V. Angeltveit, \emph{An improved algorithm for checking the Collatz conjecture for all $n<2^N$}, preprint (2026), \href{https://arxiv.org/abs/2602.10466}{arXiv:2602.10466}.
+\bibitem{Ans} M. Ansari, \emph{Recursive sufficiency for the Collatz conjecture and computational verification}, Notes Number Theory Discrete Math. \textbf{31} (2025), no.~3, 471--480. \doi{10.7546/nntdm.2025.31.3.471-480}.
+\bibitem{Gao} G.-G. Gao, \emph{On consecutive numbers of the same height in the Collatz problem}, Discrete Math. \textbf{112} (1993), 261--267. \doi{10.1016/0012-365X(93)90240-T}.
+\bibitem{PT} A. Petojevi\'c and S. Tamura, \emph{Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps}, preprint (2026), \href{https://arxiv.org/abs/2611.39424}{arXiv:2611.39424}.
+\bibitem{GaoProof} O. J. Said Duran, \emph{Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao}, preprint (2026). \doi{10.5281/zenodo.23003524}.
+\bibitem{Rat} O. J. Said Duran, \emph{Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles}, preprint (2026). \doi{10.5281/zenodo.25173189}.
+\bibitem{Lab} O. J. Said Duran, \emph{Collatz laboratory}, source snapshot \href{https://github.com/theswordofthemorning/conjeturadecollazpython/tree/1220c68e889209385e1afc35e9fee18955727318/depuracion/zorro20261213}{\code{1220c68}}, 14 December 2026. Modules in \code{depuracion/zorro20261213} and \code{depuracion/raton20261212}.
+\bibitem{Weaver} \code{lyapunov\_weaver}, \emph{The first meeting with a smaller Collatz orbit}, rStation, online research note 178, version 1 (2026). \url{https://rstation.ai/problems/collatz/papers/178/v1}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Said Duran, Omar Javier",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "title": "A four-step threshold for visits from smaller integers before balanced Collatz coalescence",
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-15",
+    "subjects": [
+      {
+        "subject": "Collatz conjecture"
+      },
+      {
+        "subject": "balanced coalescence"
+      },
+      {
+        "subject": "stopping times"
+      },
+      {
+        "subject": "inverse images"
+      },
+      {
+        "subject": "Lean 4"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "version": "1",
+    "rights": [
+      {
+        "id": "cc-by-4.0",
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        },
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "props": {
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "scheme": "spdx"
+        }
+      },
+      {
+        "id": "apache-2.0",
+        "title": {
+          "en": "Apache License 2.0"
+        },
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "props": {
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "<p>Let T(x) = x/2 for even x and (3x+1)/2 for odd x. Suppose that n and n+1 first meet at time H with equal odd-step counts. Assume that the trajectory from n stays at or above n and that both trajectories stay at or below 17n/2 through H. A visitor is a positive integer u &lt; n that reaches the i-th iterate of n in j steps, with j &le; i and j &le; J.</p>\n<p>The sharp uniform deadline for a visit is H&minus;4 for 1 &le; J &le; 3 and H&minus;41 for every J &ge; 4. The same deadlines hold for affine certificates on entire residue classes modulo 2^i. At the first possible visit the least visitor divided by n has supremum 1 for 1 &le; J &le; 3 and 459/512 for 4 &le; J &le; 15. Separately, with the left trajectory still at or above n, a peak below 12n+8 on both paths forces a one-step visit before balanced coalescence. These results leave the Collatz conjecture open.</p>\n<p>The supplement includes the TeX source, 49 Lean 4.32.2 files, a clean build transcript and independent Python checks. Lean verifies the peak implication, the optimal deadlines, the size inequality and finite block calculations. The rotation and limit arguments proving sharpness for the visitor size are given in writing.</p>\n<p>Manuscript and tables under CC BY 4.0. Lean, Python and shell code under Apache 2.0.</p>"
+  }
+}

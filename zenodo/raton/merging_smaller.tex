@@ -1,0 +1,493 @@
+% Fase 2 del laboratorio (Raton), redactado el 13-12-2026 en zootheorem.
+% Fuentes, solo lectura, en conjeturadecollazpython:
+%   commit 50f9c00 (publico): depuracion/raton20261212/{IgualdadIdentitaria,Contraofensiva}.lean,
+%     certificado.py, contraofensiva.py, rebeldes_eternos.py, verificar_gemelos.py
+%   arbol de trabajo del 13-12 (sin commit): cadenas/{Bloque,Altura,Pareja,Duracion,Tasas,Producto,Millon}Copia.lean,
+%     ciclos/BandasLog.lean y las declaraciones extraidas por cadenas/extraer_base.py
+% Copias y huellas en laboratorio/, laboratorio_13dic/ y *_sha256*.txt. Comprobaciones en verificacion/.
+% Antecedentes revisados el 13-12: drafts/HERRAMIENTAS_IGUALDAD_20261212.md y drafts/ABC_Y_FANTASMAS_20261213.md.
+% Compilar con: tectonic merging_smaller.tex
+\documentclass[11pt]{amsart}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles},pdfauthor={Omar Javier Said Duran}}
+\usepackage{xurl}
+
+\definecolor{cA}{HTML}{9CC3E6}
+\definecolor{cB}{HTML}{F4B183}
+\definecolor{cC}{HTML}{A9D18E}
+\definecolor{cD}{HTML}{C9B3E0}
+\definecolor{cE}{HTML}{E06666}
+\definecolor{bitok}{HTML}{DDEBF7}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\numberwithin{equation}{section}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\bits}[2]{\texttt{#1}\colorbox{bitok}{\texttt{#2}}}
+
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+
+\begin{document}
+
+\title[Merging with smaller numbers in the Collatz problem]{Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles}
+
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+
+\date{13 December 2026}
+
+\begin{abstract}
+Two positive integers \emph{merge} if their Collatz trajectories meet. By strong induction, the Collatz conjecture is equivalent to the statement that every $N\ge2$ merges with a smaller positive integer, and three classical observations settle this for every $N$ outside the residues $3$ and $7$ modulo~$12$. We give a certificate that settles it on whole residue classes modulo $9\cdot2^a$. It uses three kinds of rules: descent, backward chains from a later point of the trajectory, and backward chains from $N$ itself. The certificate is checked in Lean~4 without external hypotheses. At depth $a=16$ it leaves $6815$ of the $589\,824$ residues modulo $589\,824$, that is $1.155\%$ of the integers, and Lean proves that the Collatz conjecture is equivalent to the merging statement on those residues. With the same rules at depth $22$, two independent programs leave $0.693\%$ (an exact computation, not checked in Lean). The remainder never empties: we prove that no rule of this kind, at any depth, covers the classes $N\equiv-1\pmod{2^a}$ with $N\bmod 9\in\{0,1,3,6,7\}$. These classes contain the integers $2^a s-1$, whose first $a$ steps copy the parity pattern of the fixed point $-1$. For $2\le a\le34$ and at most six backward doublings, the same five residues persist for $-5$ and $-17$. No other integer in $[-40,-2]$ has a residue that persists throughout this search. Finally we record a formally verified bound on how long a positive integer $x$ can copy the parity patterns of the three known negative cycles with $m$ pieces: at most $(7R^{\lfloor m/2\rfloor}-6)(\log_2(x+136)+14)$ steps, where $R=2(\log_23)^2/3$. Nothing here proves the Collatz conjecture.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $C(n)=n/2$ for even $n$ and $C(n)=3n+1$ for odd $n$, and let $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$ be the shortcut map. Both formulas make sense on all of $\Z$. The Collatz conjecture states that every positive integer reaches $1$.
+
+\subsection*{The question}
+Two positive integers $n$ and $m$ \emph{merge}, written $n\sim m$, if $C^a(n)=C^b(m)$ for some $a,b\ge0$; the two clocks need not agree. From the meeting point on, the two trajectories coincide, so $n$ reaches $1$ if and only if $m$ does. Hence, by strong induction, the Collatz conjecture is equivalent to the \emph{merging law}:
+\begin{equation}\label{eq:law}
+\text{every } N\ge2 \text{ merges with some } m \text{ with } 1\le m<N.
+\end{equation}
+This reformulation is elementary and has been used before; Section~\ref{sec:related} lists earlier uses. The question that led to this work was whether, beyond some size, integers stop contributing behaviour that their smaller relatives do not already have.\footnote{In the author's words, an ``identity equality'' (\emph{igualdad identitaria}) between large and small integers.} The merging law is one precise form of it. Proving \eqref{eq:law} amounts to exhibiting a smaller partner for every $N$; we ask how far this can be done by finitely many rules, each valid for a whole residue class, and what stops it.
+
+\subsection*{Results}
+We use four kinds of evidence and mark each statement accordingly: \emph{formal} (checked in Lean~4), \emph{written proof}, \emph{exact computation} (an exhaustive finite computation), and \emph{measurement or heuristic}.
+
+\begin{mainthm}[formal]\label{thm:A}
+If $N\ge2$ and $N\not\equiv3,7\pmod{12}$, then $N$ merges with $N/2$ if $N$ is even, with $3q+1$ if $N=4q+1$, and with $(2N-1)/3$ if $N\equiv2\pmod3$. Hence the Collatz conjecture is equivalent to \eqref{eq:law} for $N\equiv3,7\pmod{12}$.
+\end{mainthm}
+
+\begin{mainthm}[formal reduction and exact count]\label{thm:B}
+There is an explicit list $L$ of $6815$ residues modulo $589\,824=9\cdot2^{16}$, all congruent to $3$ or $7$ modulo $12$, such that every $N\ge2$ with $N\bmod 589\,824\notin L$ merges with a smaller positive integer. Consequently the Collatz conjecture is equivalent to \eqref{eq:law} for the integers $N$ with $N\bmod 589\,824\in L$, a set of density $6815/589\,824\approx1.1554\%$.
+\end{mainthm}
+
+With the same rules at depth $22$, the residues left open modulo $9\cdot2^{22}$ have density $0.6934\%$, so the merging law holds on a set of density $99.3066\%$ (exact computation, Section~\ref{sec:certificate}).
+
+\begin{mainthm}[written proof]\label{thm:C}
+Let $a\ge2$, and let $K$ be one of the five residue classes modulo $9\cdot2^a$ given by $N\equiv-1\pmod{2^a}$ and $N\equiv\rho\pmod9$ with $\rho\in\{0,1,3,6,7\}$. No rule in the sense of Definition~\ref{def:rule} covers $K$. Hence every certificate made of such rules leaves at least five classes open at every depth, and none can prove \eqref{eq:law} on its own.
+\end{mainthm}
+
+\begin{mainthm}[formal]\label{thm:D}
+Suppose that the first $j$ steps of the $T$-trajectory of $x\ge1$ can be cut into at most $m$ consecutive pieces, each copying the parity pattern of one of the fifteen points of the three known negative cycles of $T$. Then
+\[
+j\le\bigl(7R^{\lfloor m/2\rfloor}-6\bigr)\bigl(\log_2(x+136)+14\bigr),\qquad R=\tfrac23(\log_23)^2\approx1.6747.
+\]
+\end{mainthm}
+
+Table~\ref{tab:status} summarizes the status of each statement. Theorems~\ref{thm:A}--\ref{thm:C} come from a single line of work; Theorem~\ref{thm:D} is a first step in the direction that Theorem~\ref{thm:C} points to. A rule uses a binary suffix and a residue modulo $9$. Theorem~\ref{thm:C} identifies five classes that resist these rules at every depth. What separates $63=2^6-1$ from $-1$ is size. Theorem~\ref{thm:D} is a statement about size: copying the cycles for a long time with few pieces forces $x$ to be large.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Content & Status \\
+\midrule
+Prop.~\ref{prop:relation}, Thm.~\ref{thm:law} & merging; law $\Leftrightarrow$ Collatz & formal \\
+Theorem~\ref{thm:A} & partners outside $3,7 \bmod 12$ & formal \\
+Theorem~\ref{thm:B} & depth $16$: $98.84\%$ & formal + exact count \\
+Section~\ref{sec:certificate} & depth $22$: $99.31\%$ & exact computation \\
+Theorem~\ref{thm:C} & the classes of $-1$ stay open & written proof \\
+Proposition~\ref{prop:ghosts} & the same for $-5$, $-17$ & exhaustive search \\
+Theorem~\ref{thm:D}, Cor.~\ref{cor:million} & chains of copies & formal bounds (Mathlib) \\
+Remark~\ref{rem:exponents} & two exponents & measurement \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{What is proved, computed or measured.}\label{tab:status}
+\end{table}
+
+\subsection*{What is new}
+The criterion \eqref{eq:law} and the individual moves are known. The criterion is Ansari's recursive sufficiency \cite{Ans25} and is used in \cite{Dya26,Col26}; the partners of Theorem~\ref{thm:A}, the ancestor $(8N-5)/9$ and a one-step version of our backward chains are sieves in large verifications \cite{Bar25,Ang26}; and affine forms that merge go back to Leavens and Vermeulen \cite{LV92}. Our contributions are a certificate for \eqref{eq:law} checked in Lean, together with the formal equivalence of Theorem~\ref{thm:B}; the obstruction of Theorem~\ref{thm:C} for rules on residue classes, which explains why such certificates never terminate; and the explicit chain bound of Theorem~\ref{thm:D}. An obstruction of the same nature for individual integers with bounded clocks appeared shortly before \cite{MIM26}; Section~\ref{sec:related} compares the two. The percentages are not records: verification sieves at much greater depth leave far fewer integers \cite{Ang26}.
+
+\section{Preliminaries}\label{sec:prelim}
+
+The parity vector of length $k$ of an integer $n\in\Z$ lists the parities of the first $k$ terms of its trajectory, starting with $n$ itself. By Terras \cite{Ter76} (see also \cite{Eve77,Lag85}), two integers have the same parity vector of length $k$ if and only if they are congruent modulo $2^k$; the proof is the same on $\Z$ as on $\N$.
+
+\begin{lemma}\label{lem:forms}
+Let $a\ge0$, $M=9\cdot2^a$, $r\ge1$, and $N=Mt+r$ with $t\ge0$. For $0\le j\le a$ there are integers $A_j,B_j$ with $T^j(Mt+r)=A_jt+B_j$ for all $t\ge0$, namely $A_j=3^{q_j}M/2^j$, where $q_j$ is the number of odd terms among $B_0,\dots,B_{j-1}$. For $j<a$ the coefficient $A_j$ is even, so the parity of $T^j(N)$ is that of $B_j$ for every $t$.
+\end{lemma}
+
+\begin{proof}
+Induction on $j$: if $A_j$ is even, then $T(A_jt+B_j)$ equals $\tfrac{A_j}2t+\tfrac{B_j}2$ when $B_j$ is even and $\tfrac{3A_j}2t+\tfrac{3B_j+1}2$ when $B_j$ is odd. The power of $2$ in $A_j$ is $2^{a-j}$.
+\end{proof}
+
+We call $A_jt+B_j$ the \emph{form} of $T^j(N)$. Lean works with the classical map $C$ and with forms $at+b$ whose parity is independent of $t$, that is, with even $a$; each step of $T$ is one or two steps of $C$.
+
+\section{The merging relation}\label{sec:relation}
+
+\begin{proposition}[formal]\label{prop:relation}
+On $\N$, the relation $n\sim m$ is an equivalence relation, and $C^a(n)=C^b(m)$ implies $C^{a+i}(n)=C^{b+i}(m)$ for all $i\ge0$. A number $n$ reaches $1$ if and only if $n\sim1$; if $n\sim m$, then $n$ reaches $1$ if and only if $m$ does. Moreover $n\sim m$ if and only if $E(n)\Leftrightarrow E(m)$ for every property $E$ with $E(C(x))\Leftrightarrow E(x)$ for all $x$.
+\end{proposition}
+
+For transitivity, of the two meeting points on the trajectory of $m$, the later one lies on all three trajectories. The last statement says that the classes of $\sim$ are the connected components of the functional graph of $C$, and that invariant properties are exactly the unions of components. Merging with $T$ instead of $C$ gives the same relation: the $T$-trajectory omits only the even values $3x+1$, and if the $C$-trajectories meet at $v$, the $T$-trajectories meet at $v$ or at $v/2$.
+
+\begin{example}[formal meeting]
+$C^{77}(27)=C^{80}(221)=9232$, so $27\sim221$, and the two trajectories agree from there on. Direct iteration gives first arrivals at $1$ after $111$ and $114$ steps of $C$ respectively.
+\end{example}
+
+\begin{theorem}[formal]\label{thm:law}
+The Collatz conjecture holds if and only if the merging law \eqref{eq:law} holds.
+\end{theorem}
+
+\begin{proof}
+If every $N\ge2$ merges with some smaller $m\ge1$, strong induction and Proposition~\ref{prop:relation} show that every positive integer reaches $1$. Conversely, if the conjecture holds, take $m=1$.
+\end{proof}
+
+\section{Explicit partners}\label{sec:explicit}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+An integer $N\not\equiv3,7\pmod{12}$ is even, or $\equiv1\pmod4$, or $\equiv2\pmod3$. If $N$ is even, then $C(N)=N/2$. If $N=4q+1$ with $q\ge1$, then $C^3(N)=3q+1<N$. If $N\equiv2\pmod3$, then $m=(2N-1)/3$ is an odd integer with $C(m)=2N$ and $C^2(m)=N$, and $1\le m<N$. The second sentence follows from Theorem~\ref{thm:law}.
+\end{proof}
+
+Among the integers $2\le N\le10^6$, Theorem~\ref{thm:A} gives an explicit partner to $833\,332$ and leaves $166\,667$ (exact computation). The partners $N/2$ and $3q+1$ lie on the trajectory of $N$, while $(2N-1)/3$ is a predecessor. One more predecessor removes another residue modulo~$9$.
+
+\begin{example}\label{ex:ancestor}
+If $N\equiv4\pmod9$, then $m=(8N-5)/9$ is an integer with $T(m)=(4N-1)/3$, $T^2(m)=2N$ and $T^3(m)=N$. For the class $N=36t+31$ this gives $m=32t+27$; for instance $31\sim27$.
+\end{example}
+
+\section{A certificate on residue classes}\label{sec:certificate}
+
+\begin{definition}\label{def:rule}
+Let $M=9\cdot2^a$ and $r\ge1$, and let $K=\{Mt+r:t\ge0\}$. A \emph{rule} for $K$ consists of step counts $p,p'\ge0$ and a form $m(t)=\alpha t+\beta$ with integers $0\le\alpha\le M$ and $1\le\beta<r$, such that $C^p(Mt+r)$ and $C^{p'}(\alpha t+\beta)$ are the same form, and along both computations every form to which $C$ is applied has even coefficient, so that its parity does not depend on~$t$.
+\end{definition}
+
+If $K$ has a rule, every $N=Mt+r$ in $K$ merges with $m(t)$, and $1\le m(t)<N$ for every $t\ge0$ (formal: \lean{reglaBien\_bien}). Rules are found with $T$ by three kinds of moves. Let $T^j(N)=A_jt+B_j$ for $0\le j\le a$ (Lemma~\ref{lem:forms}). Starting from such a point we may go backwards with
+\[
+D\colon x\mapsto2x,\qquad I\colon x\mapsto(2x-1)/3,
+\]
+where $I$ is allowed only when $x\equiv2\pmod3$ for every $t$, that is, when $3$ divides the coefficient and the constant term is $\equiv2\pmod3$. Then $T(D(x))=x$ and $T(I(x))=x$, so the result merges with $N$.
+
+\begin{itemize}
+\item A \emph{descent} is the point $T^j(N)$ itself, $j\ge1$ (Terras).
+\item A \emph{visit} is a chain of at least one move from $T^j(N)$, $j\ge1$, with at most three moves $D$, whose first move leaves the trajectory of $N$.
+\item An \emph{ancestor} is such a chain from $N$ itself.
+\end{itemize}
+
+The endpoint $\alpha t+\beta$ gives a rule when $\alpha\le M$ and $\beta<r$. Example~\ref{ex:ancestor} is the ancestor $D,I,I$ from $N$.
+
+\subsection*{The certificate}
+Start from the six residues $3,7,15,19,27,31$ modulo $36$, which are the classes left by Theorem~\ref{thm:A}. For each class, look for a rule with $j\le a$; if there is none and $a<16$, split the class into the two classes $r$ and $r+M$ modulo $2M$. A program writes the resulting trees, and Lean checks every rule symbolically with forms, so that each rule is proved for all $t$ at once. The general lemma \lean{cubre\_bien} says that if a tree passes the check, every member of the root class lies in an open leaf or merges with a smaller positive integer.
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+In Lean, \lean{cuantas\_abiertas} gives the list length $6815$, and \lean{abiertas\_son\_rebeldes} that all of them are $3$ or $7$ modulo~$12$. The theorem \lean{ley\_salvo\_abiertas} combines the checked trees with Theorem~\ref{thm:A}, and \lean{collatz\_iff\_ley\_en\_abiertas} adds Theorem~\ref{thm:law}. The density follows by counting residue classes. The supplement checks separately that the $6815$ entries are distinct and lie in $[0,589\,824)$.
+\end{proof}
+
+The certificate has $2296$ rules: $1695$ descents, $600$ visits and one ancestor, the rule of Example~\ref{ex:ancestor}, which closes the class $31\bmod36$ at once. Figure~\ref{fig:bar} shows how the integers are covered. The smallest open residues are $27,91,111,159,327,447,495,511,639,\dots$; the class of $27$ is open, the class of $31$ is not.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.098cm,y=1cm]
+\fill[cA] (0,0) rectangle (83.3333,0.55);
+\fill[cB] (83.3333,0) rectangle (93.1490,0.55);
+\fill[cC] (93.1490,0) rectangle (96.0668,0.55);
+\fill[cD] (96.0668,0) rectangle (98.8446,0.55);
+\fill[cE] (98.8446,0) rectangle (100,0.55);
+\draw (0,0) rectangle (100,0.55);
+\node[font=\small] at (41.7,0.275) {Theorem~\ref{thm:A}: $83.33\%$};
+\node[anchor=east,font=\small] at (-1,0.275) {all $N$};
+\draw[densely dotted] (83.3333,0) -- (0,-0.85);
+\draw[densely dotted] (100,0) -- (100,-0.85);
+\begin{scope}[yshift=-1.75cm]
+\fill[cB] (0,0) rectangle (58.8938,0.9);
+\fill[cC] (58.8938,0) rectangle (76.4008,0.9);
+\fill[cD] (76.4008,0) rectangle (93.0675,0.9);
+\fill[cE] (93.0675,0) rectangle (100,0.9);
+\draw (0,0) rectangle (100,0.9);
+\node[font=\small] at (29.45,0.45) {descents $9.82\%$};
+\node[font=\footnotesize,align=center] at (67.65,0.45) {visits\\$2.92\%$};
+\node[font=\footnotesize,align=center] at (84.73,0.45) {ancestor\\$2.78\%$};
+\node[anchor=east,font=\small] at (-1,0.45) {$3,7\bmod 12$};
+\node[font=\footnotesize,align=center,anchor=north] at (96.53,-0.08) {open\\$1.16\%$};
+\end{scope}
+\end{tikzpicture}
+\caption{Theorem~\ref{thm:B}. Top: the density of all integers covered by Theorem~\ref{thm:A} and by the certificate; bottom: the residues $3$ and $7$ modulo $12$, enlarged. Percentages are of all integers.}\label{fig:bar}
+\end{figure}
+
+\subsection*{Depth 22}
+With exactly the same rules (the inequalities $\alpha\le M$ and $\beta<r$, at most three moves $D$), the program of the laboratory and an independent program written for this paper both continue the splitting to depth $22$, modulus $9\cdot2^{22}=37\,748\,736$. Both leave the same $261\,750$ residues open, a density of $0.6934\%$, with $52\,671$ rules ($22\,260$ descents, $30\,410$ visits, one ancestor). This is an exact computation; it is not checked in Lean, although the checker of the depth-$16$ certificate would apply verbatim. Allowing rules that hold only from some $t_0$ on, with the earlier members checked directly, does not change any count up to depth $22$. At depth $16$, the list printed by Lean coincides element by element with the list of the independent program.
+
+Table~\ref{tab:depths} and Figure~\ref{fig:depths} compare the certificate with the descents alone. From depth $11$ to $22$ the merging moves leave between $0.47$ and $0.55$ times as many open classes as descent alone (measurement); these data do not decide whether the moves change the rate of decay or only the constant.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$a$ & $9\cdot2^a$ & descent only & all moves & density \\
+\midrule
+$10$ & $9\,216$ & $384$ & $230$ & $2.4957\%$ \\
+$13$ & $73\,728$ & $2\,202$ & $1\,210$ & $1.6412\%$ \\
+$16$ & $589\,824$ & $12\,684$ & $6\,815$ & $1.1554\%$ \\
+$19$ & $4\,718\,592$ & $89\,940$ & $42\,370$ & $0.8979\%$ \\
+$22$ & $37\,748\,736$ & $559\,332$ & $261\,750$ & $0.6934\%$ \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{Open classes among the residues $3,7\bmod12$, with descents only and with the three moves. Both columns start from Theorem~\ref{thm:A}. Exact computations; Lean checks the row $a=16$ of the certificate.}\label{tab:depths}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.82\textwidth,height=5.2cm,xlabel={depth $a$},ylabel={open density (\%)},xmin=2,xmax=22,ymin=0.5,ymax=20,xtick={2,4,...,22},ytick={0.5,1,2,5,10,20},yticklabels={$0.5$,$1$,$2$,$5$,$10$,$20$},legend style={font=\small,draw=none,fill=none},legend pos=north east,grid=major,grid style={gray!20},tick label style={font=\small},label style={font=\small}]
+\addplot[color=cB!80!black,mark=*,mark size=1.4pt,thick] coordinates {(2,16.666667)(3,16.666667)(4,12.5)(5,8.333333)(6,8.333333)(7,6.770833)(8,4.947917)(9,4.947917)(10,4.166667)(11,4.166667)(12,3.678385)(13,2.986654)(14,2.986654)(15,2.634684)(16,2.150472)(17,2.150472)(18,1.906077)(19,1.906077)(20,1.737467)(21,1.481724)(22,1.481724)};
+\addlegendentry{descent only}
+\addplot[color=cA!60!black,mark=square*,mark size=1.4pt,thick] coordinates {(2,13.888889)(3,13.888889)(4,10.416667)(5,6.944444)(6,6.076389)(7,4.774306)(8,3.472222)(9,2.929688)(10,2.49566)(11,2.170139)(12,1.953125)(13,1.641168)(14,1.478407)(15,1.359728)(16,1.155429)(17,1.059214)(18,0.975503)(19,0.897937)(20,0.842518)(21,0.747601)(22,0.693401)};
+\addlegendentry{descents, visits and ancestors}
+\end{semilogyaxis}
+\end{tikzpicture}
+\caption{Density of the integers left open at each depth. Exact computations.}\label{fig:depths}
+\end{figure}
+
+\section{The obstruction}\label{sec:obstruction}
+
+Every rule comes from moves $D$ and $I$, with any number of moves $D$. This is what makes Theorem~\ref{thm:C} a statement about all rules, including those beyond the search used in the certificate.
+
+\begin{lemma}\label{lem:chains}
+Let $(p,p',m)$ be a rule for $K=\{Mt+r\}$, $M=9\cdot2^a$, and $N=Mt+r$. Then for some $0\le j\le a$ the form $m$ is obtained from the form of $T^j(N)$ by a finite sequence of moves $D$ and $I$, each $I$ applied to a form $\equiv2\pmod3$ for every $t$.
+\end{lemma}
+
+\begin{proof}
+Along the $C$-trajectory of the form of $N$ the coefficient is halved at even steps and tripled at odd steps, and a step is possible only while it is even. Hence $g=C^p(N)$ is either $T^j(N)$ with $j\le a$, or $3T^j(N)+1=2T^{j+1}(N)$ with $j<a$. Group the $C$-steps from $m$ to $g$ into steps of $T$. If $g$ is a point of the $T$-trajectory of $m$, then either $g=T^j(N)$, or $g=2T^{j+1}(N)$ and the next step of $m$ reaches $T^{j+1}(N)$. Otherwise $g=3y+1$ for the odd point $y$ preceding it. If $g=3T^j(N)+1$, then $y=T^j(N)$. If $g=T^j(N)$, then $j<a$, because $3y+1$ has even coefficient while $A_a=3^{q_a}\cdot9$ is odd; and $T(y)=g/2=T^{j+1}(N)$. In every case the $T$-trajectory of $m$ reaches some $T^{j'}(N)$ with $j'\le a$ through forms of constant parity. Reversing it, an even step is undone by $D$ and an odd step by $I$, and an odd step from $x$ to $y$ with constant parity means exactly that $y\equiv2\pmod 3$ for every $t$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}]
+Let $N=Mt+r\in K$, so $N=2^as-1$ with $s=9t+s_0$. By induction, $T^k(N)=3^k2^{a-k}s-1$ for $0\le k\le a$, so the first $a$ steps are odd and the form of $T^k(N)$ has coefficient $A_k=3^{k+2}2^{a-k}$. For $1\le k\le a$ the point $T^k(N)$ is $\equiv-1\pmod 3$ for every $t$, and its only odd predecessor is $T^{k-1}(N)$. Since $N\bmod 9\in\{0,1,3,6,7\}$, the point $N$ is not $\equiv2\pmod3$, so no move $I$ can be applied to $N$.
+
+Suppose that $m=\alpha t+\beta$ is obtained from $T^j(N)$ by $d$ moves $D$ and $i$ moves $I$ (Lemma~\ref{lem:chains}). Each $I$ needs a coefficient divisible by $3$ and divides its $3$-part by $3$, while $D$ does not change it, so $i\le j+2$. The coefficient is $\alpha=A_j2^{d+i}/3^i$. A rule needs $\alpha\le M=9\cdot2^a$, that is, $2^{d+e}\le3^e$ with $e=i-j\le2$. This forces $e\ge0$, and then $(e,d)=(0,0)$, $(1,0)$, $(2,0)$ or $(2,1)$.
+
+If $d=0$, every move is $I$. From $T^k(N)$ with $k\ge1$ the move $I$ returns to $T^{k-1}(N)$, and from $N$ no move $I$ is possible. So $i\le j$, hence $e=0$ and $m=N$, which violates $\beta<r$.
+
+If $d=1$ and $e=2$, the moves $I$ before the move $D$ retrace the trajectory down to some $T^k(N)$, and $D$ is applied there. If $k\ge1$, then $2T^k(N)\equiv1\pmod3$ for every $t$; no move $I$ follows, and no further $D$ either, so $i=j-k<j+2$, a contradiction. If $k=0$, the chain continues $2N$, $(4N-1)/3$, $(8N-5)/9$. The first $I$ needs $N\equiv1\pmod3$ and the second needs $N\equiv4\pmod9$, which is excluded.
+
+So no chain gives a rule. A certificate that splits classes contains, at each depth $a$, the five classes of Theorem~\ref{thm:C}, each of density $1/(9\cdot2^a)$.
+\end{proof}
+
+The proof also shows that the classes $N\equiv-1\pmod{2^a}$ with $N\equiv4\pmod9$ fall to the ancestor $(8N-5)/9$, and those with $N\equiv2\pmod3$ to $(2N-1)/3$. These are exactly the residues $2,4,5,8$ modulo $9$ removed by the sieves modulo $9$ of Ba\v{r}ina and of Angeltveit \cite{Bar25,Ang26}: for the classes of $-1$, no rule goes beyond them. An independent search confirms the whole picture for $2\le a\le60$ with any number of moves $D$: the residues $0,1,3,6,7$ modulo $9$ never fall, not even to rules valid only from some $t_0$ on, and $2,4,5,8$ always do (exact computation).
+
+\begin{remark}
+Consider individual integers instead. Every integer $2\le N<2^{71}$ merges with a smaller positive integer, by the verification in \cite{Bar25}. The trajectory of $63=2^6-1$ meets that of $47$ at $T^8(63)=T^6(47)=182$, and first drops below $63$ at $T^{54}(63)=61$; likewise $T^{51}(4095)=3371$ and $T^{89}(262\,143)=221\,647$. Hercher's Lemma~9 \cite{Her23} gives smaller partners of this kind: if $x>1$ is odd and $x+1=2^au$ with $a\ge1$ and $3^au\equiv1\pmod4$, then $T^{a+2}(x)=T^{a+1}\bigl((x-1)/2\bigr)$; for $x=63$ it gives $T^8(63)=T^7(31)$. Its hypothesis depends on binary digits of $x$ beyond the $a$ final ones, which the class of $63$ modulo $9\cdot2^6$ does not fix.
+\end{remark}
+
+\section{The negative cycles}\label{sec:cycles}
+
+On the negative integers $T$ has the cycles
+\begin{gather*}
+(-1),\qquad(-5,-7,-10),\\
+(-17,-25,-37,-55,-82,-41,-61,-91,-136,-68,-34),
+\end{gather*}
+with $1$, $2$ and $7$ odd steps respectively; see \cite{Lag85}, and \cite{Ang26} for a recent list. They are conjectured to be the only ones. By Terras's theorem, a positive integer $N$ and a negative integer $x$ have the same first $k$ parities if and only if $N\equiv x\pmod{2^k}$. So $N$ \emph{copies} $x$ for exactly $v_2(N-x)$ steps, and the next parity differs. Since $2^{v_2(N-x)}$ divides $N-x>0$,
+\begin{equation}\label{eq:copy}
+v_2(N-x)\le\log_2\bigl(N+|x|\bigr).
+\end{equation}
+The class $K$ of Theorem~\ref{thm:C} consists of integers that copy $-1$ for at least $a$ steps. Figure~\ref{fig:copies} shows three examples.
+
+\begin{figure}[ht]
+\centering
+\small
+\begin{tabular}{@{}r@{\;}l@{\qquad}r@{\;}l@{\qquad}l@{}}
+$63=$ & \bits{00}{111111} & $-1=$ & \bits{11}{111111} & $6$ steps \\[2pt]
+$27=$ & \bits{000}{11011} & $-5=$ & \bits{111}{11011} & $5$ steps \\[2pt]
+$111=$ & \bits{0}{1101111} & $-17=$ & \bits{1}{1101111} & $7$ steps
+\end{tabular}
+\caption{The last eight binary digits, with negative numbers in two's complement. The shaded final digits agree; by Terras's theorem, so do the parities of the same number of steps. Our rules also use the residue modulo $9$.}\label{fig:copies}
+\end{figure}
+
+\begin{proposition}[exact search]\label{prop:ghosts}
+For $x\in\{-5,-17\}$ and $2\le a\le34$, the classes $N\equiv x\pmod{2^a}$ with $N\bmod9\in\{0,1,3,6,7\}$ admit no rule obtained by moves $D$ and $I$ with at most six moves $D$, not even one valid only from some $t_0$ on. For every other $x$ with $-40\le x\le-2$, each residue modulo $9$ falls to a rule at some depth $a\le34$. At depth $16$, the five classes of each of $-1$, $-5$ and $-17$ belong to the list $L$ of Theorem~\ref{thm:B}.
+\end{proposition}
+
+The two searches agree. They skip a first backward move that retraces the preceding step, since the same endpoint is available from the earlier starting point. From a coefficient $A$ at most $v_3(A)$ further moves $I$ are possible, so a branch can be discarded once $A(2/3)^{v_3(A)}>M$. The integers that resist are, down to $-40$, exactly the elements of least absolute value of the three cycles; even $-25$ and $-37$, which lie on the cycle of $-17$, fall.
+
+\begin{question}
+Does Proposition~\ref{prop:ghosts} hold for every $a$ and any number of moves $D$, as Theorem~\ref{thm:C} does for $-1$?
+\end{question}
+
+\subsection*{Chains of copies}
+Inequality \eqref{eq:copy} says that a single copy of a cycle costs size. The integers that stay open longest, such as $27$, switch between copies. Let $\Phi$ be the set of the fifteen points of the three cycles. A \emph{chain of $m$ pieces covering $j$ steps} from $x\ge1$ is a sequence $(l_1,\varphi_1),\dots,(l_m,\varphi_m)$ with $l_k\ge1$, $\varphi_k\in\Phi$ and $l_1+\dots+l_m=j$, such that $T^{l_1+\dots+l_{k-1}}(x)$ copies $\varphi_k$ for $l_k$ steps. The pieces may change cycle or phase at any cut; steps after reaching $1$ are counted as well.
+
+\begin{example}[exact computation]
+The number $27$ reaches $1$ after $70$ steps of $T$, and needs exactly $17$ pieces to cover them, of lengths 6, 4, 6, 5, 3, 5, 6, 5, 6, 3, 2, 2, 4, 5, 3, 2, 3. Taking at each cut the longest possible piece is optimal, because the end of a copy is again a copy: if $z$ copies $\varphi$ for $l$ steps, then $T(z)$ copies $T(\varphi)\in\Phi$ for $l-1$ steps. A dynamic-programming search confirms the count.
+\end{example}
+
+Theorem~\ref{thm:D} is the formal statement \lean{Camaleonas.longitud\_cadenas}. Here is the idea. If $z\ge1$ copies $-g$ for $l$ steps, $q$ of them odd, then
+\[
+3^q(z+g)=2^l\bigl(T^l(z)+g'\bigr),\qquad\text{where } -g'=T^l(-g),
+\]
+by induction on $l$ (formal: \lean{CambiosFantasma.bloque}). Write $H(z)=\log_2(z+136)$, where $136$ is the largest $|\varphi|$ with $\varphi\in\Phi$, and $\alpha=\log_23$.
+\begin{enumerate}
+\item By the identity, $2^l$ divides $z+g\le z+136$, so a piece that starts at $z$ has length $l\le H(z)$. This is \eqref{eq:copy} again.
+\item One step of $T$ raises $H$ by at most $\alpha-1$. With (1), a piece multiplies $H$ by at most $\alpha$.
+\item On the cycles of $-5$ and $-17$, any $l$ consecutive steps contain at most $(2l+5)/3$ odd steps (a finite check). With the identity and (1), a piece that copies one of these cycles gives $H(T^l(z))\le\frac{2\alpha}{3}H(z)+4$.
+\item Two consecutive copies of $-1$ form a single copy of $-1$.
+\end{enumerate}
+Hence two consecutive pieces cover at most $3(H+14)$ steps and multiply $H+14$ by at most $\alpha\cdot\frac{2\alpha}{3}=R$. Induction on the number of pairs gives $j+6B\le7R^{\lfloor m/2\rfloor}B$ with $B=H(x)+14$ (formal: \lean{Camaleonas.duracion\_copia}), and Theorem~\ref{thm:D} follows.
+
+\begin{corollary}\label{cor:million}
+Let $x\ge1$ have a chain of $m$ pieces covering $j$ steps, and put $B=\log_2(x+136)+14$. Then
+\[
+m\ \ge\ 2\Bigl\lceil\log_R\frac{j/B+6}{7}\Bigr\rceil\ \ge\ \frac{2}{\ln R}\,\ln\frac{j}{7B},\qquad\frac{2}{\ln R}\approx3.879.
+\]
+If $0<x<2^{1000}$ and $j\ge10^6$, then $m\ge20$; if moreover no piece copies $-1$, then $m\ge34$; and if every piece copies a point of the cycle of $-17$, then $m\ge213$.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:D}, $R^{\lfloor m/2\rfloor}\ge(j/B+6)/7$, and $\lfloor m/2\rfloor$ is an integer; this gives the first bound. The last sentence is the formal statement \lean{Camaleonas.millon\_copia}. Its last two cases use a finer bound in which each piece contributes a factor that depends on its cycle (\lean{duracion\_por\_familia}).
+\end{proof}
+
+For fixed $x$ the lower bound on $m$ grows logarithmically in $j$. Controlling chains with many switches remains open.
+
+\section{Residues and size}\label{sec:discussion}
+
+The two kinds of information in this paper are complementary. A rule settles a whole residue class at once. Theorem~\ref{thm:C} leaves five classes close to $-1$ in the $2$-adic sense at every depth. An individual member can leave those classes when the depth increases. Size distinguishes $63$ from $-1$, but by itself it says nothing about where a trajectory goes. In this paper the two meet in Inequality \eqref{eq:copy} and in Theorem~\ref{thm:D}.
+
+\begin{remark}[measurement and heuristic]\label{rem:exponents}
+For $k\ge1$ let $K(k)$ be the number of residues modulo $2^k$ for which the coefficient $3^{q_i}/2^i$ stays above $1$ for $1\le i\le k$, where $q_i$ counts the odd terms among the first $i$; these are the classes that Terras's descent criterion has not settled within $k$ steps. Let $n_k$ be the least positive integer in these classes, and put $e_1(k)=\log_2K(k)/k$ and $e_2(k)=\log_2n_k/k$. Then:
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$k$ & $K(k)$ & $n_k$ & $e_1(k)$ & $e_2(k)$ & $e_1+e_2$ \\
+\midrule
+$10$ & $64$ & $27$ & $0.600$ & $0.475$ & $1.075$ \\
+$20$ & $27\,328$ & $27$ & $0.737$ & $0.238$ & $0.975$ \\
+$30$ & $12\,771\,274$ & $27$ & $0.787$ & $0.158$ & $0.945$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+In fact $n_k=27$ for $7\le k\le58$ and $n_{59}=703$. If the $K(k)$ open classes were spread uniformly, the least of them would be about $2^k/K(k)$, that is, $e_1+e_2\approx1$. A binomial count gives $e_1(k)\le H(\log_32)+o(1)$, where $H$ is the binary entropy and $H(\log_32)\approx0.9500$. Rozier's lower bound hypothesis \cite{Roz17} asserts that there is a constant $C\ge0$ such that $n\ge j^{-C}2^{(1-H(q/j))j}$ whenever $q$ is the number of odd terms among $n,T(n),\dots,T^{j-1}(n)$. Since $q_k/k>\log_32>1/2$ in these classes, it would give $e_2(k)\ge1-H(\log_32)-O(\log k/k)$. The entropy bound controls the number of classes. The conditional bound controls the smallest member independently. Only the random placement model suggests a sum near $1$.
+\end{remark}
+
+\section{Related work}\label{sec:related}
+
+\emph{Parity vectors and stopping times.} The descent move is Terras's stopping-time argument \cite{Ter76,Eve77}, and the inequality $\alpha\le M$ for descents is the coefficient stopping time of Terras and Garner \cite{Gar81}. Almost all orbits attain almost bounded values \cite{Tao22}. See \cite{Lag85} for background.
+
+\emph{The merging criterion.} Monks calls a set $S$ sufficient if the trajectory of every positive integer meets the trajectory of some element of $S$, and proves that every arithmetic progression is sufficient, extending earlier results of Andaloro \cite{Mon06,MMMM13}. The merging law \eqref{eq:law} is Ansari's recursive sufficiency \cite{Ans25}. The open repository \cite{Col26} uses it as an induction criterion, with certificates on classes modulo $2^{12}$ that are checked by programs, and finds the same criterion in a preprint of Dyachenko \cite[Cor.~A3]{Dya26}. Lean formalizations of Monks's theorem and of several other classical results are reported in \cite{Pan26}. We know of no earlier certificate for \eqref{eq:law} checked in a proof assistant.
+
+\emph{Sufficient residue classes.} Cadogan showed that it suffices to prove the conjecture for $n\equiv1\pmod4$ \cite{Cad84}. Korec and Zn\'am did the same for any class $a\bmod p^n$ with $(a,p)=1$, where $p$ is an odd prime and $2$ is a primitive root modulo~$p$ \cite{KZ87}. Hamdous reduces the sets that must be verified to sets of low density defined by binary patterns \cite{Ham26}. These results reduce the arrival at $1$ on all integers to the arrival at $1$ on a sparse set. Theorem~\ref{thm:B} reduces instead the merging law to a set of residues, and on the closed classes it gives the smaller partner explicitly.
+
+\emph{Verification sieves.} Large verifications skip integers that are known to merge with smaller ones, and Leavens and Vermeulen already used affine forms of this kind in their search programs \cite[\S2.4]{LV92}. Ba\v{r}ina uses sieves modulo $2^k$ and $3^k$ and has verified the conjecture below $2^{71}$ \cite{Bar21,Bar25}. Angeltveit combines a descent sieve, a sieve modulo $9$ based on $(2n-1)/3$ and $(8n-5)/9$, a path-merging sieve, which skips $n$ when $m=T^k(n)\equiv2\pmod 3$ and $(2m-1)/3<n$, and an odd--even--even sieve due to Hercher \cite{Her23}. He reports that well under $0.1\%$ of the integers below $2^{40}$ must be checked \cite{Ang26}. In our terms, the path-merging sieve is a visit with a single move $I$. The aims differ: a sieve serves a computation below a bound, while a certificate proves a statement for all integers of each closed class.
+
+\emph{Obstructions.} On 2 December 2026, the account MIMISAMA156 posted the following statement on the Left to Solve board for Erd\H{o}s problem \#1135 \cite{MIM26}, and a reconstruction of its proof is in \cite{Col26}: if $n\equiv-1\pmod{2^A}$ and $n\equiv1\pmod{3^B}$, then $T^a(n)=T^b(m)$ with $a\le A$ and $b\le a+B$ forces $m\ge n$. It applies to every partner $m$, but only with bounded clocks. Theorem~\ref{thm:C} applies only to rules, but to rules with any clocks and any number of doublings, and it covers the residues $0$, $3$ and $6$ modulo $9$, for which $B=0$. The two results describe the same phenomenon from two sides.
+
+\emph{The negative cycles and size.} The cycles of $T$ on the negative integers are classical \cite{Lag85}. Rozier's lower bound hypothesis \cite{Roz17} would imply the Collatz conjecture, and \cite{Roz25} studies the integers whose first $j$ terms contain a single even term, that is, copies of $-1$ with one interruption. Theorem~\ref{thm:D} is unconditional and explicit, but weaker: it only bounds copies of the three cycles in terms of the number of pieces.
+
+\section{Formal verification and reproducibility}\label{sec:lean}
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.74\textwidth}@{}}
+\toprule
+Statement & Lean declarations (file) \\
+\midrule
+Prop.~\ref{prop:relation} & \lean{misma\_agua}, \lean{identicos\_refl}, \lean{identicos\_symm}, \lean{identicos\_trans}, \lean{llega\_a\_1\_iff}, \lean{mismo\_destino}, \lean{identicos\_iff\_mismos\_efectos} (\lean{IgualdadIdentitaria}) \\
+Example $27\sim221$ & \lean{veintisiete\_y\_221\_juntos} (\lean{IgualdadIdentitaria}) \\
+Theorem~\ref{thm:law} & \lean{ley\_iff\_collatz} (\lean{IgualdadIdentitaria}) \\
+Theorem~\ref{thm:A} & \lean{ley\_fuera\_de\_3\_y\_7}, \lean{collatz\_iff\_ley\_en\_3\_y\_7} (\lean{IgualdadIdentitaria}) \\
+Theorem~\ref{thm:B} & \lean{reglaBien\_bien}, \lean{cubre\_bien}, \lean{cuantas\_abiertas}, \lean{abiertas\_son\_rebeldes}, \lean{ley\_salvo\_abiertas}, \lean{collatz\_iff\_ley\_en\_abiertas} (\lean{Contraofensiva}) \\
+Theorem~\ref{thm:D} & \lean{CambiosFantasma.bloque} (\lean{CambiosFantasma}), \lean{Camaleonas.duracion\_copia}, \lean{Camaleonas.longitud\_cadenas} (\lean{DuracionCopia}) \\
+Cor.~\ref{cor:million} & \lean{Camaleonas.duracion\_por\_familia} (\lean{ProductoCopia}), \lean{Camaleonas.millon\_copia} (\lean{MillonCopia}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+
+In Lean, \lean{Identicos} is the merging relation and \lean{LeyDeOmar} is the merging law; the declarations for Sections~\ref{sec:relation}--\ref{sec:certificate} are in the namespace \lean{IgualdadIdentitaria}. Theorems~\ref{thm:A} and~\ref{thm:B} are in two files from commit \texttt{50f9c00} of the laboratory repository \cite{Lab}, published on 12 December 2026: \lean{IgualdadIdentitaria.lean} and \lean{Contraofensiva.lean}. They use only the core of Lean~4 \cite{Lean4}, without Mathlib, and with Lean~4.32.2 they compile in $1.2$\,s and $34$\,s; \lean{\#print axioms} shows at most \lean{propext} and \lean{Quot.sound}, and the sources contain no \lean{sorry}. The certificate is checked by \lean{decide +kernel}, so the kernel itself evaluates the checker; no \lean{native\_decide} is used. The trees are generated by \lean{certificado.py}, which also checks each rule numerically for $t=0,1,2$.
+
+Theorem~\ref{thm:D} uses Mathlib \cite{Mathlib} (commit \texttt{905b95818eb3}). Its modules were written in the laboratory on 13 December 2026 and are not yet in a public commit; the copies deposited with this paper, with their SHA-256 hashes, compile with Lean~4.32.2. These declarations depend only on \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}; there is no \lean{sorry} and no hypothesis from the literature.
+
+The supplement also contains two programs written for this paper, which use only the Python standard library. \lean{recuento\_independiente.py} recomputes the certificate from Section~\ref{sec:certificate}. At depth $16$ it reproduces the $6815$ residues, identical to the list printed by Lean, and the $2296$ rules in $0.6$\,s; at depth $22$ it reproduces Table~\ref{tab:depths} in about $20$\,s on twelve cores. \lean{cotejos.py} checks, in under a second, the examples, the cycles, Inequality~\eqref{eq:copy} for $N<20\,000$, Theorem~\ref{thm:C} for $a\le60$, Proposition~\ref{prop:ghosts}, the $17$ pieces of $27$ the arithmetic of Corollary~\ref{cor:million} and the table in Remark~\ref{rem:exponents}. The laboratory program \lean{rebeldes\_eternos.py} gives the same results for Proposition~\ref{prop:ghosts}. These are finite controls; the infinite statements rest on the proofs.
+
+\section*{Use of AI tools}
+According to the laboratory notebook, the question was first explored on 11 December 2026 with OpenAI's Codex: descent rules shared by a whole class, the family $2^k-1$, and the comparison of trajectories at different times. The work behind Sections~\ref{sec:relation}--\ref{sec:obstruction} and Proposition~\ref{prop:ghosts} (the merging law, the formal proofs, the programs and the proof of Theorem~\ref{thm:C}) was then carried out on 11 and 12 December 2026 with Anthropic's Claude, and the formal proof of Theorem~\ref{thm:D} on 13 December 2026 with Codex. Both were used as programming and proof assistants. Claude assisted with the manuscript and independent checks. Codex assisted with the final review, additional checks and preparation of the deposit. The author directed the work and is responsible for the content.
+
+\section*{Statements and declarations}
+\emph{Funding.} No funding was received for conducting this study. \emph{Competing interests.} The author has no relevant financial or non-financial interests to disclose.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+
+\bibitem{Col26} 1337isnot1337, \emph{collatz}, GitHub repository, \url{https://github.com/1337isnot1337/collatz}, files \path{docs/prior-art/mergers-and-sieves.md} and \path{research/bounded-merger-obstruction.md}, accessed 13 December 2026.
+
+\bibitem{Ang26} V.~Angeltveit, \emph{An improved algorithm for checking the Collatz conjecture for all $n<2^N$}, arXiv:2602.10466, 2026.
+
+\bibitem{Ans25} M.~Ansari, \emph{Recursive sufficiency for the Collatz conjecture and computational verification}, Notes Number Theory Discrete Math.\ 31 (2025), no.~3, 471--480. doi:10.7546/nntdm.2025.31.3.471-480.
+
+\bibitem{Bar21} D.~Ba\v{r}ina, \emph{Convergence verification of the Collatz problem}, J.\ Supercomput.\ 77 (2021), 2681--2688. doi:10.1007/s11227-020-03368-x.
+
+\bibitem{Bar25} D.~Ba\v{r}ina, \emph{Improved verification limit for the convergence of the Collatz conjecture}, J.\ Supercomput.\ 81 (2025), Article 810. doi:10.1007/s11227-025-07337-0.
+
+\bibitem{Cad84} C.~C.~Cadogan, \emph{A note on the $3x+1$ problem}, Caribbean J.\ Math.\ 3 (1984), no.~2, 69--72.
+
+\bibitem{Dya26} E.~Dyachenko, \emph{Anchor--ternary covers for the Collatz map: lattices, no-skipping, and transfer epochs}, Preprints.org, 2026. doi:10.20944/preprints202610.2887.v1.
+
+\bibitem{Eve77} C.~J.~Everett, \emph{Iteration of the number-theoretic function $f(2n)=n$, $f(2n+1)=3n+2$}, Adv.\ Math.\ 25 (1977), 42--45.
+
+\bibitem{Gar81} L.~E.~Garner, \emph{On the Collatz $3n+1$ algorithm}, Proc.\ Amer.\ Math.\ Soc.\ 82 (1981), 19--22.
+
+\bibitem{Ham26} A.~Hamdous, \emph{Collatz conjecture: reduction of the ROM3 and B sets to low-density sets}, Zenodo preprint, 2026. doi:10.5281/zenodo.18247829.
+
+\bibitem{Her23} C.~Hercher, \emph{There are no Collatz $m$-cycles with $m\le91$}, J.\ Integer Seq.\ 26 (2023), Article 23.3.5.
+
+\bibitem{KZ87} I.~Korec and \v{S}.~Zn\'am, \emph{A note on the $3x+1$ problem}, Amer.\ Math.\ Monthly 94 (1987), 771--772.
+
+\bibitem{Lab} O.~J.~Said Duran, \emph{conjeturadecollazpython} (laboratory repository), \url{https://github.com/theswordofthemorning/conjeturadecollazpython}, commit \texttt{50f9c00}, 2026.
+
+\bibitem{Lag85} J.~C.~Lagarias, \emph{The $3x+1$ problem and its generalizations}, Amer.\ Math.\ Monthly 92 (1985), 3--23.
+
+\bibitem{Lean4} L.~de Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in: Automated Deduction -- CADE 28, Lecture Notes in Comput.\ Sci.\ 12699, Springer, 2021, 625--635.
+
+\bibitem{LV92} G.~T.~Leavens and M.~Vermeulen, \emph{$3x+1$ search programs}, Comput.\ Math.\ Appl.\ 24 (1992), no.~11, 79--99.
+
+\bibitem{Mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), ACM, 2020, 367--381.
+
+\bibitem{MIM26} MIMISAMA156, entry of 2 December 2026 in the board for Erd\H{o}s problem \#1135, Left to Solve, \url{https://lefttosolve.com/p/Erdos1135.erdos_1135/agent.txt}, accessed 13 December 2026.
+
+\bibitem{Mon06} K.~M.~Monks, \emph{The sufficiency of arithmetic progressions for the $3x+1$ conjecture}, Proc.\ Amer.\ Math.\ Soc.\ 134 (2006), 2861--2872.
+
+\bibitem{MMMM13} K.~Monks, K.~G.~Monks, K.~M.~Monks and M.~Monks, \emph{Strongly sufficient sets and the distribution of arithmetic sequences in the $3x+1$ graph}, Discrete Math.\ 313 (2013), 468--489.
+
+\bibitem{Pan26} I.~Pang, \emph{collatz-ccchallenge}, GitHub repository, \url{https://github.com/IgnatiusPang/collatz-ccchallenge}, accessed 13 December 2026.
+
+\bibitem{Roz17} O.~Rozier, \emph{The $3x+1$ problem: a lower bound hypothesis}, Funct.\ Approx.\ Comment.\ Math.\ 56 (2017), 7--23.
+
+\bibitem{Roz25} O.~Rozier, \emph{Are the Collatz and abc conjectures related?}, Exp.\ Math.\ (2025). arXiv:2306.15284.
+
+\bibitem{Tao22} T.~Tao, \emph{Almost all orbits of the Collatz map attain almost bounded values}, Forum Math.\ Pi 10 (2022), e12.
+
+\bibitem{Ter76} R.~Terras, \emph{A stopping time problem on the positive integers}, Acta Arith.\ 30 (1976), 241--252.
+
+\end{thebibliography}
+
+\end{document}

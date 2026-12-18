@@ -1,0 +1,160 @@
+Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+Checking Franjas
+Checking Salidas
+'Salidas.reunion1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Salidas.reunion5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Salidas.reunion17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reinicios
+'Reinicios.sigue' depends on axioms: [propext, Quot.sound]
+'Reinicios.alzar' depends on axioms: [propext, Quot.sound]
+'Reinicios.clase' depends on axioms: [propext, Quot.sound]
+'Reinicios.retorno' depends on axioms: [propext, Quot.sound]
+'Reinicios.fusion' depends on axioms: [propext, Quot.sound]
+Checking AlturaVecinas
+'AlturaVecinas.separacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlturaVecinas.dieciseis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlturaVecinas.ocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Encierro
+'Franjas.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrefijoVecinas
+'Franjas.entradaUnica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.residuo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.optimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VisitaDatos
+Checking RetornoBajo
+'Franjas.residuoVuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.alturaVuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VisitaVecinas
+'Franjas.visitaVuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.cobertura' does not depend on any axioms
+'Franjas.hayRetorno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.visita' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VentanasVisita
+'Franjas.sumas' depends on axioms: [propext]
+'Franjas.separadas' depends on axioms: [propext]
+'Franjas.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrefijoVisita
+'Franjas.completaVuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.sinColision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.longitud' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UnaDatos
+Checking UnaMarca
+'Franjas.Una.obligada' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UnaVentana
+'Franjas.Una.lectura81' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UnaLongitud
+'Franjas.Una.longitud81' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UnaVisita
+'Franjas.Una.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Una.cuatroMas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Una.prefijoUno' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking UnaOptima
+'Franjas.Una.Ejemplo.optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DemoraOptima
+'Franjas.Demora.Ejemplo.optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DemoraDatos
+Checking DemoraCuatro
+'Franjas.Demora.cierre' does not depend on any axioms
+'Franjas.Demora.prefijoCuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PlazosFusion
+'Franjas.Plazos.optimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VisitaCinco
+'Reinicios.Cinco.cinco' depends on axioms: [propext, Quot.sound]
+'Reinicios.Cinco.cuatro' depends on axioms: [propext, Quot.sound]
+'Reinicios.Cinco.minimo' depends on axioms: [propext, Quot.sound]
+'Reinicios.Cinco.separa' depends on axioms: [propext, Quot.sound]
+'Reinicios.Cinco.prefijo' depends on axioms: [propext, Quot.sound]
+'Reinicios.Cinco.origen' depends on axioms: [propext, Quot.sound]
+Checking CortaInversa
+'Franjas.Capas.descarta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Capas.primeras' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CapasDatos
+Checking CapasVisita
+'Franjas.Capas.tablas' does not depend on any axioms
+Checking PrimerasVisitas
+'Franjas.Capas.primerasVisitas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EscalaDatos
+'Franjas.Escala.ramas' does not depend on any axioms
+Checking RestoEscala
+'Franjas.Escala.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CotaEntera
+'Franjas.Escala.comparar' depends on axioms: [propext, Quot.sound]
+Checking SepararEscala
+'Franjas.Escala.intervaloCorto' depends on axioms: [propext, Quot.sound]
+'Franjas.Escala.intervaloLargo' depends on axioms: [propext, Quot.sound]
+Checking CostoEscala
+'Franjas.Escala.margen' depends on axioms: [propext, Quot.sound]
+Checking TransferenciaEscala
+'Franjas.Escala.sitio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.presupuestos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Levantamientos
+'Franjas.Escala.residuosCortos' does not depend on any axioms
+'Franjas.Escala.costoCorto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.ramaCorta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.inicioClaro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Escala.levantamientos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FirmaQuinto
+'Franjas.Quinto.filas' does not depend on any axioms
+'Franjas.Quinto.pasoFinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Quinto.firma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Quinto.sinFirma' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RestoQuinto
+'Franjas.Quinto.sinRepetir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Quinto.longitudQuinto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Quinto.alturaQuinto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AdelantoQuinto
+'Franjas.Quinto.deCero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Quinto.suficiente' depends on axioms: [propext, Quot.sound]
+'Franjas.Quinto.equivalenciaQuinto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarcaCuatroDatos
+Checking MarcaCuatro
+'Franjas.Cuarta.cierre' does not depend on any axioms
+'Franjas.Cuarta.paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AdelantoCuatro
+'Franjas.Cuarta.necesaria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Cuarta.equivalenciaMarca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Cuarta.bastaUno' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Simultanea
+'Franjas.Simultanea.revision' does not depend on any axioms
+'Franjas.Simultanea.sinCuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Simultanea.finalUno' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RestoSimultanea
+'Franjas.Simultanea.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VentanaLarga
+'Franjas.VentanaLarga.escala' depends on axioms: [propext]
+'Franjas.VentanaLarga.lectura60' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LongitudVisita
+'Franjas.VentanaLarga.millon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.VentanaLarga.comun' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MargenVisita
+'Franjas.Simultanea.baja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Simultanea.alta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Simultanea.primerSitio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Simultanea.transferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Simultanea.todos' depends on axioms: [propext, Quot.sound]
+Checking CotaFisica
+'Franjas.Fisica.cierre' does not depend on any axioms
+'Franjas.Fisica.hasta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TechoFisico
+'Franjas.Fisica.deCuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Fisica.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking VisitaFusion
+'AlturaVecinas.Visita.acotar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlturaVecinas.Visita.primero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlturaVecinas.Visita.visita' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BloquesRotacion
+'Rotacion.bloques' does not depend on any axioms
+'Rotacion.sitio' does not depend on any axioms
+Checking Paper
+'Paper.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.deadlines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.residuo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Franjas.Capas.primerasVisitas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rotacion.bloques' does not depend on any axioms
+'Rotacion.sitio' does not depend on any axioms

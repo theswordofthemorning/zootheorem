@@ -85,6 +85,11 @@ OEIS admite tres ediciones activas. Hay cinco.
 
 ## 1. A398792
 
+Texto vigente en el servidor (12-12, #18, `proposed`):
+[copia completa](oeis_20261212/A398792_REVISION_18.md). Jason Yuen quitó
+las líneas `%D` repetidas y retocó dos enlaces; los bloques de REFERENCES y
+LINKS de abajo ya están sincronizados con el servidor.
+
 **Sustituir el primer comentario** («By Terras's theorem…») por:
 
 ```text
@@ -107,27 +112,30 @@ a(n)/2^n -> 1: this is Corollary C of Said Duran's preprint (see links), whose p
 Relation to the 3x+1 problem: the sequence counts finite meeting patterns of consecutive integers; the classes at n = 3 and n = 5 are the families of Garner and of Wu and Huang. By the first comment, the members of a counted pair have equal finite total stopping times whenever their common trajectory reaches 1. A density-one statement for pairs of equal height therefore needs in addition that almost all positive integers reach 1, which is open. The sequence is not evidence for or against the Collatz conjecture: the map (3x-1)/2 gives the same values (see the comment above).
 ```
 
-**Corregir la línea `%D` de Barina** por:
+**REFERENCES.** El 10-12 se envió corregida la línea `%D` de Barina. El 12-12
+Jason Yuen quitó (#16) las de Barina, Gao, Garner y Terras porque repetían
+LINKS. Sólo queda:
 
 ```text
-D. Barina, Improved verification limit for the convergence of the Collatz conjecture, J. Supercomputing 81 (2025), art. 810.
+J.-B. Wu and G.-L. Huang, Family of consecutive integer pairs of the same height in the Collatz conjecture, Mathematica Applicata (Wuhan) 14 (2001), suppl., 21-25. MR 1885838.
 ```
 
-**Añadir a LINKS**, por orden de apellido y conservando el enlace existente a
-zootheorem en su sitio (entre Leen y Said Duran):
+**LINKS.** Se añadieron siete enlaces por orden de apellido, conservando en
+su sitio el de zootheorem. El bloque es el campo completo del servidor tras
+#17 (12-12): «2006-2012» en Lagarias y punto final en zootheorem.
 
 ```text
 David Barina, <a href="https://doi.org/10.1007/s11227-025-07337-0">Improved verification limit for the convergence of the Collatz conjecture</a>, J. Supercomputing 81 (2025), 810.
 Guo-Gang Gao, <a href="https://doi.org/10.1016/0012-365X(93)90240-T">On consecutive numbers of the same height in the Collatz problem</a>, Discrete Math. 112 (1993), 261-267.
 Lynn E. Garner, <a href="https://doi.org/10.1016/S0012-365X(85)80020-0">On heights in the Collatz 3n+1 problem</a>, Discrete Math. 55 (1985), 57-64.
-Jeffrey C. Lagarias, <a href="https://arxiv.org/abs/math/0608208">The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)</a>, arXiv:math/0608208 [math.NT]; entry 125 is the paper of Wu and Huang.
+Jeffrey C. Lagarias, <a href="https://arxiv.org/abs/math/0608208">The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)</a>, arXiv:math/0608208 [math.NT], 2006-2012; entry 125 is the paper of Wu and Huang.
 David Leen, <a href="https://doi.org/10.5281/zenodo.23268751">Exact rates in Collatz synchronization</a>, Zenodo, 2026.
+Omar Said, <a href="https://github.com/theswordofthemorning/zootheorem">Statements, proofs, sequence data and verification scripts</a>.
 Omar Javier Said Duran, <a href="https://doi.org/10.5281/zenodo.23003524">Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao</a>, Zenodo, 2026.
 Riho Terras, <a href="https://doi.org/10.4064/aa-30-3-241-252">A stopping time problem on the positive integers</a>, Acta Arith. 30 (1976), 241-252.
 ```
 
-No se conservan datos, programa, ejemplo, `%F`, `%Y` ni las líneas `%D`
-salvo la de Barina; todo eso queda igual.
+No se reproducen datos, programa, ejemplo, `%F` ni `%Y`: no cambiaron.
 
 **Nota para la discusión:**
 

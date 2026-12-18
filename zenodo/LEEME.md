@@ -3,7 +3,8 @@
 09-12-2026. El usuario pidió traer aquí lo necesario y subir a Zenodo los
 papers del trabajo anterior al 09-12, uno por uno y con cautela. Lo que Codex
 hizo el 09-12 queda fuera hasta que se cierre. La cartera completa está en
-`~/Escritorio/Cartera_de_papers_Collatz.md`.
+`archivo/escritorio/notas/Cartera_de_papers_Collatz.md`, una copia local que
+no se sube (se movió desde el escritorio el 13-12).
 
 ## Procedimiento por paper
 
@@ -64,6 +65,9 @@ carpeta los rehacen desde el commit del laboratorio.
 | 10 | Cota afín para visitantes desde 3 mod 24 (Codex) | `codex_20261210/coste/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075358](https://doi.org/10.5281/zenodo.25075358) |
 | 11 | Imágenes etiquetadas en el bloque diádico inicial (Codex) | `codex_20261210/oeis/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075500](https://doi.org/10.5281/zenodo.25075500) |
 | 12 | Máxima imagen etiquetada de un intervalo trasladado (Codex) | `codex_20261210/oeis/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075511](https://doi.org/10.5281/zenodo.25075511) |
+| 13 | Fusión con menores: certificado Lean y obstrucción (fase 2 del Ratón) | `raton/` | **Publicado** el 13-12 en Chile, [10.5281/zenodo.25173189](https://doi.org/10.5281/zenodo.25173189) |
+| 14 | Gatas y Ratón, plazos y tamaño de la primera visitante | [gatas_raton/](gatas_raton/) | **Publicado** el 15-12, [10.5281/zenodo.25220569](https://doi.org/10.5281/zenodo.25220569) |
+| 15 | Dos rotaciones y la primera conexión a un menor (Fase 3 del Zorro, Codex) | laboratorio: `papers/fase3_20261217/` | **Publicado** el 17-12 a las 14:33 UTC, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581). El 17-12 bajamos las dos descargas públicas y su MD5 coincide con el de Zenodo y con las copias del laboratorio. Cita el `MixedDescent.lean` de Principia. Desde el 17-12 está en ORCID como preprint público, añadido por DOI; el perfil público tiene ahora 15 trabajos. |
 
 ### Pendiente (10-12, noche)
 
@@ -506,3 +510,83 @@ nueva.
 
 Cuando haya otra versión del archivo, el README debe llevar los nombres
 corregidos.
+
+## Fusión con menores (fase 2 del Ratón), publicado el 13-12
+
+*Merging with smaller numbers in the Collatz problem: a Lean-verified
+residue-class certificate and an obstruction from the negative cycles*,
+15 páginas. [Registro abierto](https://zenodo.org/records/25173189) con DOI
+[10.5281/zenodo.25173189](https://doi.org/10.5281/zenodo.25173189).
+Omar autorizó la publicación en el chat. Zenodo la registró a las
+22:58:30 del 13 de diciembre en Chile (01:58:30 UTC del 14). Fecha de
+publicación de la ficha y del manuscrito, 13-12-2026. El DOI de todas
+las versiones es 10.5281/zenodo.25173188.
+
+- **Ficheros del depósito** (`raton/`):
+  - `said-duran-2026-merging-smaller-collatz.pdf`, MD5
+    `d36e55ddea4a330e4c087ab12a04db51`;
+  - `said-duran-2026-merging-smaller-supplement.zip`, MD5
+    `15ddf92db9f67b655ecece8c34101ac8`, 41 ficheros con `SHA256SUMS.txt`;
+  - `metadatos.json` (mismo patrón que vecinos: CC BY 4.0 y Apache-2.0).
+- **Fuentes:** la base es el commit público `50f9c00` del laboratorio
+  (12-12). Los módulos de la cota de cadenas (Teorema D, de Codex) son del
+  árbol de trabajo del 13-12 y no tienen commit; el suplemento los publica
+  con sus huellas.
+- **Comprobado el 13-12 desde el zip extraído**, siguiendo el README:
+  - huellas;
+  - `cotejos.py` y `recuento_independiente.py` (16 y 22, estrictas,
+    tardías y solo descenso);
+  - `rebeldes_eternos.py`;
+  - `certificado.py` regenera `Contraofensiva.lean` idéntico;
+  - Lean 4.32.2: núcleo en 1 s y 33 s; cadenas con Mathlib en 37 s;
+  - axiomas estándar, sin `sorry` ni `native_decide`.
+- **Antecedentes citados tras el cotejo:**
+  - Ansari (la misma ley);
+  - Dyachenko (metadatos por Crossref; la página de Preprints.org no cargó);
+  - 1337isnot1337 (mismo criterio, certificados solo por programa);
+  - MIMISAMA156 (obstrucción con relojes acotados del 02-12; su Lean no lo
+    vimos);
+  - Leavens–Vermeulen, Hercher (Lema 9), Bařina, Angeltveit, Hamdous y Pang.
+- **Revisión final de Codex.** La reducción de Lean usa una lista de
+  longitud 6815. La sección F de `cotejos.py` verifica el rango, que no
+  haya duplicados y la igualdad con la lista independiente. También reproduce
+  la tabla de exponentes y el cambio de 27 a 703. A profundidad 22 coincidieron
+  los 261750 restos ordenados de ambos programas. El resumen y el registro
+  distinguen la prueba escrita para −1 de la búsqueda para −5 y −17
+  hasta profundidad 34 y seis duplicaciones. Se conservó el alcance de Fase 2.
+- **Verificación pública.** El DOI resolvió al registro. Se cotejaron el ORCID,
+  la descripción, el título y las dos licencias con los metadatos públicos
+  en formato InvenioRDM. Ambas descargas anónimas coincidieron byte a byte.
+  SHA-256 del [PDF](https://zenodo.org/records/25173189/files/said-duran-2026-merging-smaller-collatz.pdf?download=1)
+  `74ecd93ea2ab5d72025438ecb1ef68f6647e64d95fc142c1fbf3b017b42d22a5`.
+  SHA-256 del [suplemento](https://zenodo.org/records/25173189/files/said-duran-2026-merging-smaller-supplement.zip?download=1)
+  `1ecae3f19563296cec952c0fc18de627455dee3d30e61363412454b7664c1117`.
+  Para reconstruirlo se ejecuta `python3 -B raton/preparar_suplemento.py`
+  desde `zenodo/`. No hay ficha OEIS asociada.
+- En ORCID como preprint público desde el 15-12, añadido por DOI.
+
+## Gatas y Ratón, publicado el 15-12
+
+[A four-step threshold for visits from smaller integers before balanced Collatz coalescence](https://doi.org/10.5281/zenodo.25220569).
+Preprint en inglés, versión 1. El DOI de todas las versiones es
+[10.5281/zenodo.25220568](https://doi.org/10.5281/zenodo.25220568).
+
+- [Fuente del artículo](gatas_raton/supplement/four_steps.tex), [metadatos](gatas_raton/metadatos.json)
+  y [reproducción](gatas_raton/supplement/README.md). Tectonic 0.17.0 generó 11 páginas.
+- El preprint usa 48 módulos sin cambios del laboratorio en `1220c68` y añade
+  [Paper.lean](gatas_raton/supplement/lean/Paper.lean). Compilación limpia con
+  Lean 4.32.2. Los teoremas de altura, exclusión de un mínimo bajo el techo,
+  plazos y cota de tamaño sólo requieren propext, Classical.choice y Quot.sound.
+  Los dos controles de bloques no requieren axiomas. La rotación y los límites
+  son prueba escrita. Dos ejemplos de optimalidad y las familias de 378 y
+  2635 pasos se cotejaron por separado en Python.
+- Se verificaron el DOI de la versión, el ORCID, el título, la descripción,
+  ambas licencias y el acceso público. Las dos descargas anónimas coinciden
+  byte a byte con los ficheros locales. Huellas SHA-256 del
+  [PDF](https://zenodo.org/records/25220569/files/said-duran-2026-four-steps.pdf?download=1)
+  `e69af31f2fa20819283dc1d59352a6a4c0ac95aec96747908f5c0808ad6e7fe7`
+  y del [ZIP](https://zenodo.org/records/25220569/files/said-duran-2026-four-steps-supplement.zip?download=1)
+  `decd8dad28ec5e9aa25db5c02b43f07bc05d429da37aef26f7d19c3c0ac5804c`.
+- Dos [candidatas OEIS](https://github.com/theswordofthemorning/conjeturadecollazpython/tree/main/depuracion/oeis20261215)
+  en el laboratorio. No se enviaron a la OEIS.
+- En ORCID como preprint público desde el 15-12, añadido por DOI.

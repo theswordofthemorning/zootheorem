@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Said Duran, Omar Javier",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "title": "Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles",
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-13",
+    "rights": [
+      {
+        "id": "cc-by-4.0",
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        },
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "props": {
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "scheme": "spdx"
+        }
+      },
+      {
+        "id": "apache-2.0",
+        "title": {
+          "en": "Apache License 2.0"
+        },
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "props": {
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "<p>Two positive integers merge if their Collatz trajectories meet. By strong induction, the Collatz conjecture is equivalent to the statement that every N ≥ 2 merges with a smaller positive integer. We give a certificate that settles this on whole residue classes modulo 9·2<sup>a</sup>, made of descents and of backward chains from points of the trajectory, and check it in Lean 4 without external hypotheses. At depth 16 it leaves 6815 of the 589 824 residues modulo 589 824 (1.155% of the integers), and Lean proves that the Collatz conjecture is equivalent to the merging statement on those residues. With the same rules at depth 22, two independent programs leave 0.693% (an exact computation, not checked in Lean).</p>\n<p>The remainder never empties: we prove that no rule of this kind, at any depth, covers the classes N ≡ −1 (mod 2<sup>a</sup>) with N mod 9 in {0, 1, 3, 6, 7}, whose members copy the parity pattern of the fixed point −1. For depths 2 through 34 and at most six backward doublings, the same five residues persist for −5 and −17. No other integer in [−40, −2] has a residue that persists throughout this search. Finally, a formally verified bound limits how long a positive integer x can copy the parity patterns of the three known negative cycles with m pieces: at most (7R<sup>⌊m/2⌋</sup> − 6)(log<sub>2</sub>(x+136) + 14) steps, where R = 2(log<sub>2</sub>3)<sup>2</sup>/3. Nothing here proves the Collatz conjecture.</p>\n<p>Manuscript and tables: CC BY 4.0. Python, shell and Lean code in the supplement: Apache License 2.0.</p>"
+  }
+}
