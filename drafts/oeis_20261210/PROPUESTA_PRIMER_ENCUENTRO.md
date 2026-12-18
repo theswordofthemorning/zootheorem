@@ -1,8 +1,9 @@
 # Propuesta OEIS: menor par de igual altura para cada tiempo de encuentro
 
-**10-12-2026. No enviada.** Espera un cupo libre (hoy los tres los ocupan
-A398792–A398794, y A398795 va antes) y la autorización del usuario para
-enviarla.
+**Preparada el 10-12-2026. Enviada el 17-12-2026 como A403798, en estado
+`proposed`**, con el texto de abajo y el b-file
+[b_primer_encuentro_A078417.txt](b_primer_encuentro_A078417.txt), que ese día
+se recomprobó con una búsqueda nueva hasta 10^9.
 
 Es la vista inversa de A400983, publicada el 10-12. A400983 da, para cada
 par (m, m+1) de A078417, en cuántos pasos de la función clásica f

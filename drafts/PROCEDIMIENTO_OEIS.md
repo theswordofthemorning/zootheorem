@@ -36,6 +36,14 @@ requiere comprobar `proposed` en el panel después del último cambio.
 5. Pulsar `Save Changes`. Volver a leer el contenido guardado en el servidor
    y compararlo con lo preparado; `%I` cambia al guardar la revisión.
    Abrir el formulario para leerlo no implica guardar otra modificación.
+   - Ficha nueva: `Contribute` → `Contribute a new sequence` (`/edit/new`)
+     → `edit internal format`. El número A se asigna al guardar.
+   - b-file: en `edit`, «I want to upload a supporting file…», marcar
+     «This is a b-file», elegir el archivo y guardar **una sola vez**. OEIS
+     lo guarda como `bNNNNNN_1.txt` y añade la línea `%H` con MIN..MAX. El
+     17-12 la página del borrador siguió mostrando la revisión anterior,
+     aunque el texto interno ya tenía la nueva: leer `%I` y los `%H` del
+     texto interno antes de repetir una subida.
 6. Regresar a la discusión. Introducir la respuesta en su campo, volver
    a leerla y cotejarla. Pulsar `Add note to discussion.` **una sola vez**.
    Comprobar que aparece con el autor y la hora correctos. Ante una demora,
