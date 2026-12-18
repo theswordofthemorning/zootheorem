@@ -67,7 +67,7 @@ carpeta los rehacen desde el commit del laboratorio.
 | 12 | Máxima imagen etiquetada de un intervalo trasladado (Codex) | `codex_20261210/oeis/` | **Publicado** el 11-12 UTC: [10.5281/zenodo.25075511](https://doi.org/10.5281/zenodo.25075511) |
 | 13 | Fusión con menores: certificado Lean y obstrucción (fase 2 del Ratón) | `raton/` | **Publicado** el 13-12 en Chile, [10.5281/zenodo.25173189](https://doi.org/10.5281/zenodo.25173189) |
 | 14 | Gatas y Ratón, plazos y tamaño de la primera visitante | [gatas_raton/](gatas_raton/) | **Publicado** el 15-12, [10.5281/zenodo.25220569](https://doi.org/10.5281/zenodo.25220569) |
-| 15 | Dos rotaciones y la primera conexión a un menor (Fase 3 del Zorro, Codex) | laboratorio: `papers/fase3_20261217/` | **Publicado** el 17-12 a las 14:33 UTC, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581). El 17-12 bajamos las dos descargas públicas y su MD5 coincide con el de Zenodo y con las copias del laboratorio. Cita el `MixedDescent.lean` de Principia. Desde el 17-12 está en ORCID como preprint público, añadido por DOI; el perfil público tiene ahora 15 trabajos. |
+| 15 | Dos rotaciones y la primera conexión a un menor (Fase 3 del Zorro, Codex) | [zorro/](zorro/) | **Publicado** el 17-12 a las 14:33 UTC, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581). El 17-12 bajamos las dos descargas públicas y su MD5 coincide con el de Zenodo y con las copias del laboratorio. Cita el `MixedDescent.lean` de Principia. Desde el 17-12 está en ORCID como preprint público, añadido por DOI; el perfil público tiene ahora 15 trabajos. |
 
 ### Pendiente (10-12, noche)
 
@@ -79,7 +79,8 @@ carpeta los rehacen desde el commit del laboratorio.
    autorización del usuario, con un máximo de tres borradores a la vez:
    - correcciones de A398795, con [análisis](../drafts/CORRECCIONES_OEIS_20261210.md);
    - b-files de A398792, A398794 y A398795;
-   - la secuencia nueva del primer encuentro de A078417.
+   - la secuencia nueva del primer encuentro de A078417, **enviada el 17-12
+     como A403798** (`proposed`).
    - Todo está en [`drafts/oeis_20261210/`](../drafts/oeis_20261210/).
 3. **Versiones 2 posibles:**
    - Órbitas, con Pandas–fuga cuando Codex lo commitee;
@@ -87,15 +88,16 @@ carpeta los rehacen desde el commit del laboratorio.
 4. **Papers por redactar:** 4, 7 y 8 de la tabla.
 5. **Git:** `zenodo/` y los drafts del 09 y el 10-12 tienen commit y push
    desde el 10-12, con autorización del usuario.
-   - `drafts/oeis_20261210/` tiene commit local sin push hasta que se envíe
-     a OEIS.
+   - `drafts/oeis_20261210/` tuvo commit local sin push hasta el envío a
+     OEIS; se subió el 17-12, después de enviar A403798.
    - Los HTML de Codex y su párrafo en el plan quedan fuera, sin commit.
    - El borrador detenido de Pandas solo existe en local.
 
 Lo de esta carpeta es trabajo de Claude en zootheorem, salvo
 `codex_20261210/`, que trajo Claude: son los cuatro preprints que Codex
 publicó el 11-12 y cuyas fuentes solo existían sin commit en el
-laboratorio. El 10-12 por la noche el usuario detuvo a Codex ("Astra"):
+laboratorio. También `zorro/`, el preprint de Codex de la Fase 3, que
+Claude trajo el 17-12 desde el commit `91f5fc7` del laboratorio. El 10-12 por la noche el usuario detuvo a Codex ("Astra"):
 desde entonces Claude es el único que trabaja, y zootheorem es el
 repositorio de referencia.
 
@@ -588,5 +590,41 @@ Preprint en inglés, versión 1. El DOI de todas las versiones es
   y del [ZIP](https://zenodo.org/records/25220569/files/said-duran-2026-four-steps-supplement.zip?download=1)
   `decd8dad28ec5e9aa25db5c02b43f07bc05d429da37aef26f7d19c3c0ac5804c`.
 - Dos [candidatas OEIS](https://github.com/theswordofthemorning/conjeturadecollazpython/tree/main/depuracion/oeis20261215)
-  en el laboratorio. No se enviaron a la OEIS.
+  en el laboratorio. La segunda se envió el 17-12 como A403797, que cita este
+  preprint ([propuesta](../drafts/oeis_20261217/PROPUESTA_VISITA_ANTES_DEL_DESCENSO.md)).
+  La primera no se envió: hasta 10^5 coincide con el tiempo de caída A126241
+  salvo en los términos de A403797.
 - En ORCID como preprint público desde el 15-12, añadido por DOI.
+
+## Zorro (Fase 3), publicado el 17-12
+
+[Two rotations and the first connection to a smaller integer in a Collatz graph](https://doi.org/10.5281/zenodo.25330581).
+Preprint en inglés preparado por Codex en el laboratorio, versión 1. El DOI
+de todas las versiones es
+[10.5281/zenodo.25330580](https://doi.org/10.5281/zenodo.25330580).
+
+- **Qué estudia:** en el grafo no dirigido de cuatro reducciones del mapa T,
+  H(m) es el menor techo de un camino que une un terminal m > 1 con un entero
+  menor (infinito si no hay camino). Dos rotaciones irracionales determinan
+  los átomos límite de H(m)/m por debajo de 2. Los argumentos de límite son
+  prueba escrita; las reglas locales están en Lean. Collatz sigue abierto.
+- **Ficheros:** [PDF](zorro/said-duran-2026-two-rotations.pdf),
+  [fuente](zorro/supplement/two-rotations.tex),
+  [reproducción](zorro/supplement/README.md), [metadatos](zorro/metadatos.json)
+  y [huellas y descargas](zorro/deposito.json). El ZIP no va a Git; su
+  contenido es la carpeta `zorro/supplement/`.
+- **Procedencia:** `papers/fase3_20261217/` del laboratorio en el commit
+  [`91f5fc7`](https://github.com/theswordofthemorning/conjeturadecollazpython/tree/91f5fc7/papers/fase3_20261217),
+  extraída con `git archive`. Notas de trabajo en
+  [`depuracion/zorro20261213/`](https://github.com/theswordofthemorning/conjeturadecollazpython/tree/91f5fc7/depuracion/zorro20261213).
+- **Comprobado el 17-12 en zootheorem:**
+  - el PDF (134 479 bytes) y el ZIP (524 034 bytes) tienen el MD5 que da la
+    API pública de Zenodo y las huellas SHA-256 de `deposito.json`;
+  - las 334 huellas de `supplement/SHA256SUMS.txt` cuadran, y el ZIP
+    descomprimido es idéntico a la carpeta;
+  - `lean-output.txt` registra 1094 consultas que sólo usan propext,
+    Classical.choice y Quot.sound, y 67 sin axiomas. En los `.lean` no hay
+    `sorry`, `admit`, `native_decide` ni declaraciones `axiom`;
+  - no hay correos, rutas locales ni claves.
+  - No se recompiló aquí. La compilación limpia de 322 módulos con Lean
+    4.32.2 y el cotejo en Python hasta 4 800 000 son del laboratorio.

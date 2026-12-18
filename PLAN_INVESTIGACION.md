@@ -10,7 +10,7 @@ control of first arrival at 1. This is not a proof of Collatz.
 
 | Step | Status and completion criterion |
 |---|---|
-| P0: coherence | Repository corrections and verifiers completed; OEIS corrections rewritten on 10-12; A398793–A398794 published 17-12, A398792 `proposed`, A398795 waits |
+| P0: coherence | Repository corrections and verifiers completed; OEIS corrections rewritten on 10-12; A398793–A398794 published 17-12, A398792 `proposed`, A398795 waits; new A403797 and A403798 submitted 17-12, `proposed` |
 | **P1: full clock, next** | Add k=0,1 boundary segments to the interior excursion bound; specify entrance, exit and restart times and prove a global bound |
 | P2: exit window | For `u_tau=Pi_tau*u0+W_tau`, u0=c/9, prove `P(abs(W_tau)<=M given tau>T(c))>=p>0` uniformly on a declared domain, with fixed M and declared logarithmic horizon; or exhibit a family refuting uniformity |
 | P3: absorption | Control actual starts and prove divergence of conditional success probabilities; justify strong Markov and conditional Borel–Cantelli without circularity |
@@ -47,9 +47,9 @@ remain valid without an A-number
 The corrections to A398792–A398795 were rewritten on 10-12 after
 Corollary C of preprint I
 ([CORRECCIONES_OEIS_20261210.md](drafts/CORRECCIONES_OEIS_20261210.md)).
-On 17-12 Irvine published A398793 and A398794. A398792 is still `proposed`.
-By the user's decision, OEIS work pauses until there are more sequences and
-an arXiv preprint; state in [ARSENAL](drafts/ARSENAL.md).
+On 17-12 Irvine published A398793 and A398794. A398792 is still `proposed`,
+and so are A403797 and A403798, two new entries submitted that day. State
+in [ARSENAL](drafts/ARSENAL.md).
 
 **External citations of the 27-09 preprints:** 12 works by Leen,
 Petojević–Tamura, Ladin, Cerdá Bennassar and Frinkle–Nikzad, plus Lean ports
@@ -80,3 +80,6 @@ uses [the documented submission procedure](drafts/PROCEDIMIENTO_OEIS.md).
   - Gatas y Ratón published on 15-12, [10.5281/zenodo.25220569](https://doi.org/10.5281/zenodo.25220569).
     [Reproduction notes](zenodo/gatas_raton/supplement/README.md) distinguish the
     Lean results from the written rotation argument. Both public downloads verified.
+  - Phase 3 of the Zorro (Codex) published on 17-12, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581).
+    Files in [zenodo/zorro/](zenodo/zorro/), taken from the laboratory at
+    `91f5fc7`; their checksums match the public record.
