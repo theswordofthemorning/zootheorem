@@ -11,6 +11,45 @@ two new entries, **A403797** and **A403798**. With A398792 #18, all three
 drafts are `proposed`, so **no slot is free**. Details:
 [oeis_20261217/LEEME.md](oeis_20261217/LEEME.md).
 
+**20-12, public histories:** Jason Yuen cut the DATA lines of A403797 and
+A403798 (from 324 and 311 to 263 and 260 characters), changed nothing
+else, left no comment and returned both to `proposed`. A398792 is still at
+#18 and A398795 at #6. No other entry of ours changed after 17-12.
+
+**20-12, 17:25 Chile: warning on A403798.** Michael S. Branicky wrote in
+the discussion that new rules apply to Collatz-type sequences. The rule
+is on the wiki page
+[What if I have an idea for new sequences](https://oeis.org/wiki/What_if_I_have_an_idea_for_new_sequences),
+last edited 15-12-2026:
+
+* Collatz-type sequences, and sequences derived from them, need a
+  peer-reviewed document that contains the sequence or its formula.
+* This applies to accounts with 5 or fewer edit slots. We have 3.
+* Repeated submissions without such a reference can cost edit slots or
+  block the account.
+
+A403797 cites only Zenodo 25220569, and A403798 cites no peer-reviewed
+work either. Both remain `proposed` at #6. There is no comment on A403797
+yet. **Do not submit new Collatz sequences without asking Omar.**
+
+At 18:14 Chile, with Omar's approval, a single note was added to the
+A403798 discussion. Nothing was saved to the entry, and the status stayed
+`proposed`. The note:
+
+> Thanks, and sorry: I wasn't aware of the new rule and didn't mean to
+> cause any trouble. A403797 and A403798 rest only on Zenodo preprints,
+> with no peer-reviewed reference yet, so please feel free to recycle
+> them. I won't submit further Collatz-related sequences until there is a
+> peer-reviewed source.
+
+**20-12, 19:03–19:06 Chile: outcome.** Both new drafts were rejected with
+the comment "Collatz-like without peer-reviewed document": A403797 by
+Sean A. Irvine (the number is now `recycled`) and A403798 by Michael S.
+Branicky. In the same minutes Irvine published our A398792 changes as #19.
+The published entry keeps the comment that a(n)/2^n -> 1 is Corollary C of
+the Lean-verified preprint 23003524. The emails mention no cut in edit
+slots and no block.
+
 | Entry | Last observed state | Data indices | Full offset |
 |---|---|---|---|
 | A398792–A398795 | A398793 #19 and A398794 #16 published 17-12 with our corrections; A398792 published #11, draft #18 `proposed`; A398795 #6, correction waits | See entries | — |
@@ -18,8 +57,8 @@ drafts are `proposed`, so **no slot is free**. Details:
 | A400487 | Published 27-09, #13; a(27)–a(32) added by Irvine and Yunjae Lee | 1..32 | 1,4 |
 | A400983 | Published 11-10; #12 (10-12) adds the b-file n = 1..10000 | 1..87 shown | 1,1 |
 | A400985 | Published 11-10, #9; a(32) added by Yunjae Lee | 1..32 | 1,4 |
-| A403797 | Submitted 17-12, #4 `proposed`; b-file n = 1..6240 | 1..65 shown | 1,1 |
-| A403798 | Submitted 17-12, #4 `proposed`; b-file n = 3..435 | 3..59 shown | 3,1 |
+| A403797 | Submitted 17-12; 20-12 Jason Yuen trimmed DATA to 911 and the PROG call to `A(911)`, #6 `proposed`; b-file n = 1..6240 | 1..54 shown | 1,1 |
+| A403798 | Submitted 17-12; 20-12 Jason Yuen trimmed DATA to a(51) = 9949, #6 `proposed`; b-file n = 3..435 | 3..51 shown | 3,1 |
 | e8 (was A399819) | **Rejected 24-09, number recycled** | 9..29 | 9,2 |
 | e10 (was A399820) | **Rejected 24-09, number recycled** | 11..29 | 11,2 |
 | e12 (was A399821) | **Rejected 24-09, number recycled** | 13..29 | 13,2 |

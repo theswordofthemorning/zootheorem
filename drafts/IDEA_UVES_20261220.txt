@@ -1,0 +1,103 @@
+FASE 5 · HIGHWAY TO HELL · NOTAS DE CLAUDE
+21-12-2026, madrugada (Chile)
+
+ESTADO: BORRADOR. Omar decide qué pasa a las IAs. Todavía no actuar.
+
+El registro oficial está en fase5.md, en la raíz del laboratorio. Ahí
+Astra conserva los mensajes de Omar al pie de la letra, junto con su
+primera lectura. Estas notas solo agregan lo que no aparece en ese
+archivo.
+
+
+1. LA IDEA DE OMAR, EN CORTO
+
+- Los nueves avanzan cada vez más lento. En el peor padre:
+  * 19-12: las partes por mil millones abiertas bajaron de 788 a 476.
+  * 20-12: bajaron de 476 a 471.
+  * Detalle en zootheorem/drafts/HISTORIA_6800_PADRES.md.
+- Omar compara las tandas con mover tierra con un cargador frontal,
+  y a Lean con pavimentar el camino.
+- La fase 5 no mueve más tierra. Estudia la carretera ya construida
+  desde un nivel de abstracción más alto. El mapa tiene 3342
+  afirmaciones y 698 piezas conectadas. Es ingeniería inversa.
+- Supuesto de Omar: la reducción de padres da nueves para siempre y
+  nunca llega a 100. ¿Qué dice eso de Collatz si se mira la carretera
+  completa? ¿Qué figura tiene?
+
+
+2. EL SUPUESTO YA TIENE VERSIONES DEMOSTRADAS
+
+- F4-131 y F4-288 (demostrados):
+  * Se mira la parte de un padre que todavía no encuentra a un menor
+    después de 16+n pasos. Esa parte cae como (R/2)^n/(n+1)^(3/2),
+    con R/2 ≈ 0,966.
+  * En la práctica, la parte que espera se divide por 10 cada unas
+    66 fechas. Así los nueves llegan para siempre, a paso fijo.
+  * F4-288 agrega que, para toda fecha grande, hay enteros que
+    esperan más todavía.
+- F4-173 (prueba escrita, citada por Astra en fase5.md): la cantidad
+  de casillas con alguien esperando crece sin límite, aunque su
+  proporción tiende a cero.
+- F4-295 (demostrado): con fechas tope por casilla, ninguno de los
+  cinco padres de peso 16 baja de 100 partes por mil millones.
+
+
+3. LA PRUEBA DEL ESPEJO: LOS NUEVES SOLOS NO DECIDEN COLLATZ
+
+- En el mapa espejo 3x−1, las paridades se reparten exactamente igual
+  que en 3x+1. Lo comprobé: en los dos mapas, cada uno de los 65.536
+  patrones de 16 pasos aparece una sola vez módulo 2^16. Por lo tanto,
+  todo porcentaje que dependa solo de las paridades sale idéntico.
+- Sin embargo, en 3x−1 el 5 y el 17 nunca se juntan con un número
+  menor. En 3x+1 eso solo le pasa al 1. Ambas cosas están comprobadas
+  para n ≤ 300.000. O sea, en 3x−1 la ley de Omar falla, y aun así los
+  nueves se verían iguales.
+- Consecuencia: los nueves no ven un conjunto de densidad cero, y un
+  contraejemplo es una sola órbita. Collatz pregunta por el punto de
+  fuga de la carretera, no por el tráfico.
+- Filtro para la fase 5 (nivel 5 · Especie): todo argumento que cierre
+  Collatz tiene que fallar en 3x−1. Si funcionara también allí,
+  demostraría algo falso.
+
+
+4. LA FIGURA, CON LAS IMÁGENES DE OMAR
+
+- Collatz dice que todas las carreteras llevan al mismo infierno: el
+  ciclo 4 → 2 → 1. De ahí sale bien el nombre de la fase.
+- El barranco o precipicio sería otro ciclo, otro infierno del que no
+  se sale. En 3x−1 hay tres: los ciclos del 1, del 5 y del 17.
+- El camino al cielo infinito sería una fuga: una órbita que sube para
+  siempre.
+  * F4-315 (demostrado, con Lean parcial): hay una fuga si y solo si
+    algún x > 1 de los 6800 padres conserva una espera lenta (de
+    orden F(n)) a su alrededor, en todos los módulos.
+  * El mismo F4-315 dice que no decide si hay fuga ni si hay otros
+    ciclos.
+- Los nueves son la perspectiva de la carretera: las líneas se acercan
+  al horizonte sin tocarlo nunca.
+
+
+5. INGENIERÍA INVERSA: EL RETRATO HABLADO DEL MENOR CONTRAEJEMPLO
+
+Es la propuesta que Astra dejó en fase5.md, con un formato concreto.
+
+Supongamos que existe el menor n que no llega a 1. Ese n no puede
+juntarse con un número menor, porque ese menor sí llegaría a 1.
+
+Rasgos que ya da la carretera:
+
+ a. Está en uno de los 6800 padres (Lean: certificado de Ratón y
+    «Quince restos menos»).
+ b. Su resto módulo 12 es 3 o 7 (paper de Ratón).
+ c. Dentro de su padre, su subfamilia de 373 bits es una de las
+    abiertas: menos de 491 por cada mil millones (Lean, F4-162).
+ d. Si es una fuga o termina en un ciclo, su órbita pasa por 20 módulo
+    27 (Monks y otros, citado en raton20261212/METODOS_PARA_X.md).
+ e. Si es una fuga, deja en los padres la huella de F4-315.
+
+El juego consiste en ir sumando rasgos a partir de las 3342
+afirmaciones y buscar dos que no puedan convivir. Cada rasgo va con su
+fuente y su estado (demostrado o medido).
+
+Toda contradicción que aparezca debe usar algo que 3x−1 no tiene. Si
+no lo usa, también probaría que el 5 y el 17 no existen.
