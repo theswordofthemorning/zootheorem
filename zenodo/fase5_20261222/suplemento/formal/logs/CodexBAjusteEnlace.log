@@ -1,0 +1,2 @@
+'CodexBAjusteEnlace.rectangulo_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAjusteEnlace.compone' depends on axioms: [propext, Classical.choice, Quot.sound]

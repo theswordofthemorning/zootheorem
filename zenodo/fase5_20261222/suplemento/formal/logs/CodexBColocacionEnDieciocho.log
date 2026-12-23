@@ -1,0 +1,3 @@
+'CodexBColocacionEnDieciocho.catorce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColocacionEnDieciocho.dieciocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColocacionEnDieciocho.altos' depends on axioms: [propext, Classical.choice, Quot.sound]

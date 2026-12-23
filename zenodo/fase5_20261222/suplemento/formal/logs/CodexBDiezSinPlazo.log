@@ -1,0 +1,4 @@
+'CodexBDiezSinPlazo.final' depends on axioms: [propext, Quot.sound]
+'CodexBDiezSinPlazo.demora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDiezSinPlazo.cualquiera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDiezSinPlazo.diez' depends on axioms: [propext, Classical.choice, Quot.sound]

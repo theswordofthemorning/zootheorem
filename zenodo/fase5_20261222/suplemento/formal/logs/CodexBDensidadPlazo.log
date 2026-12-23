@@ -1,0 +1,5 @@
+'CodexBDensidadPlazo.transfiere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadPlazo.cero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadPlazo.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadPlazo.llena' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadPlazo.vacia' depends on axioms: [propext, Classical.choice, Quot.sound]

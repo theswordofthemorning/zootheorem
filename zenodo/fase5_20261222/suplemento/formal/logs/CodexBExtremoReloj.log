@@ -1,0 +1,5 @@
+'CodexBExtremoReloj.despues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremoReloj.precio_raiz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremoReloj.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremoReloj.extremo_exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremoReloj.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

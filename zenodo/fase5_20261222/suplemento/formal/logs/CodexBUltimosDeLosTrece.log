@@ -1,0 +1,4 @@
+'CodexBUltimosDeLosTrece.corre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimosDeLosTrece.largo_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimosDeLosTrece.dos_cambios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimosDeLosTrece.trece' depends on axioms: [propext, Classical.choice, Quot.sound]

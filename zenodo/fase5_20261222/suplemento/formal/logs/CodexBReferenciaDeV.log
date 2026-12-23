@@ -1,0 +1,4 @@
+'CodexBReferenciaDeV.test' depends on axioms: [propext, Quot.sound]
+'CodexBReferenciaDeV.vertice' depends on axioms: [propext, Quot.sound]
+'CodexBReferenciaDeV.grupo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReferenciaDeV.dos' depends on axioms: [propext, Classical.choice, Quot.sound]

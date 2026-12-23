@@ -1,0 +1,4 @@
+'CodexBPasoVeintiocho.pasos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoVeintiocho.gana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoVeintiocho.corto_por' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoVeintiocho.corto' depends on axioms: [propext, Classical.choice, Quot.sound]

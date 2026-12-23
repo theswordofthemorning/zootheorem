@@ -1,0 +1,5 @@
+'CodexBMinimoDeLaPareja.cuatro_siempre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeLaPareja.lado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeLaPareja.demora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeLaPareja.radio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeLaPareja.ambas' depends on axioms: [propext, Classical.choice, Quot.sound]

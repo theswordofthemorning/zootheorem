@@ -1,0 +1,4 @@
+'CodexBPatronPropio.lleva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPatronPropio.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPatronPropio.patron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPatronPropio.del327679' depends on axioms: [propext, Classical.choice, Quot.sound]

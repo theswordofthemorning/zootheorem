@@ -1,0 +1,4 @@
+'CodexBCorteDeLaRed.igual' depends on axioms: [propext]
+'CodexBCorteDeLaRed.llega' depends on axioms: [propext]
+'CodexBCorteDeLaRed.antes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteDeLaRed.conserva_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBCortesCriticos.datos' depends on axioms: [propext, Quot.sound]
+'CodexBCortesCriticos.entre_fechas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesCriticos.positiva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesCriticos.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesCriticos.origen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBSeparacion5947.cuenta' does not depend on any axioms
+'CodexBSeparacion5947.brecha' depends on axioms: [propext, Classical.choice, Quot.sound]

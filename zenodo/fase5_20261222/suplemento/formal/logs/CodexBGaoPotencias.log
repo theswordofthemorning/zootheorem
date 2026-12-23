@@ -1,0 +1,5 @@
+'CodexBGaoPotencias.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPotencias.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPotencias.pasos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPotencias.ambas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPotencias.gao_inferior' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBRelojVeintiocho.producto' depends on axioms: [propext, Quot.sound]
+'CodexBRelojVeintiocho.pondera' depends on axioms: [propext]
+'CodexBRelojVeintiocho.marca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojVeintiocho.clasico' depends on axioms: [propext, Classical.choice, Quot.sound]

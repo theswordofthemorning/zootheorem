@@ -1,0 +1,5 @@
+'CodexBParejaDeCadaV.encuentro' depends on axioms: [propext, Quot.sound]
+'CodexBParejaDeCadaV.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejaDeCadaV.cada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejaDeCadaV.reduce' depends on axioms: [propext, Quot.sound]
+'CodexBParejaDeCadaV.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBUltimoTrito.tabla' depends on axioms: [propext]
+'CodexBUltimoTrito.imposible' depends on axioms: [propext, Quot.sound]
+'CodexBUltimoTrito.aislado' depends on axioms: [propext, Quot.sound]

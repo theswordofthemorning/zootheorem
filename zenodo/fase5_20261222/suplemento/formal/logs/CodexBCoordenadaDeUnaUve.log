@@ -1,0 +1,5 @@
+'CodexBCoordenadaDeUnaUve.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadaDeUnaUve.raiz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadaDeUnaUve.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadaDeUnaUve.igual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadaDeUnaUve.avanza' depends on axioms: [propext, Classical.choice, Quot.sound]

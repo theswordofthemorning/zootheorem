@@ -1,0 +1,7 @@
+'CodexBVentajaInicial.acotada' depends on axioms: [propext, Quot.sound]
+'CodexBVentajaInicial.margen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentajaInicial.superior' depends on axioms: [propext, Quot.sound]
+'CodexBVentajaInicial.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentajaInicial.ventaja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentajaInicial.compara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentajaInicial.seguro' depends on axioms: [propext, Classical.choice, Quot.sound]

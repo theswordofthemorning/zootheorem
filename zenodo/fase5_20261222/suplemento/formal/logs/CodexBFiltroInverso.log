@@ -1,0 +1,4 @@
+'CodexBFiltroInverso.suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFiltroInverso.necesaria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFiltroInverso.lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFiltroInverso.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]

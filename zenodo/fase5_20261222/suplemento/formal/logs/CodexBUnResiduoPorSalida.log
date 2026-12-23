@@ -1,0 +1,4 @@
+'CodexBUnResiduoPorSalida.destino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnResiduoPorSalida.una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnResiduoPorSalida.separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnResiduoPorSalida.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]

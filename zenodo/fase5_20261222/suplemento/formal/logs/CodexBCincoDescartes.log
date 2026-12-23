@@ -1,0 +1,5 @@
+'CodexBCincoDescartes.padres' depends on axioms: [propext, Quot.sound]
+'CodexBCincoDescartes.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCincoDescartes.cancelacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCincoDescartes.sin_caida' depends on axioms: [propext, Quot.sound]
+'CodexBCincoDescartes.remplazo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBSelloDeEntrada.igual' depends on axioms: [propext, Quot.sound]
+'CodexBSelloDeEntrada.llegada28' depends on axioms: [propext, Quot.sound]
+'CodexBSelloDeEntrada.llegada14' depends on axioms: [propext, Quot.sound]
+'CodexBSelloDeEntrada.convierte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSelloDeEntrada.empareja' depends on axioms: [propext, Classical.choice, Quot.sound]

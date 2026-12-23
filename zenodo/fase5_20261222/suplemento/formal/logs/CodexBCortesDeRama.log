@@ -1,0 +1,4 @@
+'CodexBCortesDeRama.pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesDeRama.trece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesDeRama.medio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesDeRama.anterior' depends on axioms: [propext, Classical.choice, Quot.sound]

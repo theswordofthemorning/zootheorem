@@ -1,0 +1,5 @@
+'CodexBPadresDelCruce.trece' depends on axioms: [propext, Quot.sound]
+'CodexBPadresDelCruce.medios' depends on axioms: [propext, Quot.sound]
+'CodexBPadresDelCruce.concreta' depends on axioms: [propext, Quot.sound]
+'CodexBPadresDelCruce.desde' depends on axioms: [propext, Quot.sound]
+'CodexBPadresDelCruce.hasta' depends on axioms: [propext, Quot.sound]

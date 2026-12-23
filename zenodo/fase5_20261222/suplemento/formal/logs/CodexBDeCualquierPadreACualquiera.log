@@ -1,0 +1,4 @@
+'CodexBDeCualquierPadreACualquiera.pasa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDeCualquierPadreACualquiera.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDeCualquierPadreACualquiera.unico' depends on axioms: [propext, Quot.sound]
+'CodexBDeCualquierPadreACualquiera.tritos' depends on axioms: [propext, Classical.choice, Quot.sound]

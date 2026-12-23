@@ -1,0 +1,5 @@
+'CodexBSaltoPlazo.tabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoPlazo.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoPlazo.llega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoPlazo.repite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoPlazo.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]

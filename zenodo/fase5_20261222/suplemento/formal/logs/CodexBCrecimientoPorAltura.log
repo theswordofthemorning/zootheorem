@@ -1,0 +1,5 @@
+'CodexBCrecimientoPorAltura.visita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorAltura.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorAltura.crece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorAltura.cardinal_entero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorAltura.pertenece' depends on axioms: [propext, Classical.choice, Quot.sound]

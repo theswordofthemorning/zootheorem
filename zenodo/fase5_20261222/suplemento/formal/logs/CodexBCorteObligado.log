@@ -1,0 +1,5 @@
+'CodexBCorteObligado.datos' depends on axioms: [propext, Quot.sound]
+'CodexBCorteObligado.critica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteObligado.obliga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteObligado.evita_si' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteObligado.baja' depends on axioms: [propext, Quot.sound]

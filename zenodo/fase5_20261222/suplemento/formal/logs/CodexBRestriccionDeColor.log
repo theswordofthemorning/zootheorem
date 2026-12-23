@@ -1,0 +1,2 @@
+'CodexBRestriccionDeColor.ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRestriccionDeColor.datos' depends on axioms: [propext, Classical.choice, Quot.sound]

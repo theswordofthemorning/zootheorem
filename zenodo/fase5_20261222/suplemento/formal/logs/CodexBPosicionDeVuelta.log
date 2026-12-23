@@ -1,0 +1,3 @@
+'CodexBPosicionDeVuelta.resto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicionDeVuelta.al_menos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicionDeVuelta.exactas' depends on axioms: [propext, Classical.choice, Quot.sound]

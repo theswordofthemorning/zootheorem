@@ -1,0 +1,4 @@
+'CodexBFronteraClase.intermedia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFronteraClase.continua' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFronteraClase.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFronteraClase.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]

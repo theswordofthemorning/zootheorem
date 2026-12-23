@@ -1,0 +1,4 @@
+'CodexBDosPorCatorce.junta' depends on axioms: [propext, Quot.sound]
+'CodexBDosPorCatorce.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPorCatorce.inserta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPorCatorce.unica' depends on axioms: [propext, Classical.choice, Quot.sound]

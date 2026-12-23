@@ -1,0 +1,7 @@
+'CodexBCuentaPorPadre.directos' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaPorPadre.catorce' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaPorPadre.veintiocho' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaPorPadre.cuarenta' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaPorPadre.noventa' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaPorPadre.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaPorPadre.lista' depends on axioms: [propext, Classical.choice, Quot.sound]

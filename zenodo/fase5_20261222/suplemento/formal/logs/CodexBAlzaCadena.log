@@ -1,0 +1,6 @@
+'CodexBAlzaCadena.doble' depends on axioms: [propext, Quot.sound]
+'CodexBAlzaCadena.reduce' depends on axioms: [propext, Quot.sound]
+'CodexBAlzaCadena.sube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlzaCadena.rango' depends on axioms: [propext]
+'CodexBAlzaCadena.datos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlzaCadena.unica' depends on axioms: [propext, Classical.choice, Quot.sound]

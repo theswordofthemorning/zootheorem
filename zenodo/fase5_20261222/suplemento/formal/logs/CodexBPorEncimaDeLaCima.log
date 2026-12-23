@@ -1,0 +1,4 @@
+'CodexBPorEncimaDeLaCima.separa' depends on axioms: [propext, Quot.sound]
+'CodexBPorEncimaDeLaCima.retira' depends on axioms: [propext, Quot.sound]
+'CodexBPorEncimaDeLaCima.corto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPorEncimaDeLaCima.crece' depends on axioms: [propext, Classical.choice, Quot.sound]

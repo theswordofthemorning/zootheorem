@@ -1,0 +1,5 @@
+'CodexBFilasPorClase.distintas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilasPorClase.suma' depends on axioms: [propext]
+'CodexBFilasPorClase.seleccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilasPorClase.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilasPorClase.once' depends on axioms: [propext, Classical.choice, Quot.sound]

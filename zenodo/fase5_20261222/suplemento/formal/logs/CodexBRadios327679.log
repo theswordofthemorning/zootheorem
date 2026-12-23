@@ -1,0 +1,5 @@
+'CodexBRadios327679.r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRadios327679.r27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRadios327679.corta' does not depend on any axioms
+'CodexBRadios327679.larga' does not depend on any axioms
+'CodexBRadios327679.llega' does not depend on any axioms

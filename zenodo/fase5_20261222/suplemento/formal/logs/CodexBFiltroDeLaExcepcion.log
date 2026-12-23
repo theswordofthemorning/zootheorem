@@ -1,0 +1,2 @@
+'CodexBFiltroDeLaExcepcion.inverso' depends on axioms: [propext]
+'CodexBFiltroDeLaExcepcion.directo' depends on axioms: [propext]

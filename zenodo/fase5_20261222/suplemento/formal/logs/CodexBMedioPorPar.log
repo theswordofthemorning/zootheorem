@@ -1,0 +1,2 @@
+'CodexBMedioPorPar.medio' depends on axioms: [propext, Quot.sound]
+'CodexBMedioPorPar.cota' depends on axioms: [propext, Classical.choice, Quot.sound]

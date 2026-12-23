@@ -1,0 +1,3 @@
+'CodexBSeisTablas.masa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeisTablas.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeisTablas.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBRestosDeEntrada.prefijo' depends on axioms: [propext, Quot.sound]
+'CodexBRestosDeEntrada.corto' depends on axioms: [propext, Quot.sound]
+'CodexBRestosDeEntrada.clave' depends on axioms: [propext, Quot.sound]
+'CodexBRestosDeEntrada.largo' depends on axioms: [propext, Quot.sound]

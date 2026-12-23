@@ -1,0 +1,5 @@
+'CodexBTricotomiaMargen.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTricotomiaMargen.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTricotomiaMargen.cero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTricotomiaMargen.escapa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTricotomiaMargen.aumenta' depends on axioms: [propext, Classical.choice, Quot.sound]

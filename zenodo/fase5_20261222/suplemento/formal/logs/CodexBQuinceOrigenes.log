@@ -1,0 +1,4 @@
+'CodexBQuinceOrigenes.casos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBQuinceOrigenes.tablero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBQuinceOrigenes.pequeno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBQuinceOrigenes.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

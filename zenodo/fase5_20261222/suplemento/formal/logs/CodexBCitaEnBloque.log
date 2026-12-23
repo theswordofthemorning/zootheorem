@@ -1,0 +1,5 @@
+'CodexBCitaEnBloque.ajusta' depends on axioms: [propext, Quot.sound]
+'CodexBCitaEnBloque.alinea_bloque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCitaEnBloque.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCitaEnBloque.bloque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCitaEnBloque.detecta' depends on axioms: [propext, Classical.choice, Quot.sound]

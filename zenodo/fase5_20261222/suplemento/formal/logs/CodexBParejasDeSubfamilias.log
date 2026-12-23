@@ -1,0 +1,5 @@
+'CodexBParejasDeSubfamilias.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDeSubfamilias.subfamilias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDeSubfamilias.cita' depends on axioms: [propext, Quot.sound]
+'CodexBParejasDeSubfamilias.elimina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDeSubfamilias.abundan' depends on axioms: [propext, Classical.choice, Quot.sound]

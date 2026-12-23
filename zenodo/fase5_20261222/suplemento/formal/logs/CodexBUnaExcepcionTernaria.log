@@ -1,0 +1,2 @@
+'CodexBUnaExcepcionTernaria.todos' depends on axioms: [propext, Quot.sound]
+'CodexBUnaExcepcionTernaria.antigua' does not depend on any axioms

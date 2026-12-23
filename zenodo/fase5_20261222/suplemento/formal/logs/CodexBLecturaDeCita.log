@@ -1,0 +1,2 @@
+'CodexBLecturaDeCita.prolonga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLecturaDeCita.acertada' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBUnionCorta.compuesta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnionCorta.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnionCorta.unica' depends on axioms: [propext]
+'CodexBUnionCorta.encuentro' depends on axioms: [propext, Classical.choice, Quot.sound]

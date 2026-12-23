@@ -1,0 +1,6 @@
+'CodexBTritoCitas.entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoCitas.llena' depends on axioms: [propext, Quot.sound]
+'CodexBTritoCitas.no_llena' depends on axioms: [propext, Quot.sound]
+'CodexBTritoCitas.imagen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoCitas.separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoCitas.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

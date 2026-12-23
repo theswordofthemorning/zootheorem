@@ -1,0 +1,2 @@
+'CodexBRepartoDirecto.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoDirecto.binomio' depends on axioms: [propext, Classical.choice, Quot.sound]

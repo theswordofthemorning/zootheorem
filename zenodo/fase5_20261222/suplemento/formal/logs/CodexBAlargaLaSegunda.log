@@ -1,0 +1,3 @@
+'CodexBAlargaLaSegunda.escala' depends on axioms: [propext, Quot.sound]
+'CodexBAlargaLaSegunda.llegada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlargaLaSegunda.alarga' depends on axioms: [propext, Classical.choice, Quot.sound]

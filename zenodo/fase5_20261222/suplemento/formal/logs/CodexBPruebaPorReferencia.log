@@ -1,0 +1,4 @@
+'CodexBPruebaPorReferencia.termina' depends on axioms: [propext, Quot.sound]
+'CodexBPruebaPorReferencia.ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPruebaPorReferencia.sin_limite' depends on axioms: [propext]
+'CodexBPruebaPorReferencia.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]

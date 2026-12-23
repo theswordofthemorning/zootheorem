@@ -1,0 +1,4 @@
+'CodexBChoqueDiecisiete.fecha' does not depend on any axioms
+'CodexBChoqueDiecisiete.rotura' depends on axioms: [propext, Quot.sound]
+'CodexBChoqueDiecisiete.salto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBChoqueDiecisiete.diecinueve' depends on axioms: [propext, Quot.sound]

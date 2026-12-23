@@ -1,0 +1,6 @@
+'CodexBIndiceDeVuelta.positivo' depends on axioms: [propext]
+'CodexBIndiceDeVuelta.inyectivo' depends on axioms: [propext]
+'CodexBIndiceDeVuelta.unidades' depends on axioms: [propext, Quot.sound]
+'CodexBIndiceDeVuelta.izquierda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBIndiceDeVuelta.derecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBIndiceDeVuelta.reduce' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBDieciochoImpares.cortas' does not depend on any axioms
+'CodexBDieciochoImpares.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDieciochoImpares.altos' depends on axioms: [propext, Quot.sound]
+'CodexBDieciochoImpares.no_baja' depends on axioms: [propext, Classical.choice, Quot.sound]

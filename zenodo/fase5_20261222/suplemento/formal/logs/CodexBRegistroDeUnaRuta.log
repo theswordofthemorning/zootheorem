@@ -1,0 +1,4 @@
+'CodexBRegistroDeUnaRuta.inyecta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRegistroDeUnaRuta.alcance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRegistroDeUnaRuta.tabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRegistroDeUnaRuta.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]

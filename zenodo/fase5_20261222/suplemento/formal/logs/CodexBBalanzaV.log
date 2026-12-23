@@ -1,0 +1,3 @@
+'CodexBBalanzaV.un_paso' depends on axioms: [propext, Quot.sound]
+'CodexBBalanzaV.tira' depends on axioms: [propext, Quot.sound]
+'CodexBBalanzaV.quita' depends on axioms: [propext]

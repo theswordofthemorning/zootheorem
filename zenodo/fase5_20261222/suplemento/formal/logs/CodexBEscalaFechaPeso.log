@@ -1,0 +1,4 @@
+'CodexBEscalaFechaPeso.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaFechaPeso.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaFechaPeso.resuelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaFechaPeso.densidad' depends on axioms: [propext, Classical.choice, Quot.sound]

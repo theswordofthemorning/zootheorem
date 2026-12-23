@@ -1,0 +1,5 @@
+'CodexBPasoCualquiera.descompone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoCualquiera.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoCualquiera.resta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoCualquiera.separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoCualquiera.lista' depends on axioms: [propext, Classical.choice, Quot.sound]

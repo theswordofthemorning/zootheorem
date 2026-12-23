@@ -29,8 +29,15 @@ Cómo se hizo con Ocelotas, para repetirlo:
   por llamada; por eso el código va en partes.
 - **Cotejo:** `GET /api/records/<id>/draft/files` da el tamaño y el MD5 de
   cada fichero.
+  Desde el 22-12 conviene subir un fichero por llamada: en una subida
+  doble el segundo quedó en 0 %. Hay que esperar a que la API lo marque
+  `completed`, lo que tardó hasta un minuto.
 - **DOI y publicación:** `POST /api/records/<id>/draft/pids/doi`, y después
   `POST /api/records/<id>/draft/actions/publish`.
+  El 22-12 la publicación superó los 45 s de la herramienta del navegador.
+  Antes de repetirla hay que leer `GET /api/records/<id>`: ambos registros ya
+  estaban publicados. La cookie `csrftoken` cambia tras un `POST`, así que
+  se lee de nuevo antes de cada llamada.
 - **Versión nueva de un registro** (archivo Lean 2.0.0):
   - `POST /api/records/<id publicado>/versions` crea el borrador, sin
     ficheros.
@@ -68,6 +75,18 @@ carpeta los rehacen desde el commit del laboratorio.
 | 13 | Fusión con menores: certificado Lean y obstrucción (fase 2 del Ratón) | `raton/` | **Publicado** el 13-12 en Chile, [10.5281/zenodo.25173189](https://doi.org/10.5281/zenodo.25173189) |
 | 14 | Gatas y Ratón, plazos y tamaño de la primera visitante | [gatas_raton/](gatas_raton/) | **Publicado** el 15-12, [10.5281/zenodo.25220569](https://doi.org/10.5281/zenodo.25220569) |
 | 15 | Dos rotaciones y la primera conexión a un menor (Fase 3 del Zorro, Codex) | [zorro/](zorro/) | **Publicado** el 17-12 a las 14:33 UTC, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581). El 17-12 bajamos las dos descargas públicas y su MD5 coincide con el de Zenodo y con las copias del laboratorio. Cita el `MixedDescent.lean` de Principia. Desde el 17-12 está en ORCID como preprint público, añadido por DOI; el perfil público tiene ahora 15 trabajos. |
+| 16 | Plazos óptimos para preimágenes | [plazos](cosecha_20261221/plazos/) | Publicado el 21-12, [10.5281/zenodo.25499827](https://doi.org/10.5281/zenodo.25499827) |
+| 17 | Primer encuentro con la órbita de un entero menor | [encuentros](cosecha_20261221/encuentros/) | Publicado el 21-12, [10.5281/zenodo.25501036](https://doi.org/10.5281/zenodo.25501036) |
+| 18 | Ganancia máxima en el árbol inverso | [ganancia](cosecha_20261221/ganancia/) | Publicado el 21-12, [10.5281/zenodo.25500472](https://doi.org/10.5281/zenodo.25500472) |
+| 19 | Bloques sincronizados en escalas diádicas | [bloques](cosecha_20261221/bloques/) | Publicado el 21-12, [10.5281/zenodo.25501296](https://doi.org/10.5281/zenodo.25501296) |
+| 20 | Residuos relativos de los relojes | [relojes](cosecha_20261221/relojes/) | Publicado el 21-12, [10.5281/zenodo.25501594](https://doi.org/10.5281/zenodo.25501594) |
+| 21 | Muros de la Fase 5, cada uno con testigo (Codex B) | [muros](fase5_20261222/muros/) | Publicado el 22-12, [10.5281/zenodo.25530793](https://doi.org/10.5281/zenodo.25530793) |
+| 22 | Tres pisos de la igualdad identitaria: números, V y mapa (Codex B) | [pisos](fase5_20261222/pisos/) | Publicado el 22-12, [10.5281/zenodo.25530845](https://doi.org/10.5281/zenodo.25530845) |
+
+El [registro del 21 de diciembre](cosecha_20261221/LEEME.md) reúne los cinco PDF,
+las fuentes de los suplementos y el cotejo de las descargas públicas.
+El [registro del 22 de diciembre](fase5_20261222/LEEME.md) reúne los dos papers
+de la Fase 5, su suplemento compartido y el chequeo de dependencias Lean.
 
 ### Pendiente (10-12, noche)
 

@@ -1,0 +1,3 @@
+'CodexBVeintisieteBits.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeintisieteBits.ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeintisieteBits.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]

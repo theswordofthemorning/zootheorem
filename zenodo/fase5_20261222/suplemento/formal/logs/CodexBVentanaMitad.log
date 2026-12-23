@@ -1,0 +1,5 @@
+'CodexBVentanaMitad.fila' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaMitad.sincroniza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaMitad.creciente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaMitad.simultanea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaMitad.distancia_real' depends on axioms: [propext, Classical.choice, Quot.sound]

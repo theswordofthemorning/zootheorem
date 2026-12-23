@@ -1,0 +1,6 @@
+'CodexBUltimaUve.balance' depends on axioms: [propext, Quot.sound]
+'CodexBUltimaUve.igual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimaUve.salida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimaUve.forzosa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimaUve.dos_puntos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimaUve.existe' depends on axioms: [propext, Classical.choice, Quot.sound]

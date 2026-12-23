@@ -1,0 +1,4 @@
+'CodexBCorteExacto.pertenece_si' depends on axioms: [propext, Quot.sound]
+'CodexBCorteExacto.solo_uno' depends on axioms: [propext, Quot.sound]
+'CodexBCorteExacto.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteExacto.alguna' depends on axioms: [propext, Classical.choice, Quot.sound]

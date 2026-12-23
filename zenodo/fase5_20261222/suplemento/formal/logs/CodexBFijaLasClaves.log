@@ -1,0 +1,4 @@
+'CodexBFijaLasClaves.fijo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFijaLasClaves.mismo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFijaLasClaves.clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFijaLasClaves.doce' depends on axioms: [propext, Classical.choice, Quot.sound]

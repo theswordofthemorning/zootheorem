@@ -1,0 +1,5 @@
+'CodexBBandaTrasElReloj.tritos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaTrasElReloj.cualquiera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaTrasElReloj.tras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaTrasElReloj.proporcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaTrasElReloj.padre' depends on axioms: [propext, Classical.choice, Quot.sound]

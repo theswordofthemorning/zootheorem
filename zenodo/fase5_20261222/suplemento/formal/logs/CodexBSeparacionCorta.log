@@ -1,0 +1,4 @@
+'CodexBSeparacionCorta.entra28' depends on axioms: [propext]
+'CodexBSeparacionCorta.singular' depends on axioms: [propext, Quot.sound]
+'CodexBSeparacionCorta.necesario' depends on axioms: [propext, Quot.sound]
+'CodexBSeparacionCorta.cercano' depends on axioms: [propext, Quot.sound]

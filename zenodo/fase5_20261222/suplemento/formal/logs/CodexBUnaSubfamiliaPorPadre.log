@@ -1,0 +1,4 @@
+'CodexBUnaSubfamiliaPorPadre.objetivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSubfamiliaPorPadre.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSubfamiliaPorPadre.indice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSubfamiliaPorPadre.fija' depends on axioms: [propext, Classical.choice, Quot.sound]

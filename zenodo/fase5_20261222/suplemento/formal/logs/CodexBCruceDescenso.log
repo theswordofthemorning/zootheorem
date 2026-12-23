@@ -1,0 +1,2 @@
+'CodexBCruceDescenso.baja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceDescenso.logaritmo' depends on axioms: [propext, Classical.choice, Quot.sound]

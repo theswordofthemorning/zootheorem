@@ -1,0 +1,2 @@
+'CodexBTableroProtegido.cuenta' depends on axioms: [propext]
+'CodexBTableroProtegido.positivas' depends on axioms: [propext]

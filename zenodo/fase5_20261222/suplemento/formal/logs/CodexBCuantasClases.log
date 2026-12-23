@@ -1,0 +1,4 @@
+'CodexBCuantasClases.pocos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuantasClases.menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuantasClases.inyecta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuantasClases.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]

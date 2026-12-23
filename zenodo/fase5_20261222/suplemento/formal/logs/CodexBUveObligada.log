@@ -1,0 +1,5 @@
+'CodexBUveObligada.atajo' depends on axioms: [propext, Quot.sound]
+'CodexBUveObligada.ciclo' depends on axioms: [propext, Quot.sound]
+'CodexBUveObligada.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveObligada.dieciseis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveObligada.excepciones' depends on axioms: [propext, Quot.sound]

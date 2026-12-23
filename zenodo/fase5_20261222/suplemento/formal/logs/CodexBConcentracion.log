@@ -1,0 +1,3 @@
+'CodexBConcentracion.intervalo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBConcentracion.uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBConcentracion.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

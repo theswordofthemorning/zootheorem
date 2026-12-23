@@ -1,0 +1,4 @@
+'CodexBDoscientosCincuenta.ida' depends on axioms: [propext, Quot.sound]
+'CodexBDoscientosCincuenta.vuelta' depends on axioms: [propext, Quot.sound]
+'CodexBDoscientosCincuenta.criterio' depends on axioms: [propext, Quot.sound]
+'CodexBDoscientosCincuenta.doce' depends on axioms: [propext, Quot.sound]

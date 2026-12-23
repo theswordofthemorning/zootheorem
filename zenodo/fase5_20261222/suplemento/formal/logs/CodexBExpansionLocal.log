@@ -1,0 +1,3 @@
+'CodexBExpansionLocal.sirve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExpansionLocal.tercera' depends on axioms: [propext, Quot.sound]
+'CodexBExpansionLocal.reglas' depends on axioms: [propext, Quot.sound]

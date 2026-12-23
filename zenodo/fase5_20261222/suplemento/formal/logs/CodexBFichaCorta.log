@@ -1,0 +1,5 @@
+'CodexBFichaCorta.estricto' depends on axioms: [propext, Quot.sound]
+'CodexBFichaCorta.regular_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFichaCorta.rapida_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFichaCorta.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFichaCorta.variable28' depends on axioms: [propext, Classical.choice, Quot.sound]

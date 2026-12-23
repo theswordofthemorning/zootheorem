@@ -1,0 +1,4 @@
+'CodexBCincoPuertas.cinco' depends on axioms: [propext, Quot.sound]
+'CodexBCincoPuertas.ancho' depends on axioms: [propext, Quot.sound]
+'CodexBCincoPuertas.levanta' depends on axioms: [propext, Quot.sound]
+'CodexBCincoPuertas.alto' depends on axioms: [propext, Classical.choice, Quot.sound]

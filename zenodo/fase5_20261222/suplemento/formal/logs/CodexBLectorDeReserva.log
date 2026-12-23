@@ -1,0 +1,3 @@
+'CodexBLectorDeReserva.elegido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLectorDeReserva.segundo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLectorDeReserva.lector' depends on axioms: [propext, Classical.choice, Quot.sound]

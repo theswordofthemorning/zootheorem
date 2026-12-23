@@ -1,0 +1,4 @@
+'CodexBCorteCatorce.peso_final' depends on axioms: [propext, Quot.sound]
+'CodexBCorteCatorce.oferta' depends on axioms: [propext, Quot.sound]
+'CodexBCorteCatorce.corto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteCatorce.correcta' depends on axioms: [propext, Classical.choice, Quot.sound]

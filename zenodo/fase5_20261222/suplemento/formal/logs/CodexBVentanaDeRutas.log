@@ -1,0 +1,4 @@
+'CodexBVentanaDeRutas.ida_fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaDeRutas.vuelta_fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaDeRutas.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaDeRutas.caben' depends on axioms: [propext, Classical.choice, Quot.sound]

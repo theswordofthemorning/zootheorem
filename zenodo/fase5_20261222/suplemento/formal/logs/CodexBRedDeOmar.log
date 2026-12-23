@@ -1,0 +1,5 @@
+'CodexBRedDeOmar.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedDeOmar.incluye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedDeOmar.generada' does not depend on any axioms
+'CodexBRedDeOmar.misma_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedDeOmar.descarta' depends on axioms: [propext, Classical.choice, Quot.sound]

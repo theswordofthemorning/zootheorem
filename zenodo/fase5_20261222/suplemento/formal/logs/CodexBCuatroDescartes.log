@@ -1,0 +1,3 @@
+'CodexBCuatroDescartes.cero' depends on axioms: [propext, Quot.sound]
+'CodexBCuatroDescartes.contrario' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroDescartes.aplica' depends on axioms: [propext, Classical.choice, Quot.sound]

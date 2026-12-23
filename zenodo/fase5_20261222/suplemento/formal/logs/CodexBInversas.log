@@ -1,0 +1,4 @@
+'CodexBInversas.camino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversas.alza' depends on axioms: [propext]
+'CodexBInversas.producto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversas.total' depends on axioms: [propext, Classical.choice, Quot.sound]

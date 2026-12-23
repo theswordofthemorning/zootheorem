@@ -1,0 +1,4 @@
+'CodexBUmbralDeVentanas.sin_tope' depends on axioms: [propext, Quot.sound]
+'CodexBUmbralDeVentanas.suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralDeVentanas.representa' depends on axioms: [propext, Quot.sound]
+'CodexBUmbralDeVentanas.equivale' depends on axioms: [propext, Classical.choice, Quot.sound]

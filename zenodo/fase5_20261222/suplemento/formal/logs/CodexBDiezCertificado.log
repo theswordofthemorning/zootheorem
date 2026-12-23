@@ -1,0 +1,2 @@
+'CodexBDiezCertificado.todos' depends on axioms: [propext]
+'CodexBDiezCertificado.todas' depends on axioms: [propext, Quot.sound]

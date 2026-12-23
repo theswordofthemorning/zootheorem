@@ -1,0 +1,3 @@
+'CodexBPizarraCatorce.ejemplo' depends on axioms: [propext, Quot.sound]
+'CodexBPizarraCatorce.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPizarraCatorce.tres' depends on axioms: [propext, Classical.choice, Quot.sound]

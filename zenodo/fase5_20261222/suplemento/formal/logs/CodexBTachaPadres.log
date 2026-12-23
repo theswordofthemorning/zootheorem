@@ -1,0 +1,6 @@
+'CodexBTachaPadres.padres' depends on axioms: [propext, Quot.sound]
+'CodexBTachaPadres.inicio' depends on axioms: [propext, Quot.sound]
+'CodexBTachaPadres.extremos' depends on axioms: [propext, Quot.sound]
+'CodexBTachaPadres.tacha' depends on axioms: [propext, Quot.sound]
+'CodexBTachaPadres.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTachaPadres.limite' depends on axioms: [propext, Classical.choice, Quot.sound]

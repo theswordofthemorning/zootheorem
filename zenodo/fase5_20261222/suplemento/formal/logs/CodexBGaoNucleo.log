@@ -1,0 +1,5 @@
+'CodexBGaoNucleo.toda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoNucleo.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoNucleo.cerca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoNucleo.lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoNucleo.clasificacion' depends on axioms: [propext, Classical.choice, Quot.sound]

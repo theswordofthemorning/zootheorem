@@ -1,0 +1,3 @@
+'CodexBEntradaTemprana.cálculo' depends on axioms: [propext]
+'CodexBEntradaTemprana.evita' depends on axioms: [propext, Quot.sound]
+'CodexBEntradaTemprana.temprano' depends on axioms: [propext, Quot.sound]

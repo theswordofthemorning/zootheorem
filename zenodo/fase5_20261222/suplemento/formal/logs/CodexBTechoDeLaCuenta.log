@@ -1,0 +1,5 @@
+'CodexBTechoDeLaCuenta.ida' depends on axioms: [propext, Quot.sound]
+'CodexBTechoDeLaCuenta.tercios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTechoDeLaCuenta.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTechoDeLaCuenta.cotaIda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTechoDeLaCuenta.cotaVuelta' depends on axioms: [propext, Classical.choice, Quot.sound]

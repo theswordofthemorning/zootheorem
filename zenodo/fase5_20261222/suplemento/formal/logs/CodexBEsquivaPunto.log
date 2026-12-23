@@ -1,0 +1,4 @@
+'CodexBEsquivaPunto.antes' depends on axioms: [propext, Quot.sound]
+'CodexBEsquivaPunto.impar' depends on axioms: [propext, Quot.sound]
+'CodexBEsquivaPunto.potencia' depends on axioms: [propext, Quot.sound]
+'CodexBEsquivaPunto.testigo' depends on axioms: [propext, Classical.choice, Quot.sound]

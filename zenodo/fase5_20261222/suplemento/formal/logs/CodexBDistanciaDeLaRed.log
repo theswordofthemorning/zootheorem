@@ -1,0 +1,4 @@
+'CodexBDistanciaDeLaRed.mueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDistanciaDeLaRed.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDistanciaDeLaRed.alcanza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDistanciaDeLaRed.extremos' depends on axioms: [propext, Classical.choice, Quot.sound]

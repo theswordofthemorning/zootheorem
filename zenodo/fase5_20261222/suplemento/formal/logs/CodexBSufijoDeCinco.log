@@ -1,0 +1,4 @@
+'CodexBSufijoDeCinco.sube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSufijoDeCinco.escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSufijoDeCinco.suficiencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSufijoDeCinco.sufijo' depends on axioms: [propext, Classical.choice, Quot.sound]

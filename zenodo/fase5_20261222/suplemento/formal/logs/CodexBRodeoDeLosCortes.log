@@ -1,0 +1,4 @@
+'CodexBRodeoDeLosCortes.dobla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRodeoDeLosCortes.desvio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRodeoDeLosCortes.evita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRodeoDeLosCortes.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBGaoRectas.gao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoRectas.gao_siguiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoRectas.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoRectas.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoRectas.alternativa' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBGaoPorTres.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPorTres.triangulo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPorTres.borde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoPorTres.vecino' depends on axioms: [propext, Quot.sound]
+'CodexBGaoPorTres.triple' depends on axioms: [propext, Classical.choice, Quot.sound]

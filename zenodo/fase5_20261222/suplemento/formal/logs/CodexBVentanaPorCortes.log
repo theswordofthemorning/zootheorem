@@ -1,0 +1,4 @@
+'CodexBVentanaPorCortes.un_paso' depends on axioms: [propext]
+'CodexBVentanaPorCortes.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaPorCortes.misma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaPorCortes.aumenta' does not depend on any axioms

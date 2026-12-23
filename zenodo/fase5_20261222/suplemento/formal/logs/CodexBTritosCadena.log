@@ -1,0 +1,5 @@
+'CodexBTritosCadena.resto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritosCadena.unico_resto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritosCadena.disjuntos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritosCadena.codigo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritosCadena.hay' depends on axioms: [propext, Classical.choice, Quot.sound]

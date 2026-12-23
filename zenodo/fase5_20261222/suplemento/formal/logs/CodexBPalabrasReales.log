@@ -1,0 +1,4 @@
+'CodexBPalabrasReales.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPalabrasReales.recobra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPalabrasReales.exactas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPalabrasReales.no_repite_origen' depends on axioms: [propext, Classical.choice, Quot.sound]

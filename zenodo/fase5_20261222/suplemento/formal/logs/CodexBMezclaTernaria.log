@@ -1,0 +1,3 @@
+'CodexBMezclaTernaria.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMezclaTernaria.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMezclaTernaria.producto' depends on axioms: [propext, Classical.choice, Quot.sound]

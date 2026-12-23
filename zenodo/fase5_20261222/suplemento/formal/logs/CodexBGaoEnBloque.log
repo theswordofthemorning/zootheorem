@@ -1,0 +1,6 @@
+'CodexBGaoEnBloque.par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoEnBloque.sube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoEnBloque.bordes' depends on axioms: [propext, Quot.sound]
+'CodexBGaoEnBloque.fallo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoEnBloque.traslada' depends on axioms: [propext, Quot.sound]
+'CodexBGaoEnBloque.fija' depends on axioms: [propext, Quot.sound]

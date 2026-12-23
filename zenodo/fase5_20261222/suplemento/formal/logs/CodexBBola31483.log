@@ -1,0 +1,3 @@
+'CodexBBola31483.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBola31483.no_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBola31483.arco' depends on axioms: [propext, Classical.choice, Quot.sound]

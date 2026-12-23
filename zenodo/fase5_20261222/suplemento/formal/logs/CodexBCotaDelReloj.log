@@ -1,0 +1,3 @@
+'CodexBCotaDelReloj.varios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCotaDelReloj.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCotaDelReloj.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]

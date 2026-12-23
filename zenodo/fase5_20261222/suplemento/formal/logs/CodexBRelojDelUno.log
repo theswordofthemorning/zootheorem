@@ -1,0 +1,4 @@
+'CodexBRelojDelUno.compatible' depends on axioms: [propext, Quot.sound]
+'CodexBRelojDelUno.llegada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojDelUno.identifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojDelUno.reparte' depends on axioms: [propext, Classical.choice, Quot.sound]

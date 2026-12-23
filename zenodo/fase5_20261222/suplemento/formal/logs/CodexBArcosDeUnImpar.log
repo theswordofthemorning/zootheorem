@@ -1,0 +1,4 @@
+'CodexBArcosDeUnImpar.arco15' depends on axioms: [propext]
+'CodexBArcosDeUnImpar.arco16' depends on axioms: [propext]
+'CodexBArcosDeUnImpar.mueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBArcosDeUnImpar.sirve' depends on axioms: [propext, Classical.choice, Quot.sound]

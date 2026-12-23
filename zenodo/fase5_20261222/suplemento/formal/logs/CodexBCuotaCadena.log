@@ -1,0 +1,5 @@
+'CodexBCuotaCadena.dos' does not depend on any axioms
+'CodexBCuotaCadena.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuotaCadena.pega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuotaCadena.igual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuotaCadena.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]

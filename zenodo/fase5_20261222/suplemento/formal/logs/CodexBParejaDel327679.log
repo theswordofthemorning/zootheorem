@@ -1,0 +1,4 @@
+'CodexBParejaDel327679.cuentas' depends on axioms: [propext, Quot.sound]
+'CodexBParejaDel327679.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejaDel327679.encuentro' depends on axioms: [propext, Quot.sound]
+'CodexBParejaDel327679.elimina' depends on axioms: [propext, Classical.choice, Quot.sound]

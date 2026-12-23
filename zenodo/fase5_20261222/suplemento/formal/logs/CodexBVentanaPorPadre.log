@@ -1,0 +1,4 @@
+'CodexBVentanaPorPadre.coste' depends on axioms: [propext, Quot.sound]
+'CodexBVentanaPorPadre.breve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaPorPadre.opuesta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVentanaPorPadre.directo' depends on axioms: [propext, Classical.choice, Quot.sound]

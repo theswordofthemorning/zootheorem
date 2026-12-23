@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Said Duran",
+          "given_name": "Omar Javier",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "Said Duran, Omar Javier",
+          "type": "personal"
+        }
+      }
+    ],
+    "description": "<p>For a prescribed positive start x, we construct blocks of consecutive integers near x/2<sup>j</sup> with a common shortcut Collatz endpoint and the same odd count as x. The required times are D for x and D-j for the block. The number of scales and D grow as log log x. One exceptional set of finite reciprocal sum works for every fixed block length and alignment.</p>\n<p>The argument combines an inverse construction using groups of seven odd steps with a forward multiplicity bound. At the half scale every fixed radius fails on a set of divergent reciprocal sum, even with unlimited waiting time at the prescribed clock offset. No assumption that all starts reach 1 is made.</p>\n<p>The supplement contains the source, an exact table with 2187 rows, Python checks and Lean proofs of the table, the moment product and the exceptional target estimate. The final counting and fixed-radius arguments are written proofs.</p>\n<p>OpenAI Codex assisted with mathematics, verification and writing under the author's direction. Text and tables are licensed under CC BY 4.0. Code is licensed under Apache 2.0.</p>",
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "publication_date": "2026-12-21",
+    "publisher": "Zenodo",
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "id": "cc-by-4.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        }
+      },
+      {
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "id": "apache-2.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "title": {
+          "en": "Apache License 2.0"
+        }
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "Collatz conjecture"
+      },
+      {
+        "subject": "synchronization"
+      },
+      {
+        "subject": "inverse trees"
+      },
+      {
+        "subject": "exceptional sets"
+      },
+      {
+        "subject": "natural density"
+      }
+    ],
+    "title": "Synchronized Collatz blocks near dyadic fractions of a prescribed start",
+    "version": "1"
+  }
+}

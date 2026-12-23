@@ -1,0 +1,3 @@
+'CodexBNoventa.rutas' does not depend on any axioms
+'CodexBNoventa.lista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNoventa.ambas' depends on axioms: [propext, Classical.choice, Quot.sound]

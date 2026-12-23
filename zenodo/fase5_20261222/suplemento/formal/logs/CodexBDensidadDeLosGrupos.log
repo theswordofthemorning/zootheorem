@@ -1,0 +1,4 @@
+'CodexBDensidadDeLosGrupos.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadDeLosGrupos.con_paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadDeLosGrupos.cero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadDeLosGrupos.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

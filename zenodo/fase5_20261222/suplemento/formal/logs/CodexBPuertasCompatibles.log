@@ -1,0 +1,3 @@
+'CodexBPuertasCompatibles.prueba' does not depend on any axioms
+'CodexBPuertasCompatibles.unidad' depends on axioms: [propext, Quot.sound]
+'CodexBPuertasCompatibles.puertas' depends on axioms: [propext, Classical.choice, Quot.sound]

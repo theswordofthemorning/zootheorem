@@ -1,0 +1,5 @@
+'CodexBDesfaseFranja.localiza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseFranja.inevitable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseFranja.ningun_radio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseFranja.impar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseFranja.completa' depends on axioms: [propext, Classical.choice, Quot.sound]

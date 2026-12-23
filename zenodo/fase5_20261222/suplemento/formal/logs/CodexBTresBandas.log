@@ -1,0 +1,4 @@
+'CodexBTresBandas.una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresBandas.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresBandas.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresBandas.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]

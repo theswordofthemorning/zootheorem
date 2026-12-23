@@ -1,0 +1,3 @@
+'CodexBReservaDeOnce.anterior16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaDeOnce.anterior39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaDeOnce.once' depends on axioms: [propext, Classical.choice, Quot.sound]

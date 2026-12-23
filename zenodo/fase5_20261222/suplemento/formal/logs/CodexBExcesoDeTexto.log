@@ -1,0 +1,4 @@
+'CodexBExcesoDeTexto.coste' depends on axioms: [propext, Quot.sound]
+'CodexBExcesoDeTexto.valor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExcesoDeTexto.cero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExcesoDeTexto.agrega_suma' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBCortePorPadre.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortePorPadre.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortePorPadre.menos_de_una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortePorPadre.entera' depends on axioms: [propext, Classical.choice, Quot.sound]

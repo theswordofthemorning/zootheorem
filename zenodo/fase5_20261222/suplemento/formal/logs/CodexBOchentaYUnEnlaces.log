@@ -1,0 +1,4 @@
+'CodexBOchentaYUnEnlaces.breve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOchentaYUnEnlaces.detecta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOchentaYUnEnlaces.fuerza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOchentaYUnEnlaces.triangulo' depends on axioms: [propext, Classical.choice, Quot.sound]

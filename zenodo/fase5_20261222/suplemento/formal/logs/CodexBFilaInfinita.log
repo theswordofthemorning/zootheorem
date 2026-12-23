@@ -1,0 +1,4 @@
+'CodexBFilaInfinita.levanta' depends on axioms: [propext, Quot.sound]
+'CodexBFilaInfinita.uve' depends on axioms: [propext, Quot.sound]
+'CodexBFilaInfinita.excluye' depends on axioms: [propext, Quot.sound]
+'CodexBFilaInfinita.ya_bajo' depends on axioms: [propext]

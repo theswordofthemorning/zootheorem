@@ -1,0 +1,4 @@
+'CodexBDosRepresentantes.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosRepresentantes.junta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosRepresentantes.asocia' depends on axioms: [propext]
+'CodexBDosRepresentantes.uni' does not depend on any axioms

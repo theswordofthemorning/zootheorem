@@ -1,0 +1,2 @@
+'CodexBReparte.columnas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReparte.permuta' depends on axioms: [propext, Classical.choice, Quot.sound]

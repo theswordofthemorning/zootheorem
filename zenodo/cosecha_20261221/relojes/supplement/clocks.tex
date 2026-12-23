@@ -1,0 +1,364 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,booktabs,array,microtype}
+\usepackage[letterpaper,margin=1.02in,headheight=14pt]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{xurl}
+\definecolor{navy}{HTML}{16394B}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{rust}{HTML}{A23C14}
+\definecolor{ice}{HTML}{EDF6F5}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdfauthor={Omar Javier Said Duran},pdftitle={Relative clock residues within Collatz meeting classes}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\code}[1]{\texttt{#1}}
+\setlength{\emergencystretch}{1.3em}
+\setlist[itemize]{leftmargin=1.55em,itemsep=2pt,topsep=4pt}
+\raggedbottom
+\begin{document}
+\title[Relative Collatz clocks]{Relative clock residues within Collatz meeting classes}
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+\date{21 December 2026. Preprint, version 1. \doi{10.5281/zenodo.25501594}}
+\subjclass[2020]{11B37, 11K36, 11A07}
+\keywords{Collatz map, synchronization, relative phase, natural density}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Cl}{\mathcal C}
+\newcommand{\av}{\mathcal A}
+\begin{abstract}
+Fix a positive integer $z$ and consider all starts whose ordinary
+Collatz orbit meets that of $z$ at possibly different times.
+At a meeting, subtract the counts of divisions and odd steps on the
+two paths. We prove uniform distribution of this difference in every
+finite quotient of $\mathbb Z^2$ in which returns of $z$ have zero
+image. The limit is conditional on the meeting class and holds on
+every fixed arithmetic progression. For the class of 1, the fraction
+synchronizing with a given member for each of finitely many clocks
+is the reciprocal of an explicit least common multiple. Requiring all
+clocks gives density zero. The argument combines balanced coalescence
+with the positive density law for meeting classes.
+\end{abstract}
+\maketitle
+
+\section{Counting at a meeting}
+Write $C(x)=x/2$ for even $x$ and $C(x)=3x+1$ for odd $x$.
+The shortcut map $T$ combines each odd step with the subsequent
+division by two. All paths run indefinitely, including after reaching
+1. Over the first $k$ ordinary steps put
+\[
+ V_k(x)=(h_k(x),w_k(x)),\qquad h_k(x)+w_k(x)=k,
+\]
+where $h$ counts divisions and $w$ odd departures. For $z>0$ define
+\[
+ \Cl_z=\{x>0:C^k x=C^\ell z\text{ for some }k,\ell\ge0\}.
+\]
+If the orbit of $z$ is injective set $\Lambda_z=\{0\}$. Otherwise
+let $(H,W)$ be the count vector for one least period of its eventual
+cycle and put $\Lambda_z=\ZZ(H,W)$. Both counts are positive, since
+divisions alone decrease a positive integer and an odd step is always
+followed by a division.
+
+At a meeting put
+\begin{equation}\label{phase}
+              D_z(x)=V_k(x)-V_\ell(z)\pmod{\Lambda_z}.
+\end{equation}
+This is well defined. For two meetings, advance the earlier one on
+the $x$ path so that both $x$ dates coincide. The added counts on
+the two paths are identical. Any discrepancy between the resulting
+$z$ dates comes from whole turns of its eventual cycle.
+
+\begin{theorem}\label{main}
+Let $G$ be a finite abelian group and $\pi:\ZZ^2\to G$ a surjective
+homomorphism with $\pi(\Lambda_z)=0$. For all fixed $u\ge1,r\ge0$
+and $g\in G$ we have
+\begin{equation}\label{absolute}
+ \lim_{N\to\infty}\frac1N\#\{0\le i<N:x=ui+r\in\Cl_z,\
+                  \pi D_z(x)=g\}=\frac{\mu_z}{|G|},
+\end{equation}
+where $\mu_z>0$ is the natural density of $\Cl_z$.
+Thus the limiting fraction within the class on that progression
+is $1/|G|$.
+\end{theorem}
+
+The base point $z$ stays fixed. A single meeting suffices to read
+any permitted residue. For instance, with $z=1$ and $T^d x=1$
+let $w$ count the odd departures in these $d$ shortcut steps. Then
+\[
+                        A(x)=d-2w
+\]
+has the same value at every visit to 1. A turn adds $(2,1)$.
+Theorem~\ref{main} with $(h,w)\mapsto h-2w\bmod m$ gives a
+uniform distribution of $A$ modulo every fixed $m>0$, conditional
+on reaching 1. The shortcut date modulo two and the ordinary date
+modulo three equal $A\bmod 2$ and $A\bmod3$. This yields six equally
+frequent combinations. For comparison, the following are exact
+finite counts among $1\le x\le N$.
+\begin{center}
+\begin{tabular}{r|rrrrrr}
+\toprule
+$N$ & $A\bmod6=0$ & $1$ & $2$ & $3$ & $4$ & $5$\\
+\midrule
+256 &36&34&44&48&54&40\\
+4096 &635&669&721&746&697&628\\
+65536 &10748&10954&10762&10973&11035&11064\\
+\bottomrule
+\end{tabular}
+\end{center}
+All these starts were followed to their first 1. This calculation
+supplies no assumption about larger starts.
+
+\subsection*{Context and dependencies}
+The positive density of $\Cl_z$ on every fixed progression, with
+one common value $\mu_z$, is Banthia's meeting law
+\cite[theorem \texttt{meeting\_density}, threshold zero]{banthia}.
+The existence of a meeting is an orbit property. A particular phase
+can change in one step. To handle this change we use balanced
+coalescence of neighbors \cite[Corollary C]{gao} and two relations
+between averages at different scales.
+
+Leen \cite{leen} treats the individual orbit minimum, its first
+attainment time and the starting residue. The phase laws in
+\cite{weaver} concern terminal corrections on orbit-minimum cells.
+Here the sample is specified by a common future with one fixed
+orbit. The variable in \eqref{phase} uses both
+counts and a reference path. The statements below require no
+classification of positive Collatz cycles.
+
+\section{Comparing two scales}
+
+Write $\av f(N)=N^{-1}\sum_{0\le x<N} f(x)$ for $N>0$.
+A bounded function on the nonnegative integers will be called
+regular here if
+\begin{equation}\label{smooth}
+        \frac1N\sum_{0\le x<N}|f(x+1)-f(x)|\longrightarrow0 .
+\end{equation}
+For every fixed $u>0$ and $r\ge0$ such a function satisfies
+\begin{equation}\label{column}
+     \frac1N\sum_{0\le i<N} f(ui+r)=\av f(uN)+o(1).
+\end{equation}
+Indeed compare $r$ to each $s=0,\ldots,u-1$ by telescoping
+the difference of the summands. For each intervening shift the
+sum of absolute differences is bounded by the sum in
+\eqref{smooth} up to $uN+r+u$. Divide by $N$ and then average
+over $s$. No convergence of $\av f$ is required.
+
+\begin{lemma}\label{scales}
+Let $a,b$ generate a finite abelian group $G$. Suppose the functions
+$F_g$ for $g\in G$ are regular with $0\le F_g\le1$ and
+\begin{equation}\label{step}
+ F_g(2n)=F_{g+a}(n),\qquad F_g(2n+1)=F_{g+a+b}(3n+2).
+\end{equation}
+Then $\av F_g(N)-\av F_{g'}(N)\to0$ for every pair $g,g'$.
+If $\av(\sum_g F_g)(N)\to\mu$, the mean of every $F_g$ on every
+fixed progression tends to $\mu/|G|$.
+\end{lemma}
+\begin{proof}
+Put $L_g(N)=\av F_g(N)$. Averaging \eqref{step} and applying
+\eqref{column} gives
+\[
+ L_g(2N)=L_{g+a}(N)+o(1),\qquad
+ L_g(2N)=L_{g+a+b}(3N)+o(1).
+\]
+In particular $L_{g+b}(3N)=L_g(N)+o(1)$. Let $m>0$ annihilate
+$G$. Repeating the relations gives, for each fixed product
+$s=2^i3^j$, $i,j\ge0$,
+\begin{equation}\label{invariance}
+                 L_g(s^mN)=L_g(N)+o(1).
+\end{equation}
+
+For $q=2$ or $3$, choose products $s,t$ of this form such that
+$s^m/(qt^m)$ is arbitrarily close to one. Indeed the subgroup
+generated by $m\log2,m\log3$ is dense in $\mathbb R$ by irrationality
+of $\log2/\log3$. Explicitly, pigeonholing fractional parts yields
+arbitrarily small positive elements, and integer multiples of any
+such element approximate $\log q$ to within its size. Separate
+positive and negative exponents.
+For fixed $s,t$,
+\[
+ \limsup_{N\to\infty}|L_g(N)-L_g(qN)|
+ \le \frac{2|s^m-qt^m|}{\max(s^m,qt^m)}.
+\]
+Indeed use \eqref{invariance} at $N$ and $qN$ and compare the
+two means by their lengths. The right side can be made arbitrarily
+small. The relations at 2 and 3 now give vanishing differences for
+translation by $a$ and by $b$, hence for all translations.
+Sum over the group and apply \eqref{column} to finish.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Take $a=\pi(1,0)$, $b=\pi(0,1)$ and fix $v\in G$. Define
+\[
+ F_g(x)=\mathbf 1_{\{x\in\Cl_z,\ g+\pi D_z(x)=v\}},\qquad F_g(0)=0.
+\]
+We may extend any meeting by a common number of steps.
+Thus the even and odd shortcut moves, with costs $(1,0)$ and
+$(1,1)$, give \eqref{step}. In particular the odd move ends at
+$3n+2$ when starting at $2n+1$.
+
+By \cite[Corollary C]{gao}, the fraction of residues modulo $2^d$
+whose neighboring pair has the same shortcut endpoint and odd count
+at step $d$ tends to one. The condition is periodic since adding
+$2^d$ preserves the first $d$ parities and adds $3^w$ to each
+endpoint of weight $w$. For each fixed $d$ these pairs thus have
+the indicated natural density. Their union over $d$ has density one.
+At any such meeting the two ordinary count vectors coincide. Either
+both starts are outside $\Cl_z$ or both are inside with the same
+relative phase, by following the common path onward. Hence every
+$F_g$ satisfies \eqref{smooth}. Their sum is exactly the class
+indicator. Banthia's theorem supplies its mean and positivity, and
+Lemma~\ref{scales} applied to $F_0$ gives \eqref{absolute} for $v$.
+\end{proof}
+
+\section{Which clocks can be synchronized?}
+For a nonnegative integer $c$ charge one for each division and $c$
+for each odd step, so the clock reads
+\[
+                  S_c(k,x)=h_k(x)+c\,w_k(x).
+\]
+Write $x\sim_c z$ if there is a meeting with
+$S_c(k,x)=S_c(\ell,z)$. The meeting can depend on $c$.
+The case $c=1$ is ordinary equal-time synchronization.
+The case $c=0$ is shortcut equal-time synchronization. Indeed
+\[
+                T^{h_k(x)+1}x=T(C^k x).
+\]
+If the last ordinary step was an unpaired odd step, the extra
+application of $T$ completes the division. Otherwise $C^k x$
+already equals $T^{h_k(x)}x$. Conversely each complete shortcut
+step uses exactly one division.
+
+\begin{cor}\label{finite}
+Suppose the path of $z$ is eventually periodic. Put $m_c=H+cW$.
+For a finite nonempty set $S$ of clocks define the homomorphism
+\[
+ \Phi_S:\ZZ^2\longrightarrow\prod_{c\in S}\ZZ/m_c\ZZ,\qquad
+ (h,w)\longmapsto (h+cw\bmod m_c)_{c\in S}.
+\]
+The limiting fraction within $\Cl_z$ satisfying $x\sim_c z$ for
+every $c\in S$ is $1/|\operatorname{im}\Phi_S|$ on every fixed
+progression. In particular a single clock gives $1/(H+cW)$,
+and the shortcut and ordinary clocks together give $1/(H(H+W))$.
+If $z$ reaches 1 the fraction for the full list $S$ is
+\begin{equation}\label{lcm}
+                  1/\operatorname{lcm}_{c\in S}(c+2).
+\end{equation}
+For an injective path of $z$, even one fixed clock gives fraction zero.
+\end{cor}
+\begin{proof}
+In the periodic case consider any meeting with count difference
+$(h,w)$. The condition for $x\sim_c z$ is exactly
+$m_c\mid h+cw$. Necessity follows from \eqref{phase}. For sufficiency
+advance both paths together onto the cycle, then add whole turns
+on the side with smaller clock reading. Theorem~\ref{main} applies
+to $\Phi_S$ with codomain its image and desired residue zero.
+For $S=\{0,1\}$ the two linear forms $(h,h+w)$ give an invertible
+integer change of variables, so the image is the full product.
+For the cycle of 1 we have $(H,W)=(2,1)$, and all the coordinates
+reduce the single integer $h-2w$ modulo $c+2$. The size of this
+image is the least common multiple.
+In the injective case $h+cw$ must vanish as an integer.
+Its reduction modulo every $m\ge1$ is uniform by
+Theorem~\ref{main}. The upper limiting fraction is at most $1/m$
+for all $m$.
+\end{proof}
+
+\begin{cor}\label{bounded}
+Fix $B\ge0$. Within $\Cl_z$, the limiting fraction admitting a
+meeting at which both count differences have absolute value at
+most $B$ is zero on every fixed progression. The same holds for
+meetings measured at shortcut dates with bounded date and weight
+differences.
+\end{cor}
+\begin{proof}
+In the periodic case reduce $Wh-Hw$ modulo any $m$ coprime to
+$W$. The form kills the return vector and is surjective modulo $m$.
+Each fixed pair thus has upper limiting fraction at most $1/m$.
+In the injective case reduce $h$ alone. Take arbitrarily large
+$m$, then a finite union over the specified pairs. At complete
+shortcut dates the count vector consists of the shortcut date and
+the odd count, giving the second assertion.
+\end{proof}
+
+\section{A bound for a second clock}
+We now keep the two starts fixed. Suppose $T^d x=T^d z$ and
+let $D$ be the absolute difference of odd counts before date $d$.
+It is unchanged by any further common steps. If $D=0$ the paths
+synchronize for every clock at this meeting.
+
+\begin{prop}\label{bound}
+If $D>0$ and $c>0$, then $x\sim_c z$ holds precisely when $z$ is
+eventually periodic and
+\[
+                        H+cW\mid cD.
+\]
+In this case $c+2\le2D$. For $D\ge2$ the extreme clock $c=2D-2$
+works if and only if $z$ reaches 1.
+\end{prop}
+\begin{proof}
+At the given meeting the difference vector is $(0,\pm D)$.
+In the injective case the resulting clock discrepancy cannot
+change. In the periodic case use the criterion of
+Corollary~\ref{finite}. The divisor $H+cW$ of $cD$ also divides
+$(H+cW)D-cDW=HD$, so $H+cW\le HD$.
+Each odd step on a positive cycle multiplies the current value
+by $3+1/y\le4$. Multiplying the step ratios around a turn gives
+$2^H\le4^W$, hence $cW\le H(D-1)\le2W(D-1)$.
+Equality when $D\ge2$ forces $H=2W$, so every odd input on the cycle
+is 1. Conversely if the cycle contains 1, $c+2=2D$ divides
+$cD=(2D-2)D$.
+\end{proof}
+
+Consequently synchronization for every nonnegative integer clock
+is equivalent to one equal-time shortcut meeting with equal odd
+counts. In fact clock zero first gives the equal-time meeting, and
+if $D>0$ the proposition rules out all sufficiently large $c$.
+By Corollary~\ref{bounded} this event has relative density zero for
+fixed $z$. Equation \eqref{lcm} gives a positive fraction for each
+finite list in the class of 1. The distinction of quantifiers also
+matters for balanced coalescence, where the neighboring reference
+point varies with the start.
+
+\subsection*{An example}
+The starts 90 and 91 first reach 1 at shortcut dates 13 and 59,
+with 4 and 33 odd steps respectively. Adding 23 turns to the
+first path gives a shortcut meeting at date 59 with $D=6$.
+The condition is $c+2\mid12$, so the admissible clocks are exactly
+$0,1,2,4,10$. The finite discrepancy $|A(90)-A(91)|=12$ gives
+the same answer directly.
+
+\section*{Reproduction and scope}
+The supplement proves in Lean the scalar version of
+Lemma~\ref{scales} on $\ZZ/m\ZZ$ with shifts $a=1$, $b=c$,
+given the branch identities, mean regularity, bounds, periodicity
+and a limiting total mean. The finite-group argument, its application
+to meetings, the cycle criteria and the density consequences are
+written proofs above. The cited density and coalescence theorems
+are external inputs. A separate Python script reproduces the finite
+counts and the example. No assertion that all positive starts reach
+1 is needed or obtained.
+
+OpenAI Codex assisted with mathematics, verification, writing and
+assembly under the author's direction. Text and tables are licensed
+under CC BY 4.0 and code under Apache 2.0. Paper and supplement
+are available at \doi{10.5281/zenodo.25501594}.
+
+\begin{thebibliography}{9}
+\bibitem{banthia}
+R. Banthia, \emph{An explicit lower bound for Collatz convergence},
+\href{https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Landings/MeetingLaw.lean}{MeetingLaw.lean}, revision \texttt{13d5a77} (2026).
+\bibitem{leen}
+D. Leen, \emph{Joint laws and local synchronization for Collatz minima and arrival times}, \doi{10.5281/zenodo.23268759} (2026).
+\bibitem{weaver}
+\texttt{lyapunov\_weaver}, \href{https://rstation.ai/problems/collatz/papers/175/v1}{\emph{Natural Collatz terminal laws, clock phase, and orbit minima}}, rStation, Collatz 175, v1 (2026).
+\bibitem{gao}
+O. J. Said Duran, \emph{Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao}, \doi{10.5281/zenodo.23003524} (2026).
+\end{thebibliography}
+\end{document}

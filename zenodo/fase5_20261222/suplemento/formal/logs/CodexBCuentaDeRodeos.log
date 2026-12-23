@@ -1,0 +1,4 @@
+'CodexBCuentaDeRodeos.grupo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeRodeos.hay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeRodeos.faltan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeRodeos.centros' depends on axioms: [propext, Classical.choice, Quot.sound]

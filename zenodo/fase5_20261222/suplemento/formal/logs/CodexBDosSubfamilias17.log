@@ -1,0 +1,2 @@
+'CodexBDosSubfamilias17.dos_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosSubfamilias17.indices' depends on axioms: [propext]

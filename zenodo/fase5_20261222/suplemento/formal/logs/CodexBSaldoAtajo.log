@@ -1,0 +1,4 @@
+'CodexBSaldoAtajo.cualquier' depends on axioms: [propext]
+'CodexBSaldoAtajo.cuenta' depends on axioms: [propext, Quot.sound]
+'CodexBSaldoAtajo.atajo' depends on axioms: [propext, Quot.sound]
+'CodexBSaldoAtajo.mismo' depends on axioms: [propext, Quot.sound]

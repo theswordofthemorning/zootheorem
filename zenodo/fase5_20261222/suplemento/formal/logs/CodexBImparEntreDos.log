@@ -1,0 +1,4 @@
+'CodexBImparEntreDos.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBImparEntreDos.dos_si' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBImparEntreDos.dos_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBImparEntreDos.con_excepciones' depends on axioms: [propext, Classical.choice, Quot.sound]

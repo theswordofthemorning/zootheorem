@@ -1,0 +1,5 @@
+'CodexBCuentaCitas.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaCitas.seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaCitas.periodo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaCitas.escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaCitas.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

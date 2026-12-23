@@ -1,0 +1,5 @@
+'CodexBCorteDiecisiete.cita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteDiecisiete.espera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteDiecisiete.punto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteDiecisiete.sin_plazo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorteDiecisiete.no_cierra' depends on axioms: [propext, Classical.choice, Quot.sound]

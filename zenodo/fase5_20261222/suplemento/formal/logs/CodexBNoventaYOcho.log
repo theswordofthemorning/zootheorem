@@ -1,0 +1,4 @@
+'CodexBNoventaYOcho.recorta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNoventaYOcho.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNoventaYOcho.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNoventaYOcho.plazos' depends on axioms: [propext, Classical.choice, Quot.sound]

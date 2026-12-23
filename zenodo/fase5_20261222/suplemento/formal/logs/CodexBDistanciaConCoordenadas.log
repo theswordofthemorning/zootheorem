@@ -1,0 +1,3 @@
+'CodexBDistanciaConCoordenadas.registra' depends on axioms: [propext]
+'CodexBDistanciaConCoordenadas.olvida' depends on axioms: [propext]
+'CodexBDistanciaConCoordenadas.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]

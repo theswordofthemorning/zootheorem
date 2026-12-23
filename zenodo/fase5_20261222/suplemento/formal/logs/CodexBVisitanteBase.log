@@ -1,0 +1,5 @@
+'CodexBVisitanteBase.corta' depends on axioms: [propext]
+'CodexBVisitanteBase.margen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVisitanteBase.avanza' depends on axioms: [propext, Quot.sound]
+'CodexBVisitanteBase.menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVisitanteBase.dos_impares' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBTamanoDeLaRampa.primero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTamanoDeLaRampa.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]

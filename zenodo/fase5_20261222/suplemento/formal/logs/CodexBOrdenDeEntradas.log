@@ -1,0 +1,3 @@
+'CodexBOrdenDeEntradas.ficha' depends on axioms: [propext, Quot.sound]
+'CodexBOrdenDeEntradas.peso_breve' depends on axioms: [propext, Quot.sound]
+'CodexBOrdenDeEntradas.orden' depends on axioms: [propext, Classical.choice, Quot.sound]

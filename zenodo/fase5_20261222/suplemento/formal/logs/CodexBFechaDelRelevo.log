@@ -1,0 +1,3 @@
+'CodexBFechaDelRelevo.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaDelRelevo.proximo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaDelRelevo.separa' depends on axioms: [propext, Quot.sound]

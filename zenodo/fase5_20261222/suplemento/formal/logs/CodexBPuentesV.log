@@ -1,0 +1,4 @@
+'CodexBPuentesV.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuentesV.excepciones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuentesV.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuentesV.sin_tope' depends on axioms: [propext, Classical.choice, Quot.sound]

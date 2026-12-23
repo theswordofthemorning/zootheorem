@@ -1,0 +1,3 @@
+'CodexBRegresaPorUves.corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRegresaPorUves.distinta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRegresaPorUves.ultima' depends on axioms: [propext, Classical.choice, Quot.sound]

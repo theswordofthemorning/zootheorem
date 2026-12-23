@@ -1,0 +1,3 @@
+'CodexBFiltroCuarentaYCuatro.inverso' depends on axioms: [propext]
+'CodexBFiltroCuarentaYCuatro.directo' depends on axioms: [propext]
+'CodexBFiltroCuarentaYCuatro.padres' depends on axioms: [propext]

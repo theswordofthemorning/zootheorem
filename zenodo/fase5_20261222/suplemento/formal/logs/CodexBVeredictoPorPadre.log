@@ -1,0 +1,2 @@
+'CodexBVeredictoPorPadre.arco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeredictoPorPadre.decide_uno' depends on axioms: [propext, Classical.choice, Quot.sound]

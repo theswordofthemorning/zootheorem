@@ -1,0 +1,4 @@
+'CodexBBastanDieciocho.alcanzado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBastanDieciocho.misma_fina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBastanDieciocho.basta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBastanDieciocho.padres_activos' depends on axioms: [propext, Classical.choice, Quot.sound]

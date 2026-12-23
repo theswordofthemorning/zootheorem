@@ -1,0 +1,3 @@
+'CodexBEncuentroDieciseis.ventana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEncuentroDieciseis.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEncuentroDieciseis.toca_antes' depends on axioms: [propext, Classical.choice, Quot.sound]

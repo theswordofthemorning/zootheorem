@@ -1,0 +1,2 @@
+'CodexBRectasConUnaV.padres' depends on axioms: [propext, Quot.sound]
+'CodexBRectasConUnaV.elige' depends on axioms: [propext, Classical.choice, Quot.sound]

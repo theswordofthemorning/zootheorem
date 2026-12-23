@@ -1,0 +1,2 @@
+'CodexBMaximoEnBase.contiene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMaximoEnBase.base' depends on axioms: [propext, Classical.choice, Quot.sound]

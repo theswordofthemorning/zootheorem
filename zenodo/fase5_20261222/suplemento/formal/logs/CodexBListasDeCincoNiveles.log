@@ -1,0 +1,3 @@
+'CodexBListasDeCincoNiveles.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListasDeCincoNiveles.subfamilia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListasDeCincoNiveles.generico' depends on axioms: [propext, Classical.choice, Quot.sound]

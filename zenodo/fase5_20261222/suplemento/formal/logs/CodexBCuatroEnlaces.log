@@ -1,0 +1,3 @@
+'CodexBCuatroEnlaces.ruta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroEnlaces.alcance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroEnlaces.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

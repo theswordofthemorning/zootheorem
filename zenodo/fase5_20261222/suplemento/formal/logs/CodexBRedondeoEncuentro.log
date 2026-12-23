@@ -1,0 +1,3 @@
+'CodexBRedondeoEncuentro.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedondeoEncuentro.cerca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedondeoEncuentro.cota_sup' depends on axioms: [propext, Classical.choice, Quot.sound]

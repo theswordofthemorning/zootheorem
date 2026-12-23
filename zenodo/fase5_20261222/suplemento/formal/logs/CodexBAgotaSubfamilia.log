@@ -1,0 +1,3 @@
+'CodexBAgotaSubfamilia.agota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAgotaSubfamilia.relevo' depends on axioms: [propext, Quot.sound]
+'CodexBAgotaSubfamilia.hereda' depends on axioms: [propext, Quot.sound]

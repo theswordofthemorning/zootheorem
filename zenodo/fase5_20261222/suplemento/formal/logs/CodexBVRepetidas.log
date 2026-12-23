@@ -1,0 +1,5 @@
+'CodexBVRepetidas.realiza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVRepetidas.estricto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVRepetidas.reloj' depends on axioms: [propext]
+'CodexBVRepetidas.posicion' depends on axioms: [propext]
+'CodexBVRepetidas.tabla' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'CodexBMediaPadres.padres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaPadres.bloque_padres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaPadres.diez_padres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaPadres.media_cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaPadres.bloque_cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

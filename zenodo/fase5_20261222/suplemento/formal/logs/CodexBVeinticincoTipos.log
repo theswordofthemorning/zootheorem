@@ -1,0 +1,3 @@
+'CodexBVeinticincoTipos.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeinticincoTipos.superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeinticincoTipos.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

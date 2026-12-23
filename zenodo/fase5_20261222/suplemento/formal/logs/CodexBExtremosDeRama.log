@@ -1,0 +1,4 @@
+'CodexBExtremosDeRama.inicial' depends on axioms: [propext, Quot.sound]
+'CodexBExtremosDeRama.termina' depends on axioms: [propext, Quot.sound]
+'CodexBExtremosDeRama.prolonga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremosDeRama.amplia' depends on axioms: [propext, Classical.choice, Quot.sound]

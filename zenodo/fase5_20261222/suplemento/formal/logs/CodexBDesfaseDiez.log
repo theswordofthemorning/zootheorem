@@ -1,0 +1,5 @@
+'CodexBDesfaseDiez.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseDiez.uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesfaseDiez.constante' depends on axioms: [propext, Quot.sound]
+'CodexBDesfaseDiez.traslada' depends on axioms: [propext, Quot.sound]
+'CodexBDesfaseDiez.regular' depends on axioms: [propext, Classical.choice, Quot.sound]

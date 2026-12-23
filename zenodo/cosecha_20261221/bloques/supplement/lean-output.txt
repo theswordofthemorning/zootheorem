@@ -1,0 +1,39 @@
+Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+Shortcut bd6f09d8edcb78b38c1f81f4e5b562df060a403ac5c25fe0be48a4a0abfd50dc
+'Salidas.sumar' depends on axioms: [propext]
+'Reinicios.alzar' depends on axioms: [propext, Quot.sound]
+'Cota.sumaPeso' depends on axioms: [propext]
+'BasesPadres.positivo' depends on axioms: [propext, Quot.sound]
+'CodexBVisita.paso' depends on axioms: [propext]
+'CodexBTrazo.junta' depends on axioms: [propext]
+replayed Shortcut
+CodexBCertificaSiete 7e34ca241b6bb5ad669cf638fa63ee5af9d0e47a4cdf83d00ae1176b97de1f3e
+'CodexBCertificaSiete.valor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBCertificaSiete
+CodexBReparte bdb2de0d54ef3027f7bcd9c51171b4e5639937e918388aaa9ab206cf31bb6435
+'CodexBReparte.columnas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReparte.permuta' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBReparte
+CodexBTablaSiete f378484b0ec76d9e70f008a1d6a7068854c3af0d4157600d28f18fc909b7d51b
+'CodexBTablaSiete.tabla' depends on axioms: [propext]
+replayed CodexBTablaSiete
+CodexBMomentoSiete 946fbf7d6881a159221965f44aa0d4606f887dbbfb5867718d29f7ebdd6ba947
+'CodexBMomentoSiete.pieza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMomentoSiete.base_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBMomentoSiete
+CodexBInversas 36082341ea0c80ffa6089a1d41f2b64124444c56f7e37efb9d853599407a1472
+'CodexBInversas.camino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversas.alza' depends on axioms: [propext]
+'CodexBInversas.producto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversas.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBInversas
+CodexBMargenes add3bee23c4dbc3fcdf0c546a98e9bb40621b3e8c14a5f7ddcdf844d39a00920
+'CodexBMargenes.reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenes.binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBMargenes
+CodexBColaInversa 43c4b5f0739f5c822912a78e3d6c6d69fc5a56e5d71935c7e88baa7c23c8b558
+'CodexBColaInversa.cantidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaInversa.pocos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaInversa.rapido' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBColaInversa
+modules 8 axiom queries 21

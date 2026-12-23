@@ -1,0 +1,3 @@
+'CodexBOrdenDeTodoElGrupo.mismos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDeTodoElGrupo.inversa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDeTodoElGrupo.orden' depends on axioms: [propext, Classical.choice, Quot.sound]

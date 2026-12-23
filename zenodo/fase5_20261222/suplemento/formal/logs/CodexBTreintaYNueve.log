@@ -1,0 +1,3 @@
+'CodexBTreintaYNueve.completa' depends on axioms: [propext, Quot.sound]
+'CodexBTreintaYNueve.representado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTreintaYNueve.treinta_y_nueve' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBResistentesDeLaRed.retiene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBResistentesDeLaRed.dos_tercios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBResistentesDeLaRed.hereda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBResistentesDeLaRed.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]

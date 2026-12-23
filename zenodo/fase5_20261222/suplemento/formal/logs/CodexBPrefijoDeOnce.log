@@ -1,0 +1,4 @@
+'CodexBPrefijoDeOnce.coste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijoDeOnce.paso_inicial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijoDeOnce.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijoDeOnce.frontera' depends on axioms: [propext, Quot.sound]

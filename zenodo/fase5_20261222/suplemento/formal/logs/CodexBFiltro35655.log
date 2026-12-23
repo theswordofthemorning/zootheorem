@@ -1,0 +1,3 @@
+'CodexBFiltro35655.cuantos' does not depend on any axioms
+'CodexBFiltro35655.primera' depends on axioms: [propext, Quot.sound]
+'CodexBFiltro35655.segunda' depends on axioms: [propext, Quot.sound]

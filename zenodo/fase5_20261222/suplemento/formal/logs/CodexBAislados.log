@@ -1,0 +1,5 @@
+'CodexBAislados.ocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAislados.dos_unos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAislados.cerca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAislados.aislamiento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAislados.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]

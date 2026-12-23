@@ -1,0 +1,2 @@
+'CodexBArbolDeTarjetas.coincide' depends on axioms: [propext]
+'CodexBArbolDeTarjetas.todos' depends on axioms: [propext]

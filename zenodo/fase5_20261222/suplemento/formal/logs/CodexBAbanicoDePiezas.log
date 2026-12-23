@@ -1,0 +1,4 @@
+'CodexBAbanicoDePiezas.recibe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbanicoDePiezas.segunda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbanicoDePiezas.unicas14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbanicoDePiezas.unicas28' depends on axioms: [propext, Classical.choice, Quot.sound]

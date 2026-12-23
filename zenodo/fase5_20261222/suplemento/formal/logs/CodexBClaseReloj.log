@@ -1,0 +1,4 @@
+'CodexBClaseReloj.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBClaseReloj.relativa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBClaseReloj.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBClaseReloj.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]

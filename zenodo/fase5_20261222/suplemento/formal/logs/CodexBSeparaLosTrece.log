@@ -1,0 +1,4 @@
+'CodexBSeparaLosTrece.necesita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparaLosTrece.testigo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparaLosTrece.permite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparaLosTrece.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]

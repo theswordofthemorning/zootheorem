@@ -1,0 +1,5 @@
+'CodexBBandaCorta.breves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaCorta.siempre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaCorta.alterna' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaCorta.une' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaCorta.lista' depends on axioms: [propext, Classical.choice, Quot.sound]

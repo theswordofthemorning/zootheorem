@@ -1,0 +1,3 @@
+'CodexBPrecioDeLaRampa.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeLaRampa.banda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeLaRampa.temprano' depends on axioms: [propext, Classical.choice, Quot.sound]

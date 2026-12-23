@@ -1,0 +1,5 @@
+'CodexBDatosCadena.libre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosCadena.correcta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosCadena.extiende' depends on axioms: [propext, Quot.sound]
+'CodexBDatosCadena.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosCadena.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

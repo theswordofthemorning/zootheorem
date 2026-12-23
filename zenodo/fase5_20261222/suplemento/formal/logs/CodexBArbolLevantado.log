@@ -1,0 +1,7 @@
+'CodexBArbolLevantado.sube' depends on axioms: [propext, Quot.sound]
+'CodexBArbolLevantado.baja' depends on axioms: [propext, Quot.sound]
+'CodexBArbolLevantado.arista' depends on axioms: [propext, Quot.sound]
+'CodexBArbolLevantado.inyectiva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBArbolLevantado.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBArbolLevantado.una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBArbolLevantado.ciclo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBAlturasCerradas.positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturasCerradas.sin_circuito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturasCerradas.unicas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturasCerradas.dos_uno' depends on axioms: [propext, Classical.choice, Quot.sound]

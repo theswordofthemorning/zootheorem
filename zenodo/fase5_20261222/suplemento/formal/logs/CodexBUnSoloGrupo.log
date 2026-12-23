@@ -1,0 +1,6 @@
+'CodexBUnSoloGrupo.hueco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnSoloGrupo.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnSoloGrupo.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnSoloGrupo.arbitrario' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnSoloGrupo.vortices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnSoloGrupo.parejas_de_parejas' depends on axioms: [propext, Classical.choice, Quot.sound]

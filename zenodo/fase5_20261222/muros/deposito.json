@@ -1,0 +1,29 @@
+{
+  "titulo": "Where the methods stop: eight walls of a Collatz laboratory, each with a witness",
+  "registro": "25530793",
+  "concepto": "10.5281/zenodo.25530792",
+  "doi": "10.5281/zenodo.25530793",
+  "estado": "published",
+  "acceso": "open",
+  "fecha": "2026-12-22",
+  "creado_utc": "2026-12-22T14:58:08.300608+00:00",
+  "actualizado_utc": "2026-12-22T14:58:08.617695+00:00",
+  "comprobado_utc": "2026-12-22T15:00:09.456436+00:00",
+  "url": "https://zenodo.org/records/25530793",
+  "archivos": {
+    "said-duran-2026-walls.pdf": {
+      "bytes": 162388,
+      "md5": "ec7a698fcb372dcbd04e9ca6cf6dfa43",
+      "sha256": "e4c6d0239470ed7ca8e8f8f1a29baeb8f8e9b2da540bc9ebce895e3937ab20ff",
+      "url": "https://zenodo.org/api/records/25530793/files/said-duran-2026-walls.pdf/content",
+      "cotejado": true
+    },
+    "said-duran-2026-phase5-supplement.zip": {
+      "bytes": 3123833,
+      "md5": "babf1818fb3b4bb44ac43f443fbf1749",
+      "sha256": "3ef4c1f9c5908ea2d098aae42eb5a46a7ae3e17f03a16d9e9e5e5f997da48ebf",
+      "url": "https://zenodo.org/api/records/25530793/files/said-duran-2026-phase5-supplement.zip/content",
+      "cotejado": true
+    }
+  }
+}

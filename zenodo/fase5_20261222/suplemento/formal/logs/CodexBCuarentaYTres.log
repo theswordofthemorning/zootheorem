@@ -1,0 +1,4 @@
+'CodexBCuarentaYTres.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuarentaYTres.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuarentaYTres.superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuarentaYTres.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

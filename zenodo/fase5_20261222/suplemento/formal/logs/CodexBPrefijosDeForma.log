@@ -1,0 +1,5 @@
+'CodexBPrefijosDeForma.impar' depends on axioms: [propext, Quot.sound]
+'CodexBPrefijosDeForma.tramo' depends on axioms: [propext, Quot.sound]
+'CodexBPrefijosDeForma.compara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijosDeForma.fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijosDeForma.sin_bucle' depends on axioms: [propext, Classical.choice, Quot.sound]

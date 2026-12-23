@@ -1,0 +1,5 @@
+'CodexBFilaDoble.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaDoble.un_resto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaDoble.fabrica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaDoble.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaDoble.todas_las_filas' depends on axioms: [propext, Classical.choice, Quot.sound]

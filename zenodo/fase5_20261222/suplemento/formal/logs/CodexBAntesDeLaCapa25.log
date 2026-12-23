@@ -1,0 +1,2 @@
+'CodexBAntesDeLaCapa25.control' depends on axioms: [propext]
+'CodexBAntesDeLaCapa25.mira' depends on axioms: [propext, Classical.choice, Quot.sound]

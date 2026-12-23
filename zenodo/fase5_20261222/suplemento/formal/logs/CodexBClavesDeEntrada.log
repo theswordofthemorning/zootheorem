@@ -1,0 +1,6 @@
+'CodexBClavesDeEntrada.largas' depends on axioms: [propext]
+'CodexBClavesDeEntrada.cortas' depends on axioms: [propext]
+'CodexBClavesDeEntrada.filtro' depends on axioms: [propext]
+'CodexBClavesDeEntrada.genera' does not depend on any axioms
+'CodexBClavesDeEntrada.muestras' depends on axioms: [propext, Quot.sound]
+'CodexBClavesDeEntrada.rigido' depends on axioms: [propext, Quot.sound]

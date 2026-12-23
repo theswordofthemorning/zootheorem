@@ -1,0 +1,3 @@
+'CodexBTablaDeLosObstaculos.todos' depends on axioms: [propext, Quot.sound]
+'CodexBTablaDeLosObstaculos.lista' depends on axioms: [propext, Quot.sound]
+'CodexBTablaDeLosObstaculos.comprueba' depends on axioms: [propext]

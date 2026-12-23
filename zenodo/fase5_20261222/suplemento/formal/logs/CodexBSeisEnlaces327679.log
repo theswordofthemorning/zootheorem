@@ -1,0 +1,2 @@
+'CodexBSeisEnlaces327679.seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeisEnlaces327679.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBTablaCuarentaYTres.cuenta' depends on axioms: [propext, Quot.sound]
+'CodexBTablaCuarentaYTres.bien' does not depend on any axioms
+'CodexBTablaCuarentaYTres.total' depends on axioms: [propext, Quot.sound]
+'CodexBTablaCuarentaYTres.unica' depends on axioms: [propext, Quot.sound]
+'CodexBTablaCuarentaYTres.cubre' depends on axioms: [propext, Quot.sound]

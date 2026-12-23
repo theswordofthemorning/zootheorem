@@ -1,0 +1,5 @@
+'CodexBPeriodoCitas.esquinas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoCitas.precio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoCitas.traslado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoCitas.coinciden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoCitas.fisica' depends on axioms: [propext, Classical.choice, Quot.sound]

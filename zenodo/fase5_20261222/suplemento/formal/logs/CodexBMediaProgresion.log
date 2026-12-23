@@ -1,0 +1,4 @@
+'CodexBMediaProgresion.restringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.corre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.junta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.progresion' depends on axioms: [propext, Classical.choice, Quot.sound]

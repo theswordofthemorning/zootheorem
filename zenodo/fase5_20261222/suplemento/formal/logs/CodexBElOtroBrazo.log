@@ -1,0 +1,5 @@
+'CodexBElOtroBrazo.no_doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElOtroBrazo.no_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElOtroBrazo.sin_salida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElOtroBrazo.antigua' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElOtroBrazo.aislada' depends on axioms: [propext, Classical.choice, Quot.sound]

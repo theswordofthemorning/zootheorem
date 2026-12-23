@@ -1,0 +1,3 @@
+'CodexBRelojMitad.cuatro' depends on axioms: [propext, Quot.sound]
+'CodexBRelojMitad.parte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojMitad.ventana' depends on axioms: [propext, Classical.choice, Quot.sound]

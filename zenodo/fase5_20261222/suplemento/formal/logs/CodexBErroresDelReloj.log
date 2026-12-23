@@ -1,0 +1,3 @@
+'CodexBErroresDelReloj.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBErroresDelReloj.tramo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBErroresDelReloj.binario' depends on axioms: [propext, Classical.choice, Quot.sound]

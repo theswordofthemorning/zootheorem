@@ -1,0 +1,4 @@
+'CodexBOncePasosDeV.tabla' depends on axioms: [propext]
+'CodexBOncePasosDeV.elige' depends on axioms: [propext, Quot.sound]
+'CodexBOncePasosDeV.peso_maximo' depends on axioms: [propext, Quot.sound]
+'CodexBOncePasosDeV.final' depends on axioms: [propext, Quot.sound]

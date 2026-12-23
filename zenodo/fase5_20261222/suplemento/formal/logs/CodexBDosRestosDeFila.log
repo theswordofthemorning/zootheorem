@@ -1,0 +1,3 @@
+'CodexBDosRestosDeFila.ultimo' does not depend on any axioms
+'CodexBDosRestosDeFila.lineal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosRestosDeFila.limite' depends on axioms: [propext, Classical.choice, Quot.sound]

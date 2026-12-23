@@ -1,0 +1,4 @@
+'CodexBHistoriaEnTritos.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHistoriaEnTritos.salto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHistoriaEnTritos.repite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHistoriaEnTritos.pasado' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBPrimeraSeguidas.caracteriza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimeraSeguidas.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimeraSeguidas.ejemplo' depends on axioms: [propext]

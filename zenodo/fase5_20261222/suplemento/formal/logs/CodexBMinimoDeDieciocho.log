@@ -1,0 +1,4 @@
+'CodexBMinimoDeDieciocho.obliga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeDieciocho.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeDieciocho.alcanza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeDieciocho.optimo' depends on axioms: [propext, Classical.choice, Quot.sound]

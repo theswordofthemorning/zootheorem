@@ -15,14 +15,16 @@ submission history or the companion laboratory's archives.
 | Fractional moments under explicit hypotheses | [Paper 03](papers/03-uniform-fractional-moment-bound.md) |
 | Integer data | `seqs/` |
 | Current OEIS checklist and history lookup | [drafts/ARSENAL.md](drafts/ARSENAL.md) |
+| Closing note (22-12): igualdad identitaria turns the infinite into the finite, Omar's thesis with its evidence (Spanish) | [drafts/IGUALDAD_IDENTITARIA_INFINITO_A_FINITO_20261222.md](drafts/IGUALDAD_IDENTITARIA_INFINITO_A_FINITO_20261222.md) |
 | External citations of the preprints, OEIS state on 09-12 | [drafts/CITAS_EXTERNAS_20261209.md](drafts/CITAS_EXTERNAS_20261209.md) |
 | Zenodo deposits: procedure, files and DOIs | [zenodo/LEEME.md](zenodo/LEEME.md) |
 | Gao port to Lean v4.35 sent to the Palomar registry (29-09), with its history | [palomar/LEEME.md](palomar/LEEME.md) |
 
 ## Published work
 
-Preprints and the Lean archive on Zenodo, all open access (latest version of
-each record; checked against the Zenodo API on 2026-12-17):
+Open-access preprints and the Lean archive on Zenodo. The earlier records
+were checked on 2026-12-17, the [five new deposits](zenodo/cosecha_20261221/LEEME.md)
+on 2026-12-21 and the [two phase 5 papers](zenodo/fase5_20261222/LEEME.md) on 2026-12-22.
 
 | Date | Title | DOI |
 |---|---|---|
@@ -41,6 +43,13 @@ each record; checked against the Zenodo API on 2026-12-17):
 | 2026-12-13 | Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles | [10.5281/zenodo.25173189](https://doi.org/10.5281/zenodo.25173189) |
 | 2026-12-15 | A four-step threshold for visits from smaller integers before balanced Collatz coalescence | [10.5281/zenodo.25220569](https://doi.org/10.5281/zenodo.25220569) |
 | 2026-12-17 | Two rotations and the first connection to a smaller integer in a Collatz graph | [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581) |
+| 2026-12-21 | Sharp deadlines for Collatz preimages with prescribed odd counts | [10.5281/zenodo.25499827](https://doi.org/10.5281/zenodo.25499827) |
+| 2026-12-21 | The first meeting with a smaller Collatz orbit at each sufficiently large time | [10.5281/zenodo.25501036](https://doi.org/10.5281/zenodo.25501036) |
+| 2026-12-21 | The tail constant for maximum gain in the inverse Collatz tree | [10.5281/zenodo.25500472](https://doi.org/10.5281/zenodo.25500472) |
+| 2026-12-21 | Synchronized Collatz blocks near dyadic fractions of a prescribed start | [10.5281/zenodo.25501296](https://doi.org/10.5281/zenodo.25501296) |
+| 2026-12-21 | Relative clock residues within Collatz meeting classes | [10.5281/zenodo.25501594](https://doi.org/10.5281/zenodo.25501594) |
+| 2026-12-22 | Where the methods stop: eight walls of a Collatz laboratory, each with a witness | [10.5281/zenodo.25530793](https://doi.org/10.5281/zenodo.25530793) |
+| 2026-12-22 | Three floors of Collatz identity: numbers, V's and a map | [10.5281/zenodo.25530845](https://doi.org/10.5281/zenodo.25530845) |
 
 Files, checksums and provenance of the December deposits:
 [zenodo/LEEME.md](zenodo/LEEME.md) (in Spanish).

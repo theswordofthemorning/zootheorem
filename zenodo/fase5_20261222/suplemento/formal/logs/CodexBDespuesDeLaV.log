@@ -1,0 +1,3 @@
+'CodexBDespuesDeLaV.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDespuesDeLaV.recupera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDespuesDeLaV.aislada' depends on axioms: [propext, Classical.choice, Quot.sound]

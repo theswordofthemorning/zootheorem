@@ -1,0 +1,2 @@
+'CodexBMomentoSiete.pieza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMomentoSiete.base_total' depends on axioms: [propext, Classical.choice, Quot.sound]

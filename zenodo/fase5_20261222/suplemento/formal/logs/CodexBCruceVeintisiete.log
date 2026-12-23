@@ -1,0 +1,4 @@
+'CodexBCruceVeintisiete.peso_total' depends on axioms: [propext, Quot.sound]
+'CodexBCruceVeintisiete.inicia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceVeintisiete.construye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceVeintisiete.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBFilaExactaV.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaExactaV.unica' depends on axioms: [propext]
+'CodexBFilaExactaV.desde' depends on axioms: [propext]
+'CodexBFilaExactaV.hasta' depends on axioms: [propext]

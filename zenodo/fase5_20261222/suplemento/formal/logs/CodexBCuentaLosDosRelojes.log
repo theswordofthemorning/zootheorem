@@ -1,0 +1,3 @@
+'CodexBCuentaLosDosRelojes.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaLosDosRelojes.tramo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaLosDosRelojes.binario' depends on axioms: [propext, Classical.choice, Quot.sound]

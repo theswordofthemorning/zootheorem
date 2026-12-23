@@ -1,0 +1,6 @@
+'CodexBUnaSolaMitad.coordenadas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSolaMitad.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSolaMitad.ida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSolaMitad.hereda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSolaMitad.ambas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaSolaMitad.elige' depends on axioms: [propext, Classical.choice, Quot.sound]

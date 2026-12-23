@@ -1,0 +1,4 @@
+'CodexBRelojCiclico.divisiones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojCiclico.impares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojCiclico.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojCiclico.formula' depends on axioms: [propext, Classical.choice, Quot.sound]

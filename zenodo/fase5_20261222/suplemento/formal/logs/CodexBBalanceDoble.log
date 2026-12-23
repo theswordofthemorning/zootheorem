@@ -1,0 +1,3 @@
+'CodexBBalanceDoble.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBalanceDoble.compensa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBalanceDoble.Raro.restringe' depends on axioms: [propext, Classical.choice, Quot.sound]

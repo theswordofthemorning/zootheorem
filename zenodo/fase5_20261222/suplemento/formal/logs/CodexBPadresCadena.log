@@ -1,0 +1,6 @@
+'CodexBPadresCadena.regla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresCadena.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresCadena.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresCadena.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresCadena.por_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresCadena.dos_pares' depends on axioms: [propext, Classical.choice, Quot.sound]

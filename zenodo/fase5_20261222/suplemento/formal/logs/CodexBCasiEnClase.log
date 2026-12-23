@@ -1,0 +1,4 @@
+'CodexBCasiEnClase.complemento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasiEnClase.eventualmente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasiEnClase.Casi.relativa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasiEnClase.Casi.existe' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBCorteEn3375.ausencia' depends on axioms: [propext, Quot.sound]
+'CodexBCorteEn3375.cambia' depends on axioms: [propext, Quot.sound]
+'CodexBCorteEn3375.corta' depends on axioms: [propext, Quot.sound]
+'CodexBCorteEn3375.impar' depends on axioms: [propext, Quot.sound]
+'CodexBCorteEn3375.larga' depends on axioms: [propext, Classical.choice, Quot.sound]

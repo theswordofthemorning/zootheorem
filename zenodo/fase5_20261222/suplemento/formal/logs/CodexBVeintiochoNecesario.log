@@ -1,0 +1,2 @@
+'CodexBVeintiochoNecesario.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVeintiochoNecesario.cinco_padres' depends on axioms: [propext, Classical.choice, Quot.sound]

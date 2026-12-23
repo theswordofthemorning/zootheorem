@@ -1,0 +1,5 @@
+'CodexBTarjetas45.cantidad' does not depend on any axioms
+'CodexBTarjetas45.afin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTarjetas45.cubre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTarjetas45.fin' depends on axioms: [propext, Quot.sound]
+'CodexBTarjetas45.antes' depends on axioms: [propext, Quot.sound]

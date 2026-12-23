@@ -1,0 +1,5 @@
+'CodexBMargenTotal.grande' depends on axioms: [propext, Quot.sound]
+'CodexBMargenTotal.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenTotal.cruce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenTotal.brecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenTotal.cubre' depends on axioms: [propext, Classical.choice, Quot.sound]

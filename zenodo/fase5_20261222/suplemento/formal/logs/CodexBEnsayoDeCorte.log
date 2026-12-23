@@ -1,0 +1,3 @@
+'CodexBEnsayoDeCorte.prefijo' depends on axioms: [propext]
+'CodexBEnsayoDeCorte.puerta' depends on axioms: [propext]
+'CodexBEnsayoDeCorte.localiza' does not depend on any axioms

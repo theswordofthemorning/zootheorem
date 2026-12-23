@@ -1,0 +1,4 @@
+'CodexBLeyDeUnaTabla.comunes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyDeUnaTabla.ley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyDeUnaTabla.diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyDeUnaTabla.pronostico' depends on axioms: [propext, Classical.choice, Quot.sound]

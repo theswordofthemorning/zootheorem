@@ -1,0 +1,3 @@
+'CodexBCadenaDeRelevos.grupo_iff' depends on axioms: [propext]
+'CodexBCadenaDeRelevos.cubre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaDeRelevos.arma' depends on axioms: [propext, Classical.choice, Quot.sound]

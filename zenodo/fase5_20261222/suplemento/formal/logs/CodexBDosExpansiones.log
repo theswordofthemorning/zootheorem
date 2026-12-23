@@ -1,0 +1,4 @@
+'CodexBDosExpansiones.cuarta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosExpansiones.banda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosExpansiones.pasos_crecen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosExpansiones.altura_crece' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBBandaFuga.cociente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaFuga.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaFuga.finitos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaFuga.precio_igual' depends on axioms: [propext, Classical.choice, Quot.sound]

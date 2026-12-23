@@ -1,0 +1,3 @@
+'CodexBLecturaLocal.choque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLecturaLocal.falla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLecturaLocal.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBCuentaEnUnaVuelta.recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaEnUnaVuelta.por_padre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaEnUnaVuelta.union' depends on axioms: [propext, Classical.choice, Quot.sound]

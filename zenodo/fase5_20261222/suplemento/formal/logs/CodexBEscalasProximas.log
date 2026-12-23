@@ -1,0 +1,1 @@
+'CodexBEscalasProximas.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]

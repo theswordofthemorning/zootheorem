@@ -1,0 +1,5 @@
+'CodexBColumnasDePadres.hay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColumnasDePadres.forma' depends on axioms: [propext, Quot.sound]
+'CodexBColumnasDePadres.cruces' depends on axioms: [propext]
+'CodexBColumnasDePadres.filas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColumnasDePadres.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]

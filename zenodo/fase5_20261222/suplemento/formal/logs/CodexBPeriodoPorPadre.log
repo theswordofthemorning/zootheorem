@@ -1,0 +1,5 @@
+'CodexBPeriodoPorPadre.congruente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoPorPadre.suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoPorPadre.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoPorPadre.comun' depends on axioms: [propext, Quot.sound]
+'CodexBPeriodoPorPadre.testigo' depends on axioms: [propext]

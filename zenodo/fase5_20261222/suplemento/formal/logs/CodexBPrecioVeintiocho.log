@@ -1,0 +1,2 @@
+'CodexBPrecioVeintiocho.extrae_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioVeintiocho.precio' depends on axioms: [propext, Classical.choice, Quot.sound]

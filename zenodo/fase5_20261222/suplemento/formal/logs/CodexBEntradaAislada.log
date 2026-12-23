@@ -1,0 +1,3 @@
+'CodexBEntradaAislada.libre' depends on axioms: [propext, Quot.sound]
+'CodexBEntradaAislada.restituye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEntradaAislada.catorce' depends on axioms: [propext, Classical.choice, Quot.sound]

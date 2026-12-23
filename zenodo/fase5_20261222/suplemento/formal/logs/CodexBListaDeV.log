@@ -1,0 +1,4 @@
+'CodexBListaDeV.agrupa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaDeV.unica' depends on axioms: [propext, Quot.sound]
+'CodexBListaDeV.comprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaDeV.mezcla' depends on axioms: [propext, Classical.choice, Quot.sound]

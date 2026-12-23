@@ -1,0 +1,3 @@
+'CodexBRachaDeEnlace.avanza' depends on axioms: [propext, Quot.sound]
+'CodexBRachaDeEnlace.evita' depends on axioms: [propext, Quot.sound]
+'CodexBRachaDeEnlace.divisiones' depends on axioms: [propext, Classical.choice, Quot.sound]

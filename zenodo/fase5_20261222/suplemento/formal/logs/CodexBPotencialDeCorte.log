@@ -1,0 +1,2 @@
+'CodexBPotencialDeCorte.cota' depends on axioms: [propext, Quot.sound]
+'CodexBPotencialDeCorte.reparte' depends on axioms: [propext, Quot.sound]

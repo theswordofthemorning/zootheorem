@@ -1,0 +1,3 @@
+'CodexBAccesoCita.ley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAccesoCita.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAccesoCita.entrada' depends on axioms: [propext, Classical.choice, Quot.sound]

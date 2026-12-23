@@ -1,0 +1,2 @@
+'CodexBOncePuerta.completa' depends on axioms: [propext]
+'CodexBOncePuerta.salida' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBSegmento31483.minimo_al_parar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSegmento31483.precio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSegmento31483.mismos_bits' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBRigidezPadres.centro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRigidezPadres.unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRigidezPadres.padre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRigidezPadres.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]

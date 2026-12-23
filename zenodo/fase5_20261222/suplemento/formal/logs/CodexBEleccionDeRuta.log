@@ -1,0 +1,3 @@
+'CodexBEleccionDeRuta.entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEleccionDeRuta.cada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEleccionDeRuta.arbitrario' depends on axioms: [propext, Quot.sound]

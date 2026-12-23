@@ -1,0 +1,5 @@
+'CodexBUnImparNoBasta.dos' depends on axioms: [propext, Quot.sound]
+'CodexBUnImparNoBasta.clave' depends on axioms: [propext]
+'CodexBUnImparNoBasta.forzado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnImparNoBasta.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnImparNoBasta.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]

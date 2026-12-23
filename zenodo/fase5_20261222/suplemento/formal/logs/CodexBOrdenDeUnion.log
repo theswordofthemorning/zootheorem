@@ -1,0 +1,7 @@
+'CodexBOrdenDeUnion.elige' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDeUnion.equivalentes' does not depend on any axioms
+'CodexBOrdenDeUnion.ciclo' depends on axioms: [propext, Quot.sound]
+'CodexBOrdenDeUnion.asocia' depends on axioms: [propext]
+'CodexBOrdenDeUnion.reagrupa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDeUnion.permuta' depends on axioms: [propext]
+'CodexBOrdenDeUnion.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

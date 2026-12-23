@@ -1,0 +1,4 @@
+'CodexBPrimeraTrasLaRacha.impar' depends on axioms: [propext, Quot.sound]
+'CodexBPrimeraTrasLaRacha.mitad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimeraTrasLaRacha.solo_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimeraTrasLaRacha.fecha' depends on axioms: [propext, Classical.choice, Quot.sound]

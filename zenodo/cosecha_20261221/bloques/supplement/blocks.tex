@@ -1,0 +1,437 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,booktabs,array,microtype}
+\usepackage[letterpaper,margin=1.02in,headheight=14pt]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{xurl}
+\definecolor{navy}{HTML}{16394B}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{rust}{HTML}{A23C14}
+\definecolor{ice}{HTML}{EDF6F5}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdfauthor={Omar Javier Said Duran},pdftitle={Synchronized Collatz blocks near dyadic fractions of a prescribed start}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\code}[1]{\texttt{#1}}
+\setlength{\emergencystretch}{1.3em}
+\setlist[itemize]{leftmargin=1.55em,itemsep=2pt,topsep=4pt}
+\raggedbottom
+\begin{document}
+\title[Synchronized Collatz blocks]{Synchronized Collatz blocks near dyadic fractions of a prescribed start}
+\author[O. J. Said Duran]{Omar Javier Said Duran}
+\address{Independent Researcher, Calama, Chile}
+\urladdr{https://orcid.org/0009-0009-1418-2558}
+\date{21 December 2026. Preprint, version 1. \doi{10.5281/zenodo.25501296}}
+\subjclass[2020]{11B37, 11A07, 11K31}
+\keywords{Collatz map, synchronization, inverse paths, exceptional sets}
+\newcommand{\wt}{w}
+\newcommand{\N}{\mathbb N}
+\begin{abstract}
+Fix a start $x$ and follow its shortcut Collatz orbit for $D$ steps.
+We construct consecutive blocks near each $x/2^j$ that reach the
+same point in $D-j$ steps with exactly the same number of odd steps.
+Here $D$ and the number of scales grow as $\log\log x$.
+A single exceptional set of finite reciprocal sum works for every
+fixed block length and alignment. The proof uses an inverse construction
+with seven odd steps at a time and an estimate on the multiplicity
+of forward images. At the half scale every constant radius fails on
+a set of divergent reciprocal sum, even with unbounded waiting time.
+\end{abstract}
+\maketitle
+
+\section{The starting point is prescribed}
+
+Write $T(x)=x/2$ for even $x$ and $T(x)=(3x+1)/2$ for odd $x$.
+Let $w_d(x)$ count the odd entries among $T^i x$, $0\le i<d$.
+Orbits continue through the cycle of 1. A block is a set of
+consecutive positive integers. The issue is to place one near a
+chosen fraction of $x$ while retaining the endpoint and weight of
+the given orbit.
+
+For $b(x)=\fl{\log_2 x}$ and $x\ge2$ put
+\[
+ n=45 b(b(x)),\qquad D=22400n,\qquad
+ 2^D\le b(x)^{1008000}.
+\]
+The large exponent comes from a sufficient estimate on the exceptional
+set. It gives an asymptotic result with no claim of practical efficiency.
+
+\begin{theorem}\label{main}
+There exists $E\subset\N_{>0}$ with $\sum_{x\in E}1/x<\infty$
+having the following property. For all fixed integers $M\ge1,L\ge0$
+and all sufficiently large $x\notin E$, for each $0\le j\le n$
+there is an integer $t>0$ such that every
+\[
+ y=M(t+i)+r,\qquad 0\le i\le L,\quad 0\le r<M,
+\]
+satisfies
+\begin{equation}\label{sync}
+ T^{D-j}y=T^Dx,\qquad w_{D-j}(y)=w_D(x),\qquad
+ \fl{2^jy/2^D}=\fl{x/2^D}.
+\end{equation}
+Thus $|2^jy-x|<2^D$ and $y<x$ whenever $j>0$.
+The threshold may depend on $M,L$, and $t$ may also depend on $x,j$.
+\end{theorem}
+
+The block contains $L+1$ complete rows modulo $M$. In particular
+even a prescribed odd part of $M$ is allowed. At $j=1$ every $2y$
+in the doubled block meets $x$ at step $D$ with equal weight.
+In the ordinary map, which separates an odd step from the ensuing
+division by two, the dates for $x$ and $y$ in \eqref{sync} are
+$D+w_D(x)$ and $D-j+w_D(x)$. Earlier meetings are allowed.
+
+\begin{theorem}\label{radius}
+For every fixed integer $R\ge0$ there is a set of centers $u>R$
+with divergent reciprocal sum such that all the $y$ with $|y-u|\le R$
+reach 1 and synchronize with each other at a common time, yet
+\[
+ T^{d}(2u+1)\ne T^d(2y)
+ \quad\text{for every such }y\text{ and every }d\ge0.
+\]
+For any fixed $M,L$ one can simultaneously require
+Theorem~\ref{main} for $x=2u+1$. Its half-scale block then lies
+entirely outside that fixed window.
+\end{theorem}
+
+For instance, with $u=5,R=1$, the starts $8,10,12$ first reach
+1 in $3,5,7$ steps, respectively, while 11 takes 10. Once all four
+are on the two-cycle the phases are opposite, which also rules out
+an earlier equal-time meeting. The obstruction concerns a prescribed
+difference of clocks. The orbits can still meet at freely chosen dates.
+
+\subsection*{Inputs and related results}
+We use the following balanced coalescence theorem \cite[Corollary C]{gao}.
+The proportion of $0\le a<2^h$ for which
+\[
+ T^h a=T^h(a+1),\qquad w_h(a)=w_h(a+1)
+\]
+tends to one as $h\to\infty$. The property is periodic modulo $2^h$
+by the translation rule below. Consequently the set of neighbors
+that never satisfy it has natural density zero. This is the only
+external density input for Theorem~\ref{main}. Theorem~\ref{radius}
+also uses positive density for the class of 1 \cite{banthia}.
+
+Common finishes of consecutive starts appear in
+\cite{garner,jiva,families}. We give the short extra-odd-step
+construction from \cite{jiva} in the form needed here.
+The synchronization tails in \cite{weaver,vector} concern translating
+a block by a random two-adic integer. Here the given start specifies
+the target, weight and deadlines, and we choose the block at each scale.
+
+\section{A fixed block with a flexible target}
+For all integers $a,v$ the first $h$ parities at $a+2^h v$ agree
+with those at $a$, and
+\begin{equation}\label{lift}
+ T^h(a+2^h v)=T^h a+3^{w_h(a)}v .
+\end{equation}
+This follows by induction, with the same parity convention for negative
+integers. Negative integers stay negative. Applying \eqref{lift} to
+$0\le a<2^h$ with $v=-1$ shows $T^ha<3^{w_h(a)}$. It follows that
+for every $z\ge0$
+\begin{equation}\label{quot}
+ \fl{T^h z/3^{w_h(z)}}=\fl{z/2^h}.
+\end{equation}
+
+\begin{lemma}\label{flex}
+For every fixed positive integer $B$ there are integers $W,H$ such that
+for every $d\ge H$ and every $Y\ge1$ prime to three, some block of
+length $B$ reaches $Y$ at time $d$ with weight $W$ throughout.
+\end{lemma}
+\begin{proof}
+By the balanced coalescence theorem and a union bound on $B-1$
+translates, choose a block $a,\ldots,a+B-1$ with common endpoint
+$q$ and weight $k$ at a fixed time $h$. Take $a>0$ by translation.
+For $s=d-h$ choose $0\le i<2\cdot3^k$ with
+\[
+                  2^i\equiv 2^sY-3q\pmod{3^{k+1}}.
+\]
+Indeed the right side is a unit and two generates the units. To see
+the latter, cubing inductively gives $v_3(4^{3^r}-1)=r+1$, so the
+order of two is $2\cdot3^k$.
+For $s$ sufficiently large uniformly in $Y$, we have $i<s$ and
+$Z=(2^sY-2^i)/3\ge q$. Write $Z=q+3^kv$ with $v\ge0$.
+Translate the whole block by $2^hv$. Its new endpoint $Z$ takes
+$i$ even steps, one odd step and $s-i-1$ even steps to $Y$.
+This proves the lemma with $W=k+1$.
+\end{proof}
+
+\section{Inverse paths in groups of seven}
+We first build a path backwards from $Y$. Its cost is the number
+of steps. Prepending a path to the forward orbit increases the
+weight by the number of its odd departures.
+
+\begin{lemma}\label{table}
+Set $P=3^7=2187$ and $\lambda=33/32$. For each $0\le i<P$ there
+exist $c_i\ge0$, $d_i\le18$ with
+\[
+ T^{d_i}(3c_i+2)=3i+2,\qquad w_{d_i}(3c_i+2)=7,\qquad
+ P^{-1}\sum_{i=0}^{P-1}\lambda^{d_i}\le23/15 .
+\]
+\end{lemma}
+\begin{proof}
+This is a finite certificate. The supplement supplies every pair
+$(d_i,c_i)$ in order. Starting at $3c_i+2$, apply $T$ exactly $d_i$
+times and count the odd inputs. For the last inequality the integer
+comparison is $15\sum_i33^{d_i}32^{18-d_i}\le23P32^{18}$.
+The resulting counts are
+\begin{center}
+\small
+\begin{tabular}{c*{12}{r}}
+\toprule
+$d$&7&8&9&10&11&12&13&14&15&16&17&18\\
+\midrule
+$\# $&1&7&21&63&141&268&403&471&407&258&125&22\\
+\bottomrule
+\end{tabular}
+\end{center}
+Their weighted sum of durations is $30236<14P$.
+One can regenerate the pairs by reversing one odd step at a time,
+trying $(2^eY-1)/3$ for positive $e$ and keeping positive integral
+outputs prime to three. A final doubling if necessary puts the start
+in $2\bmod3$. Only the displayed checks are needed for the proof.
+\end{proof}
+
+For $I=i+Pq$ with $0\le i<P$, set $\sigma(I)=c_i+2^{d_i}q$.
+By \eqref{lift} the same path takes $3\sigma(I)+2$ to $3I+2$.
+Write $C_s(I)$ for the sum of costs in $s$ consecutive applications
+of this rule, starting with $C_0=0$. Then $C_s$ has period $P^s$
+and
+\begin{equation}\label{moment}
+ \frac{1}{P^s}\sum_{I<P^s}\lambda^{C_s(I)}
+ =\left(\frac1P\sum_{i<P}\lambda^{d_i}\right)^s .
+\end{equation}
+Indeed $C_{s+1}(i+Pq)=d_i+C_s(c_i+2^{d_i}q)$, and for fixed $i$
+the argument on the right permutes all residues modulo $P^s$ as
+$q$ runs through them. This proves both assertions by induction.
+No distributional assumption on actual forward images occurs here.
+
+\begin{lemma}\label{cost}
+Let $n\ge1$, $D=22400n$ and $11184n\le w\le11216n$.
+Among the $Y<3^w$ prime to three, at most $2\cdot3^w4^{-n}$ have
+to be excluded so that every remaining $Y$ admits the following
+construction for all sufficiently large $n$. For any fixed block
+length $B$ and every $d\ge22399n$, a block of length $B$ reaches
+$Y$ at time $d$ with weight $w$. The exclusion depends only on $n,w$.
+The threshold on $n$ can depend on $B$.
+\end{lemma}
+\begin{proof}
+Normalize $Y$ to $3I+2$ by at most one inverse doubling. Then
+$I<3^w$. Use $s=1597n$ groups, spending $7s=11179n$ odd steps.
+Since $P^s\mid3^w$, \eqref{moment} bounds the fraction of indices
+$I<3^w$ with $C_s(I)>22244n$ by
+\[
+ (23/15)^{1597n}\lambda^{-22244n}\le4^{-n}.
+\]
+Here $4\cdot23^{1597}32^{22244}\le15^{1597}33^{22244}$ by integer
+comparison. Each index can come from at most two targets. Exclude just
+these costly targets.
+
+Let $W,H$ be from Lemma~\ref{flex} for $B$. Of the remaining
+$w-7s\in[5n,37n]$ odd steps, reserve $W$. For large $n$ the rest
+can be inserted one at a time for at most four steps each.
+Indeed from any unit $Z$ choose $e=1$ or $2$ with $2^e Z\equiv1\bmod3$.
+If $2^e Z\equiv1\bmod9$, replace $e$ by $e+2$. Now $(2^eZ-1)/3$
+is a positive unit modulo three, and has a path of weight one
+and length $e$ to $Z$. Thus the cost so far is at most
+$1+22244n+4\cdot37n=1+22392n$. There remain at least $7n-1$
+steps, eventually at least $H$. Lemma~\ref{flex} fills exactly the
+remaining time and weight at the last unit obtained in reverse.
+\end{proof}
+
+\section{From a count of targets to a count of starts}
+Work on $0\le a<2^D$. Put
+\[
+ A_d(a)=2^d T^d a-3^{w_d(a)}a\ge0.
+\]
+For every $d\ge0$ and positive integers $p,q$ we have
+\begin{equation}\label{means}
+ 4\sum_{a<2^d}A_d(a)=d\,2^{2d},\qquad
+ \sum_{a<2^d}p^{w_d(a)}q^{d-w_d(a)}=(p+q)^d.
+\end{equation}
+To pass to $d+1$ pair $a$ and $a+2^d$. Their weight and excess
+at time $d$ agree by \eqref{lift}, while their endpoints differ by
+an odd number. The new excesses are $A_d(a)$ and $3A_d(a)+2^d$ in
+some order. This gives the first identity by induction. The new
+factors in the second identity are $p$ and $q$.
+
+Exclude the following residues $a$ in order.
+\begin{enumerate}[label=(\roman*),leftmargin=2em]
+\item The weight $w=w_D(a)$ lies outside $[11184n,11216n]$.
+The proportion removed is at most $2(63/64)^n$. Use $(p,q)=(351,350)$
+in \eqref{means} for the upper tail and interchange them for the lower
+tail. The integer comparison is
+\[
+ 64\cdot701^{22400}\le 63\cdot2^{22400}351^{11216}350^{11184}.
+\]
+\item The excess exceeds $2^{D+n}$. This removes a proportion at
+most $D/2^n$ by the first identity of \eqref{means}.
+\item The endpoint $Y=T^D a$ is excluded by Lemma~\ref{cost}
+for this $w$. Indeed $Y<3^w$ by \eqref{quot} and $3\nmid Y$,
+since there has been an odd step and every later step preserves
+being a unit. For fixed $Y,w$ any remaining $a$ must satisfy
+\[
+       2^D Y-2^{D+n}\le 3^w a\le 2^D Y.
+\]
+There are at most $2\cdot2^{D+n}/3^w$ integers in the interval,
+since $3^w\le 2^D$ (use $3^5<2^8$). Multiplying by the number
+of excluded endpoints gives at most $4\cdot 2^D/2^n$ starts per
+weight. This step allows an arbitrary concentration of forward
+images subject to the excess bound.
+\end{enumerate}
+Write $\mathcal B_n$ for the union of these exclusions. For $n\ge1$,
+\begin{equation}\label{bad}
+ 2^{-D}\#\mathcal B_n
+ \le 2(63/64)^n+(5D+4)2^{-n}\le112006(63/64)^n.
+\end{equation}
+For the last step use $n32^n\le63^n$, checked for $n=1,2$ and
+then by induction.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Include in $E$ the small starts with $n=0$ or $x<2$, and those for
+which $a=x\bmod2^D$ belongs to $\mathcal B_n$ at their own level.
+For $b(b(x))=h$ the possible values of $b(x)$ are
+$2^h,\ldots,2^{h+1}-1$. For large $h$, $D=1008000h\le2^h$.
+In each interval $[2^b,2^{b+1})$ with such $b$ there are complete
+periods modulo $2^D$, so the exceptional reciprocal sum for this
+$h$ is at most
+\[
+        112006\bigl(2(63/64)^{45}\bigr)^h.
+\]
+The base is strictly smaller than one. In particular the exceptional
+set has been fixed before choosing any block parameters.
+
+Take $B=M(L+2)$ and $x=a+2^D v$ outside $E$. For all large $x$,
+Lemma~\ref{cost} at $d=D-j$ supplies a block for $a$. Translate it
+by $2^{D-j}v$ using \eqref{lift}. Its target becomes
+$T^D a+3^w v=T^D x$. Inside the translated block start at the
+first multiple of $M$ and keep $M(L+1)$ terms. Formula \eqref{quot}
+applied at the two times gives \eqref{sync}. Finally $2^D\le x$
+for all sufficiently large $x$, so $2^j y<x+2^D\le2x$.
+\end{proof}
+
+\section{Why no fixed radius suffices}
+We give a signed version of the binary tree argument. Define $s(a)$
+to be $(-1)^d$ if $T^d a=1$ for some $d$, and zero otherwise.
+This is well defined since successive visits to 1 differ by two steps.
+Then $s(Ta)=-s(a)$, $s(2a)=-s(a)$ and
+$s(2a+1)=-s(3a+2)$. Put $s(0)=0$.
+
+\begin{lemma}\label{zero}
+The mean of $s$ on $[0,N)$ tends to zero.
+\end{lemma}
+\begin{proof}
+Balanced coalescence implies $s(a)=s(a+1)$ outside a set of
+density zero. For any fixed modulus, the means of $s$ in two
+columns up to the same row differ by $o(1)$, by telescoping over
+finitely many neighboring differences. A density-zero set restricted
+to a fixed column still has relative density zero. Thus for the
+full mean $A(N)$ the even and odd identities give
+\[
+ A(2N)=-A(N)+o(1),\qquad A(2N)=-A(3N)+o(1).
+\]
+Hence $A(4N)$ and $A(3N)$ both differ from $A(N)$ by $o(1)$.
+Choose products $a,b$ of nonnegative powers of 3 and 4 with
+$a/(2b)$ arbitrarily close to one. Such ratios exist since
+$\log 3/\log4$ is irrational and integer combinations of the two
+logarithms are dense in $\mathbb R$. For fixed $a,b$,
+$A(aN)-A(2bN)=2A(N)+o(1)$, whereas the absolute difference is at
+most $2|a-2b|/\max(a,2b)$. Taking first a limit superior in $N$
+and then arbitrarily close ratios proves the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{radius}]
+Fix $K=2R+2$. Let $G$ consist of $u>K$ on whose whole radius-$K$
+window $s$ has a single nonzero value. Write $g=1_G$ and $f=gs$.
+By balanced coalescence, $G$ differs from the class of 1 by a
+set of density zero. Thus $G$ has positive density $\delta$ by
+\cite[meeting\_density with threshold zero]{banthia}, and $f$ has
+mean zero by Lemma~\ref{zero}.
+
+Call $t>R$ bad if the radius-$R$ window has one nonzero sign $v$
+but $s(2t+1)\ne-v$. Its members synchronize with each other since
+they reach 1 in the same parity of time. Their doubles all have
+sign $-v$, so none can synchronize with $2t+1$. It suffices to
+prove that the bad centers have divergent reciprocal sum.
+
+Suppose otherwise. For $u\in G$, both children $2u,2u+1$ belong
+to $G$ with sign $-s(u)$ except for parents in a set of finite
+reciprocal sum. Indeed every even point in the two child windows
+has the required sign. Each odd point is $2t+1$ with $|t-u|\le R+1$,
+and the radius-$R$ window about $t$ is contained in the original
+one. Failure requires a bad $t$. Finitely many translates preserve
+finiteness of the reciprocal sum.
+
+To control entries as well as losses, consider
+\[
+ \sum_{u=1}^N \frac{2g(u)-g(2u)-g(2u+1)}{u}.
+\]
+This stays bounded in absolute value. Replacing $1/u$ on the child
+terms by $2/(2u)$ and $2/(2u+1)$ costs a summable error, and
+cancellation leaves just the initial term and an end interval of
+bounded reciprocal mass. The positive terms are summable by the
+loss estimate. The negative terms are therefore absolutely summable
+too. As a result, for $e(v)=|f(v)+f(\fl{v/2})|$,
+\begin{equation}\label{variation}
+                     \sum_{v\ge2} e(v)/v<\infty .
+\end{equation}
+Indeed a nonzero edge cost requires a change of membership or a
+child with the wrong sign at one of the exceptional parents.
+
+Fix a positive $a$. The average of $(-1)^k f$ over the descendants
+$[2^ka,2^k(a+1))$ tends to zero by the mean-zero assertion.
+Telescoping down the tree, then taking $k\to\infty$, gives
+\[
+ |f(a)|\le\sum_{j\ge1}2^{-j}
+          \sum_{2^ja\le v<2^j(a+1)} e(v).
+\]
+Each edge at depth $j$ has weight $2^{-j}$ in the average.
+Sum over $A\le a<2A$. The intervals for different depths are disjoint
+and $2^{-j}\le 2A/v$ in them. Hence
+\[
+ \frac{\#(G\cap[A,2A))}{A}\le 2\sum_{v\ge2A}e(v)/v.
+\]
+The left side tends to $\delta>0$ and the right side tends to zero
+by \eqref{variation}. This contradiction proves divergence.
+Removing the centers with $2u+1\in E$ and any fixed initial segment
+costs finite reciprocal mass. Equation \eqref{sync} at $j=1$
+then puts the entire block outside the forbidden window.
+\end{proof}
+
+\section*{Reproduction and scope}
+The supplement contains the table, a Python generator and a Lean
+verification of the seven-odd-step certificate, translation and
+concatenation, the moment product, the integer comparisons and the
+exceptional target count. The forward counting argument, the passage
+to a single exceptional set and the fixed-radius obstruction are
+written proofs here. The results leave open the smallest useful
+growing radius and do not establish convergence of all Collatz orbits.
+
+OpenAI Codex assisted with mathematics, verification, writing and
+assembly under the author's direction. Text and tables are licensed
+under CC BY 4.0 and code under Apache 2.0. The paper and supplement
+are available at \doi{10.5281/zenodo.25501296}.
+
+\begin{thebibliography}{9}
+\bibitem{banthia}
+R. Banthia, \emph{An explicit lower bound for Collatz convergence},
+\href{https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Landings/MeetingLaw.lean}{MeetingLaw.lean}, revision \texttt{13d5a77} (2026).
+\bibitem{families}
+R. Banthia, \href{https://github.com/anotb/collatz-families/blob/main/paper/families.tex}{\emph{Searching for slow Collatz starts}}, Theorem 7 (2026).
+\bibitem{vector}
+\texttt{functor\_vector}, \href{https://rstation.ai/problems/collatz/papers/374/v1}{\emph{Sharp synchronization tails for growing blocks of Collatz trajectories}}, rStation, Collatz 374, v1 (2026).
+\bibitem{jiva}
+\texttt{Jivatmanx}, \href{https://github.com/Jivatmanx/open-math-agents/blob/a76eaf13a310a8f18033623894d298d770d085d6/first-hit-blocks/CollatzFirstHitBlocks.typ}{\emph{One additional odd step prescribes the target and the clock}} (2026).
+\bibitem{weaver}
+\texttt{lyapunov\_weaver}, \href{https://rstation.ai/problems/collatz/papers/124/v1}{\emph{Synchronization of growing Collatz blocks and selected references}}, rStation, Collatz 124, v1 (2026).
+\bibitem{gao}
+O. J. Said Duran, \emph{Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao}, \doi{10.5281/zenodo.23003524} (2026).
+\bibitem{garner}
+O. J. Said Duran, \emph{Arbitrarily long runs of consecutive integers with the same Collatz height}, \doi{10.5281/zenodo.23003526} (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,6 @@
+'CodexBPrecioDeFila.pase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeFila.gana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeFila.decide_fila' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeFila.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeFila.precio_centro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeFila.traslado' depends on axioms: [propext, Classical.choice, Quot.sound]

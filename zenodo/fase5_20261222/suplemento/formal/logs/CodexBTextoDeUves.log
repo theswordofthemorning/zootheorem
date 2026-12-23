@@ -1,0 +1,3 @@
+'CodexBTextoDeUves.salida_de' does not depend on any axioms
+'CodexBTextoDeUves.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTextoDeUves.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]

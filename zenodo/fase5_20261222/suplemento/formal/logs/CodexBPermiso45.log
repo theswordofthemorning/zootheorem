@@ -1,0 +1,3 @@
+'CodexBPermiso45.por_corte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPermiso45.termina' depends on axioms: [propext, Quot.sound]
+'CodexBPermiso45.basta' depends on axioms: [propext, Classical.choice, Quot.sound]

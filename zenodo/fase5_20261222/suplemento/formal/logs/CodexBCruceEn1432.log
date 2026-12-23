@@ -1,0 +1,4 @@
+'CodexBCruceEn1432.red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceEn1432.padres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceEn1432.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruceEn1432.tres' depends on axioms: [propext, Classical.choice, Quot.sound]

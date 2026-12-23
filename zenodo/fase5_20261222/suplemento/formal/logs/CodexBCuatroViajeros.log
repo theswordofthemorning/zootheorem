@@ -1,0 +1,4 @@
+'CodexBCuatroViajeros.resuelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroViajeros.quita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroViajeros.frente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroViajeros.lado' depends on axioms: [propext, Classical.choice, Quot.sound]

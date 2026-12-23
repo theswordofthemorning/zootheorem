@@ -1,0 +1,5 @@
+'CodexBPadresAltos.sin_repeticiones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresAltos.cuenta' does not depend on any axioms
+'CodexBPadresAltos.distintas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadresAltos.filtro' depends on axioms: [propext, Quot.sound]
+'CodexBPadresAltos.todas' depends on axioms: [propext, Quot.sound]

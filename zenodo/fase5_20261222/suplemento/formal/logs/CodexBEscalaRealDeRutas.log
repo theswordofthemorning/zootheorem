@@ -1,0 +1,3 @@
+'CodexBEscalaRealDeRutas.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaRealDeRutas.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaRealDeRutas.dos_cotas' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBCertificaExpansion.partes' depends on axioms: [propext]
+'CodexBCertificaExpansion.todas' depends on axioms: [propext, Quot.sound]

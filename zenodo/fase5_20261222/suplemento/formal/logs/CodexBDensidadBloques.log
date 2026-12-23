@@ -1,0 +1,4 @@
+'CodexBDensidadBloques.diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadBloques.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadBloques.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadBloques.todo' depends on axioms: [propext, Classical.choice, Quot.sound]

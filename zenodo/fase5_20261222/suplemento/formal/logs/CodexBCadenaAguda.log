@@ -1,0 +1,7 @@
+'CodexBCadenaAguda.datos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.baja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.sube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.posibles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAguda.muestra' depends on axioms: [propext, Classical.choice, Quot.sound]

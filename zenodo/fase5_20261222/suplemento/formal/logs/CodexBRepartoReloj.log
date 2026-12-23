@@ -1,0 +1,4 @@
+'CodexBRepartoReloj.siguiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.progresiones' depends on axioms: [propext, Classical.choice, Quot.sound]

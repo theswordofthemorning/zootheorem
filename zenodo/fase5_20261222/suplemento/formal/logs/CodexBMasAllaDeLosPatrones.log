@@ -1,0 +1,5 @@
+'CodexBMasAllaDeLosPatrones.tarde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMasAllaDeLosPatrones.exacta_sin_marca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMasAllaDeLosPatrones.lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMasAllaDeLosPatrones.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMasAllaDeLosPatrones.descarta' depends on axioms: [propext, Classical.choice, Quot.sound]

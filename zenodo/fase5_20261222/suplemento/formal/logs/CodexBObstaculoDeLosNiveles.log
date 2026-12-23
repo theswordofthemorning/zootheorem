@@ -1,0 +1,3 @@
+'CodexBObstaculoDeLosNiveles.alcanza' depends on axioms: [propext, Quot.sound]
+'CodexBObstaculoDeLosNiveles.corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBObstaculoDeLosNiveles.necesario' depends on axioms: [propext, Classical.choice, Quot.sound]

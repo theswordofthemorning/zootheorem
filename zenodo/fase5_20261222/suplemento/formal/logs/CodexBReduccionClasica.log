@@ -1,0 +1,5 @@
+'CodexBReduccionClasica.recorta' depends on axioms: [propext, Quot.sound]
+'CodexBReduccionClasica.alarga' depends on axioms: [propext, Quot.sound]
+'CodexBReduccionClasica.clasica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReduccionClasica.cuatro' depends on axioms: [propext]
+'CodexBReduccionClasica.seis' depends on axioms: [propext]

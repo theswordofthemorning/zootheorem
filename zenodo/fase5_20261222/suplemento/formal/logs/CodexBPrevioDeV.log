@@ -1,0 +1,4 @@
+'CodexBPrevioDeV.primera' depends on axioms: [propext, Quot.sound]
+'CodexBPrevioDeV.segunda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrevioDeV.corta_imposible' depends on axioms: [propext, Quot.sound]
+'CodexBPrevioDeV.tres' depends on axioms: [propext, Classical.choice, Quot.sound]

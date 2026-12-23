@@ -1,0 +1,3 @@
+'CodexBDatosDeUnaRuta.cuenta_fallos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosDeUnaRuta.propaga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosDeUnaRuta.nivel' depends on axioms: [propext, Classical.choice, Quot.sound]

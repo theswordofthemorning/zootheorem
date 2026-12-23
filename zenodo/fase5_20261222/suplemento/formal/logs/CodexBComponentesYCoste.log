@@ -1,0 +1,5 @@
+'CodexBComponentesYCoste.caben' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponentesYCoste.exactas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponentesYCoste.omite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponentesYCoste.coste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponentesYCoste.sin_restriccion' depends on axioms: [propext, Classical.choice, Quot.sound]

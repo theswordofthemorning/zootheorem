@@ -1,0 +1,3 @@
+'CodexBSinTabla17.falla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinTabla17.ventana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinTabla17.combinada' depends on axioms: [propext, Classical.choice, Quot.sound]

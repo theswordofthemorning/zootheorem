@@ -1,0 +1,3 @@
+'CodexBCambiaTresSiete.verificada' depends on axioms: [propext, Quot.sound]
+'CodexBCambiaTresSiete.cambia' depends on axioms: [propext, Quot.sound]
+'CodexBCambiaTresSiete.reemplaza' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBMinimoPorDescenso.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoPorDescenso.unico' does not depend on any axioms
+'CodexBMinimoPorDescenso.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoPorDescenso.por_raiz' depends on axioms: [propext, Classical.choice, Quot.sound]

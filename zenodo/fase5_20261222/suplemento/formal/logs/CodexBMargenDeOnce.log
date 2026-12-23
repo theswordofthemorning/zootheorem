@@ -1,0 +1,4 @@
+'CodexBMargenDeOnce.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenDeOnce.ruta' depends on axioms: [propext, Quot.sound]
+'CodexBMargenDeOnce.compara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenDeOnce.otro' depends on axioms: [propext, Classical.choice, Quot.sound]

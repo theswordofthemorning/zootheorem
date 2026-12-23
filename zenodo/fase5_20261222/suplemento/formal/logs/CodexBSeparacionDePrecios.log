@@ -1,0 +1,5 @@
+'CodexBSeparacionDePrecios.fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparacionDePrecios.adelanto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparacionDePrecios.orden' depends on axioms: [propext, Quot.sound]
+'CodexBSeparacionDePrecios.margen' depends on axioms: [propext]
+'CodexBSeparacionDePrecios.alta' depends on axioms: [propext, Classical.choice, Quot.sound]

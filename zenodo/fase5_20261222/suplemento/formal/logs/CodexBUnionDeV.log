@@ -1,0 +1,6 @@
+'CodexBUnionDeV.primera' depends on axioms: [propext, Quot.sound]
+'CodexBUnionDeV.vecinos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnionDeV.dosV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnionDeV.enlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnionDeV.une' depends on axioms: [propext, Quot.sound]
+'CodexBUnionDeV.reemplaza' depends on axioms: [propext, Quot.sound]

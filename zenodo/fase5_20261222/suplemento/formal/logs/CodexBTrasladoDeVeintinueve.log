@@ -1,0 +1,5 @@
+'CodexBTrasladoDeVeintinueve.exponente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTrasladoDeVeintinueve.movido' depends on axioms: [propext, Quot.sound]
+'CodexBTrasladoDeVeintinueve.lado' depends on axioms: [propext, Quot.sound]
+'CodexBTrasladoDeVeintinueve.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTrasladoDeVeintinueve.ruta' depends on axioms: [propext, Classical.choice, Quot.sound]

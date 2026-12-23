@@ -1,0 +1,4 @@
+'CodexBCifrasMargen.limites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCifrasMargen.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCifrasMargen.bajo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCifrasMargen.sobre' depends on axioms: [propext, Classical.choice, Quot.sound]

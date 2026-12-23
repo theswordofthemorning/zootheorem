@@ -1,0 +1,3 @@
+'CodexBPreimagenesConRelevo.visita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPreimagenesConRelevo.cardinal_entero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPreimagenesConRelevo.pertenece' depends on axioms: [propext, Classical.choice, Quot.sound]

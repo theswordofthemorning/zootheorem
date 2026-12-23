@@ -1,0 +1,2 @@
+'CodexBTransportaVeintiocho.divide' depends on axioms: [propext, Quot.sound]
+'CodexBTransportaVeintiocho.transfiere' depends on axioms: [propext, Classical.choice, Quot.sound]

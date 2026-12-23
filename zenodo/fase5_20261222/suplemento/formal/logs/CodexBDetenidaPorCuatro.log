@@ -1,0 +1,3 @@
+'CodexBDetenidaPorCuatro.cuatro' depends on axioms: [propext, Quot.sound]
+'CodexBDetenidaPorCuatro.termina' depends on axioms: [propext, Quot.sound]
+'CodexBDetenidaPorCuatro.conserva' depends on axioms: [propext, Quot.sound]

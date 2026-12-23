@@ -1,0 +1,4 @@
+'CodexBAlcanceDeUnRelevo.temprano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlcanceDeUnRelevo.gana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlcanceDeUnRelevo.extiende' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlcanceDeUnRelevo.domina' depends on axioms: [propext, Classical.choice, Quot.sound]

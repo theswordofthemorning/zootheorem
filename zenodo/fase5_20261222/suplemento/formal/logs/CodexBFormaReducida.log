@@ -1,0 +1,6 @@
+'CodexBFormaReducida.baja' depends on axioms: [propext, Quot.sound]
+'CodexBFormaReducida.alinea' depends on axioms: [propext, Quot.sound]
+'CodexBFormaReducida.separacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFormaReducida.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFormaReducida.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFormaReducida.mismo_paso' depends on axioms: [propext, Classical.choice, Quot.sound]

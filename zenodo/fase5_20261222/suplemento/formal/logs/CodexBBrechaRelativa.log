@@ -1,0 +1,5 @@
+'CodexBBrechaRelativa.corta' depends on axioms: [propext]
+'CodexBBrechaRelativa.par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBrechaRelativa.correcta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBrechaRelativa.verificada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBrechaRelativa.general' depends on axioms: [propext, Classical.choice, Quot.sound]

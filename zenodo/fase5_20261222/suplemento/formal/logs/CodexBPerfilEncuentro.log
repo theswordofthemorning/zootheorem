@@ -1,0 +1,2 @@
+'CodexBPerfilEncuentro.construye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerfilEncuentro.perfil' depends on axioms: [propext, Classical.choice, Quot.sound]

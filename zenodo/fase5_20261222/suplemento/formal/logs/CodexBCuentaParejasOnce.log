@@ -1,0 +1,4 @@
+'CodexBCuentaParejasOnce.pleno' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaParejasOnce.excepcion' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaParejasOnce.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaParejasOnce.cantidad' depends on axioms: [propext]

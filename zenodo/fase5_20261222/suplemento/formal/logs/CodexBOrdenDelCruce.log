@@ -1,0 +1,4 @@
+'CodexBOrdenDelCruce.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDelCruce.siete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDelCruce.nueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenDelCruce.completo' depends on axioms: [propext, Classical.choice, Quot.sound]

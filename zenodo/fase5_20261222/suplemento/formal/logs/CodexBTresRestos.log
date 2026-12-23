@@ -1,0 +1,3 @@
+'CodexBTresRestos.cero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresRestos.uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresRestos.dos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBEscalasPeriodo.estrecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalasPeriodo.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]

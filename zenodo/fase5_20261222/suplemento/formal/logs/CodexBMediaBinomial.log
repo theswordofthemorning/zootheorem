@@ -1,0 +1,5 @@
+'CodexBMediaBinomial.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaBinomial.raiz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaBinomial.bordes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaBinomial.coste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaBinomial.bloque' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'CodexBSocioUnico.inicio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSocioUnico.construye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSocioUnico.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSocioUnico.antes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSocioUnico.nivel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSocioUnico.unica' depends on axioms: [propext, Classical.choice, Quot.sound]

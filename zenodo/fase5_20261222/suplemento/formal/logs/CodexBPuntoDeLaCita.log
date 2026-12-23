@@ -1,0 +1,2 @@
+'CodexBPuntoDeLaCita.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuntoDeLaCita.primera' depends on axioms: [propext, Classical.choice, Quot.sound]

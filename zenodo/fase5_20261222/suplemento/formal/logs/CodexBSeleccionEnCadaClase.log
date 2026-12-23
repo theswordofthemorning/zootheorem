@@ -1,0 +1,3 @@
+'CodexBSeleccionEnCadaClase.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeleccionEnCadaClase.condicionada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeleccionEnCadaClase.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]

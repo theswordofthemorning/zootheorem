@@ -1,0 +1,4 @@
+'CodexBRelojesFinitos.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesFinitos.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesFinitos.fraccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesFinitos.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

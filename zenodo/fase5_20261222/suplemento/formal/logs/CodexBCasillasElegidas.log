@@ -1,0 +1,4 @@
+'CodexBCasillasElegidas.entrega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasillasElegidas.enlaza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasillasElegidas.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasillasElegidas.acotada' depends on axioms: [propext, Classical.choice, Quot.sound]

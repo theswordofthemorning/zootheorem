@@ -1,0 +1,5 @@
+'CodexBRelojesComoDatos.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesComoDatos.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesComoDatos.primero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesComoDatos.segundo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojesComoDatos.predice' depends on axioms: [propext, Classical.choice, Quot.sound]

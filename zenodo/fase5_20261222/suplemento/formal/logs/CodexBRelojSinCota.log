@@ -1,0 +1,4 @@
+'CodexBRelojSinCota.una_direccion' depends on axioms: [propext]
+'CodexBRelojSinCota.donde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojSinCota.distingue' does not depend on any axioms
+'CodexBRelojSinCota.visitante' depends on axioms: [propext, Classical.choice, Quot.sound]

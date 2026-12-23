@@ -1,0 +1,5 @@
+'CodexBCopiaDeUnGrupo.lados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDeUnGrupo.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDeUnGrupo.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDeUnGrupo.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDeUnGrupo.separa' depends on axioms: [propext, Classical.choice, Quot.sound]

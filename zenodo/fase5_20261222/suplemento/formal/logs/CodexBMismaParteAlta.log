@@ -1,0 +1,5 @@
+'CodexBMismaParteAlta.arriba' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismaParteAlta.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismaParteAlta.sube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismaParteAlta.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismaParteAlta.entrega' depends on axioms: [propext, Classical.choice, Quot.sound]

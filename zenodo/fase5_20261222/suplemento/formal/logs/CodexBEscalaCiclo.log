@@ -1,0 +1,4 @@
+'CodexBEscalaCiclo.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaCiclo.estima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaCiclo.ciclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalaCiclo.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'CodexBMenorPaso.recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorPaso.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorPaso.unica' depends on axioms: [propext]
+'CodexBMenorPaso.inferior' depends on axioms: [propext, Quot.sound]
+'CodexBMenorPaso.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorPaso.largo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'CodexBComprobacionDeCita.extrae' depends on axioms: [propext, Quot.sound]

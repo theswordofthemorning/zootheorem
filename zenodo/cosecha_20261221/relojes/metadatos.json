@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Said Duran, Omar Javier",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "title": "Relative clock residues within Collatz meeting classes",
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-21",
+    "subjects": [
+      {
+        "subject": "Collatz conjecture"
+      },
+      {
+        "subject": "natural density"
+      },
+      {
+        "subject": "arithmetic progressions"
+      },
+      {
+        "subject": "synchronization"
+      },
+      {
+        "subject": "finite groups"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "version": "1",
+    "rights": [
+      {
+        "id": "cc-by-4.0",
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        },
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "props": {
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "scheme": "spdx"
+        }
+      },
+      {
+        "id": "apache-2.0",
+        "title": {
+          "en": "Apache License 2.0"
+        },
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "props": {
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "<p>Fix a positive integer z and consider starts whose Collatz orbits meet the orbit of z at possibly different times. The difference of the division and odd-step counts is uniformly distributed in every finite quotient in which returns of z have zero image. The limiting proportions are taken within the meeting class on any fixed arithmetic progression.</p>\n<p>For a clock charging one per division and c per odd step, the fraction synchronizing with z in an eventual cycle with counts H and W is 1/(H+cW). In the class of 1, requiring finitely many clocks gives the reciprocal of the least common multiple of their costs c+2. Requiring every clock gives density zero. The proof uses balanced coalescence and the meeting density theorem of Banthia.</p>\n<p>The supplement includes the manuscript source, a Lean proof of the scalar comparison lemma under its stated hypotheses, and Python checks of the examples through 65536. The finite group proof and its application to orbits are given in the paper.</p>\n<p>OpenAI Codex assisted with mathematics, verification and writing under the author's direction. Text and tables are licensed under CC BY 4.0. Code is licensed under Apache 2.0.</p>"
+  }
+}

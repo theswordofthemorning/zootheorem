@@ -1,0 +1,2 @@
+'CodexBCuentaHastaElCorte.recurre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaHastaElCorte.cota_indice' depends on axioms: [propext, Classical.choice, Quot.sound]

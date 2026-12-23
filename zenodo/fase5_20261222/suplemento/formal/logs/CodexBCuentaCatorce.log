@@ -1,0 +1,4 @@
+'CodexBCuentaCatorce.datos' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaCatorce.distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaCatorce.cantidad' depends on axioms: [propext]
+'CodexBCuentaCatorce.pertenece' depends on axioms: [propext, Quot.sound]

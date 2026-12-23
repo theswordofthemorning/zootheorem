@@ -1,0 +1,3 @@
+'CodexBCincoNiveles.corta_de_serie' depends on axioms: [propext, Quot.sound]
+'CodexBCincoNiveles.recibida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCincoNiveles.libre' does not depend on any axioms

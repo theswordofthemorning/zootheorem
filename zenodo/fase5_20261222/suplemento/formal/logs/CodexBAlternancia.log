@@ -1,0 +1,3 @@
+'CodexBAlternancia.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlternancia.invierte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlternancia.cero' depends on axioms: [propext, Classical.choice, Quot.sound]

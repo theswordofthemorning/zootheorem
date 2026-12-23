@@ -1,0 +1,3 @@
+'CodexBTodasLasRutas.corte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodasLasRutas.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodasLasRutas.completa' depends on axioms: [propext, Classical.choice, Quot.sound]

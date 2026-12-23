@@ -1,0 +1,7 @@
+'CodexBInventarioDePesos.cero' does not depend on any axioms
+'CodexBInventarioDePesos.uno' does not depend on any axioms
+'CodexBInventarioDePesos.tres' does not depend on any axioms
+'CodexBInventarioDePesos.seis' does not depend on any axioms
+'CodexBInventarioDePesos.siete' does not depend on any axioms
+'CodexBInventarioDePesos.cuenta' depends on axioms: [propext, Quot.sound]
+'CodexBInventarioDePesos.tamano' depends on axioms: [propext, Quot.sound]

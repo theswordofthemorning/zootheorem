@@ -1,0 +1,3 @@
+'CodexBArbolDeSalida.desarma' depends on axioms: [propext, Quot.sound]
+'CodexBArbolDeSalida.exhaustivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBArbolDeSalida.certifica' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBVSinRepetir.antepone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVSinRepetir.primera_vez' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVSinRepetir.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVSinRepetir.da' depends on axioms: [propext, Classical.choice, Quot.sound]

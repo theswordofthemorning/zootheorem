@@ -1,0 +1,4 @@
+'CodexBCruzarConV.cadena' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruzarConV.uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruzarConV.cruza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCruzarConV.certifica' depends on axioms: [propext, Classical.choice, Quot.sound]

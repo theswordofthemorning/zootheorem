@@ -1,0 +1,4 @@
+'CodexBDecisionDeLaBanda.cuenta_rechaza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDecisionDeLaBanda.falla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDecisionDeLaBanda.acierta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDecisionDeLaBanda.seguro' depends on axioms: [propext, Classical.choice, Quot.sound]

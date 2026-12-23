@@ -1,0 +1,2 @@
+'CodexBFiltroDeOrigenes.todas' depends on axioms: [propext]
+'CodexBFiltroDeOrigenes.necesaria' depends on axioms: [propext, Quot.sound]

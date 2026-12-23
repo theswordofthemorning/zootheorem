@@ -1,0 +1,5 @@
+'CodexBRedPorPrimerCorte.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedPorPrimerCorte.unica' depends on axioms: [propext, Quot.sound]
+'CodexBRedPorPrimerCorte.grupo' depends on axioms: [propext, Quot.sound]
+'CodexBRedPorPrimerCorte.menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedPorPrimerCorte.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]

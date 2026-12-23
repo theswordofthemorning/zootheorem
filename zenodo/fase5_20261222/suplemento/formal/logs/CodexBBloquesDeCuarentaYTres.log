@@ -1,0 +1,2 @@
+'CodexBBloquesDeCuarentaYTres.recupera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBloquesDeCuarentaYTres.residuos' depends on axioms: [propext, Classical.choice, Quot.sound]

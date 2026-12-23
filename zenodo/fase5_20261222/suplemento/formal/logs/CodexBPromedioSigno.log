@@ -1,0 +1,3 @@
+'CodexBPromedioSigno.kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPromedioSigno.junta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPromedioSigno.diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]

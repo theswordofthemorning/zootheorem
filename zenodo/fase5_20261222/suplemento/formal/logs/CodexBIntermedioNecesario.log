@@ -1,0 +1,3 @@
+'CodexBIntermedioNecesario.diez' depends on axioms: [propext, Quot.sound]
+'CodexBIntermedioNecesario.necesario' depends on axioms: [propext, Quot.sound]
+'CodexBIntermedioNecesario.segundo' depends on axioms: [propext, Quot.sound]

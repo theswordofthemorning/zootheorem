@@ -1,0 +1,6 @@
+'CodexBCuatroImpares.bajas' depends on axioms: [propext]
+'CodexBCuatroImpares.corte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroImpares.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroImpares.aguda' depends on axioms: [propext, Quot.sound]
+'CodexBCuatroImpares.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuatroImpares.padre' depends on axioms: [propext, Classical.choice, Quot.sound]

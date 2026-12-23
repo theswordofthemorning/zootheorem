@@ -1,0 +1,2 @@
+'CodexBCasillasMitad.por_tramos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCasillasMitad.dias' depends on axioms: [propext, Classical.choice, Quot.sound]

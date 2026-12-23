@@ -1,0 +1,3 @@
+'CodexBClasesCriticas.excluidas' depends on axioms: [propext]
+'CodexBClasesCriticas.cantidad' does not depend on any axioms
+'CodexBClasesCriticas.tritos' depends on axioms: [propext]

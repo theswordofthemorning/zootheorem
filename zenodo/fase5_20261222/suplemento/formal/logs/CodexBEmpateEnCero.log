@@ -1,0 +1,5 @@
+'CodexBEmpateEnCero.retorna' depends on axioms: [propext]
+'CodexBEmpateEnCero.genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEmpateEnCero.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEmpateEnCero.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEmpateEnCero.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBEntradasDeLosNiveles.no_corta' depends on axioms: [propext, Quot.sound]
+'CodexBEntradasDeLosNiveles.no_larga' depends on axioms: [propext, Quot.sound]
+'CodexBEntradasDeLosNiveles.sin_previo' depends on axioms: [propext, Quot.sound]

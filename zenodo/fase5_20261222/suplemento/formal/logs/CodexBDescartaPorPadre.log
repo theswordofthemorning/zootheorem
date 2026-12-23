@@ -1,0 +1,4 @@
+'CodexBDescartaPorPadre.cruce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDescartaPorPadre.recorta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDescartaPorPadre.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDescartaPorPadre.inmediato' depends on axioms: [propext, Classical.choice, Quot.sound]

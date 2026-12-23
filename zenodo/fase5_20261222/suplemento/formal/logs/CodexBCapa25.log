@@ -1,0 +1,4 @@
+'CodexBCapa25.ausente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCapa25.cubre' depends on axioms: [propext, Quot.sound]
+'CodexBCapa25.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCapa25.veinte' depends on axioms: [propext, Classical.choice, Quot.sound]

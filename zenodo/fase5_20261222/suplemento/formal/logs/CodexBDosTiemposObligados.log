@@ -1,0 +1,4 @@
+'CodexBDosTiemposObligados.origenes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosTiemposObligados.distancias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosTiemposObligados.fuerza_largo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosTiemposObligados.fuerza_corto' depends on axioms: [propext, Classical.choice, Quot.sound]

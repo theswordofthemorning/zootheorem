@@ -1,0 +1,4 @@
+'CodexBUnaUvePorFecha.altura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaUvePorFecha.franja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaUvePorFecha.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaUvePorFecha.reduccion' depends on axioms: [propext, Classical.choice, Quot.sound]

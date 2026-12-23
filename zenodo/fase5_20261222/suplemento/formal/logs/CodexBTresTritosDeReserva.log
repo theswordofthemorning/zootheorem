@@ -1,0 +1,4 @@
+'CodexBTresTritosDeReserva.dieciseis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresTritosDeReserva.anterior' depends on axioms: [propext, Quot.sound]
+'CodexBTresTritosDeReserva.elige' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTresTritosDeReserva.todas' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBCaminoNoVacio.termina' depends on axioms: [propext, Quot.sound]
+'CodexBCaminoNoVacio.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCaminoNoVacio.copia_paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCaminoNoVacio.caso' depends on axioms: [propext, Classical.choice, Quot.sound]

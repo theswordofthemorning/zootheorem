@@ -1,0 +1,6 @@
+'CodexBExcesoPar.no_sobra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExcesoPar.tabla' depends on axioms: [propext]
+'CodexBExcesoPar.cortas' depends on axioms: [propext]
+'CodexBExcesoPar.dos' depends on axioms: [propext]
+'CodexBExcesoPar.larga' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExcesoPar.especial' depends on axioms: [propext, Classical.choice, Quot.sound]

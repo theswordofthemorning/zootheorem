@@ -1,0 +1,3 @@
+'CodexBOrdenAlSepararse.lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenAlSepararse.corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenAlSepararse.cruce' depends on axioms: [propext, Classical.choice, Quot.sound]

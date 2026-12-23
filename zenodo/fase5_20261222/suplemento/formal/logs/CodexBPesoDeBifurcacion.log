@@ -1,0 +1,2 @@
+'CodexBPesoDeBifurcacion.comprueba' does not depend on any axioms
+'CodexBPesoDeBifurcacion.doce' depends on axioms: [propext, Quot.sound]

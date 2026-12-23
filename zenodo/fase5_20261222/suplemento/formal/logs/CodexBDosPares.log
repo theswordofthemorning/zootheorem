@@ -1,0 +1,4 @@
+'CodexBDosPares.dos_restantes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPares.fuerza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPares.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPares.empate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBPerdida.gana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerdida.hereda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerdida.pierde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerdida.proximidad' depends on axioms: [propext, Classical.choice, Quot.sound]

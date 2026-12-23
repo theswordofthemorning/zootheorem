@@ -1,0 +1,4 @@
+'CodexBDistanciaPotencias.corta' does not depend on any axioms
+'CodexBDistanciaPotencias.correcta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDistanciaPotencias.verificada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDistanciaPotencias.general' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBLotesDeCita.lecturas' depends on axioms: [propext]
+'CodexBLotesDeCita.todos' depends on axioms: [propext, Quot.sound]

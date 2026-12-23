@@ -1,0 +1,6 @@
+'CodexBTodosLosPadresEnCadaGrupo.coloca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosPadresEnCadaGrupo.muchos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosPadresEnCadaGrupo.en_grupo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosPadresEnCadaGrupo.dos_impares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosPadresEnCadaGrupo.un_impar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosPadresEnCadaGrupo.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBTachaVuelta.altura' depends on axioms: [propext, Quot.sound]
+'CodexBTachaVuelta.como' depends on axioms: [propext, Quot.sound]
+'CodexBTachaVuelta.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTachaVuelta.posicion' depends on axioms: [propext, Quot.sound]

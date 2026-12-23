@@ -1,0 +1,69 @@
+== Setting
+ok    6800 padres, all residues below 589824
+ok    583009/589824 = 98.84457058...%
+== [F] Floor 1: numbers
+ok    classical: C^3(196) = C^3(197) = 148
+ok    classical: C^77(27) = C^80(221) = 9232
+ok    T^3(8n+4) = T^3(8n+5) = 3n+2 for n < 10000
+== [W] Wall 1: ghosts
+ok    T^j(2^a s - 1) = 3^j 2^(a-j) s - 1 for j <= a (a < 40, s < 40)
+ok    T^16(65535) = 3^16 - 1 = 43046720
+ok    five padres of weight 16: 65535 262143 327679 458751 524287
+ok    their residues mod 9 are 6 0 7 3 1
+ok    2^16 a - 1 for a = 2,3,6,9: residues 4 2 5 8, not padres
+ok    the padres of weight 16 are exactly these five
+== [W] Wall 3: seventeen steps and fixed tables
+ok    27327, 83103, 116731 are padres
+ok    T^9(27327) = 116731 and T^7(83103) = 473303 = T^17(116731)
+ok    no padre below 83103 has a 17-step link with 83103
+ok    no padre below 27327 has a 17-step link with 27327
+ok    the three rows of the two repeatable stretches (u < 200)
+ok    factors below 3/2, 3/2 and 3/5 (u < 200)
+ok    T^17 A(n) = 42553 + 3^13 n (n < 2000)
+ok    42553 is not a padre residue
+ok    (3/2)(3/5)^3 = 81/250 < 1/2
+== [W] Wall 4: the common point at step 17
+ok    x+1 = 2^16(a+9t), T^16 x + 1 = 3^16(a+9t), T^17 x is a cut (five padres, t < 3000)
+ok    x = 65535: T^17 x = 21523360 and 2 T^17 x + 1 = 3^16
+== [W] Wall 5 and [F] floor 2: the threshold 45
+ok    x = P_156507(3204017810), y = P_551151(9386770), both padres
+ok    x reaches 1 in 219 steps of T, y in 209
+ok    T^44 x = 513801205, T^45 x = 770701808 = T^35 y
+ok    no common point of x and y within 44 steps of each
+ok    y never visits 513801205
+ok    X(0) = 2906029910779 and Y(0) = 1983849752428315
+ok    exceptional V: T^32 X = T^43 Y = Z, 3 T^28 X + 1 = T^38 Y / 2 = 16 Z (n < 500)
+ok    weights of padres 92923 and 524059 are 13 and 14
+ok    5090 padres of weight 11 or 12 (2625 + 2465)
+ok    293903667026367 and 19417308703 meet at dates 46 and 2
+ok    T^45 of 293903667026367 is Z(0); T^33 X(0) = 43688944583 = T^2 of 19417308703
+ok    the vertex of the exceptional V for n = 0 is 16 Z(0) = 1398046226656
+ok    14-step pieces P_119899(1263+2^14 n) -> P_327679(1517+3^9 n) and P_91(2^14 n) -> P_111(3^9 n), smaller start (n < 300)
+ok    1517 + 3^9 n + 47945975647 = 3^9 (2435908 + n)
+ok    six links of 45 from 327679 to 27, all through travelers
+ok    327679 and 27 meet at 20, at dates 122 and 64
+== [W] Wall 6: ten and eleven crossings
+ok    3/2 (962/1000)^10 > 1
+ok    3/2 (9631/10000)^11 < 1
+ok    3^17 / 2^27 > 0.962 and 28893/30000 = 0.9631
+ok    a 100-digit Y in padre 91: T^(27j) Y = 3 X_j + 1 for j = 1..11, X_1..X_10 in padre 327679, X_11 in padre 2715
+ok    first descent of that Y at date 298 exactly
+== [W] Wall 7: copies of a finite group
+ok    129238183968859 -> (padre 244479) -> 186523498709083 by V's in 28 and 14 steps, weights 18 and 9
+ok    the same three arrows in copies k = 0..5
+ok    terminal of copy 3 is 4209798320128979482516538609209835611
+== [F] Floor 3: the map
+ok    447, 511, 111 are padres
+ok    T^23(447) = T(511) = 767; T^35(511) = T^39(111) = 20; T^57(447) = 20
+      offsets 447-511 (22, 14), 511-111 (-4, -4), 447-111 (18, 10)
+ok    offsets add along the bridge
+ok    447 and 111 have no common point within 45 steps of each
+ok    35655, 33951, 5247 are padres
+ok    35655 first drops below itself at date 135, to 29405
+ok    T^158(35655) = 1865 = T^66(33951); T^169(35655) = 665 = T^22(5247)
+ok    loop (2,1) at 1: T^2(1) = 1 with one odd step
+ok    layer 25: for z+1 = 3^26 m (m < 400) the start 2^25 (z+1)/3^12 - 65 lies in padre 589759 and reaches z in 25 steps, 12 odd
+ok    z = 3^26 - 1 = 2541865828328: start 2^25 3^14 - 65 = 160489808068543 = P_589759(272097791)
+ok    no traveler reaches 3^26 - 1 in 1..24 steps (inverse tree)
+
+all checks passed

@@ -1,0 +1,2 @@
+'CodexBSubfamiliaConV.valida' depends on axioms: [propext, Quot.sound]
+'CodexBSubfamiliaConV.Datos.general' depends on axioms: [propext, Classical.choice, Quot.sound]

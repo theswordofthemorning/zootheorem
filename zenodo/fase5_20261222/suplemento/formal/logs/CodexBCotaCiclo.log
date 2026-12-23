@@ -1,0 +1,3 @@
+'CodexBCotaCiclo.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCotaCiclo.superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCotaCiclo.extremo' depends on axioms: [propext, Classical.choice, Quot.sound]

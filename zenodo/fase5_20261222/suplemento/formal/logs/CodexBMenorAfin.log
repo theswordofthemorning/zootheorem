@@ -1,0 +1,5 @@
+'CodexBMenorAfin.identica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorAfin.inversa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorAfin.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorAfin.decide_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenorAfin.por_fila' depends on axioms: [propext]

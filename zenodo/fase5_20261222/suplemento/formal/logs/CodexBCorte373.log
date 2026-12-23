@@ -1,0 +1,6 @@
+'CodexBCorte373.costo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorte373.extremos' depends on axioms: [propext, Quot.sound]
+'CodexBCorte373.banda5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorte373.banda16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorte373.techo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCorte373.techo_fila' depends on axioms: [propext, Classical.choice, Quot.sound]

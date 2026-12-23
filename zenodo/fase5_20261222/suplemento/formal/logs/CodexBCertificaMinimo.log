@@ -1,0 +1,3 @@
+'CodexBCertificaMinimo.fin_por_resto' depends on axioms: [propext, Quot.sound]
+'CodexBCertificaMinimo.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCertificaMinimo.doble' depends on axioms: [propext, Classical.choice, Quot.sound]

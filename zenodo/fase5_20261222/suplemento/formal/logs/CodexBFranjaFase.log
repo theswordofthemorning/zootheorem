@@ -1,0 +1,5 @@
+'CodexBFranjaFase.centro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaFase.junta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaFase.muestra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaFase.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaFase.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]

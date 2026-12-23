@@ -1,0 +1,2 @@
+'CodexBArranque.rasgo' depends on axioms: [propext, Quot.sound]
+'CodexBArranque.mayor' depends on axioms: [propext, Classical.choice, Quot.sound]

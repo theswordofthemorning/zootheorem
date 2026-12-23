@@ -1,0 +1,2 @@
+'CodexBMarcasDelCruce.tabla' depends on axioms: [propext]
+'CodexBMarcasDelCruce.separacion' depends on axioms: [propext, Quot.sound]

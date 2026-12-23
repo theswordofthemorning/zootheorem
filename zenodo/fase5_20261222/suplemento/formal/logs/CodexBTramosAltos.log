@@ -1,0 +1,3 @@
+'CodexBTramosAltos.une' depends on axioms: [propext, Quot.sound]
+'CodexBTramosAltos.clasica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTramosAltos.principio' depends on axioms: [propext, Classical.choice, Quot.sound]

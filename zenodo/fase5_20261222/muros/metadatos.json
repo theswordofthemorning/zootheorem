@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Said Duran, Omar Javier",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "title": "Where the methods stop: eight walls of a Collatz laboratory, each with a witness",
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-22",
+    "subjects": [
+      {
+        "subject": "Collatz conjecture"
+      },
+      {
+        "subject": "orbit meetings"
+      },
+      {
+        "subject": "obstructions"
+      },
+      {
+        "subject": "residue classes"
+      },
+      {
+        "subject": "Lean 4"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "version": "1",
+    "rights": [
+      {
+        "id": "cc-by-4.0",
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        },
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "props": {
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "scheme": "spdx"
+        }
+      },
+      {
+        "id": "apache-2.0",
+        "title": {
+          "en": "Apache License 2.0"
+        },
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "props": {
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "<p>A method for the Collatz problem usually works on most integers and then stops somewhere. We record eight places where the methods of our laboratory stopped. For each one we give the method, the exact point where it stops, a concrete numerical witness and the status of the proof. Two of these walls were published before and are only recalled: the negative-cycle ghosts and the deadline wall. Six are new.</p>\n<p>A fixed table of residues cannot decide the 17-step meeting network. In the five parent classes of weight 16 every 17-step group passes through one point. Meetings within 44 steps do not generate the identity relation on the root, while 45 steps do. Eleven protected crossings force a descent at step 298, and ten allow any delay. Every finite group of the 14- and 28-step network can be copied into any Collatz class. Finally, if a second Collatz class existed, no rule reading two complete clocks and fixed residues would beat the best constant guess.</p>\n<p>The new walls are proved in Lean, except where the paper says that a step is a written argument or uses an external input (the counts of the earlier preprint 10.5281/zenodo.25471307, or R. Banthia's formal meeting law). We compare the list with Doan's five walls. The Collatz conjecture remains open.</p>\n<p>Companion preprint: <em>Three floors of Collatz identity: numbers, V's and a map</em>, <a href=\"https://doi.org/10.5281/zenodo.25530845\">https://doi.org/10.5281/zenodo.25530845</a>.</p>\n<p>The supplement, shared by both preprints, contains a snapshot of the Lean 4 development as of that day, its axiom logs and leanchecker receipts, the list of the 6800 parent residues, and a standard-library Python script that recomputes every number in the worked examples. Notes inside the snapshot are in Spanish.</p>\n<p>The results were obtained and formalized by OpenAI Codex under the author's direction. Claude (Anthropic) wrote the manuscript and the checking script. The manuscript and tables are licensed under CC BY 4.0. Code is licensed under Apache 2.0.</p>"
+  }
+}

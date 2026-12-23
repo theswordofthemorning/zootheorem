@@ -1,0 +1,4 @@
+'CodexBSufijosProtegidos.tabla' depends on axioms: [propext]
+'CodexBSufijosProtegidos.cuantas' depends on axioms: [propext]
+'CodexBSufijosProtegidos.todas' depends on axioms: [propext, Quot.sound]
+'CodexBSufijosProtegidos.excluye' depends on axioms: [propext, Quot.sound]

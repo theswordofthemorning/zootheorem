@@ -1,0 +1,3 @@
+'CodexBMargenMinimo.banda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenMinimo.libre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMargenMinimo.fuga_tasa' depends on axioms: [propext, Classical.choice, Quot.sound]

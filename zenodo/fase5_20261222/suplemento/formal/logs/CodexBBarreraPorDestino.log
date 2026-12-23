@@ -1,0 +1,3 @@
+'CodexBBarreraPorDestino.intermedia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBarreraPorDestino.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBarreraPorDestino.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]

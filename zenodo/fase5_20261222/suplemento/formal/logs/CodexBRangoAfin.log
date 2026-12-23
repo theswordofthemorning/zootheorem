@@ -1,0 +1,5 @@
+'CodexBRangoAfin.mem_lista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRangoAfin.pasa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRangoAfin.rango' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRangoAfin.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRangoAfin.leyes' depends on axioms: [propext, Classical.choice, Quot.sound]

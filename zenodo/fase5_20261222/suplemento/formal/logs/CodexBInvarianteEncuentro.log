@@ -1,0 +1,4 @@
+'CodexBInvarianteEncuentro.proporcional' depends on axioms: [propext, Quot.sound]
+'CodexBInvarianteEncuentro.dos' depends on axioms: [propext, Quot.sound]
+'CodexBInvarianteEncuentro.constante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInvarianteEncuentro.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]

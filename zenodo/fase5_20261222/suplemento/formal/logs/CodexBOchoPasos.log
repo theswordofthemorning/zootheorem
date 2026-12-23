@@ -1,0 +1,3 @@
+'CodexBOchoPasos.seguidas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOchoPasos.ocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOchoPasos.une' depends on axioms: [propext, Classical.choice, Quot.sound]

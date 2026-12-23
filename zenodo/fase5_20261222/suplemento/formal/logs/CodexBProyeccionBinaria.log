@@ -1,0 +1,3 @@
+'CodexBProyeccionBinaria.esquina' depends on axioms: [propext, Quot.sound]
+'CodexBProyeccionBinaria.emision' depends on axioms: [propext, Quot.sound]
+'CodexBProyeccionBinaria.copia' depends on axioms: [propext, Quot.sound]

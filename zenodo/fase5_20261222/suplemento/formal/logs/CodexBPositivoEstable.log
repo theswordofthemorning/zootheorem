@@ -1,0 +1,5 @@
+'CodexBPositivoEstable.densidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPositivoEstable.entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPositivoEstable.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPositivoEstable.soporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPositivoEstable.cero' depends on axioms: [propext, Classical.choice, Quot.sound]

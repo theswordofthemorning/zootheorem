@@ -1,0 +1,5 @@
+'CodexBReglasDeDecision.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReglasDeDecision.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReglasDeDecision.pared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReglasDeDecision.afirma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReglasDeDecision.niega' depends on axioms: [propext, Classical.choice, Quot.sound]

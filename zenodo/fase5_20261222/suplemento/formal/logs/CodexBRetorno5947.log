@@ -1,0 +1,3 @@
+'CodexBRetorno5947.suelo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRetorno5947.cuenta' depends on axioms: [propext, Quot.sound]
+'CodexBRetorno5947.sin_retorno' depends on axioms: [propext, Classical.choice, Quot.sound]

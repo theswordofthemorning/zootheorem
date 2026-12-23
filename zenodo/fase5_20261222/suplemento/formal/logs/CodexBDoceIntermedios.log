@@ -1,0 +1,3 @@
+'CodexBDoceIntermedios.todos' depends on axioms: [propext, Quot.sound]
+'CodexBDoceIntermedios.datos' depends on axioms: [propext, Quot.sound]
+'CodexBDoceIntermedios.dos' depends on axioms: [propext, Quot.sound]

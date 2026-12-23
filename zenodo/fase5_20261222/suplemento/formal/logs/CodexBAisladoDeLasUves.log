@@ -1,0 +1,4 @@
+'CodexBAisladoDeLasUves.sin_entrada' depends on axioms: [propext, Quot.sound]
+'CodexBAisladoDeLasUves.sin_salida' depends on axioms: [propext, Quot.sound]
+'CodexBAisladoDeLasUves.solo' depends on axioms: [propext, Quot.sound]
+'CodexBAisladoDeLasUves.elige' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBFactorDeVuelta.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFactorDeVuelta.hasta' depends on axioms: [propext, Quot.sound]
+'CodexBFactorDeVuelta.unico' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBDatosEnFilas.recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosEnFilas.vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosEnFilas.conjunto' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBPrecioInverso.recorre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioInverso.primer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioInverso.segundo' depends on axioms: [propext, Quot.sound]
+'CodexBPrecioInverso.corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioInverso.abre' depends on axioms: [propext, Classical.choice, Quot.sound]

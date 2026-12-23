@@ -1,0 +1,4 @@
+'CodexBImpulsoDelUltimo.ajuste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBImpulsoDelUltimo.salida' depends on axioms: [propext, Quot.sound]
+'CodexBImpulsoDelUltimo.para' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBImpulsoDelUltimo.margen' depends on axioms: [propext, Classical.choice, Quot.sound]

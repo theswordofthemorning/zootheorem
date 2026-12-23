@@ -1,0 +1,5 @@
+'CodexBTrasladaCita.inicial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTrasladaCita.divide_ambos' depends on axioms: [propext, Quot.sound]
+'CodexBTrasladaCita.brecha' depends on axioms: [propext, Quot.sound]
+'CodexBTrasladaCita.calcula' depends on axioms: [propext]
+'CodexBTrasladaCita.orden' depends on axioms: [propext, Classical.choice, Quot.sound]

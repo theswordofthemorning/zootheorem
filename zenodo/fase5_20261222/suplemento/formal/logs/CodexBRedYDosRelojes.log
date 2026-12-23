@@ -1,0 +1,5 @@
+'CodexBRedYDosRelojes.cada_una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedYDosRelojes.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedYDosRelojes.ley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedYDosRelojes.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedYDosRelojes.equivale' depends on axioms: [propext, Classical.choice, Quot.sound]

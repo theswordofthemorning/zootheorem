@@ -1,0 +1,3 @@
+'CodexBPalabrasDeRed.desarma' depends on axioms: [propext, Quot.sound]
+'CodexBPalabrasDeRed.no_repite' depends on axioms: [propext, Quot.sound]
+'CodexBPalabrasDeRed.distintas' depends on axioms: [propext, Classical.choice, Quot.sound]

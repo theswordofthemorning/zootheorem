@@ -1,0 +1,5 @@
+'CodexBListaRepetida.datos' depends on axioms: [propext, Quot.sound]
+'CodexBListaRepetida.cambios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaRepetida.dos_lados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaRepetida.no_infinita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaRepetida.representantes' depends on axioms: [propext, Classical.choice, Quot.sound]

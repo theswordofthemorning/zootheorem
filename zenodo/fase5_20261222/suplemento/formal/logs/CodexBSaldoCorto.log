@@ -1,0 +1,4 @@
+'CodexBSaldoCorto.despues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaldoCorto.lineal' depends on axioms: [propext, Quot.sound]
+'CodexBSaldoCorto.nudo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaldoCorto.breve' depends on axioms: [propext, Quot.sound]

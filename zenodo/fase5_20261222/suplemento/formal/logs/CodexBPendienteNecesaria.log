@@ -1,0 +1,3 @@
+'CodexBPendienteNecesaria.intermedia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendienteNecesaria.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendienteNecesaria.valida_iff' depends on axioms: [propext, Quot.sound]

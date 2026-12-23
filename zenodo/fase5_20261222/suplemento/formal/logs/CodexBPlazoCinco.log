@@ -1,0 +1,5 @@
+'CodexBPlazoCinco.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoCinco.cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoCinco.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoCinco.correcto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoCinco.todas' depends on axioms: [propext, Classical.choice, Quot.sound]

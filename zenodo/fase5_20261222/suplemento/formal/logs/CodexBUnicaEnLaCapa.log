@@ -1,0 +1,4 @@
+'CodexBUnicaEnLaCapa.alto' depends on axioms: [propext, Quot.sound]
+'CodexBUnicaEnLaCapa.clasifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnicaEnLaCapa.fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnicaEnLaCapa.unica' depends on axioms: [propext, Classical.choice, Quot.sound]

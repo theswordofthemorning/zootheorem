@@ -1,0 +1,5 @@
+'CodexBColaDeLaBanda.juntos' depends on axioms: [propext, Quot.sound]
+'CodexBColaDeLaBanda.cola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaDeLaBanda.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaDeLaBanda.efectivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaDeLaBanda.cualquiera' depends on axioms: [propext, Classical.choice, Quot.sound]

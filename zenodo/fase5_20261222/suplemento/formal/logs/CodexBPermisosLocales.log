@@ -1,0 +1,4 @@
+'CodexBPermisosLocales.cilindro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPermisosLocales.borde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPermisosLocales.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPermisosLocales.periodica' depends on axioms: [propext, Classical.choice, Quot.sound]

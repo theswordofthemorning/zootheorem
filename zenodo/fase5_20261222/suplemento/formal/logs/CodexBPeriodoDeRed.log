@@ -1,0 +1,4 @@
+'CodexBPeriodoDeRed.subfamilia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoDeRed.congruente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoDeRed.periodo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoDeRed.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBPrefijoCadena.corto' depends on axioms: [propext, Quot.sound]
+'CodexBPrefijoCadena.fuerza' depends on axioms: [propext, Quot.sound]
+'CodexBPrefijoCadena.limite' depends on axioms: [propext, Quot.sound]
+'CodexBPrefijoCadena.quita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijoCadena.pon' depends on axioms: [propext, Classical.choice, Quot.sound]

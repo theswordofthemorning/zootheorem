@@ -1,0 +1,5 @@
+'CodexBOptimoCadena.unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOptimoCadena.pares_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOptimoCadena.cadena' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOptimoCadena.rigida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOptimoCadena.minimos' depends on axioms: [propext, Classical.choice, Quot.sound]

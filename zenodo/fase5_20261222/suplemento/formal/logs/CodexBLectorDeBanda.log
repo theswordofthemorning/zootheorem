@@ -1,0 +1,4 @@
+'CodexBLectorDeBanda.uno' depends on axioms: [propext, Quot.sound]
+'CodexBLectorDeBanda.bloque_lee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLectorDeBanda.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLectorDeBanda.busca_lee' depends on axioms: [propext, Classical.choice, Quot.sound]

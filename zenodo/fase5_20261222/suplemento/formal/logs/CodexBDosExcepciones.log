@@ -1,0 +1,4 @@
+'CodexBDosExcepciones.primera' depends on axioms: [propext, Quot.sound]
+'CodexBDosExcepciones.segunda' depends on axioms: [propext, Quot.sound]
+'CodexBDosExcepciones.avanza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosExcepciones.pareja' depends on axioms: [propext, Classical.choice, Quot.sound]

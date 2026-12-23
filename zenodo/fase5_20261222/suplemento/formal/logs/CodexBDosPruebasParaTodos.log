@@ -1,0 +1,4 @@
+'CodexBDosPruebasParaTodos.desde_arco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPruebasParaTodos.suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPruebasParaTodos.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosPruebasParaTodos.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

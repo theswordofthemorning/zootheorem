@@ -1,0 +1,3 @@
+'CodexBBandaPeso.altos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaPeso.bajos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaPeso.excesos' depends on axioms: [propext, Classical.choice, Quot.sound]

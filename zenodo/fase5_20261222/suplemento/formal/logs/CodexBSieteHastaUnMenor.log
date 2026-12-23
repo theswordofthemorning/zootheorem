@@ -1,0 +1,5 @@
+'CodexBSieteHastaUnMenor.bajada' does not depend on any axioms
+'CodexBSieteHastaUnMenor.capa' depends on axioms: [propext, Quot.sound]
+'CodexBSieteHastaUnMenor.izquierda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSieteHastaUnMenor.segunda_ruta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSieteHastaUnMenor.necesario' depends on axioms: [propext, Classical.choice, Quot.sound]

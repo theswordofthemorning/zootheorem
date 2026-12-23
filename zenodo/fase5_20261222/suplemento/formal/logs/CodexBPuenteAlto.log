@@ -1,0 +1,3 @@
+'CodexBPuenteAlto.cruza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuenteAlto.trans' depends on axioms: [propext, Quot.sound]
+'CodexBPuenteAlto.enlace' depends on axioms: [propext, Classical.choice, Quot.sound]

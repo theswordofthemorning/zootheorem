@@ -1,0 +1,4 @@
+'CodexBCuentaDeImpares.correctos' depends on axioms: [propext]
+'CodexBCuentaDeImpares.primera_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeImpares.segunda_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeImpares.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]

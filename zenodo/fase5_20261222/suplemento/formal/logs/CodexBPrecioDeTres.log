@@ -1,0 +1,4 @@
+'CodexBPrecioDeTres.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeTres.quita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeTres.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrecioDeTres.peso_padre' depends on axioms: [propext, Quot.sound]

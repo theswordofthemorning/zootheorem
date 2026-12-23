@@ -1,0 +1,3 @@
+'CodexBPorSeiscientosTreintaYNueve.completa' depends on axioms: [propext]
+'CodexBPorSeiscientosTreintaYNueve.entra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPorSeiscientosTreintaYNueve.sale' depends on axioms: [propext, Classical.choice, Quot.sound]

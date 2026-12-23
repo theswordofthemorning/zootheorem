@@ -1,0 +1,4 @@
+'CodexBLecturaUnica.completa' depends on axioms: [propext, Quot.sound]
+'CodexBLecturaUnica.suma' depends on axioms: [propext, Quot.sound]
+'CodexBLecturaUnica.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLecturaUnica.una_fila' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBLimiteDeGrupos.limite' depends on axioms: [propext]
+'CodexBLimiteDeGrupos.cubre' depends on axioms: [propext, Quot.sound]
+'CodexBLimiteDeGrupos.finita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLimiteDeGrupos.comun_clase' depends on axioms: [propext, Quot.sound]
+'CodexBLimiteDeGrupos.ejemplo' depends on axioms: [propext, Quot.sound]

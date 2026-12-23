@@ -1,0 +1,3 @@
+'CodexBSeisCantidades.distinto' depends on axioms: [propext]
+'CodexBSeisCantidades.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeisCantidades.por_padre' depends on axioms: [propext, Classical.choice, Quot.sound]

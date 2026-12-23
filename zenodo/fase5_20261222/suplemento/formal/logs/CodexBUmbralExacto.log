@@ -1,0 +1,6 @@
+'CodexBUmbralExacto.fechas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralExacto.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralExacto.identidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralExacto.representante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralExacto.problema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralExacto.collatz' depends on axioms: [propext, Classical.choice, Quot.sound]

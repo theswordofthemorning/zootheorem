@@ -1,0 +1,4 @@
+'CodexBPendientePorCita.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientePorCita.entera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientePorCita.descompone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientePorCita.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]

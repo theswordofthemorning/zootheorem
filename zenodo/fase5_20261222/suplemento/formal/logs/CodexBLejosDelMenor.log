@@ -1,0 +1,4 @@
+'CodexBLejosDelMenor.recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLejosDelMenor.lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLejosDelMenor.sale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLejosDelMenor.arbitrario' depends on axioms: [propext, Classical.choice, Quot.sound]

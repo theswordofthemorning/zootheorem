@@ -1,0 +1,3 @@
+'CodexBTransportaCatorce.dos' depends on axioms: [propext, Quot.sound]
+'CodexBTransportaCatorce.destino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTransportaCatorce.transfiere' depends on axioms: [propext, Classical.choice, Quot.sound]

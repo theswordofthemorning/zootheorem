@@ -1,0 +1,4 @@
+'CodexBSemillaLigera.tabla_ok' depends on axioms: [propext]
+'CodexBSemillaLigera.once_ok' depends on axioms: [propext]
+'CodexBSemillaLigera.doce_ok' depends on axioms: [propext]
+'CodexBSemillaLigera.base_ok' depends on axioms: [propext]

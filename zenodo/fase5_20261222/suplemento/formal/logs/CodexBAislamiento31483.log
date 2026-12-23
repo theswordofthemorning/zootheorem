@@ -1,0 +1,3 @@
+'CodexBAislamiento31483.sale' depends on axioms: [propext, Quot.sound]
+'CodexBAislamiento31483.ninguna' depends on axioms: [propext, Quot.sound]
+'CodexBAislamiento31483.anterior' depends on axioms: [propext, Classical.choice, Quot.sound]

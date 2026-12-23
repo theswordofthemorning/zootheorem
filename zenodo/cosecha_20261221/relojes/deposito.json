@@ -1,0 +1,29 @@
+{
+  "titulo": "Relative clock residues within Collatz meeting classes",
+  "registro": "25501594",
+  "concepto": "10.5281/zenodo.25501593",
+  "doi": "10.5281/zenodo.25501594",
+  "estado": "published",
+  "acceso": "open",
+  "fecha": "2026-12-21",
+  "creado_utc": "2026-12-21T18:41:43.903851+00:00",
+  "actualizado_utc": "2026-12-21T18:41:45.292650+00:00",
+  "comprobado_utc": "2026-12-21T18:43:25.922630+00:00",
+  "url": "https://zenodo.org/records/25501594",
+  "archivos": {
+    "said-duran-2026-clocks.pdf": {
+      "bytes": 93635,
+      "md5": "760e53a391a45cad53f3ee072b2d55a6",
+      "sha256": "060e19e0858d327a0a6f0b8fe0cf89c00e4004679dfed37bf5bb65f316e29a22",
+      "url": "https://zenodo.org/api/records/25501594/files/said-duran-2026-clocks.pdf/content",
+      "cotejado": true
+    },
+    "said-duran-2026-clocks-supplement.zip": {
+      "bytes": 29304,
+      "md5": "ef02ce0024362e80fa23c098ba8ab655",
+      "sha256": "4819637690a5f28865b72759ce9a69b2b2afdc005b6c479f474719a91b64c680",
+      "url": "https://zenodo.org/api/records/25501594/files/said-duran-2026-clocks-supplement.zip/content",
+      "cotejado": true
+    }
+  }
+}

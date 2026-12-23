@@ -1,0 +1,3 @@
+'CodexBCubreHastaVeintiocho.primer_tramo' depends on axioms: [propext, Quot.sound]
+'CodexBCubreHastaVeintiocho.sufijo' depends on axioms: [propext, Quot.sound]
+'CodexBCubreHastaVeintiocho.largo' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBFraccionCiclo.detecta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFraccionCiclo.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFraccionCiclo.corto' depends on axioms: [propext, Quot.sound]
+'CodexBFraccionCiclo.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFraccionCiclo.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

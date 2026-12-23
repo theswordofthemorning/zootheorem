@@ -1,0 +1,3 @@
+'CodexBTablaDePatrones.cuenta' does not depend on any axioms
+'CodexBTablaDePatrones.son_padres' does not depend on any axioms
+'CodexBTablaDePatrones.suficiente' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBUnaTachaduraEnCadaPadre.crece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaTachaduraEnCadaPadre.traslada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaTachaduraEnCadaPadre.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUnaTachaduraEnCadaPadre.indice' depends on axioms: [propext]

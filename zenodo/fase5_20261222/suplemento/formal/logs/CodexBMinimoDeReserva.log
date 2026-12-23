@@ -1,0 +1,4 @@
+'CodexBMinimoDeReserva.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeReserva.trito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeReserva.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDeReserva.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

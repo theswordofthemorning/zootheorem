@@ -1,0 +1,3 @@
+'CodexBVerificaRodeo.lee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVerificaRodeo.posicion_salida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVerificaRodeo.espacio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBAmpliaSeis.amplia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAmpliaSeis.cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAmpliaSeis.incluye' depends on axioms: [propext]
+'CodexBAmpliaSeis.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

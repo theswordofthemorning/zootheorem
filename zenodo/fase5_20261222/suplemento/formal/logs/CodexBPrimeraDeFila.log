@@ -1,0 +1,3 @@
+'CodexBFilaInfinita.empareja' depends on axioms: [propext, Quot.sound]
+'CodexBFilaInfinita.conjunta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaInfinita.primera' depends on axioms: [propext, Classical.choice, Quot.sound]

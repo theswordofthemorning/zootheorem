@@ -1,0 +1,29 @@
+{
+  "titulo": "Synchronized Collatz blocks near dyadic fractions of a prescribed start",
+  "registro": "25501296",
+  "concepto": "10.5281/zenodo.25501295",
+  "doi": "10.5281/zenodo.25501296",
+  "estado": "published",
+  "acceso": "open",
+  "fecha": "2026-12-21",
+  "creado_utc": "2026-12-21T18:28:34.501883+00:00",
+  "actualizado_utc": "2026-12-21T18:28:34.821780+00:00",
+  "comprobado_utc": "2026-12-21T18:32:06.453678+00:00",
+  "url": "https://zenodo.org/records/25501296",
+  "archivos": {
+    "said-duran-2026-blocks.pdf": {
+      "bytes": 103830,
+      "md5": "1dbb68643d4bde9f96698901c291c2d8",
+      "sha256": "2e982e9b0e1dac4c7dd438b0a821762154c497f2ed84a8ef772ca2e7493cccb3",
+      "url": "https://zenodo.org/records/25501296/files/said-duran-2026-blocks.pdf?download=1",
+      "cotejado": true
+    },
+    "said-duran-2026-blocks-supplement.zip": {
+      "bytes": 38705,
+      "md5": "efe393f5d4b93b0bdabd133c815ee722",
+      "sha256": "600e2ae95e053e048ebd512a70b775fdfdd69b8bf58dceda5223cdeccc75dfb6",
+      "url": "https://zenodo.org/records/25501296/files/said-duran-2026-blocks-supplement.zip?download=1",
+      "cotejado": true
+    }
+  }
+}

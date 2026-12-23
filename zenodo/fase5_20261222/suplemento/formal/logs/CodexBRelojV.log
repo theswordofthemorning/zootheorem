@@ -1,0 +1,7 @@
+'CodexBRelojV.fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojV.unico' depends on axioms: [propext, Quot.sound]
+'CodexBRelojV.cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojV.peso_minimo' depends on axioms: [propext, Quot.sound]
+'CodexBRelojV.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojV.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRelojV.clasica' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBComponenteIlimitada.barrera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponenteIlimitada.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponenteIlimitada.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponenteIlimitada.escapa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBComponenteIlimitada.no_uno' depends on axioms: [propext, Classical.choice, Quot.sound]

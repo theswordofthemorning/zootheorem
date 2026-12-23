@@ -1,0 +1,3 @@
+'CodexBBitCatorce.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitCatorce.tabla' does not depend on any axioms
+'CodexBBitCatorce.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

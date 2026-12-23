@@ -1,0 +1,3 @@
+'CodexBFechaInevitable.rapida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaInevitable.barrera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaInevitable.ambas' depends on axioms: [propext, Classical.choice, Quot.sound]

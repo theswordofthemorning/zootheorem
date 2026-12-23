@@ -1,0 +1,4 @@
+'CodexBFaseRaiz.reloj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFaseRaiz.origen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFaseRaiz.alterna' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFaseRaiz.cambio' depends on axioms: [propext, Classical.choice, Quot.sound]

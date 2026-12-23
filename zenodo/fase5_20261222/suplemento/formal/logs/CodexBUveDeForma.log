@@ -1,0 +1,5 @@
+'CodexBUveDeForma.esV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveDeForma.admite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveDeForma.normal' depends on axioms: [propext, Quot.sound]
+'CodexBUveDeForma.dos_antes' depends on axioms: [propext, Quot.sound]
+'CodexBUveDeForma.ultimo' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,14 @@
 # Current plan — 2026-09-17
 
+**Status 22-12-2026: research closed.** Omar declared Phase 5 the last
+attempt: igualdad identitaria, the 45-step network and the map. His thesis
+is documented with its evidence and its wall in
+[IGUALDAD_IDENTITARIA_INFINITO_A_FINITO_20261222.md](drafts/IGUALDAD_IDENTITARIA_INFINITO_A_FINITO_20261222.md): igualdad identitaria turns the infinite into
+the finite, and the answer appears inside that reduction. The two Phase 5
+papers were published on 22-12 as 10.5281/zenodo.25530793 and
+10.5281/zenodo.25530845 ([records](zenodo/fase5_20261222/LEEME.md)). The
+target and work queue below are the plan of 17-09, kept for reference.
+
 **Target:** `phi=lim a(n)/2^n=1`, where a(n) counts balanced merging
 classes by step n for T=A014682. For their union F,
 `lower natural density(F)>=phi`. Equality of those limits needs another
@@ -92,3 +101,9 @@ uses [the documented submission procedure](drafts/PROCEDIMIENTO_OEIS.md).
   - Phase 3 of the Zorro (Codex) published on 17-12, [10.5281/zenodo.25330581](https://doi.org/10.5281/zenodo.25330581).
     Files in [zenodo/zorro/](zenodo/zorro/), taken from the laboratory at
     `91f5fc7`; their checksums match the public record.
+  - [Five preprints published on 21-12](zenodo/cosecha_20261221/LEEME.md) cover
+    deadlines, first meetings, inverse gain, synchronized blocks and relative clocks.
+    All five public PDFs and all five supplements match the local copies.
+  - [Two Phase 5 papers published on 22-12](zenodo/fase5_20261222/LEEME.md):
+    the walls (25530793) and the three floors (25530845), with one shared
+    supplement. All four public downloads match the local copies.

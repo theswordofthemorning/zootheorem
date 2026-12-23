@@ -1,0 +1,6 @@
+'CodexBMinimoDePatrones.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDePatrones.superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDePatrones.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDePatrones.clasifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDePatrones.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMinimoDePatrones.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]

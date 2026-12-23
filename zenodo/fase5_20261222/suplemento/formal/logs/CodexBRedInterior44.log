@@ -1,0 +1,4 @@
+'CodexBRedInterior44.tamano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedInterior44.amplia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedInterior44.sueltos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRedInterior44.incluye' does not depend on any axioms

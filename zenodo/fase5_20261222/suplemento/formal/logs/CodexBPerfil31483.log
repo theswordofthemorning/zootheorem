@@ -1,0 +1,3 @@
+'CodexBPerfil31483.calculo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerfil31483.perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPerfil31483.mismos' depends on axioms: [propext, Classical.choice, Quot.sound]

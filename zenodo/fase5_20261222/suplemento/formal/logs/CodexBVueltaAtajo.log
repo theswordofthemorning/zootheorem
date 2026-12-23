@@ -1,0 +1,5 @@
+'CodexBVueltaAtajo.repeticion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVueltaAtajo.cuenta' depends on axioms: [propext, Quot.sound]
+'CodexBVueltaAtajo.a_atajo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVueltaAtajo.gira' depends on axioms: [propext, Quot.sound]
+'CodexBVueltaAtajo.repite' depends on axioms: [propext]

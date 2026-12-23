@@ -1,0 +1,4 @@
+'CodexBDel327679Al91.datos' depends on axioms: [propext, Quot.sound]
+'CodexBDel327679Al91.restos' depends on axioms: [propext]
+'CodexBDel327679Al91.reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDel327679Al91.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBCambioDeBase.ancho' depends on axioms: [propext, Quot.sound]
+'CodexBCambioDeBase.precio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCambioDeBase.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCambioDeBase.ida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCambioDeBase.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]

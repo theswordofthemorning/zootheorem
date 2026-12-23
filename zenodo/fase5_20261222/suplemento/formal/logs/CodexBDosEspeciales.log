@@ -1,0 +1,3 @@
+'CodexBDosEspeciales.corto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosEspeciales.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosEspeciales.excluye' depends on axioms: [propext, Classical.choice, Quot.sound]

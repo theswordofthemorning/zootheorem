@@ -1,0 +1,6 @@
+'CodexBListaCorta.cualquier_lista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaCorta.parte' depends on axioms: [propext, Quot.sound]
+'CodexBListaCorta.en_medio' depends on axioms: [propext, Quot.sound]
+'CodexBListaCorta.desde' depends on axioms: [propext]
+'CodexBListaCorta.hasta' depends on axioms: [propext]
+'CodexBListaCorta.pasa' depends on axioms: [propext, Classical.choice, Quot.sound]

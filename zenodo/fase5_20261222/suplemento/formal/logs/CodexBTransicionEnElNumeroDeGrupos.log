@@ -1,0 +1,5 @@
+'CodexBTransicionEnElNumeroDeGrupos.entera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTransicionEnElNumeroDeGrupos.inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTransicionEnElNumeroDeGrupos.crece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTransicionEnElNumeroDeGrupos.poco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTransicionEnElNumeroDeGrupos.equivalente' depends on axioms: [propext, Classical.choice, Quot.sound]

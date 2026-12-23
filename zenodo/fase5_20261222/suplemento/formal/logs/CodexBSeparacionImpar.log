@@ -1,0 +1,3 @@
+'CodexBSeparacionImpar.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparacionImpar.colapsa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparacionImpar.separa' depends on axioms: [propext, Classical.choice, Quot.sound]

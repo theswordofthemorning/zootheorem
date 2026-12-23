@@ -1,0 +1,4 @@
+'CodexBFechaOptima.ciclica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaOptima.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaOptima.ventana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFechaOptima.cabe' depends on axioms: [propext, Classical.choice, Quot.sound]

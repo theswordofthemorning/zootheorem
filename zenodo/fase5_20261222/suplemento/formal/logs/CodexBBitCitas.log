@@ -1,0 +1,5 @@
+'CodexBBitCitas.corte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitCitas.realiza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitCitas.entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitCitas.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitCitas.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

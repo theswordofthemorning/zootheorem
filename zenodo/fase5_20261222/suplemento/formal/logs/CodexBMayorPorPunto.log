@@ -1,0 +1,3 @@
+'CodexBMayorPorPunto.forma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMayorPorPunto.levanta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMayorPorPunto.mayor' depends on axioms: [propext, Classical.choice, Quot.sound]

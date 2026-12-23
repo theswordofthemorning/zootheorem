@@ -1,0 +1,6 @@
+'CodexBLaRedComoDato.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLaRedComoDato.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLaRedComoDato.centro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLaRedComoDato.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLaRedComoDato.dibuja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLaRedComoDato.entera' depends on axioms: [propext, Classical.choice, Quot.sound]

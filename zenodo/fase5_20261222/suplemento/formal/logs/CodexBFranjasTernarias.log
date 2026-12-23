@@ -1,0 +1,2 @@
+'CodexBFranjasTernarias.bit_liston' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjasTernarias.lee_par' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBNudoCorto.sale_por' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNudoCorto.sale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBNudoCorto.adelante' depends on axioms: [propext, Quot.sound]
+'CodexBNudoCorto.atras' depends on axioms: [propext, Classical.choice, Quot.sound]

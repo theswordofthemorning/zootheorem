@@ -1,0 +1,2 @@
+'CodexBBandaDeDosCasillas.compara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBandaDeDosCasillas.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]

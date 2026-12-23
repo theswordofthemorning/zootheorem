@@ -1,0 +1,2 @@
+'CodexBExcluyeCopias.completo' depends on axioms: [propext, Quot.sound]
+'CodexBExcluyeCopias.excluye' depends on axioms: [propext, Quot.sound]

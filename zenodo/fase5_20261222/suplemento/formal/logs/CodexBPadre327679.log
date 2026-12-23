@@ -1,0 +1,4 @@
+'CodexBPadre327679.cita' depends on axioms: [propext, Quot.sound]
+'CodexBPadre327679.anterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPadre327679.recorta' depends on axioms: [propext, Quot.sound]
+'CodexBPadre327679.mejora' depends on axioms: [propext, Classical.choice, Quot.sound]

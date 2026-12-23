@@ -1,0 +1,5 @@
+'CodexBRecurrenciaDeUves.dos' depends on axioms: [propext]
+'CodexBRecurrenciaDeUves.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRecurrenciaDeUves.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRecurrenciaDeUves.once' depends on axioms: [propext]
+'CodexBRecurrenciaDeUves.sin_peso' depends on axioms: [propext]

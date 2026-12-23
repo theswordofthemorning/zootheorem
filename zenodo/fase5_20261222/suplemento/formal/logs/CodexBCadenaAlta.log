@@ -1,0 +1,3 @@
+'CodexBCadenaAlta.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenaAlta.entero' depends on axioms: [propext, Quot.sound]
+'CodexBCadenaAlta.todo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBOncePrefijo.proximo' depends on axioms: [propext, Quot.sound]
+'CodexBOncePrefijo.correcto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOncePrefijo.usa' depends on axioms: [propext, Classical.choice, Quot.sound]

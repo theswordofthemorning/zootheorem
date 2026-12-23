@@ -1,0 +1,3 @@
+'CodexBValidaTarjetas.cubre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBValidaTarjetas.junta' depends on axioms: [propext]
+'CodexBValidaTarjetas.saca' depends on axioms: [propext, Classical.choice, Quot.sound]

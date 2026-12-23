@@ -1,0 +1,6 @@
+'CodexBBiyectaCita.centro' depends on axioms: [propext, Quot.sound]
+'CodexBBiyectaCita.avanza' depends on axioms: [propext, Quot.sound]
+'CodexBBiyectaCita.inyectiva' depends on axioms: [propext, Quot.sound]
+'CodexBBiyectaCita.revierte' depends on axioms: [propext, Quot.sound]
+'CodexBBiyectaCita.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBiyectaCita.mismas_fechas' depends on axioms: [propext, Classical.choice, Quot.sound]

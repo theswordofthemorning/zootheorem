@@ -1,0 +1,4 @@
+'CodexBCopiaDelCamino.sigue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDelCamino.llegada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDelCamino.prefijo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaDelCamino.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBSaltoDeComponentes.inferior44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoDeComponentes.superior45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSaltoDeComponentes.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]

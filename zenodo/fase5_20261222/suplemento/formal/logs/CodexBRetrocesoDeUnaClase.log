@@ -1,0 +1,2 @@
+'CodexBRetrocesoDeUnaClase.levanta' depends on axioms: [propext, Quot.sound]
+'CodexBRetrocesoDeUnaClase.permanece' depends on axioms: [propext, Quot.sound]

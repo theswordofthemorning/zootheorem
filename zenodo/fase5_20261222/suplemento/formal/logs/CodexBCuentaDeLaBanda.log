@@ -1,0 +1,4 @@
+'CodexBCuentaDeLaBanda.rama' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeLaBanda.sello' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeLaBanda.cantidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuentaDeLaBanda.visita' depends on axioms: [propext, Classical.choice, Quot.sound]

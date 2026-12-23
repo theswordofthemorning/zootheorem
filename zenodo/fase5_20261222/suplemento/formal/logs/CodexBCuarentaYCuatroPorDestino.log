@@ -1,0 +1,2 @@
+'CodexBCuarentaYCuatroPorDestino.proporcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCuarentaYCuatroPorDestino.muchas' depends on axioms: [propext, Classical.choice, Quot.sound]

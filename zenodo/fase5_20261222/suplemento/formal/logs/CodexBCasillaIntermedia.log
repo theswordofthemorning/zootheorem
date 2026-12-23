@@ -1,0 +1,4 @@
+'CodexBCasillaIntermedia.anchoB' depends on axioms: [propext]
+'CodexBCasillaIntermedia.anchoH' depends on axioms: [propext]
+'CodexBCasillaIntermedia.casilla' depends on axioms: [propext]
+'CodexBCasillaIntermedia.pasa' depends on axioms: [propext, Classical.choice, Quot.sound]

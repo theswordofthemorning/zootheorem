@@ -1,0 +1,5 @@
+'CodexBEntradaUnica.falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEntradaUnica.avanza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEntradaUnica.hasta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEntradaUnica.cruce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEntradaUnica.termina' depends on axioms: [propext, Classical.choice, Quot.sound]

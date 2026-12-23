@@ -1,0 +1,5 @@
+'CodexBPlazoEnFila.ventaja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoEnFila.gana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoEnFila.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoEnFila.comparacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPlazoEnFila.traduce' depends on axioms: [propext, Classical.choice, Quot.sound]

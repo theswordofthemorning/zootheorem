@@ -1,0 +1,7 @@
+'CodexBCancelacion17.vecesA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.vecesB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.cuantasA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.cuantasB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.finA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.finB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCancelacion17.baja_real' depends on axioms: [propext, Quot.sound]

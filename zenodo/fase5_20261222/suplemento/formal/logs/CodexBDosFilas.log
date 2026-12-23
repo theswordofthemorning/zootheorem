@@ -1,0 +1,5 @@
+'CodexBDosFilas.miembros' depends on axioms: [propext, Quot.sound]
+'CodexBDosFilas.padres370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosFilas.primera370' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosFilas.todos444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosFilas.primera444' depends on axioms: [propext, Classical.choice, Quot.sound]

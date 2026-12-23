@@ -1,0 +1,5 @@
+'CodexBFormaDelCruce.inversa' depends on axioms: [propext, Quot.sound]
+'CodexBFormaDelCruce.nudo' depends on axioms: [propext, Quot.sound]
+'CodexBFormaDelCruce.fuerza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFormaDelCruce.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFormaDelCruce.iff_cruce' depends on axioms: [propext, Classical.choice, Quot.sound]

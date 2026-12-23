@@ -1,0 +1,5 @@
+'CodexBGaoFranja.divide' depends on axioms: [propext, Quot.sound]
+'CodexBGaoFranja.igual' depends on axioms: [propext, Quot.sound]
+'CodexBGaoFranja.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoFranja.vecinos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGaoFranja.once' depends on axioms: [propext, Classical.choice, Quot.sound]

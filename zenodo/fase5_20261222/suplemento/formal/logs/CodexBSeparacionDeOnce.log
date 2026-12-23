@@ -1,0 +1,3 @@
+'CodexBSeparacionDeOnce.todos' depends on axioms: [propext, Quot.sound]
+'CodexBSeparacionDeOnce.posible' depends on axioms: [propext, Quot.sound]
+'CodexBSeparacionDeOnce.separa' depends on axioms: [propext, Quot.sound]

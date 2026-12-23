@@ -1,0 +1,6 @@
+'CodexBCadenasDeVeintisiete.realiza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenasDeVeintisiete.baja' depends on axioms: [propext, Quot.sound]
+'CodexBCadenasDeVeintisiete.determina' depends on axioms: [propext, Quot.sound]
+'CodexBCadenasDeVeintisiete.llega' depends on axioms: [propext, Quot.sound]
+'CodexBCadenasDeVeintisiete.termina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCadenasDeVeintisiete.fija' depends on axioms: [propext, Quot.sound]

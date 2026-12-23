@@ -1,0 +1,4 @@
+'CodexBCopiaHastaElDestino.paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaHastaElDestino.mantiene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaHastaElDestino.conduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCopiaHastaElDestino.destino' depends on axioms: [propext, Quot.sound]

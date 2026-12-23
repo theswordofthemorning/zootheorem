@@ -1,0 +1,4 @@
+'CodexBGeneracionSigno.bloque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGeneracionSigno.arbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGeneracionSigno.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGeneracionSigno.infinitos' depends on axioms: [propext, Classical.choice, Quot.sound]

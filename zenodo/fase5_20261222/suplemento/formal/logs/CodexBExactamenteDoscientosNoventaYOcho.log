@@ -1,0 +1,4 @@
+'CodexBExactamenteDoscientosNoventaYOcho.datos' depends on axioms: [propext, Quot.sound]
+'CodexBExactamenteDoscientosNoventaYOcho.baja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExactamenteDoscientosNoventaYOcho.ajustada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExactamenteDoscientosNoventaYOcho.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]

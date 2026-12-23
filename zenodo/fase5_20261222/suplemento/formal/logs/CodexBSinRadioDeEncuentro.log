@@ -1,0 +1,3 @@
+'CodexBSinRadioDeEncuentro.razon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinRadioDeEncuentro.radio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinRadioDeEncuentro.arbitraria' depends on axioms: [propext, Classical.choice, Quot.sound]

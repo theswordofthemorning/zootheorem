@@ -1,0 +1,2 @@
+'CodexBTodasLasSalidas.caracteriza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodasLasSalidas.iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBEnlaceDeLosNiveles.grande' depends on axioms: [propext, Quot.sound]
+'CodexBEnlaceDeLosNiveles.sexta' depends on axioms: [propext, Quot.sound]
+'CodexBEnlaceDeLosNiveles.suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]

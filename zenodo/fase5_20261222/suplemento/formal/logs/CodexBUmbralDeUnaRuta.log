@@ -1,0 +1,4 @@
+'CodexBUmbralDeUnaRuta.alternativa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralDeUnaRuta.superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralDeUnaRuta.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralDeUnaRuta.sin_tope' depends on axioms: [propext, Classical.choice, Quot.sound]

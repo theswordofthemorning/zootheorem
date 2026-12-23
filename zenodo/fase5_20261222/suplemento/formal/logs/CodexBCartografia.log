@@ -1,0 +1,4 @@
+'CodexBCartografia.triangula' depends on axioms: [propext, Quot.sound]
+'CodexBCartografia.pega' depends on axioms: [propext]
+'CodexBCartografia.realiza' depends on axioms: [propext, Quot.sound]
+'CodexBCartografia.circuito' depends on axioms: [propext, Quot.sound]

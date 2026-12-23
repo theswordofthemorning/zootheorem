@@ -1,0 +1,4 @@
+'CodexBOnceCruces.techo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOnceCruces.suelo' depends on axioms: [propext, Quot.sound]
+'CodexBOnceCruces.cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOnceCruces.once' depends on axioms: [propext, Classical.choice, Quot.sound]

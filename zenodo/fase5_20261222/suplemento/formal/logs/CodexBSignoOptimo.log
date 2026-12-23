@@ -1,0 +1,4 @@
+'CodexBSignoOptimo.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSignoOptimo.orienta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSignoOptimo.ciclica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSignoOptimo.libre' depends on axioms: [propext, Classical.choice, Quot.sound]

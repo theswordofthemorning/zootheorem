@@ -1,0 +1,3 @@
+'CodexBFronteraProgresion.une' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFronteraProgresion.enlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFronteraProgresion.vecinos' depends on axioms: [propext, Classical.choice, Quot.sound]

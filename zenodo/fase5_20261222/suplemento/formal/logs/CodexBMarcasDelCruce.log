@@ -1,0 +1,3 @@
+'CodexBMarcasDelCruce.mide' depends on axioms: [propext, Quot.sound]
+'CodexBMarcasDelCruce.ajusta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMarcasDelCruce.distingue' depends on axioms: [propext, Quot.sound]

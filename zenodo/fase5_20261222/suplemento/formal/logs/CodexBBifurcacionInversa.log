@@ -1,0 +1,3 @@
+'CodexBBifurcacionInversa.puerta_unica' depends on axioms: [propext, Quot.sound]
+'CodexBBifurcacionInversa.tres_ecuaciones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBifurcacionInversa.separa' depends on axioms: [propext, Classical.choice, Quot.sound]

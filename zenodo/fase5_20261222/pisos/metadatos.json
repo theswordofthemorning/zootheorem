@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint",
+      "title": {
+        "de": "Preprint",
+        "en": "Preprint"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Said Duran, Omar Javier",
+          "given_name": "Omar Javier",
+          "family_name": "Said Duran",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-1418-2558",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "title": "Three floors of Collatz identity: numbers, V's and a map",
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-22",
+    "subjects": [
+      {
+        "subject": "Collatz conjecture"
+      },
+      {
+        "subject": "orbit meetings"
+      },
+      {
+        "subject": "equivalence relation"
+      },
+      {
+        "subject": "networks"
+      },
+      {
+        "subject": "Lean 4"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "version": "1",
+    "rights": [
+      {
+        "id": "cc-by-4.0",
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        },
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "props": {
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "scheme": "spdx"
+        }
+      },
+      {
+        "id": "apache-2.0",
+        "title": {
+          "en": "Apache License 2.0"
+        },
+        "description": {
+          "en": "A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "props": {
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "<p>Call two positive integers identical when their Collatz orbits meet; the author calls this <em>igualdad identitaria</em>. We build on it in three floors. On the first floor the objects are numbers: the relation is an equivalence, and the Collatz conjecture says that it has one class.</p>\n<p>On the second floor the objects are V's, pairs of orbits that meet, between travelers of the root of 6800 residue classes left by earlier work. Meetings within 45 steps of each traveler generate the whole relation on the root, and 45 is exact: one progression of points is reached in time only by the two arms of one explicit V. Chains can be long; the travelers 327679 and 27 need six links.</p>\n<p>On the third floor every meeting carries two coordinates, the difference of heights and the difference of odd steps. The 45-step network reproduces these coordinates exactly, they add along chains, and the closed loops of the map tell the fate of a traveler: a loop with coordinates (2,1) means that it reaches 1. A loop of at most 81 links with nonzero height already proves this. Worked examples include a bridge through a larger number, a traveler that needs seven links, and points just below a multiple of 3<sup>26</sup> that no traveler reaches in fewer than 25 steps.</p>\n<p>The new theorems are proved in Lean, and the examples are recomputed by a standard-library script. The Collatz conjecture remains open.</p>\n<p>Companion preprint: <em>Where the methods stop: eight walls of a Collatz laboratory, each with a witness</em>, <a href=\"https://doi.org/10.5281/zenodo.25530793\">https://doi.org/10.5281/zenodo.25530793</a>.</p>\n<p>The supplement, shared by both preprints, contains a snapshot of the Lean 4 development as of that day, its axiom logs and leanchecker receipts, the list of the 6800 parent residues, and a standard-library Python script that recomputes every number in the worked examples. Notes inside the snapshot are in Spanish.</p>\n<p>The results were obtained and formalized by OpenAI Codex under the author's direction. Claude (Anthropic) wrote the manuscript and the checking script. The manuscript and tables are licensed under CC BY 4.0. Code is licensed under Apache 2.0.</p>"
+  }
+}

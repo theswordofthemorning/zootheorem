@@ -1,0 +1,3 @@
+'CodexBPresupuestoDeRodeo.Via.llega44' does not depend on any axioms
+'CodexBPresupuestoDeRodeo.Via.une' depends on axioms: [propext, Quot.sound]
+'CodexBPresupuestoDeRodeo.Via.cota' depends on axioms: [propext, Classical.choice, Quot.sound]

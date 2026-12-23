@@ -1,0 +1,4 @@
+'CodexBMenosQueLaRaiz.exponente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenosQueLaRaiz.cada_cuatro' depends on axioms: [propext]
+'CodexBMenosQueLaRaiz.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMenosQueLaRaiz.ilimitadas' depends on axioms: [propext, Classical.choice, Quot.sound]

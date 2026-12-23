@@ -1,0 +1,5 @@
+'CodexBVDeLaExcepcion.pared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVDeLaExcepcion.seleccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVDeLaExcepcion.un_paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBVDeLaExcepcion.uve' depends on axioms: [propext, Quot.sound]
+'CodexBVDeLaExcepcion.reunion' depends on axioms: [propext, Classical.choice, Quot.sound]

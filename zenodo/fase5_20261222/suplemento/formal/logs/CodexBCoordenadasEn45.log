@@ -1,0 +1,4 @@
+'CodexBCoordenadasEn45.fina_exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadasEn45.dieciocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadasEn45.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCoordenadasEn45.registra' depends on axioms: [propext, Classical.choice, Quot.sound]

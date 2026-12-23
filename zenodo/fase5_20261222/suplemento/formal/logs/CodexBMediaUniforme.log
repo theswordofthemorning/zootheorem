@@ -1,0 +1,7 @@
+'CodexBMediaUniforme.tramos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.prefijo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.caro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.criterio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.clasico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaUniforme.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]

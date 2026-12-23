@@ -1,0 +1,5 @@
+'CodexBPuntoObligado.masa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuntoObligado.entra' depends on axioms: [propext, Quot.sound]
+'CodexBPuntoObligado.pasa' depends on axioms: [propext, Quot.sound]
+'CodexBPuntoObligado.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPuntoObligado.fuera' depends on axioms: [propext, Quot.sound]

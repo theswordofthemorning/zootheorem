@@ -1,0 +1,7 @@
+'CodexBFallaCuarentaYCuatro.convergen' does not depend on any axioms
+'CodexBFallaCuarentaYCuatro.enlaza' depends on axioms: [propext, Quot.sound]
+'CodexBFallaCuarentaYCuatro.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFallaCuarentaYCuatro.separados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFallaCuarentaYCuatro.falla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFallaCuarentaYCuatro.roto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFallaCuarentaYCuatro.hueco' depends on axioms: [propext, Classical.choice, Quot.sound]

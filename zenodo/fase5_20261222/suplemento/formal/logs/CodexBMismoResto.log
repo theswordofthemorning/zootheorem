@@ -1,0 +1,3 @@
+'CodexBMismoResto.cabe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismoResto.extiende' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMismoResto.mismo' depends on axioms: [propext, Classical.choice, Quot.sound]

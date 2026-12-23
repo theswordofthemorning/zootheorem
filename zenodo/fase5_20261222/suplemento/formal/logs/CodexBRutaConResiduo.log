@@ -1,0 +1,4 @@
+'CodexBRutaConResiduo.sale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRutaConResiduo.ida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRutaConResiduo.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRutaConResiduo.tamano' depends on axioms: [propext, Quot.sound]

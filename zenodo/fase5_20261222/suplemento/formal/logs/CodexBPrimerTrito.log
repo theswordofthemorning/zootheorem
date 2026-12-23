@@ -1,0 +1,6 @@
+'CodexBPrimerTrito.precio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimerTrito.escala_corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimerTrito.escala_exacta' depends on axioms: [propext]
+'CodexBPrimerTrito.restringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimerTrito.extrae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrimerTrito.menor_paso' depends on axioms: [propext, Classical.choice, Quot.sound]

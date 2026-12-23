@@ -1,0 +1,2 @@
+'CodexBRedConRelevos.completa' depends on axioms: [propext, Quot.sound]
+'CodexBRedConRelevos.acota' does not depend on any axioms

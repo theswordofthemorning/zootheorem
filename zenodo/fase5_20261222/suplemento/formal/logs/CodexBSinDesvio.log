@@ -1,0 +1,4 @@
+'CodexBSinDesvio.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinDesvio.borde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinDesvio.fuera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSinDesvio.sin_desvio' depends on axioms: [propext, Classical.choice, Quot.sound]

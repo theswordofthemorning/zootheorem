@@ -1,0 +1,3 @@
+'CodexBGruposEnCadaClase.aplica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGruposEnCadaClase.simultaneo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBGruposEnCadaClase.cualquiera' depends on axioms: [propext, Classical.choice, Quot.sound]

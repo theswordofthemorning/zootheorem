@@ -1,0 +1,3 @@
+'CodexBMarcaDelVisitante.fecha' does not depend on any axioms
+'CodexBMarcaDelVisitante.origen' depends on axioms: [propext]
+'CodexBMarcaDelVisitante.asigna' depends on axioms: [propext, Classical.choice, Quot.sound]

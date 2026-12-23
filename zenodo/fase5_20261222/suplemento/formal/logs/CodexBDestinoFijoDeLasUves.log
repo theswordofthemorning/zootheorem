@@ -1,0 +1,3 @@
+'CodexBDestinoFijoDeLasUves.hasta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDestinoFijoDeLasUves.pasa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDestinoFijoDeLasUves.conserva' depends on axioms: [propext, Classical.choice, Quot.sound]

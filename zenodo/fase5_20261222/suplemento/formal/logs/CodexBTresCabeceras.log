@@ -1,0 +1,4 @@
+'CodexBTresCabeceras.proy' depends on axioms: [propext, Quot.sound]
+'CodexBTresCabeceras.proy14' depends on axioms: [propext, Quot.sound]
+'CodexBTresCabeceras.proy28' depends on axioms: [propext, Quot.sound]
+'CodexBTresCabeceras.comprueba' depends on axioms: [propext, Quot.sound]

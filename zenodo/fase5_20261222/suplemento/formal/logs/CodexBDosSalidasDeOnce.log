@@ -1,0 +1,4 @@
+'CodexBDosSalidasDeOnce.ejemplos' depends on axioms: [propext, Quot.sound]
+'CodexBDosSalidasDeOnce.abierta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosSalidasDeOnce.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosSalidasDeOnce.puerta' depends on axioms: [propext, Quot.sound]

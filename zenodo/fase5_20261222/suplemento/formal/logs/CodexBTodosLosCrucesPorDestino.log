@@ -1,0 +1,3 @@
+'CodexBTodosLosCrucesPorDestino.misma' depends on axioms: [propext, Quot.sound]
+'CodexBTodosLosCrucesPorDestino.ley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTodosLosCrucesPorDestino.muchas' depends on axioms: [propext, Classical.choice, Quot.sound]

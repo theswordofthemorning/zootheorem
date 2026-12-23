@@ -1,0 +1,3 @@
+'CodexBInclusionPeriodica.vuelta' depends on axioms: [propext, Quot.sound]
+'CodexBInclusionPeriodica.cierra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInclusionPeriodica.alinea' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CodexBBrechaDeNueve.entre' depends on axioms: [propext]
+'CodexBBrechaDeNueve.diferencia' depends on axioms: [propext, Quot.sound]

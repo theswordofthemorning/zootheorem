@@ -1,0 +1,4 @@
+'CodexBPeriodoMinimo.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoMinimo.trito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoMinimo.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPeriodoMinimo.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

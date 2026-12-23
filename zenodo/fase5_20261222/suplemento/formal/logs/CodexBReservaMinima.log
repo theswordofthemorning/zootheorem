@@ -1,0 +1,7 @@
+'CodexBReservaMinima.red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaMinima.dieciocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaMinima.una_vez' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaMinima.cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaMinima.amplia' depends on axioms: [propext, Quot.sound]
+'CodexBReservaMinima.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaMinima.unica' depends on axioms: [propext, Classical.choice, Quot.sound]

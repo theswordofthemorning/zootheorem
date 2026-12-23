@@ -1,0 +1,6 @@
+'CodexBCuentaDeVueltas.condicion' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaDeVueltas.existe' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaDeVueltas.exacta' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaDeVueltas.unico' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaDeVueltas.finito' depends on axioms: [propext, Quot.sound]
+'CodexBCuentaDeVueltas.ultimo' depends on axioms: [propext, Quot.sound]

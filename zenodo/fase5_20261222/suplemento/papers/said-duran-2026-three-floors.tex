@@ -1,0 +1,366 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{booktabs,array,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{microtype}
+
+\definecolor{peach}{HTML}{FFE8DC}
+\definecolor{mint}{HTML}{E2F5EC}
+\definecolor{lilac}{HTML}{ECE6F7}
+\definecolor{sky}{HTML}{E3EEFA}
+\definecolor{ink}{HTML}{4A4A68}
+
+\newtcolorbox{nobox}{colback=peach!70,colframe=ink!55,boxrule=0.5pt,arc=3mm,
+  left=7pt,right=7pt,top=5pt,bottom=5pt,
+  title={What this paper does not prove},fonttitle=\bfseries\small,
+  coltitle=ink,colbacktitle=peach!40!white}
+\newtcolorbox{onesentence}{colback=mint!80,colframe=mint!60!ink,boxrule=0.3pt,
+  arc=2mm,left=6pt,right=6pt,top=2pt,bottom=2pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareUrlCommand\lean{\def\UrlFont{\ttfamily\small}}
+\newcommand{\Wr}{\mathcal{W}}
+\newcommand{\mk}{\operatorname{mark}}
+\newcommand{\doiW}{10.5281/zenodo.25530793}
+
+\title[Three floors of Collatz identity]{Three floors of Collatz identity:\\ numbers, V's and a map}
+\author{Omar Javier Said Duran}
+\address{Independent Researcher. ORCID 0009-0009-1418-2558}
+\date{22 December 2026}
+\subjclass[2020]{11B37, 11B83, 05C20}
+\keywords{Collatz map, orbit meetings, equivalence relation, networks, coordinates, Lean}
+
+\begin{document}
+
+\begin{abstract}
+Call two positive integers identical when their Collatz orbits meet; the author calls this \emph{igualdad identitaria}. We build on it in three floors. On the first floor the objects are numbers: the relation is an equivalence, and the Collatz conjecture says that it has one class. On the second floor the objects are V's, pairs of orbits that meet, between travelers of the root of $6800$ residue classes left by earlier work. Meetings within $45$ steps of each traveler generate the whole relation on the root, and $45$ is exact: one progression of points is reached in time only by the two arms of one explicit V. Chains can be long; the travelers $327679$ and $27$ need six links. On the third floor every meeting carries two coordinates, the difference of heights and the difference of odd steps. The $45$-step network reproduces these coordinates exactly, they add along chains, and the closed loops of the map tell the fate of a traveler: a loop with coordinates $(2,1)$ means that it reaches $1$. A loop of at most $81$ links with nonzero height already proves this. Worked examples include a bridge through a larger number, a traveler that needs seven links, and points just below a multiple of $3^{26}$ that no traveler reaches in fewer than $25$ steps. The results are proved in Lean, and the examples are recomputed by a standard-library script. The Collatz conjecture remains open.
+\end{abstract}
+
+\maketitle
+\sloppy
+
+\section{Introduction}
+
+Two people are relatives when their family trees meet. Two positive integers can be treated in the same way: they are \emph{identical}, in the sense of this paper, when their Collatz orbits meet, whatever the dates. The author calls this \emph{igualdad identitaria}, and the Collatz conjecture says that all positive integers are identical to $1$.
+
+This paper builds on the idea in three floors (Figure~\ref{fig:house}).
+\begin{itemize}
+\item \textbf{Floor 1: numbers.} The relation, its basic facts, and what earlier work left open (Section~\ref{sec:floor1}).
+\item \textbf{Floor 2: V's.} A meeting of two orbits looks like the letter V. Here we compare travelers through their V's and prove that meetings within $45$ steps of each traveler already generate the whole relation (Section~\ref{sec:floor2}).
+\item \textbf{Floor 3: a map.} Each meeting gets two coordinates, so the V's can be placed on a map. Closed loops on the map tell the fate of an orbit (Section~\ref{sec:floor3}).
+\end{itemize}
+The author proposed the relation, the comparison of V's and the map; Codex B, an AI assistant, turned each step into theorems and Lean proofs. A companion paper \cite{walls} collects the places where these methods stop.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\fill[lilac!70] (-3.2,3) -- (0,4.2) -- (3.2,3) -- cycle;
+\draw[ink!70,rounded corners=1pt] (-3.2,3) -- (0,4.2) -- (3.2,3) -- cycle;
+\node at (0,3.45) {Collatz $=$ one class};
+\filldraw[fill=sky,draw=ink!70,rounded corners=2pt] (-3,2) rectangle (3,3);
+\node at (0,2.5) {3\quad a map: (height, odd steps)};
+\filldraw[fill=mint,draw=ink!70,rounded corners=2pt] (-3,1) rectangle (3,2);
+\node at (0,1.5) {2\quad V's: the $45$-step network};
+\filldraw[fill=peach,draw=ink!70,rounded corners=2pt] (-3,0) rectangle (3,1);
+\node at (0,0.5) {1\quad numbers: $x\sim y$};
+\end{tikzpicture}
+\caption{The three floors. The roof is the open problem.}\label{fig:house}
+\end{figure}
+
+\begin{nobox}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item It does not prove the Collatz conjecture, and it does not decide whether the $45$-step network has one class.
+\item It gives no uniform bound on the number of links between two travelers; in fact there is none (Remark~\ref{rem:unbounded}).
+\item The map of Section~\ref{sec:floor3} reproduces the meetings exactly. We do not claim that it finds meetings that the $45$-step network does not already contain.
+\item The census of Table~\ref{tab:census} is an exact finite count for the first member of each parent, not a statement about all travelers.
+\end{itemize}
+\end{nobox}
+
+\medskip
+\noindent\textbf{Cast.} The laboratory works in Spanish. The theorems use standard words; Table~\ref{tab:cast} gives the laboratory names used in the Lean files.
+
+\begin{table}[ht]
+\centering\small
+\caption{Laboratory words and their meaning here.}\label{tab:cast}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Laboratory word & Meaning in this paper\\
+\midrule
+igualdad identitaria & the relation $x\sim y$: the orbits meet\\
+padre (parent) & a class $P_r(t)=r+589824\,t$ of the root $\Wr$\\
+viajero (traveler) & an element of $\Wr$\\
+V, vértice & two orbits that meet, and their meeting point\\
+red de Omar & the network of $14$- and $28$-step pieces (Section~\ref{sec:floor2})\\
+red de 45 & the network $E_{45}$ of meetings within $45$ steps\\
+cartografía identitaria & the map of Section~\ref{sec:floor3}\\
+marca & the coordinates (height, odd steps) of a date on an orbit\\
+Codex B & the AI assistant that obtained and formalized the results\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Floor 1: numbers}\label{sec:floor1}
+
+\begin{onesentence}\small\emph{In one sentence:} two numbers are the same when their orbits meet, and Collatz says that everybody is the same as $1$.\end{onesentence}
+
+We use the shortcut map $T(x)=x/2$ for even $x$ and $T(x)=(3x+1)/2$ for odd $x$, iterated also after $1$, so that $1\to2\to1$. The classical map $C$ uses $3x+1$.
+
+\begin{definition}
+Write $x\sim y$ if $T^ix=T^jy$ for some $i,j\ge0$.
+\end{definition}
+
+\begin{proposition}[\cite{raton,f4}]\label{prop:floor1}
+The relation $\sim$ is an equivalence relation, and it is the same relation for $T$ and for $C$. Two numbers are identical exactly when they agree on every property $E$ with $E(Tv)\Leftrightarrow E(v)$ for all $v$. The Collatz conjecture holds if and only if $\sim$ has a single class, if and only if every $x>1$ is identical to some smaller positive integer.
+\end{proposition}
+
+For transitivity, take the later of the two meetings on the middle orbit. For the invariant properties, take $E(v)$ to be ``$x\sim v$''. The last equivalence is strong induction \cite{ansari,raton}.
+
+\begin{example}
+In the classical map $196\to98\to49\to148$ and $197\to592\to296\to148$, so $196\sim197$, with V at $148$. With the shortcut map, $T^3(8n+4)=T^3(8n+5)=3n+2$ for every $n\ge0$; for $n=24$ this is the pair $196,197$ meeting at $74$. A longer example is $C^{77}(27)=C^{80}(221)=9232$.
+\end{example}
+
+\emph{What earlier work left.} Let $M=589824=9\cdot2^{16}$. A Lean-verified certificate gives a smaller identical partner to every $x>1$ outside $6815$ residue classes modulo $M$, that is, on $583009/M=98.84457\ldots\%$ of the classes \cite{raton}. Inside the $6815$ classes no common deadline works, and $15$ of them are settled pointwise \cite{f4}. The remaining $6800$ residues $r$ give the \emph{parents} $P_r(t)=r+Mt$, whose union is the \emph{root} $\Wr$; its elements are \emph{travelers}. The Collatz conjecture holds if and only if every traveler is identical to a smaller positive integer \cite{f4}.
+
+The same relation appears in Burson's work, who showed that $n\sim3n+2$ for all odd $n$ would suffice \cite{burson}.
+
+\section{Floor 2: V's}\label{sec:floor2}
+
+\begin{onesentence}\small\emph{In one sentence:} if every traveler may look $45$ steps ahead and pass the message on, the whole relation appears; with $44$ steps it does not.\end{onesentence}
+
+The author asked whether two V's should themselves be called identical when their arms are identical numbers. That question turns the comparison of numbers into a comparison of meeting points. This section studies two networks built from such meetings.
+
+\subsection{The network of 14- and 28-step pieces}
+For travelers $x,y$, a $14$-piece $x\to y$ means $T^{14}x=3y+1$. A $28$-piece means $T^{28}x=3y+1$ together with one admissible residue of $T^{16}x$ modulo $4096$, which depends on $y\bmod9$. Since $3y+1=C(y)$, each piece is a V: the orbits of $x$ and $y$ meet at the vertex $3y+1$. The network $N$ (the laboratory's \emph{red de Omar}) is the equivalence relation generated by the pieces. A traveler with a smaller $N$-partner cannot be the least counterexample to the Collatz conjecture.\footnote{Lean: \lean{CodexBRedDeOmar.equivalencia}, \lean{CodexBRedDeOmar.descarta}.}
+
+\begin{theorem}[Thirty-nine patterns]\label{thm:39}
+Let $m_r(t)$ say that $P_r(t)$ is the least element of its $N$-class. For each of the $6800$ parents $r$ there are a parent $s$ in a fixed list of $39$ and a shift $d$, unique modulo the period of the sequence $m_r$, such that $m_r(t)\Leftrightarrow m_s(t+d)$ for all $t\ge0$. No list of $38$ sequences works, even sequences outside the root.\footnote{Lean: \lean{CodexBTreintaYNueve.treinta_y_nueve}, \lean{CodexBMinimoDePatrones.minimo}, \lean{CodexBMinimoDePatrones.unica}.}
+\end{theorem}
+
+\begin{example}
+For every $n\ge0$ there are two $14$-pieces
+\[
+P_{119899}(1263+2^{14}n)\to P_{327679}(1517+3^9n),\qquad P_{91}(2^{14}n)\to P_{111}(3^9n),
+\]
+each from a smaller to a larger traveler, so the larger one is not the least element of its $N$-class. Theorem~\ref{thm:39} reads the parent $327679$ through the parent $111$ with the shift $d=47945975647$, and the two rows agree with it: $1517+3^9n+47945975647=3^9(2435908+n)$, so the index removed in the first row for $n$ is sent to the index removed in the second row for $2435908+n$.\footnote{Lean: \lean{CodexBPatronPropio.del327679}, \lean{CodexBDosTachaduras.juntos}.}
+\end{example}
+
+The pieces discard $0.2459098819670593\%$ of the travelers as possible least counterexamples, by a written argument and two exact counts. This is a small but exact sieve. The second network is much stronger.
+
+\subsection{Meetings within $D$ steps}
+Two travelers are \emph{$D$-linked} if $T^ix=T^jy$ with $0\le i,j\le D$. Let $E_D$ be the equivalence relation generated by $D$-links; in a chain each new traveler starts its clock at $0$.
+
+\begin{theorem}[Forty-five is exact]\label{thm:45}
+For travelers $x,y$, one has $x\,E_D\,y\Leftrightarrow x\sim y$ for all pairs if and only if $D\ge45$. Moreover, $E_{45}$ has a single class if and only if the Collatz conjecture holds.\footnote{Lean: \lean{CodexBUmbralExacto.umbral}, \lean{CodexBUmbralExacto.identidad}, \lean{CodexBUmbralExacto.collatz}, \lean{CodexBUmbralDeVentanas.suficiente}, \lean{CodexBVentanaPorCortes.exacta}.}
+\end{theorem}
+
+The theorem uses no statistical hypothesis, and a dependency check in Lean shows that its proof does not use the external meeting law of \cite{banthia} (Section~\ref{sec:verif}). The failure at $44$ is Wall 5 of \cite{walls}. Here is why $45$ suffices.
+
+\begin{proof}[Idea of the proof]
+Call a point \emph{seen} if some traveler reaches it at a date at most $44$. Suppose that the orbits of two travelers $x$ and $y$ meet, say $T^ax=T^by$ with $a,b\ge1$. Walk along the orbit of $x$. If the point $T^kx$ is seen by a traveler $w_k$ at a date $j_k\le44$, then $w_k$ reaches the next point $T^{k+1}x$ at the date $j_k+1\le45$. So consecutive helpers $w_k$ and $w_{k+1}$ are $45$-linked, and $x$ is $45$-linked to $w_1$. If every point $T^kx$ with $1\le k\le a$ is seen, the helpers carry $x$ to the meeting point, one link at a time, and the same holds for $y$; the two last helpers both reach the meeting point within $44$ steps, so they are linked. Travelers are odd, so from the first step on their orbits avoid multiples of $3$. Hence it is enough that every non-multiple of $3$ is seen. This holds: between dates $16$ and $44$ the travelers of the $5090$ parents of weight $11$ or $12$ reach every non-multiple of $3$ except one progression, and that progression is reached by the two arms of the V of Theorem~\ref{thm:V}. The last date, $45$, is the step that each helper adds.
+\end{proof}
+
+\begin{theorem}[The exceptional V]\label{thm:V}
+Let $Z(n)=87377889166+3^{24}n$. Call a traveler \emph{light} if its parent has weight $11$ or $12$. Then
+\[
+\{z>0:3\nmid z\}\setminus\{T^jw:\ w\text{ light},\ 16\le j\le44\}=\{Z(n):n\ge0\}.
+\]
+For each $n$, the only travelers that reach $Z(n)$ at a date between $16$ and $44$ are
+\[
+X(n)=P_{92923}(4926944+2^{16}3^5n)\ \text{at date }32,\qquad Y(n)=P_{524059}(3363460544+2^{27}3^4n)\ \text{at date }43 .
+\]
+In the classical map these are the two arms of a V: with $A=T^{28}X(n)$ and $B=T^{38}Y(n)$ one has $3A+1=B/2=16Z(n)$.\footnote{Lean: \lean{CodexBDosRelevos.cuarenta_y_cinco}, \lean{CodexBSoloDosRelevos.exacta}, \lean{CodexBVDeLaExcepcion.uve}.}
+\end{theorem}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,font=\small]
+\node (X) at (-3,2) {$X(0)=2906029910779$};
+\node (Y) at (3,2) {$Y(0)=1983849752428315$};
+\node[circle,fill=mint,draw=ink!60,inner sep=2pt] (V) at (0,0) {$16Z(0)$};
+\node (Z) at (0,-1.4) {$Z(0)=87377889166$};
+\draw[->,ink,thick] (X) -- node[left,font=\scriptsize,xshift=-2pt]{$A=T^{28}X(0)$, then $3A+1$} (V);
+\draw[->,ink,thick] (Y) -- node[right,font=\scriptsize,xshift=2pt]{$B=T^{38}Y(0)$, then $B/2$} (V);
+\draw[->,ink!70] (V) -- node[right,font=\scriptsize]{halve four times} (Z);
+\end{tikzpicture}
+\caption{The exceptional V for $n=0$. The vertex is $16Z(0)=1398046226656$.}\label{fig:V}
+\end{figure}
+
+\begin{example}
+For $n=0$: $X(0)=2906029910779$ and $Y(0)=1983849752428315$; the parents $92923$ and $524059$ have weights $13$ and $14$. Then $T^{32}X(0)=T^{43}Y(0)=Z(0)=87377889166$, and also $T^{29}X(0)=T^{40}Y(0)=8Z(0)$. The vertex of the classical V is $16Z(0)=1398046226656$. The script checks these identities for $n<500$.
+\end{example}
+
+\begin{example}[Six links]
+The travelers $327679$ and $27$ meet at $20$, at dates $122$ and $64$, which is far beyond $45$. Six links of $E_{45}$ join them, and no shorter chain exists, even with intermediate travelers of any size:\footnote{Lean: \lean{CodexBSeisEnlaces327679.seis}, \lean{CodexBSeisEnlaces327679.minimo}.}
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+from & date & meeting point & date & to\\
+\midrule
+$327679$ & $45$ & $17257616$ & $33$ & $3443741799$\\
+$3443741799$ & $45$ & $1023830$ & $18$ & $505023$\\
+$505023$ & $45$ & $12163$ & $27$ & $113767$\\
+$113767$ & $45$ & $917$ & $21$ & $3615$\\
+$3615$ & $41$ & $20$ & $30$ & $159$\\
+$159$ & $11$ & $4616$ & $45$ & $27$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{example}
+
+\begin{remark}\label{rem:unbounded}
+A common deadline does not bound the length of chains. Consider the travelers $P_{156507}(3204017810+2^{44}3^{29}n)$ of one subfamily of the parent $156507$. For every $k$ one of them lies in the $E_{45}$-class of $27$ but needs more than $k$ links to reach $27$.\footnote{Lean: \lean{CodexBSinRadioDeEncuentro.arbitraria}.}
+\end{remark}
+
+\section{Floor 3: a map}\label{sec:floor3}
+
+\begin{onesentence}\small\emph{In one sentence:} give every meeting two coordinates; the network keeps them exactly, and a closed loop on the map is a cycle of the orbit.\end{onesentence}
+
+On 22 December 2026 the author proposed to draw three Collatz branches as coordinate axes, to record at what height each V appears on each branch, and to triangulate. Codex B called it \emph{cartografía identitaria}. Here is its exact form.
+
+\begin{definition}[Coordinates]
+For a date $i$ on the orbit of $x$ put $\mk(x,i)=(i,w_i(x))\in\mathbb Z^2$, where $w_i(x)$ counts the odd entries among $x,Tx,\dots,T^{i-1}x$. A meeting $T^ix=T^jy$ has the \emph{offset} $u=\mk(x,i)-\mk(y,j)$: the difference of heights and the difference of odd steps. A $D$-link carries the offset of its meeting, and a chain carries the sum of the offsets of its links.
+\end{definition}
+
+\begin{lemma}[Offsets are honest]\label{lem:offsets}
+After a meeting the offset does not change: if $T^ix=T^jy$ with offset $u$, then $T^{i+m}x=T^{j+m}y$ with offset $u$. Offsets change sign when the roles are exchanged, and they add when two meetings are glued on a middle orbit.\footnote{Lean: \lean{CodexBCartografia.estira}, \lean{CodexBCartografia.inversa}, \lean{CodexBCartografia.une}, \lean{CodexBCartografia.triangula}.}
+\end{lemma}
+
+\begin{proof}
+From the meeting on, both orbits are the same orbit, so both coordinates grow by the same amounts. Gluing subtracts the coordinates of the middle orbit once and adds them once.
+\end{proof}
+
+\begin{theorem}[The map is exact]\label{thm:exact}
+Let $D\ge45$ and let $x,y$ be travelers. A vector $u$ is the offset of some chain of $D$-links from $x$ to $y$ if and only if $u$ is the offset of some meeting of the orbits of $x$ and $y$.\footnote{Lean: \lean{CodexBCoordenadasEn45.completa}, \lean{CodexBCoordenadasEn45.registra}.}
+\end{theorem}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,font=\small]
+\node[circle,fill=peach,draw=ink!60,inner sep=2pt] (a) at (0,0) {$447$};
+\node[circle,fill=lilac,draw=ink!60,inner sep=2pt] (b) at (3,1.6) {$511$};
+\node[circle,fill=mint,draw=ink!60,inner sep=2pt] (c) at (6,0) {$111$};
+\draw[->,ink,thick] (a) -- node[above left,font=\scriptsize]{$(22,14)$ at $767$} (b);
+\draw[->,ink,thick] (b) -- node[above right,font=\scriptsize]{$(-4,-4)$ at $20$} (c);
+\draw[->,ink!60,dashed] (a) -- node[below=7pt,font=\scriptsize]{$(18,10)$ at $20$, dates $57$ and $39$: no direct $45$-link} (c);
+\end{tikzpicture}
+\caption{A bridge through a larger number. The offsets add: $(22,14)+(-4,-4)=(18,10)$.}\label{fig:bridge}
+\end{figure}
+
+\begin{example}[A bridge]
+The orbits of $447$ and $111$ meet at $20$, at dates $57$ and $39$, with offset $(18,10)$. They have no common point within $45$ steps of each, so there is no direct $45$-link. The larger traveler $511$ is a bridge: $T^{23}(447)=T(511)=767$ with offset $(22,14)$, and $T^{35}(511)=T^{39}(111)=20$ with offset $(-4,-4)$. The two offsets add to $(18,10)$, as Theorem~\ref{thm:exact} and Lemma~\ref{lem:offsets} predict.
+\end{example}
+
+A loop on the map is a chain from $x$ back to $x$. Its offset is a vector $(h,w)$.
+
+\begin{theorem}[Loops tell the fate]\label{thm:loops}
+Let $x$ be a traveler, and consider loops of $45$-links at $x$.
+\begin{enumerate}
+\item A loop with height $0$ has offset $(0,0)$.
+\item For $h>0$, there is a loop with offset $(h,w)$ if and only if the orbit of $x$ reaches a point $z$ with $T^hz=z$, the $h$ steps from $z$ back to $z$ containing $w$ odd ones.
+\item There is a loop with offset $(2,1)$ if and only if $x$ reaches $1$.
+\item The orbit of $x$ never repeats if and only if every loop has offset $(0,0)$. In that case any two chains from $x$ to $y$ have the same offset.\footnote{Lean: \lean{CodexBAlturasCerradas.desvia}, \lean{CodexBAlturasCerradas.positivo}, \lean{CodexBAlturasCerradas.dos_uno}, \lean{CodexBAlturasCerradas.sin_circuito}, \lean{CodexBAlturasCerradas.unicas}.}
+\end{enumerate}
+\end{theorem}
+
+So the map sees the three possible fates of an orbit: loops along $(2,1)$ mean that $x$ reaches $1$; any other nonzero loop would be a new cycle; only zero loops would mean an orbit that never repeats. The cycle $1\to2\to1$ has length $2$ and one odd step, which is the loop $(2,1)$.
+
+\begin{theorem}[Eighty-one links]\label{thm:81}
+Let $x$ be a traveler. If a loop of at most $81$ links of $E_{45}$ at $x$ has nonzero height, then $x$ reaches $1$. Consequently, if $x$ does not reach $1$, any two chains from $x$ to $y$ with at most $81$ links in total have the same offset; in particular three direct $45$-links $x$--$y$, $y$--$z$, $x$--$z$ close: $u+v=q$.\footnote{Lean: \lean{CodexBOchentaYUnEnlaces.breve}, \lean{CodexBOchentaYUnEnlaces.detecta}, \lean{CodexBOchentaYUnEnlaces.fuerza}, \lean{CodexBOchentaYUnEnlaces.triangulo}.}
+\end{theorem}
+
+\begin{proof}
+Each link changes the height by at most $45$, so the loop has height at most $81\cdot45=3645$ in absolute value. Reversing the loop if needed, Theorem~\ref{thm:loops} gives a point $z$ on the orbit of $x$ with $T^hz=z$ for some $0<h\le3645$. Along such a cycle the odd steps number fewer than $h\log2/\log3<0.631\,h$, so in the classical map it is a cycle of length below $1.631\cdot3645<5947$. A finite certificate in Lean shows that the classical map has no cycle of length at most $5947$ through a number above $4$.\footnote{Lean: \lean{CodexBRetorno5947.sin_retorno}, used in \lean{CodexBOchentaYUnEnlaces.breve}.} Hence the cycle lies in $\{1,2,3,4\}$, and it is $1\to2\to1$.
+\end{proof}
+
+This bound on cycle lengths is small; it is used because it is checked in Lean inside the same development.
+
+\begin{table}[ht]
+\centering\small
+\caption{Exact census for the first member $P_r(0)=r$ of each parent: the least number of $45$-links to a smaller traveler. The traveler $27$ is the smallest one.}\label{tab:census}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+links & none & 1 & 2 & 3 & 4 & 5 & 6 & 7\\
+parents & 1 & 5078 & 1232 & 371 & 83 & 29 & 5 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{example}[A traveler that needs seven links]
+The census of Table~\ref{tab:census} was computed by two independent programs. Its single entry with seven links is $35655$. This traveler first drops below itself at date $135$, to $29405$. Its first meeting with a smaller traveler happens only at date $158$ or later: $T^{158}(35655)=T^{66}(33951)=1865$ and $T^{169}(35655)=T^{22}(5247)=665$. Every chain of $45$-links from $35655$ to a smaller traveler has at least seven links, and seven are enough.\footnote{Lean: \lean{CodexBSieteHastaUnMenor.capa}, \lean{CodexBSieteHastaUnMenor.necesario}, \lean{CodexBSieteHastaUnMenor.izquierda}, \lean{CodexBSieteHastaUnMenor.segunda_ruta}.} The first numerical descent, the first meeting with a smaller traveler and the number of links are three different questions.
+\end{example}
+
+\begin{theorem}[Layer 25]\label{thm:25}
+Let $3^{26}\mid z+1$. No traveler reaches $z$ in at most $24$ steps. The traveler $2^{25}(z+1)/3^{12}-65$ of the parent $589759$ reaches $z$ in exactly $25$ steps, with $12$ odd steps.\footnote{Lean: \lean{CodexBCapa25.ausente}, \lean{CodexBCapa25.cubre}, \lean{CodexBCapa25.exacta}, \lean{CodexBAntesDeLaCapa25.control}.}
+\end{theorem}
+
+\begin{example}
+For $z=3^{26}-1=2541865828328$ the traveler is $2^{25}3^{14}-65=160489808068543=P_{589759}(272097791)$. The script also walks the inverse tree of $z$ down to depth $24$ and finds no traveler.
+\end{example}
+
+Points with $3^B\mid x+1$ also appear in Novgorodtsev's study of first returns \cite{novgorodtsev}. Here they are the deepest points of the map.
+
+\section{The three floors side by side}
+
+\begin{table}[ht]
+\centering\small
+\caption{What each floor compares and its main statement.}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright}p{3.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Floor & Objects & Main statement\\
+\midrule
+1 & numbers & $\sim$ is an equivalence; Collatz $\Leftrightarrow$ one class (Proposition~\ref{prop:floor1})\\
+2 & V's of travelers & $E_D={\sim}$ on $\Wr$ $\Leftrightarrow D\ge45$; one exceptional V (Theorems~\ref{thm:45},~\ref{thm:V})\\
+3 & offsets of V's & the map is exact; loops tell the fate; $81$ links suffice (Theorems~\ref{thm:exact}--\ref{thm:81})\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Each floor reformulates the conjecture without proving it: the roof of Figure~\ref{fig:house} is still open. The floors give tools. The second floor turns an infinite search into checks of at most $45$ steps per link. The third floor attaches numbers to those checks, so that two different routes between the same travelers must agree unless an orbit cycles. A natural next question, asked by Codex B, is how to tell on the map a contact with a new branch from one that only repeats a known tail.
+
+\section{Verification and availability}\label{sec:verif}
+
+The Lean statements cited in the footnotes were compiled with Lean 4.35.0-rc2 and Mathlib, and a search of the sources found no \texttt{sorry}, no \texttt{native\_decide} and no new axioms. Every axiom log in the supplement is newer than its source, and the compiled sources are byte-identical to the snapshot. For the modules of Section~\ref{sec:floor2} and for \lean{CodexBRetorno5947}, the supplement also contains receipts of a second check with \texttt{leanchecker} whose source hashes match the snapshot; the other modules of Section~\ref{sec:floor3} have compilation logs only.
+
+The sources import the formal development published with \cite{f4} and, through one bridge module, R.~Banthia's Lean library \cite{banthia}. A dependency check in the supplement follows every constant used by each statement cited here, as \texttt{\#print axioms} does. Every statement reaches only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and none reaches Banthia's meeting law; from that library some statements use only its definition of the Collatz map.
+
+The census of Table~\ref{tab:census} and the discard share of Section~\ref{sec:floor2} are exact counts, each made by two programs in the supplement. The written proofs above are summaries; the Lean statements are the reference.
+
+The supplement contains a snapshot of the formal development as of 22 December 2026, its axiom logs, the list of the $6800$ parent residues, and the standard-library script \texttt{checks.py}, which recomputes every number in the examples. The notes inside the snapshot are in Spanish.
+
+\subsection*{Authorship and assistance}
+The author proposed the relation, the question about identical V's and the map with coordinates. OpenAI Codex (``Codex B'') obtained and formalized the results under the author's direction. Claude (Anthropic) wrote this manuscript from Codex's notes and Lean sources and wrote the checking script. No assertion of a complete formalization of the paper is intended.
+
+\begin{thebibliography}{99}
+
+\bibitem{ansari} M.~Ansari, \emph{Recursive sufficiency for the Collatz conjecture and computational verification}, Notes Number Theory Discrete Math.\ \textbf{31} (2025), no.~3, 471--480. \url{https://doi.org/10.7546/nntdm.2025.31.3.471-480}.
+
+\bibitem{banthia} R.~Banthia, \emph{An explicit lower bound for Collatz convergence}, Lean development, revision \texttt{13d5a77}, 2026. \url{https://github.com/anotb/collatz-density-local}.
+
+\bibitem{burson} R.~Burson, \emph{Integer representations and trajectories of the 3x+1 problem}, preprint, 2019. arXiv:1906.10566.
+
+\bibitem{novgorodtsev} A.~Novgorodtsev, \emph{Finite observations and live return chains in Collatz dynamics}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25517250}.
+
+\bibitem{raton} O.~J. Said Duran, \emph{Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25173189}.
+
+\bibitem{f4} O.~J. Said Duran, \emph{A sharp dichotomy for Collatz meeting times modulo 589824}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25471307}.
+
+\bibitem{walls} O.~J. Said Duran, \emph{Where the methods stop: eight walls of a Collatz laboratory, each with a witness}, preprint, Zenodo, 2026. \url{https://doi.org/\doiW}.
+
+\end{thebibliography}
+
+\end{document}

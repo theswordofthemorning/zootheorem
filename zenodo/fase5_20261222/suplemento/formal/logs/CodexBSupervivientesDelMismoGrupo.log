@@ -1,0 +1,4 @@
+'CodexBSupervivientesDelMismoGrupo.cantidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSupervivientesDelMismoGrupo.tachados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSupervivientesDelMismoGrupo.por_radio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSupervivientesDelMismoGrupo.arbitrarios' depends on axioms: [propext, Classical.choice, Quot.sound]

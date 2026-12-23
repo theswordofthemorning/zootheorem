@@ -1,0 +1,4 @@
+'CodexBDosDestinosObligados.primero' depends on axioms: [propext, Quot.sound]
+'CodexBDosDestinosObligados.segundo' depends on axioms: [propext, Quot.sound]
+'CodexBDosDestinosObligados.sin_impar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosDestinosObligados.necesita' depends on axioms: [propext, Classical.choice, Quot.sound]

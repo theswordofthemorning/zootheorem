@@ -1,0 +1,5 @@
+'CodexBDesde327679.padre' depends on axioms: [propext, Quot.sound]
+'CodexBDesde327679.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesde327679.resto' depends on axioms: [propext, Quot.sound]
+'CodexBDesde327679.falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDesde327679.falta28' depends on axioms: [propext, Quot.sound]

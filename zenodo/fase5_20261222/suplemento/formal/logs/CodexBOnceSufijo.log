@@ -1,0 +1,3 @@
+'CodexBOnceSufijo.impide_todo' depends on axioms: [propext, Quot.sound]
+'CodexBOnceSufijo.aqui' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOnceSufijo.correcto' depends on axioms: [propext, Classical.choice, Quot.sound]

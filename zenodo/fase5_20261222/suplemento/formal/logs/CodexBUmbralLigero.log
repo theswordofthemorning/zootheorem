@@ -1,0 +1,4 @@
+'CodexBUmbralLigero.mismo' depends on axioms: [propext, Quot.sound]
+'CodexBUmbralLigero.falla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralLigero.umbral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUmbralLigero.disyuntiva' depends on axioms: [propext, Classical.choice, Quot.sound]

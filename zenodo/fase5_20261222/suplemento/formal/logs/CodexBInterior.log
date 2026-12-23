@@ -1,0 +1,4 @@
+'CodexBInterior.muestras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInterior.localiza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInterior.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInterior.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]

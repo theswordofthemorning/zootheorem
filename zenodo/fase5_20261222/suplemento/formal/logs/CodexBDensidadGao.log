@@ -1,0 +1,4 @@
+'CodexBDensidadGao.gao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadGao.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadGao.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadGao.impar' depends on axioms: [propext, Classical.choice, Quot.sound]

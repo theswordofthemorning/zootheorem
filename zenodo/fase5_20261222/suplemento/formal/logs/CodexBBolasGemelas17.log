@@ -1,0 +1,3 @@
+'CodexBBolasGemelas17.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBolasGemelas17.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBolasGemelas17.imposible' depends on axioms: [propext, Classical.choice, Quot.sound]

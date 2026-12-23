@@ -1,0 +1,4 @@
+'CodexBCausasDeDescarte.extendido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCausasDeDescarte.recorta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCausasDeDescarte.exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCausasDeDescarte.normal' depends on axioms: [propext, Classical.choice, Quot.sound]

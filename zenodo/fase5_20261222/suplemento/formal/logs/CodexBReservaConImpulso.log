@@ -1,0 +1,3 @@
+'CodexBReservaConImpulso.cerrado' depends on axioms: [propext, Quot.sound]
+'CodexBReservaConImpulso.protege' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReservaConImpulso.todas' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'CodexBDireccionPar.anterior' depends on axioms: [propext, Quot.sound]
+'CodexBDireccionPar.mitad' depends on axioms: [propext, Quot.sound]
+'CodexBDireccionPar.tramo' depends on axioms: [propext, Quot.sound]
+'CodexBDireccionPar.extrae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDireccionPar.todas' depends on axioms: [propext, Quot.sound]
+'CodexBDireccionPar.unica' depends on axioms: [propext, Quot.sound]
+'CodexBDireccionPar.exacta' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'CodexBOrdenTotalAfin.techo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenTotalAfin.inicial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenTotalAfin.estricto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenTotalAfin.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenTotalAfin.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOrdenTotalAfin.socios' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CodexBTarjeta.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTarjeta.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTarjeta.punto' does not depend on any axioms
+'CodexBTarjeta.descarta' depends on axioms: [propext, Quot.sound]
+'CodexBTarjeta.padre' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'CodexBDieciochoCasos.todas' depends on axioms: [propext, Quot.sound]

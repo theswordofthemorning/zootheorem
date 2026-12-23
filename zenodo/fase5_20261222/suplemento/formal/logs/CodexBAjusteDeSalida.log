@@ -1,0 +1,2 @@
+'CodexBAjusteDeSalida.prepara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAjusteDeSalida.fija' depends on axioms: [propext, Classical.choice, Quot.sound]

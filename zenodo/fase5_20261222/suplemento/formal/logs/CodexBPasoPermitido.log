@@ -1,0 +1,3 @@
+'CodexBPasoPermitido.marca_todos' depends on axioms: [propext, Quot.sound]
+'CodexBPasoPermitido.siguiente' depends on axioms: [propext, Quot.sound]
+'CodexBPasoPermitido.avance' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'CodexBListaLibre.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaLibre.junta' depends on axioms: [propext]
+'CodexBListaLibre.parte' depends on axioms: [propext]
+'CodexBListaLibre.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaLibre.entre_dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBListaLibre.cualquier_lista' depends on axioms: [propext, Classical.choice, Quot.sound]

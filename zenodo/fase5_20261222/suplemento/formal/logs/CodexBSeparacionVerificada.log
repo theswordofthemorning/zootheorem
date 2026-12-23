@@ -1,0 +1,2 @@
+'CodexBSeparacionVerificada.todos' depends on axioms: [propext]
+'CodexBSeparacionVerificada.todas' depends on axioms: [propext, Quot.sound]

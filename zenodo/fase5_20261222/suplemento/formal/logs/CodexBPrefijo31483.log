@@ -1,0 +1,4 @@
+'CodexBPrefijo31483.corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijo31483.despues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijo31483.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPrefijo31483.contigua' depends on axioms: [propext, Classical.choice, Quot.sound]

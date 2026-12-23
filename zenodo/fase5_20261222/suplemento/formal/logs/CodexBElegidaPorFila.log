@@ -1,0 +1,6 @@
+'CodexBElegidaPorFila.estricta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElegidaPorFila.punto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBElegidaPorFila.sube' depends on axioms: [propext, Quot.sound]
+'CodexBElegidaPorFila.baja' depends on axioms: [propext, Quot.sound]
+'CodexBElegidaPorFila.elige' depends on axioms: [propext, Quot.sound]
+'CodexBElegidaPorFila.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

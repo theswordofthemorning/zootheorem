@@ -1,0 +1,5 @@
+'CodexBRepartoBinomial.hijos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoBinomial.paso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoBinomial.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoBinomial.distribucion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoBinomial.margen' depends on axioms: [propext, Classical.choice, Quot.sound]

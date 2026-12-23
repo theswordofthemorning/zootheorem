@@ -1,0 +1,4 @@
+'CodexBAbundanciaPorPadre.inyecta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbundanciaPorPadre.cantidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbundanciaPorPadre.mayor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAbundanciaPorPadre.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

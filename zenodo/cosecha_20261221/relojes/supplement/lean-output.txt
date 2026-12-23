@@ -1,0 +1,41 @@
+Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+CodexBReparte 1a9f0499cf883f71b6f7fa15ce437d5875c6dc4eb51e5f7079b5401ded4e6751
+'CodexBReparte.columnas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBReparte.permuta' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBReparte
+CodexBEscalasProximas f82ce724765dd2d6e7a556e09a23b9bb2eb4c26ef358e77fd0bf7c5b9555b1ea
+'CodexBEscalasProximas.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBEscalasProximas
+CodexBPromedioSigno caa883b84bda66d401dacdead948d5ce9148c0979bdbcc2ada5de5532390ac31
+'CodexBPromedioSigno.diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBPromedioSigno
+CodexBAlternancia b37498ab4e394180f7f6452a27e83e018a914d4267945e4f8e0cb71962675617
+'CodexBAlternancia.estrecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBAlternancia
+CodexBEscalasPeriodo 30ed03bc7af708085ed5453fbd674c101eb252f5acf9a00b5731716f8e2de714
+'CodexBEscalasPeriodo.estrecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBEscalasPeriodo.aproxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBEscalasPeriodo
+CodexBMediaProgresion 8832a4e62b7bcb8e170b8e0181e2fe4393bc01c1995fce9d3b9e7fd0c5ffd73a
+'CodexBMediaProgresion.restringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.corre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.junta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediaProgresion.progresion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBMediaProgresion
+CodexBDensidadGao c7c243fb5b51261fa2657671b67ec958674e0de19493ae5132c9228a31b55d52
+'CodexBDensidadGao.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadGao.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadGao.impar' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBDensidadGao
+CodexBMediasReloj fcc59ecaea9645a9658c302359bd3654b9b1ad7b6ba7709b168102bf0d446dae
+'CodexBMediasReloj.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediasReloj.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBMediasReloj.escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBMediasReloj
+CodexBRepartoReloj 8a896f89d5de5905ccfba628618b80306a80facacd0221365fae623c5736b3b1
+'CodexBRepartoReloj.siguiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.iguales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRepartoReloj.progresiones' depends on axioms: [propext, Classical.choice, Quot.sound]
+replayed CodexBRepartoReloj
+modules 9 axiom queries 21

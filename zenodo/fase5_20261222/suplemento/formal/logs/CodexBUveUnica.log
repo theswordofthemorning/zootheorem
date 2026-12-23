@@ -1,0 +1,5 @@
+'CodexBUveUnica.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveUnica.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveUnica.ultima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveUnica.misma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUveUnica.orden' depends on axioms: [propext, Classical.choice, Quot.sound]

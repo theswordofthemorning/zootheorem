@@ -1,0 +1,5 @@
+'CodexBModeloDelReloj.fija' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBModeloDelReloj.misma' depends on axioms: [propext, Quot.sound]
+'CodexBModeloDelReloj.alza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBModeloDelReloj.segunda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBModeloDelReloj.precio' depends on axioms: [propext, Classical.choice, Quot.sound]

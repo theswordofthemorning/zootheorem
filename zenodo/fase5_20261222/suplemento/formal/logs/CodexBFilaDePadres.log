@@ -1,0 +1,2 @@
+'CodexBFilaDePadres.padres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFilaDePadres.bordes' depends on axioms: [propext, Classical.choice, Quot.sound]

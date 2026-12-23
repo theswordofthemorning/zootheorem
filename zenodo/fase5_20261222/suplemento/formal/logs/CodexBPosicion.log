@@ -1,0 +1,4 @@
+'CodexBPosicion.exceso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicion.alinea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicion.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicion.unidad' depends on axioms: [propext, Quot.sound]

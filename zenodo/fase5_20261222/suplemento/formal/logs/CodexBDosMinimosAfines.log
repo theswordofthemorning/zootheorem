@@ -1,0 +1,4 @@
+'CodexBDosMinimosAfines.siete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosMinimosAfines.seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosMinimosAfines.brazos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosMinimosAfines.aislados' does not depend on any axioms

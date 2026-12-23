@@ -1,0 +1,3 @@
+'CodexBInversasPorFecha.por_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversasPorFecha.con_corte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBInversasPorFecha.sin_corte' depends on axioms: [propext, Classical.choice, Quot.sound]

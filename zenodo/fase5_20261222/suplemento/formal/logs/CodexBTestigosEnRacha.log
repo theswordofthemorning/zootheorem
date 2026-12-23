@@ -1,0 +1,3 @@
+'CodexBTestigosEnRacha.sin_recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTestigosEnRacha.muchas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTestigosEnRacha.elige' depends on axioms: [propext, Classical.choice, Quot.sound]

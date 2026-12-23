@@ -1,0 +1,3 @@
+'CodexBDosCopias.aumenta' depends on axioms: [propext, Quot.sound]
+'CodexBDosCopias.amplia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosCopias.tabla' depends on axioms: [propext, Classical.choice, Quot.sound]

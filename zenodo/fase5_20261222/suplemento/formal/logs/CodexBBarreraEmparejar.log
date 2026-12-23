@@ -1,0 +1,5 @@
+'CodexBBarreraEmparejar.numero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBarreraEmparejar.distancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBarreraEmparejar.barrera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBarreraEmparejar.padre' depends on axioms: [propext, Quot.sound]
+'CodexBBarreraEmparejar.padres' depends on axioms: [propext, Classical.choice, Quot.sound]

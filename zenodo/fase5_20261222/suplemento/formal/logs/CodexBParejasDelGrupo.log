@@ -1,0 +1,5 @@
+'CodexBParejasDelGrupo.unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDelGrupo.arbol' does not depend on any axioms
+'CodexBParejasDelGrupo.todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDelGrupo.piezas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasDelGrupo.corresponde' depends on axioms: [propext, Classical.choice, Quot.sound]

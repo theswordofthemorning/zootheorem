@@ -1,0 +1,4 @@
+'CodexBDatosPeriodicos.periodico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosPeriodicos.aplica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosPeriodicos.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDatosPeriodicos.limite' depends on axioms: [propext, Classical.choice, Quot.sound]

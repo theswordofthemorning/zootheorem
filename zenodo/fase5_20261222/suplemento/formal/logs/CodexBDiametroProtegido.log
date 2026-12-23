@@ -1,0 +1,3 @@
+'CodexBDiametroProtegido.lista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDiametroProtegido.cita' depends on axioms: [propext, Quot.sound]
+'CodexBDiametroProtegido.minimo' depends on axioms: [propext, Classical.choice, Quot.sound]

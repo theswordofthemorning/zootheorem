@@ -1,0 +1,5 @@
+'CodexBHuecosBinomiales.desigual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHuecosBinomiales.hija' depends on axioms: [propext, Quot.sound]
+'CodexBHuecosBinomiales.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHuecosBinomiales.separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBHuecosBinomiales.limite' depends on axioms: [propext, Classical.choice, Quot.sound]

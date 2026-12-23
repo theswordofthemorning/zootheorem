@@ -1,0 +1,4 @@
+'CodexBAlturaDeUnGrupo.logaritmo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturaDeUnGrupo.atraviesa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturaDeUnGrupo.dos_huecos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBAlturaDeUnGrupo.dos_salidas' depends on axioms: [propext, Classical.choice, Quot.sound]

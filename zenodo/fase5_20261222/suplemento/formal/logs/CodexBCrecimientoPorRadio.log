@@ -1,0 +1,4 @@
+'CodexBCrecimientoPorRadio.frontera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorRadio.radio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorRadio.entero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCrecimientoPorRadio.uno' depends on axioms: [propext, Classical.choice, Quot.sound]

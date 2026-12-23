@@ -1,0 +1,3 @@
+'CodexBIntervaloProhibido.limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBIntervaloProhibido.pequeno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBIntervaloProhibido.vacio' depends on axioms: [propext, Classical.choice, Quot.sound]

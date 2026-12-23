@@ -1,0 +1,5 @@
+'CodexBBitsDelCamino.desplaza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitsDelCamino.queda42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitsDelCamino.queda98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitsDelCamino.medio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBBitsDelCamino.once' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CodexBSeparaLosModelos.tabla' depends on axioms: [propext, Quot.sound]
+'CodexBSeparaLosModelos.excluye' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSeparaLosModelos.unicos' depends on axioms: [propext, Classical.choice, Quot.sound]

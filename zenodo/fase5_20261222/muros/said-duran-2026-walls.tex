@@ -1,0 +1,499 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{booktabs,array,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+
+\definecolor{peach}{HTML}{FFE8DC}
+\definecolor{mint}{HTML}{E2F5EC}
+\definecolor{lilac}{HTML}{ECE6F7}
+\definecolor{sky}{HTML}{E3EEFA}
+\definecolor{ink}{HTML}{4A4A68}
+
+\newtcolorbox{nobox}{colback=peach!70,colframe=ink!55,boxrule=0.5pt,arc=3mm,
+  left=7pt,right=7pt,top=5pt,bottom=5pt,
+  title={What this paper does not prove},fonttitle=\bfseries\small,
+  coltitle=ink,colbacktitle=peach!40!white}
+\newtcolorbox{onesentence}{colback=mint!80,colframe=mint!60!ink,boxrule=0.3pt,
+  arc=2mm,left=6pt,right=6pt,top=2pt,bottom=2pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\status}[1]{\textsf{\small[#1]}}
+\usepackage{url}
+\DeclareUrlCommand\lean{\def\UrlFont{\ttfamily\small}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Wr}{\mathcal{W}}
+\newcommand{\doiF}{10.5281/zenodo.25530845}
+
+\title[Where the methods stop]{Where the methods stop:\\ eight walls of a Collatz laboratory,\\ each with a witness}
+\author{Omar Javier Said Duran}
+\address{Independent Researcher. ORCID 0009-0009-1418-2558}
+\date{22 December 2026}
+\subjclass[2020]{11B37, 11B83, 11Y55}
+\keywords{Collatz map, orbit meetings, residue classes, obstructions, Lean}
+
+\begin{document}
+
+\begin{abstract}
+A method for the Collatz problem usually works on most integers and then stops somewhere. We record eight places where the methods of our laboratory stopped. For each one we give the method, the exact point where it stops, a concrete numerical witness and the status of the proof. Two of these walls were published before and are only recalled: the negative-cycle ghosts and the deadline wall. Six are new. A fixed table of residues cannot decide the $17$-step meeting network. In the five parent classes of weight $16$ every $17$-step group passes through one point. Meetings within $44$ steps do not generate the identity relation on the root, while $45$ steps do. Eleven protected crossings force a descent at step $298$, and ten allow any delay. Every finite group of the $14$- and $28$-step network can be copied into any Collatz class. Finally, if a second Collatz class existed, no rule reading two complete clocks and fixed residues would beat the best constant guess. The new walls are proved in Lean, except where we say that a step is a written argument or uses an external input. We compare the list with Doan's five walls. The Collatz conjecture remains open.
+\end{abstract}
+
+\maketitle
+\sloppy
+
+\section{Introduction}
+
+A wall, in this paper, is three things: a method, an explicit integer or progression on which the method stops, and a proof that it stops there. Walls are useful. The next method has to pass them, and a wall with a witness tells the next person exactly where to look.
+
+Table~\ref{tab:overview} lists eight walls met by our laboratory between July and December 2026. Walls 1 and 2 were published before. Walls 3 to 8 are new. Each section is short and ends with a worked example. Every number in the examples is recomputed by the script \texttt{checks.py} of the supplement.
+
+\begin{table}[ht]
+\centering\small
+\caption{The eight walls. ``Lean'' means proved in Lean 4 with Mathlib, using only the standard axioms. ``Input from'' marks a step that uses external computations or an external formal development.}\label{tab:overview}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright}p{3.3cm}>{\raggedright}X>{\raggedright\arraybackslash}p{2.4cm}@{}}
+\toprule
+& Method & Where it stops (witness) & Status\\
+\midrule
+1 & residue certificates & $2^a s-1$ copies the ghost $-1$ for $a$ steps & published \cite{raton}\\
+2 & deadlines & $>100$ per $10^9$ of cells in five parents & published \cite{f4}\\
+3 & fixed tables, 17 steps & parent $31483$; $27327,83103,116731$ & Lean\\
+4 & closing the 17-step network & every group passes $T^{17}x$; $65535\mapsto 21523360$ & Lean, plus input from \cite{f4}\\
+5 & meetings within $D$ steps & $D=44$: point $513801205$ & Lean\\
+6 & chains of crossings & $11$ force descent at $298$; $10$ do not & Lean\\
+7 & the $14$/$28$-step network & copies of $129238183968859\to\cdots$ & Lean\\
+8 & clocks and residues & no rule beats the constant guess & Lean, input from \cite{banthia}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=0.62cm,brick/.style={draw=ink!70,rounded corners=1.5pt,minimum height=0.55cm,inner sep=1pt,font=\scriptsize}]
+\node[brick,fill=peach,minimum width=2.9cm] at (1.5,2) {1\,\,ghosts};
+\node[brick,fill=peach,minimum width=2.9cm] at (4.5,2) {2\,\,deadlines};
+\node[brick,fill=mint,minimum width=2.9cm] at (7.5,2) {3\,\,17-step tables};
+\node[brick,fill=mint,minimum width=1.4cm] at (0.75,1) {4\,\,point};
+\node[brick,fill=mint,minimum width=2.9cm] at (3,1) {5\,\,44 steps};
+\node[brick,fill=mint,minimum width=2.9cm] at (6,1) {6\,\,ten crossings};
+\node[brick,fill=lilac,minimum width=1.4cm] at (8.25,1) {7\,\,copies};
+\node[brick,fill=lilac,minimum width=8.9cm] at (4.5,0) {8\,\,two clocks and fixed residues};
+\end{tikzpicture}
+\caption{The eight walls as bricks. Peach: recalled. Mint and lilac: new. Lilac walls say that a hypothetical second class would look like the class of $1$.}\label{fig:bricks}
+\end{figure}
+
+Two warnings. A wall is a limit of one method, not of mathematics. Some of our walls were later passed by other means, and the passing is part of the story. The walls are also stated on the root $\Wr$ of $6800$ residue classes left by our earlier work \cite{raton,f4}, which Section~\ref{sec:setting} recalls.
+
+\begin{nobox}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item It does not prove or disprove the Collatz conjecture.
+\item It does not claim that any wall stops every method. Each wall concerns one precisely defined procedure.
+\item Walls 2 and 4 use the lower bounds of \cite[Table~4]{f4}, which are external integer computations.
+\item Wall 8 derives its error floor from the assumption that a second Collatz class exists, and it uses an external formal meeting law \cite{banthia}.
+\item The witnesses of Walls 3 and 6 change with the deadline. No single integer is shown to resist every deadline.
+\end{itemize}
+\end{nobox}
+
+\medskip
+\noindent\textbf{Cast.} The laboratory works in Spanish and gives friendly names to its objects. The theorems below use standard words. The names are kept in Table~\ref{tab:cast} so that readers of the Lean files can find their way.
+
+\begin{table}[ht]
+\centering\small
+\caption{Laboratory words and their meaning here.}\label{tab:cast}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Laboratory word & Meaning in this paper\\
+\midrule
+padre (parent) & a class $P_r(t)=r+589824\,t$ of the root $\Wr$\\
+subfamilia & a subclass fixing $t$ modulo $2^b3^h$ (``$b$ bits and $h$ trits'')\\
+viajero (traveler) & an element of $\Wr$\\
+igualdad identitaria & the meeting relation $x\sim y$ of Section~\ref{sec:setting}\\
+V, vértice & two orbits that meet, and their meeting point\\
+fantasma (ghost) & the negative cycles $-1$, $-5$, $-17$ of $T$\\
+red de Omar & the network of $14$- and $28$-step pieces (Section~\ref{sec:copies})\\
+reloj (clock) & a record along an orbit, indexed by the date $j$\\
+corte (cut) & a point that no traveler reaches early (Definition~\ref{def:cut})\\
+F4-295 & the computation behind \cite[Section~6.3, Table~4]{f4}\\
+Codex B & the AI assistant that found and formalized the new walls\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Setting}\label{sec:setting}
+
+We use the shortcut map on the positive integers,
+\[
+T(x)=\begin{cases}x/2 & x\text{ even},\\ (3x+1)/2 & x\text{ odd},\end{cases}
+\]
+and we keep iterating after $1$, so that $1\to2\to1$. The classical map $C$ uses $3x+1$ for odd $x$.
+
+\begin{definition}[Meetings]
+Write $x\sim y$ if $T^ix=T^jy$ for some $i,j\ge0$. The two dates may differ. The same relation is obtained with $C$ \cite[Section~1]{f4}. It is an equivalence relation \cite[Proposition~3.1]{raton}; the author calls it \emph{igualdad identitaria}, and the companion paper \cite{floors} studies it. For $x\ge1$ put
+\[
+H(x)=\min\{\,j\ge0:\ T^jx=T^dy\text{ for some }1\le y<x\text{ and some }d\ge0\,\},
+\]
+with $\min\varnothing=\infty$. The visitor $y$ may arrive at any date $d$.
+\end{definition}
+
+The \emph{merging law} says that every $x>1$ meets a smaller positive integer, that is, $H(x)<\infty$. By strong induction it is equivalent to the Collatz conjecture \cite{ansari,raton}.
+
+\begin{definition}[Root, parents, subfamilies]
+Let $M=589824=9\cdot2^{16}$. The certificate of \cite[Theorem~B]{raton} gives a smaller partner to every $x>1$ outside $6815$ residue classes modulo $M$, and \cite[Theorem~2]{f4} settles $15$ of them. The remaining $6800$ residues $r$ give the \emph{parents} $P_r(t)=r+Mt$, $t\ge0$. Their union is the root $\Wr$, and its elements are called travelers. The merging law holds if and only if it holds on $\Wr$ \cite{f4}. A \emph{subfamily} at $b$ bits and $h$ trits fixes $t$ modulo $2^b3^h$. The \emph{weight} of a parent is the number of odd entries among $r,Tr,\dots,T^{15}r$.
+\end{definition}
+
+Every parent residue satisfies $r\equiv3\pmod4$ and $r\bmod9\in\{0,1,3,6,7\}$. Along the first $16$ steps of any traveler, each prefix with $p$ odd steps out of $i$ has $3^p>2^i$, and at most $5$ steps are even. The weights $11,12,13,14,15,16$ occur $2625$, $2465$, $1250$, $385$, $70$ and $5$ times. These are finite checks on the list of residues, repeated in \texttt{checks.py}.
+
+\begin{definition}[Networks]
+Fix a deadline $D\ge0$. Two travelers $x,y$ are \emph{$D$-linked} if $T^ix=T^jy$ for some $0\le i,j\le D$. Let $E_D$ be the equivalence relation generated by $D$-links. A chain may use any number of links, and each new traveler starts its own clock at $0$.
+\end{definition}
+
+\begin{definition}[Cuts]\label{def:cut}
+A positive integer $z$ is a \emph{cut} for the deadline $D$ if no traveler $y$ has $T^jy=z$ with $j<D$. A visit at date $D$ or later is allowed.
+\end{definition}
+
+The following small lemma is used twice. It turns one point into a gate for a whole class.
+
+\begin{lemma}[A cut is a gate]\label{lem:gate}
+Let $z$ be a cut for the deadline $D$, and let the traveler $x$ visit $z$. Then every traveler $y$ with $x\,E_D\,y$ visits $z$.\footnote{Lean: \lean{CodexBCorteDeLaRed.igual}, \lean{CodexBCorteDeLaRed.llega}, for a clock that may differ between travelers.}
+\end{lemma}
+
+\begin{proof}
+Say $T^ix=z$. Because $z$ is a cut, $i\ge D$. If $T^ax=T^by$ with $a,b\le D$, then $a\le i$ and
+\[
+T^{\,b+i-a}\,y=T^{\,i-a}\,T^ax=T^ix=z .
+\]
+So $y$ visits $z$, again at a date that is at least $D$. Repeat along the chain.
+\end{proof}
+
+\section{Two walls we met before}\label{sec:old}
+
+\begin{onesentence}\small\emph{In one sentence:} a positive integer can copy a negative cycle for as long as we like, and no common deadline catches it.\end{onesentence}
+
+\subsection*{Wall 1: the ghosts}
+\emph{Method.} Certify the merging law on residue classes by affine partner formulas, as in \cite{raton}.
+
+\emph{Where it stops.} For every $a\ge2$, no rule of that kind covers any of the five classes $N\equiv-1\pmod{2^a}$, $N\bmod9\in\{0,1,3,6,7\}$ \cite[Theorem~C]{raton}.
+
+\begin{example}
+Since $T(-1)=-1$, the number $N=2^as-1$ copies the ghost $-1$ for $a$ steps:
+\[
+T^jN=3^j2^{a-j}s-1\qquad(0\le j\le a).
+\]
+For instance $T^{16}(65535)=3^{16}-1=43046720$. The five parents of weight $16$ are exactly $2^{16}a-1$ with $a\in\{1,4,5,7,8\}$:
+\[
+65535,\quad 262143,\quad 327679,\quad 458751,\quad 524287,
+\]
+with residues $6,0,7,3,1$ modulo $9$. These are the five classes of \cite[Theorem~C]{raton} at depth $16$. The other four values $a=2,3,6,9$ give residues $4,2,5,8$ and are settled by the certificate.
+\end{example}
+
+\subsection*{Wall 2: deadlines}
+\emph{Method.} Prove $H(x)\le D$ on a whole class, or on each cell of a fine subdivision, with a deadline chosen per cell.
+
+\emph{Where it stops.} On each of the $6815$ classes, the natural density of $\{16+n<H<\infty\}$ is at least $\tfrac{1423}{16384}2^{-n}$, so no common finite deadline works \cite[Theorem~1]{f4}. Per-cell deadlines do not suffice either. In each of the five parents of weight $16$, at $373$ bits and any fixed number of trits, more than $100$ parts per billion of the cells contain travelers with arbitrarily large $H$, even with the visitor's clock free \cite[Section~6.3, Table~4]{f4}.
+
+\begin{example}
+The lower bounds of \cite[Table~4]{f4} are $105.285401$, $123.502125$, $117.443119$, $122.868227$ and $101.959392$ parts per billion for the parents $65535$, $262143$, $327679$, $458751$ and $524287$.
+\end{example}
+
+Qualitative versions of this wall appeared earlier in Principia notes. One gives an all-horizon obstruction at fixed depth $16$ that follows the shadow of $-1$ \cite{erichou}. Two others find that no uniform bound works with the visitor clock unbounded, along the shadow of $-17$ \cite{svenullrich,mali}.
+
+\section{Wall 3: seventeen steps and fixed tables}\label{sec:seventeen}
+
+\begin{onesentence}\small\emph{In one sentence:} in the parent $31483$, being the least member of a $17$-step group cannot be read off any fixed table of residues.\end{onesentence}
+
+\emph{Method.} Decide whether a traveler is the least element of its $E_{17}$-class by reading finitely many residues of its index $t$.
+
+\begin{theorem}[No fixed table]\label{thm:notable}
+Consider the parent $P_{31483}$. For every $q\ge1$ and every $L$, there are two infinite subfamilies whose indices agree modulo $q$ with the following property. Every traveler of the first is the least element of its $E_{17}$-class. Every traveler of the second has an $E_{17}$-partner below $2^{-k-1}$ times itself, for some $k\ge L$. Consequently, for every $q\ge1$ and every $H_0$, no function of $t\bmod q$ agrees with ``$P_{31483}(t)$ is least in its $E_{17}$-class'' for all $t\ge H_0$. The same holds when the $17$-step links are mixed with the pieces of Section~\ref{sec:copies}.\footnote{Lean: \lean{CodexBDosSubfamilias17.dos_series}, \lean{CodexBSinTabla17.ventana}, \lean{CodexBSinTabla17.combinada}, \lean{CodexBSinTabla17.falla}.}
+\end{theorem}
+
+The argument excludes every finite table of congruences, including decision trees of bounded depth over finitely many moduli. It does not exclude a formula that reads as many digits as it needs.
+
+\begin{example}[Where locality breaks]
+The three parents $27327$, $83103$, $116731$ are travelers (with $t=0$), and
+\[
+T^{9}(27327)=116731,\qquad T^{7}(83103)=473303=T^{17}(116731).
+\]
+So $27327$ and $83103$ are both $17$-linked to the larger $116731$. Neither has a \emph{direct} $17$-link with a smaller traveler: we checked all parents below them. Still $83103\;E_{17}\;27327$, through $116731$. A rule that only looks for a smaller direct neighbour loses this.
+\end{example}
+
+\begin{proof}[Idea of the proof]
+Use two progressions, $A(n)=P_{31483}(2n)$ and $B(n)=P_{393319}(1+2n)$. For every $u\ge0$,
+\begin{align*}
+T^{17}A(39158+2^{17}u)&=A(52923+3^{11}u),\\
+T^{17}A(22106+2^{17}u)&=B(29876+3^{11}u),\\
+T^{17}B(645+2^{12}u)&=T^{5}B(344+3^{7}u).
+\end{align*}
+In the first two rows the value grows by a factor below $3/2$; in the third it shrinks by a factor below $3/5$. A path can loop $k$ times through $A$. In the first subfamily it then stops at an index divisible by $2^{17}$. There the only possible new exit is $T^{17}A(n)=42553+3^{13}n\equiv42553\pmod M$, which is not a parent residue, so the climbing segment is a whole class and its first member is the least. In the second subfamily the path switches to $B$ and loops at least $3(k+1)$ times on $B$. The partner it reaches is smaller than the start by a factor below
+\[
+\Bigl(\tfrac32\bigl(\tfrac35\bigr)^3\Bigr)^{k+1}=\Bigl(\tfrac{81}{250}\Bigr)^{k+1}<2^{-k-1}.
+\]
+Both continuations are imposed by fixing bits of the index: in each row the coefficient of the index is odd, so the next bits are determined by inverting it. Trits and any odd modulus stay free. Writing $q=2^ad$ with $d$ odd and taking $17k\ge a$, both subfamilies share their low $17k$ bits and can be taken with index divisible by $3^{11}d$. Then their indices agree modulo $q$.
+\end{proof}
+
+\section{Wall 4: the common point at step 17}\label{sec:point}
+
+\begin{onesentence}\small\emph{In one sentence:} in the five hardest parents, a whole $17$-step group must squeeze through one point, so a lonely traveler stays lonely.\end{onesentence}
+
+\emph{Method.} Find smaller partners in the five parents of weight $16$ by closing the $17$-step network.
+
+\begin{lemma}[Two kinds of cuts]\label{lem:cuts}
+If $3^{17}\mid z+1$ or $3^{16}\mid 2z+1$, then $z$ is a cut for the deadline $17$.\footnote{Lean: \lean{CodexBDosHuecosDeTritos.menos_uno}, \lean{CodexBDosHuecosDeTritos.medio}, \lean{CodexBDosHuecosDeTritos.dos}.}
+\end{lemma}
+
+\begin{proof}[Idea of the proof]
+Let $y$ be a traveler and $j\le16$. Let $p$ and $e$ count the odd and even steps among the first $j$. An odd step keeps $2^j(T^jy+1)/3^p$ unchanged. An even step at position $j$ adds $2^{j-1}/3^p<\tfrac12$, because the prefix slopes exceed $1$. Hence
+\[
+y\le\frac{2^jT^jy}{3^p},\qquad \frac{2^j(T^jy+1)}{3^p}\le y+1+\frac e2<y+5 .
+\]
+If $3^{p+1}\mid T^jy+1$ and $j\ge2$, the middle number is an integer in $[y,y+5)$ divisible by $4$ and by $3$. As $y\equiv3\pmod4$, it can only be $y+1$; but $y\bmod 9\in\{0,1,3,6,7\}$ excludes $3\mid y+1$. Dates $0$ and $1$ are checked directly. The second kind is similar, with $2^{j-1}(2T^jy+1)/3^p$.
+\end{proof}
+
+\begin{theorem}[The common point]\label{thm:point}
+Let $x$ be a traveler of one of the parents $65535$, $262143$, $327679$, $458751$, $524287$. Every traveler $y$ with $x\,E_{17}\,y$ visits $T^{17}x$. In particular, if $H(x)>17$ then $x$ is the least element of its $E_{17}$-class.\footnote{Lean: \lean{CodexBCorteDiecisiete.punto}, \lean{CodexBCorteDiecisiete.sin_plazo}; the version at any date where sixteen odd steps begin is \lean{CodexBCorteDiecisiete.cita}, \lean{CodexBCorteDiecisiete.espera}.}
+\end{theorem}
+
+\begin{proof}
+In these parents $x+1=2^{16}(a+9t)$ with $a\in\{1,4,5,7,8\}$. Each of the first $16$ steps is odd and multiplies $x+1$ by $3/2$, so $T^{16}x+1=3^{16}(a+9t)$. If $T^{16}x$ is odd, $z=T^{17}x$ has $z+1=\tfrac32(T^{16}x+1)$, so $3^{17}\mid z+1$. If it is even, $2z+1=T^{16}x+1$, so $3^{16}\mid 2z+1$. By Lemma~\ref{lem:cuts} the point $z$ is a cut, and Lemma~\ref{lem:gate} applies. If some $y<x$ were $E_{17}$-equivalent to $x$, it would visit $T^{17}x$, and then $H(x)\le17$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[circle,fill=lilac,draw=ink!60,inner sep=2pt] (z) at (0,0) {$T^{17}x$};
+\node (x) at (-3.2,1.1) {$x$};
+\node (y1) at (-3.2,0) {$y_1$};
+\node (y2) at (-3.2,-1.1) {$y_2$};
+\node (w) at (2.6,0) {$\cdots\ 1$};
+\draw[->,ink,thick] (x) to[bend left=10] node[above,font=\scriptsize]{date $17$} (z);
+\draw[->,ink!70] (y1) -- node[above,font=\scriptsize]{date $\ge17$} (z);
+\draw[->,ink!70] (y2) to[bend right=10] node[below,font=\scriptsize]{date $\ge17$} (z);
+\draw[->,ink!50,dashed] (z) -- (w);
+\end{tikzpicture}
+\caption{Theorem~\ref{thm:point}: the whole $E_{17}$-class of $x$ passes through one gate.}\label{fig:gate}
+\end{figure}
+
+\begin{example}
+Take $x=65535$. Then $T^{16}x=43046720=3^{16}-1$ is even, $z=T^{17}x=21523360$, and $2z+1=43046721=3^{16}$. No traveler visits $21523360$ before date $17$, and every $E_{17}$-partner of $65535$ passes through it.
+\end{example}
+
+\emph{Where it stops.} Combine Theorem~\ref{thm:point} with Wall 2. In each of the five parents, more than $100$ parts per billion of the cells at $373$ bits contain, for every $n$, travelers with $H>n$ \cite[Table~4]{f4}. Those with $H>17$ are least in their $E_{17}$-class. So the closure of the $17$-step network leaves least members in every resistant cell. This consequence is a written deduction from the external bounds of \cite{f4}. The Lean theorem \lean{CodexBCorteDiecisiete.no_cierra} states it with those bounds as a hypothesis.
+
+The network can be enlarged, and the gate survives. Mark $530$ of the $2187$ residues modulo $3^7$ (the table is in the supplement; no marked residue is divisible by $3$). Call a point \emph{allowed} if it is odd, or even with a marked residue. Follow each orbit up to and including its first point that is not allowed; call that point its \emph{stop}.
+
+\begin{theorem}[The mixed network]\label{thm:mixed}
+The stops have the following three properties.
+\begin{enumerate}
+\item Any two travelers joined by a chain of $17$-step links and of the $14$- and $28$-step pieces of Section~\ref{sec:copies} have the same stop.
+\item In each parent, fewer than $\tfrac23\cdot10^{-9}$ of the cells at $373$ bits contain travelers that have not met their stop by date $389$.
+\item Assume the lower bounds of \cite[Table~4]{f4}, which exceed $101$ parts per billion. Then in each parent of weight $16$, more than $100$ parts per billion of the cells contain, for every $n$, travelers with $H>n$ that are least in their class of the mixed network.
+\end{enumerate}
+\end{theorem}
+
+Parts (1) and (2) are proved in Lean, and part (3) is proved in Lean from the stated hypothesis.\footnote{Lean: \lean{CodexBRedAmpliada.final_comun}, \lean{CodexBRedAmpliada.mixta}, \lean{CodexBResistentesDeLaRed.dos_tercios}, \lean{CodexBResistentesDeLaRed.umbral}.} So mixing the two kinds of links does not bring the open fraction below the phase-4 target of $100$ parts per billion.
+
+\section{Wall 5: forty-four steps}\label{sec:fortyfour}
+
+\begin{onesentence}\small\emph{In one sentence:} meetings within $44$ steps miss some true meetings; $45$ steps catch them all.\end{onesentence}
+
+\emph{Method.} Generate the meeting relation on $\Wr$ from meetings within $D$ steps of each traveler, that is, by $E_D$.
+
+\begin{theorem}[An exact threshold]\label{thm:45}
+The relation $E_D$ coincides with $\sim$ on $\Wr$ if and only if $D\ge45$. Moreover, $E_{45}$ has a single class if and only if the Collatz conjecture holds.\footnote{Lean: \lean{CodexBUmbralExacto.umbral}, \lean{CodexBUmbralExacto.identidad}, \lean{CodexBUmbralExacto.collatz}, \lean{CodexBFallaCuarentaYCuatro.separados}, \lean{CodexBFallaCuarentaYCuatro.falla}, \lean{CodexBPuntoCuarentaYCuatro.no_antes}.}
+\end{theorem}
+
+Why $45$ suffices is explained in the companion paper \cite[Section~3]{floors}. Here is why $44$ fails.
+
+\begin{example}[The witness]
+Let
+\[
+x=1889806600921947=P_{156507}(3204017810),\qquad y=5536542779631=P_{551151}(9386770).
+\]
+Both reach $1$, in $219$ and $209$ steps of $T$, so $x\sim y$. Directly, $T^{45}x=T^{35}y=770701808$, a $45$-link. The point
+\[
+p=T^{44}x=513801205
+\]
+is a cut for the deadline $44$: no traveler visits $p$ at a date below $44$. The orbit of $y$ never visits $p$. By Lemma~\ref{lem:gate}, every $E_{44}$-partner of $x$ visits $p$, so $y$ is not one. A smaller deadline only removes links.
+\end{example}
+
+To certify the cut, look at date $16$. If a traveler visited $p$ at a date $j\le43$, its position at date $16$ lies among the $17$ forward images of $p$ (when $j\le16$) or in the inverse tree of $p$ of depth $27$ (when $j>16$). None of these values is a $16$-step output of $\Wr$, already modulo $3^{14}$. The kernel checks that the auxiliary tables accept every candidate of the tree and reject every output of the parents.
+
+\section{Wall 6: ten crossings}\label{sec:crossings}
+
+\begin{onesentence}\small\emph{In one sentence:} eleven big jumps down force a descent; ten jumps leave room to wait as long as we like.\end{onesentence}
+
+\begin{definition}
+A \emph{crossing} $Y\to X$ consists of two travelers with $0<X<Y$ such that $Y$ has $18$ odd entries in its first $27$ steps, $T^{27}Y=3X+1$, $T^{28}Y=TX$, and $T^iY>Y$ for $1\le i\le28$. A second crossing starts from $X$, and so on. Let $\sigma(Y)$ be the first date $i>0$ with $T^iY<Y$.
+\end{definition}
+
+Each crossing gives $H(Y)\le28$, since $TX$ is visited by the smaller $X$. The question is when $Y$ itself goes down.
+
+\begin{theorem}[Eleven and ten]\label{thm:eleven}
+Crossings behave as follows.
+\begin{enumerate}
+\item If $Y$ starts at least eleven successive crossings, then $T^{298}Y<Y$.
+\item For any two parents $r,s$ there is a subfamily of $r$, at $309$ bits and $3$ trits, whose travelers start exactly eleven crossings ending in the parent $s$ and have $\sigma(Y)=298$.
+\item For every parent $r$ and every $D\ge0$ there is a subfamily of $r$, at $281+D$ bits and $3$ trits, whose travelers start exactly ten crossings and stay above $Y$ up to date $297+D$.
+\end{enumerate}
+\end{theorem}
+\noindent The three parts are proved in Lean.\footnote{Lean: \lean{CodexBOnceCruces.once}, \lean{CodexBExactamenteDoscientosNoventaYOcho.ambos}, \lean{CodexBDiezSinPlazo.diez}.}
+
+\begin{proof}[Idea of the proof]
+Along a chain $Y=X_0\to X_1\to\cdots$ one has $T^{27j}Y=3X_j+1$ and $T^{27j+1}Y=TX_j$. Each crossing satisfies
+\[
+\tfrac{962}{1000}\,Y<\tfrac{3^{17}}{2^{27}}\,Y<X,\qquad 10000(3X+1)<28893\,Y,
+\]
+so $X<0.9631\,Y$. After eleven crossings $T^{298}Y=TX_{11}<\tfrac32(0.9631)^{11}Y<Y$. For (3), the ten crossings pass through the parent $327679$, which receives from every parent and can send to every parent. Since $\tfrac32(0.962)^{10}>1$, the orbit stays above $Y$. A final congruence on the last traveler forces $K$ further odd steps and prevents an eleventh crossing.
+\end{proof}
+
+\begin{example}
+There is a traveler $Y$ of $100$ digits in the parent $91$,
+\begin{align*}
+Y={}&8945077456\,4835970726\,5561199733\,6766317515\,0404916970\\
+&4483075128\,9771472359\,2657214132\,5065637263\,6156297307,
+\end{align*}
+whose eleven crossings go through ten travelers of the parent $327679$ and end in the parent $2715$. Its first descent happens at date $298$ exactly. The script prints the whole chain.
+\end{example}
+
+The order of quantifiers matters. In (3), the subfamily changes when the deadline grows. We do not obtain one integer that waits forever.
+
+\section{Wall 7: copies of a finite group}\label{sec:copies}
+
+\begin{onesentence}\small\emph{In one sentence:} every finite picture of the $14$/$28$-step network appears again and again, and the copies can live in any Collatz class we choose.\end{onesentence}
+
+\begin{definition}[The $14$/$28$-step network]
+For travelers $x,y$, a \emph{$14$-piece} $x\to y$ means $T^{14}x=3y+1$. A \emph{$28$-piece} means $T^{28}x=3y+1$ together with one admissible residue of $T^{16}x$ modulo $4096$, which depends on $y\bmod9$ (five admissible values, listed in the supplement). In the classical map $3y+1=C(y)$, so each piece is a V: the two orbits meet at the vertex $3y+1$. The network $N$ is the equivalence relation generated by the pieces. The laboratory calls it \emph{red de Omar}.
+\end{definition}
+
+\begin{theorem}[Copies]\label{thm:copies}
+Let $G$ be a finite component of $N$. There are infinitely many copies of $G$, with the same order of members, the same parents, the same arrows and the same absent arrows. Given any $m>0$, there are arbitrarily long blocks of consecutive copies whose members all lie in the Collatz class of $m$. The same holds for any finite list of components at once.\footnote{Lean: \lean{CodexBCopiaDeUnGrupo.formula}, \lean{CodexBCopiaDeUnGrupo.conserva}, \lean{CodexBGruposEnCadaClase.cualquiera}, \lean{CodexBGruposEnCadaClase.simultaneo}.}
+\end{theorem}
+
+The copies are explicit. Every member of a finite component reaches a terminal $z$. Let $h$ bound the number of $14$-step units of the entries into $z$; the value $6\lfloor\log_3(z+1)\rfloor+5$ always works. Put $a=\lfloor23(h+2)/2\rfloor$ and $D=M\,2^{28}3^a$. If a member $x$ reaches $z$ in $n$ units with weight $w$ on the stretch from $3x+1$ to $3z+1$, the $k$-th copy is
+\[
+z_k=z+Dk,\qquad x_k=x+M\,2^{28+14n}\,3^{a-w}\,k .
+\]
+The choice of the class uses an explicit construction of rows that drop below a chosen orbit, and no density hypothesis.
+
+\begin{example}
+The component $G$ has three members:
+\[
+129238183968859\ \xrightarrow{\ 14\ }\ 155260935977727\ \xrightarrow{\ 14\ }\ 186523498709083,
+\]
+in the parents $91$, $244479$ and $91$, with weights $9$ on each stretch ($18$ on the $28$-piece from the first member). Here $h=2$, $a=46$, $D=589824\cdot2^{28}\cdot3^{46}$, and the terminal of the third copy is
+\[
+z_3=4209798320128979482516538609209835611 .
+\]
+The script checks the same arrows in the copies $k=0,\dots,5$.
+\end{example}
+
+\emph{Where it stops.} The network $N$, seen as a picture, cannot tell the class of $1$ from the class of a hypothetical counterexample. In a related direction, Laarhoven and de Weger showed that the Collatz graphs on residue classes modulo powers of $2$ are binary De Bruijn graphs, with a $2$-adic limit \cite{ldw}. Theorem~\ref{thm:copies} is a statement about integers and Collatz classes for one finite network.
+
+\section{Wall 8: clocks are not enough}\label{sec:clocks}
+
+\begin{onesentence}\small\emph{In one sentence:} if a second Collatz class existed, it would look the same in every residue class, so no rule built on periodic data could find it.\end{onesentence}
+
+A traveler $x$ carries two complete clocks. The \emph{meeting clock} records, for each date $j$, whether $T^jx$ is visited by a smaller positive integer at any date. The \emph{price clock} records whether some $z>0$ reaches $T^jx$ at a date $i$ with $2^i3^{w_j(x)}<2^j3^{w_i(z)}$, or with equality and $z<x$; here $w_j$ counts odd steps. The \emph{data row} of an index $t$ consists of $t\bmod m$ and, for every residue $r$ modulo $M$, the whole $N$-picture around $r+Mt$, labelled by residues modulo $M$ and $m$ and by both clocks of every member.
+
+A \emph{rule} looks at the data row of the index $i$ and answers whether the integer $c+ui$ of a fixed progression ($u>0$) lies in the Collatz class of a fixed $z>0$. Its error up to $N$ is the fraction of $i<N$ where the answer is wrong.
+
+\begin{theorem}[Clocks are not enough]\label{thm:clocks}
+Fix $z>0$.
+\begin{enumerate}
+\item If the Collatz conjecture fails, there is $\eta>0$ such that for every $m>0$ and every progression, for all large $N$, every rule has error above $\eta$ up to $N$. The rule may be chosen anew for each $N$.
+\item For every $m>0$ and every progression, the Collatz conjecture holds if and only if the data distinguish the class of $z$: for every $\varepsilon>0$ there are arbitrarily large $N$ and rules with error below $\varepsilon$ up to $N$.
+\end{enumerate}
+\end{theorem}
+
+The theorem is proved in Lean.\footnote{Lean: \lean{CodexBRedYDosRelojes.uniforme}, \lean{CodexBRedYDosRelojes.equivale}, \lean{CodexBReglasDeDecision.pared}; the meeting law enters through \lean{CodexBClaseComun.positiva}.} The proof imports Banthia's formal meeting law \lean{meeting_density} \cite{banthia}. That law gives each Collatz class the same positive natural density in every arithmetic progression; its docstring describes it as a density version of the orbit-sharing heuristic in \cite[Remark~1.4]{tao}.
+
+\begin{proof}[Idea of the proof]
+First, the data are almost periodic: one residue table modulo $6^{52k}$ reproduces both clocks except on at most a fraction $866/2^k$ of the integers, and the network picture inherits this.\footnote{Lean: \lean{CodexBRelojesComoDatos.error}, \lean{CodexBRelojesComoDatos.ambos}, \lean{CodexBRedYDosRelojes.todas}.} So a rule is, up to small error, a function of a residue. Second, by the meeting law the class of $z$ has the same density $\mu$ inside every residue class, and $0<\mu<1$ if the conjecture fails. A rule that says ``yes'' on a fraction $\delta$ of the residues errs on
+\[
+(1-\delta)\mu+\delta(1-\mu)\ \ge\ \min(\mu,1-\mu)
+\]
+of the integers. The constant answer already reaches this bound.
+\end{proof}
+
+\begin{example}
+Suppose a class had density $\mu=3/10$ in every progression. A rule that answers ``yes'' on half of the residues errs on $\tfrac12\cdot\tfrac3{10}+\tfrac12\cdot\tfrac7{10}=\tfrac12$ of the integers. The constant ``no'' errs on $\tfrac3{10}$, and no rule does better.
+\end{example}
+
+\section{How these walls sit next to Doan's five walls}\label{sec:doan}
+
+Doan \cite{doan} states five walls as theorems: density, local data, size, counting and finite-state certificates. For each wall there is a set of rationals, closed under the map, that looks like the positive integers to one kind of data and has a second cycle. His main theorem says the five walls stand together for cycles, while for divergence they stand one by one. Our walls concern meetings with smaller numbers, which rule out both nontrivial cycles and divergence. Table~\ref{tab:doan} is our reading of the correspondence. It is an interpretation, not a theorem.
+
+\begin{table}[ht]
+\centering\small
+\caption{Our walls and the closest of Doan's walls (our reading).}\label{tab:doan}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright}p{3.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Our wall & Closest wall of \cite{doan} & Comment\\
+\midrule
+1 ghosts & local data; finite-state & $2^as-1$ and the $2$-adic $-1$ agree on $a$ binary digits\\
+2 deadlines & finite-state certificates & meeting instead of descent, measured per parent\\
+3 fixed tables & local data; finite-state & finite congruence tables for a $17$-step network\\
+4 common point & none & a bottleneck rather than an invisible world\\
+5 forty-four & none & a sharp threshold of a generator\\
+6 ten crossings & size & a product of factors that needs eleven terms\\
+7 copies & the idea of a world & same picture, possibly different class\\
+8 clocks & density; local data & periodic data see each class with one density\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+What the walls share, in our reading, is short. The five parents of weight $16$ are the ghost $-1$ at depth $16$, and they carry Walls 1, 2 and 4. The witnesses of Walls 3 and 6 change when the deadline grows. Walls 7 and 8 say that a second class, if it existed, would look locally like the class of $1$. A useful step would use both that the number is a positive integer and something specific to the multiplier $3$.
+
+\section{Verification and availability}\label{sec:lean}
+
+The Lean statements cited in the footnotes were compiled with Lean 4.35.0-rc2 and Mathlib, and a search of the sources found no \texttt{sorry}, no \texttt{native\_decide} and no new axioms. Every axiom log in the supplement is newer than its source, and the compiled sources are byte-identical to the snapshot. For the modules of Walls 3, 4, 5, 7 and 8, the supplement also contains receipts of a second check with \texttt{leanchecker}, whose source hashes match the snapshot; the bridge module to \cite{banthia} has its own receipt. The modules of Wall 6 have compilation logs only.
+
+The sources import the formal development published with \cite{f4} and, through one bridge module, R.~Banthia's Lean library \cite{banthia}. A dependency check in the supplement follows every constant used by each statement cited here, as \texttt{\#print axioms} does. Every statement reaches only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Only the statements of Wall 8 reach Banthia's meeting law; other statements use at most its definition of the Collatz map.
+
+The deductions from \cite[Table~4]{f4} in Walls 2 and 4 rest on external integer computations. The written arguments above are summaries; the Lean statements are the reference.
+
+The supplement contains a snapshot of the formal development as of 22 December 2026, its axiom logs, the list of the $6800$ parent residues, and the standard-library script \texttt{checks.py} with its output. The notes inside the snapshot are in Spanish.
+
+\subsection*{Authorship and assistance}
+The author proposed the meeting relation, the network of V's, the comparison of all walls and the questions behind this paper. The results of Sections~\ref{sec:seventeen}--\ref{sec:clocks} were obtained and formalized by OpenAI Codex (``Codex B'') under the author's direction. Claude (Anthropic) wrote this manuscript from Codex's notes and Lean sources and wrote the checking script. No assertion of a complete formalization of the paper is intended.
+
+\begin{thebibliography}{99}
+
+\bibitem{ansari} M.~Ansari, \emph{Recursive sufficiency for the Collatz conjecture and computational verification}, Notes Number Theory Discrete Math.\ \textbf{31} (2025), no.~3, 471--480. \url{https://doi.org/10.7546/nntdm.2025.31.3.471-480}.
+
+\bibitem{banthia} R.~Banthia, \emph{An explicit lower bound for Collatz convergence}, Lean development, revision \texttt{13d5a77}, 2026. \url{https://github.com/anotb/collatz-density-local}.
+
+\bibitem{doan} N.~A.~K. Doan, \emph{Five walls for the Collatz conjecture: a formal statement of what a proof must cross}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25525000}.
+
+\bibitem{erichou} erichou, \emph{An all-horizon obstruction at fixed $N=16$, both singular neighbours, and adaptive $M+14$ exits on the same lifts}, Principia note n-e9de91fdee, 13 December 2026. \url{https://principia-math.com}.
+
+\bibitem{ldw} T.~Laarhoven and B.~de Weger, \emph{The Collatz conjecture and De Bruijn graphs}, Indag.\ Math.\ \textbf{24} (2013), no.~4, 971--983. arXiv:1209.3495.
+
+\bibitem{mali} mali, \emph{S46 J-first at bounded clocks: exact checks to $L=96$ confirm no uniform $L$}, Principia note n-c051a66bc7, 20 December 2026. \url{https://principia-math.com}.
+
+\bibitem{raton} O.~J. Said Duran, \emph{Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25173189}.
+
+\bibitem{f4} O.~J. Said Duran, \emph{A sharp dichotomy for Collatz meeting times modulo 589824}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.25471307}.
+
+\bibitem{floors} O.~J. Said Duran, \emph{Three floors of Collatz identity: numbers, V's and a map}, preprint, Zenodo, 2026. \url{https://doi.org/\doiF}.
+
+\bibitem{svenullrich} svenullrich, \emph{S46: a $k$-step return bound controls the whole infinite tail. H and J misses with no visitor clock or height cap}, Principia note n-23b83234f1, 20 December 2026. \url{https://principia-math.com}.
+
+\bibitem{tao} T.~Tao, \emph{Almost all orbits of the Collatz map attain almost bounded values}, Forum Math.\ Pi \textbf{10} (2022), Paper No.~e12.
+
+\end{thebibliography}
+
+\end{document}

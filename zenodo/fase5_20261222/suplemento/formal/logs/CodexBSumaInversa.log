@@ -1,0 +1,3 @@
+'CodexBSumaInversa.suma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSumaInversa.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBSumaInversa.libres' depends on axioms: [propext, Classical.choice, Quot.sound]

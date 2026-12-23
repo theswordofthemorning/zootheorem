@@ -1,0 +1,5 @@
+'CodexBFranjaPadres.hijo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaPadres.observa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaPadres.altera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaPadres.seleccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFranjaPadres.una' depends on axioms: [propext, Classical.choice, Quot.sound]

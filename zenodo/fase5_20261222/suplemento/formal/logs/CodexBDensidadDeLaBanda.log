@@ -1,0 +1,3 @@
+'CodexBDensidadDeLaBanda.pequena' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadDeLaBanda.vienen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadDeLaBanda.limite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'CodexBCortesPorPadre.verificada' depends on axioms: [propext, Quot.sound]
+'CodexBCortesPorPadre.cortas' depends on axioms: [propext, Quot.sound]
+'CodexBCortesPorPadre.limites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesPorPadre.once' depends on axioms: [propext, Quot.sound]
+'CodexBCortesPorPadre.tres' depends on axioms: [propext, Quot.sound]
+'CodexBCortesPorPadre.una' depends on axioms: [propext, Quot.sound]
+'CodexBCortesPorPadre.dos' depends on axioms: [propext, Quot.sound]

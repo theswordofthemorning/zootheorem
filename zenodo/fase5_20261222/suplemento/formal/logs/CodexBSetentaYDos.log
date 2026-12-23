@@ -1,0 +1,3 @@
+'CodexBSetentaYDos.cuenta' depends on axioms: [propext]
+'CodexBSetentaYDos.previa' depends on axioms: [propext]
+'CodexBSetentaYDos.todos' depends on axioms: [propext, Quot.sound]

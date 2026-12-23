@@ -1,0 +1,4 @@
+'CodexBCongruenciaDelCruce.base' depends on axioms: [propext, Quot.sound]
+'CodexBCongruenciaDelCruce.binario' depends on axioms: [propext, Quot.sound]
+'CodexBCongruenciaDelCruce.datos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCongruenciaDelCruce.aritmetica' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBRecortaCita.atras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRecortaCita.recorta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRecortaCita.sin_vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRecortaCita.corte' depends on axioms: [propext, Classical.choice, Quot.sound]

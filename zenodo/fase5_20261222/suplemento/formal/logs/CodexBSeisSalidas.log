@@ -1,0 +1,4 @@
+'CodexBSeisSalidas.filtro' depends on axioms: [propext, Quot.sound]
+'CodexBSeisSalidas.tabla' depends on axioms: [propext, Quot.sound]
+'CodexBSeisSalidas.dos' depends on axioms: [propext, Quot.sound]
+'CodexBSeisSalidas.necesario' depends on axioms: [propext, Classical.choice, Quot.sound]

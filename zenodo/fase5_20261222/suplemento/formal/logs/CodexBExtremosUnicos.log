@@ -1,0 +1,3 @@
+'CodexBExtremosUnicos.retrocede' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremosUnicos.ultima_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBExtremosUnicos.o_iguales_o_disjuntas' depends on axioms: [propext, Classical.choice, Quot.sound]

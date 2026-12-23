@@ -1,0 +1,4 @@
+'CodexBCortesYOmisiones.solo_una' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesYOmisiones.periodico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBCortesYOmisiones.atrae' depends on axioms: [propext, Quot.sound]
+'CodexBCortesYOmisiones.caracterizacion' depends on axioms: [propext, Classical.choice, Quot.sound]

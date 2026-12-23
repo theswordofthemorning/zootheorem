@@ -1,0 +1,3 @@
+'CodexBRazonDeLaEscala.ecuacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRazonDeLaEscala.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRazonDeLaEscala.misma_escala' depends on axioms: [propext, Classical.choice, Quot.sound]

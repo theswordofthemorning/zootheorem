@@ -1,0 +1,4 @@
+'CodexBSetentaYCuatro.mapa' does not depend on any axioms
+'CodexBSetentaYCuatro.exacta' depends on axioms: [propext, Quot.sound]
+'CodexBSetentaYCuatro.por_clase' depends on axioms: [propext, Quot.sound]
+'CodexBSetentaYCuatro.completo' depends on axioms: [propext, Quot.sound]

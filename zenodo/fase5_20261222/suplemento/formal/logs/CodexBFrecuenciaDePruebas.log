@@ -1,0 +1,3 @@
+'CodexBFrecuenciaDePruebas.frecuencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFrecuenciaDePruebas.cerca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBFrecuenciaDePruebas.ambos' depends on axioms: [propext, Classical.choice, Quot.sound]

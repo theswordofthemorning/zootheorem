@@ -1,0 +1,4 @@
+'CodexBPizarra159.entera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPizarra159.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPizarra159.pareja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPizarra159.primera' depends on axioms: [propext, Classical.choice, Quot.sound]

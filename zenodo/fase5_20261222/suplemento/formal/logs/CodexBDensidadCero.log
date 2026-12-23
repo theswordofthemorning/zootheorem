@@ -1,0 +1,3 @@
+'CodexBDensidadCero.finitos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadCero.casillas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDensidadCero.relativa' depends on axioms: [propext, Classical.choice, Quot.sound]

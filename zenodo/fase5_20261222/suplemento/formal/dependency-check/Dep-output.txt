@@ -1,0 +1,214 @@
+Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+RESULT CodexBAlturasCerradas.desvia constants=3639 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBAlturasCerradas.dos_uno constants=3716 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBAlturasCerradas.positivo constants=3664 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBAlturasCerradas.sin_circuito constants=3650 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBAlturasCerradas.unicas constants=3660 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBAntesDeLaCapa25.control constants=370 meeting_density=false banthia_constants=0 [] axioms=[propext]
+RESULT CodexBCapa25.ausente constants=2377 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCapa25.cubre constants=1698 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound, propext]
+RESULT CodexBCapa25.exacta constants=2425 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCartografia.estira constants=963 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound, propext]
+RESULT CodexBCartografia.inversa constants=667 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound, propext]
+RESULT CodexBCartografia.triangula constants=1786 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound,
+ propext]
+RESULT CodexBCartografia.une constants=640 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound, propext]
+RESULT CodexBClaseComun.positiva constants=44360 meeting_density=true banthia_constants=5431 [_private.Level.Five.MediumUpperRow.0.CollatzLocal.Five.Medium.atom_head._proof_3,
+ FourRoute.price_ratio_le,
+ CollatzLocal.Five.Baby.Point] axioms=[Classical.choice, Quot.sound, propext]
+RESULT CodexBCoordenadasEn45.completa constants=3635 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCoordenadasEn45.registra constants=3622 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCopiaDeUnGrupo.conserva constants=8566 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCopiaDeUnGrupo.formula constants=8569 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCorteDeLaRed.igual constants=434 meeting_density=false banthia_constants=0 [] axioms=[propext]
+RESULT CodexBCorteDeLaRed.llega constants=452 meeting_density=false banthia_constants=0 [] axioms=[propext]
+RESULT CodexBCorteDiecisiete.cita constants=2628 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCorteDiecisiete.espera constants=7477 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCorteDiecisiete.no_cierra constants=7495 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCorteDiecisiete.punto constants=2670 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBCorteDiecisiete.sin_plazo constants=7494 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDiezSinPlazo.diez constants=8702 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosHuecosDeTritos.dos constants=2506 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosHuecosDeTritos.medio constants=2492 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosHuecosDeTritos.menos_uno constants=2489 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosRelevos.cuarenta_y_cinco constants=3026 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosSubfamilias17.dos_series constants=5486 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBDosTachaduras.juntos constants=8686 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBExactamenteDoscientosNoventaYOcho.ambos constants=8747 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBFallaCuarentaYCuatro.falla constants=2347 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBFallaCuarentaYCuatro.separados constants=2245 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBGruposEnCadaClase.cualquiera constants=9328 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBGruposEnCadaClase.simultaneo constants=9254 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBMinimoDePatrones.minimo constants=10026 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBMinimoDePatrones.unica constants=9286 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBOchentaYUnEnlaces.breve constants=2555 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBOchentaYUnEnlaces.detecta constants=7785 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBOchentaYUnEnlaces.fuerza constants=8758 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBOchentaYUnEnlaces.triangulo constants=8759 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBOnceCruces.once constants=2302 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBPatronPropio.del327679 constants=8769 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBPuntoCuarentaYCuatro.no_antes constants=2197 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedAmpliada.final_comun constants=2374 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedAmpliada.mixta constants=2369 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedDeOmar.descarta constants=3475 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedDeOmar.equivalencia constants=2500 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedYDosRelojes.equivale constants=47698 meeting_density=true banthia_constants=5923 [_private.Level.Five.MediumUpperRow.0.CollatzLocal.Five.Medium.atom_head._proof_3,
+ FourRoute.price_ratio_le,
+ CollatzLocal.Five.Baby.Point] axioms=[Classical.choice, Quot.sound, propext]
+RESULT CodexBRedYDosRelojes.todas constants=13559 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRedYDosRelojes.uniforme constants=47693 meeting_density=true banthia_constants=5923 [_private.Level.Five.MediumUpperRow.0.CollatzLocal.Five.Medium.atom_head._proof_3,
+ FourRoute.price_ratio_le,
+ CollatzLocal.Five.Baby.Point] axioms=[Classical.choice, Quot.sound, propext]
+RESULT CodexBReglasDeDecision.pared constants=13473 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRelojesComoDatos.ambos constants=9857 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRelojesComoDatos.error constants=6615 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBResistentesDeLaRed.dos_tercios constants=5804 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBResistentesDeLaRed.umbral constants=8609 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBRetorno5947.sin_retorno constants=2518 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSeisEnlaces327679.minimo constants=2531 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSeisEnlaces327679.seis constants=2478 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSieteHastaUnMenor.capa constants=1644 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound,
+ propext]
+RESULT CodexBSieteHastaUnMenor.izquierda constants=2484 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSieteHastaUnMenor.necesario constants=2561 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSieteHastaUnMenor.segunda_ruta constants=2485 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSinRadioDeEncuentro.arbitraria constants=9873 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSinTabla17.combinada constants=5498 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSinTabla17.falla constants=5496 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSinTabla17.ventana constants=5498 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBSoloDosRelevos.exacta constants=7644 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBTreintaYNueve.treinta_y_nueve constants=9149 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBUmbralDeVentanas.suficiente constants=2115 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBUmbralExacto.collatz constants=8061 meeting_density=false banthia_constants=1 [collatz] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBUmbralExacto.identidad constants=3301 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBUmbralExacto.umbral constants=3300 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]
+RESULT CodexBVDeLaExcepcion.uve constants=1888 meeting_density=false banthia_constants=0 [] axioms=[Quot.sound, propext]
+RESULT CodexBVentanaPorCortes.exacta constants=1593 meeting_density=false banthia_constants=0 [] axioms=[Classical.choice,
+ Quot.sound,
+ propext]

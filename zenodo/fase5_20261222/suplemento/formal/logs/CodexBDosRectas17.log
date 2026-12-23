@@ -1,0 +1,5 @@
+'CodexBDosRectas17.sube' depends on axioms: [propext, Quot.sound]
+'CodexBDosRectas17.cambia' depends on axioms: [propext, Quot.sound]
+'CodexBDosRectas17.baja' depends on axioms: [propext, Quot.sound]
+'CodexBDosRectas17.alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosRectas17.bajo' depends on axioms: [propext, Quot.sound]

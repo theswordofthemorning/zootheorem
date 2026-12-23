@@ -1,0 +1,5 @@
+'CodexBDilatacionDeUnGrupo.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDilatacionDeUnGrupo.mueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDilatacionDeUnGrupo.pareja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDilatacionDeUnGrupo.mas_lejos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDilatacionDeUnGrupo.compara' depends on axioms: [propext, Classical.choice, Quot.sound]

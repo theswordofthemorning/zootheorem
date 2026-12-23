@@ -1,0 +1,5 @@
+'CodexBLeyUniformeDatos.existe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyUniformeDatos.margen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyUniformeDatos.unidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyUniformeDatos.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBLeyUniformeDatos.producto' depends on axioms: [propext, Classical.choice, Quot.sound]

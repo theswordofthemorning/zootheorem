@@ -1,0 +1,2 @@
+'CodexBTresResiduos.comprueba' depends on axioms: [propext, Quot.sound]
+'CodexBTresResiduos.fuera_si' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'CodexBCincoCrucesConV.caso0' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCrucesConV.caso1' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCrucesConV.caso2' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCrucesConV.caso3' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCrucesConV.caso4' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCrucesConV.cinco' depends on axioms: [propext, Classical.choice, Quot.sound]

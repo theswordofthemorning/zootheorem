@@ -1,0 +1,4 @@
+'CodexBProyectaEntradas.dentro_de_tabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProyectaEntradas.por28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProyectaEntradas.por14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProyectaEntradas.ancla' depends on axioms: [propext, Classical.choice, Quot.sound]

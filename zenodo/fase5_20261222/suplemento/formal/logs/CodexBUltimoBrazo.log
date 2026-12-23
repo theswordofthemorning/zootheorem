@@ -1,0 +1,3 @@
+'CodexBUltimoBrazo.da' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBUltimoBrazo.alarga' depends on axioms: [propext, Quot.sound]
+'CodexBUltimoBrazo.arma' depends on axioms: [propext, Classical.choice, Quot.sound]

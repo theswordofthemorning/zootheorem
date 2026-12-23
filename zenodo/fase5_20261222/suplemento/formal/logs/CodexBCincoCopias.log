@@ -1,0 +1,3 @@
+'CodexBCincoCopias.tabla' depends on axioms: [propext]
+'CodexBCincoCopias.pertenece' depends on axioms: [propext, Quot.sound]
+'CodexBCincoCopias.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]

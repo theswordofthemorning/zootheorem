@@ -1,0 +1,3 @@
+'CodexBDosHuecosDeTritos.menos_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosHuecosDeTritos.medio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBDosHuecosDeTritos.dos' depends on axioms: [propext, Classical.choice, Quot.sound]

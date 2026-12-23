@@ -1,0 +1,3 @@
+'CodexBRedesEn31483.aislado' depends on axioms: [propext, Quot.sound]
+'CodexBRedesEn31483.incluye17' does not depend on any axioms
+'CodexBRedesEn31483.menor' does not depend on any axioms

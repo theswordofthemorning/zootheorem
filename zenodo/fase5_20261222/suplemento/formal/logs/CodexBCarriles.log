@@ -1,0 +1,2 @@
+'CodexBCarriles.separa' depends on axioms: [propext, Quot.sound]
+'CodexBCarriles.inter' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CodexBRectasDeRed.recta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRectasDeRed.desarma' depends on axioms: [propext, Quot.sound]
+'CodexBRectasDeRed.adelante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBRectasDeRed.atras' depends on axioms: [propext, Classical.choice, Quot.sound]

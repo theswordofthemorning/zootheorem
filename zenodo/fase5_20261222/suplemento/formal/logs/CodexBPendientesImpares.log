@@ -1,0 +1,6 @@
+'CodexBPendientesImpares.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientesImpares.rectas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientesImpares.formula' depends on axioms: [propext, Quot.sound]
+'CodexBPendientesImpares.estira' depends on axioms: [propext]
+'CodexBPendientesImpares.repetida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPendientesImpares.corte' depends on axioms: [propext, Classical.choice, Quot.sound]

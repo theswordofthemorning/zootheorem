@@ -1,0 +1,5 @@
+'CodexBPosicionDeLaMitad.padres' depends on axioms: [propext, Quot.sound]
+'CodexBPosicionDeLaMitad.alta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicionDeLaMitad.encuentro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicionDeLaMitad.peaje' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPosicionDeLaMitad.cerca' depends on axioms: [propext, Classical.choice, Quot.sound]

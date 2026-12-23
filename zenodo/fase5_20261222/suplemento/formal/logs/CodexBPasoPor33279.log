@@ -1,0 +1,3 @@
+'CodexBPasoPor33279.necesario' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoPor33279.clasifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPasoPor33279.existe' depends on axioms: [propext, Classical.choice, Quot.sound]

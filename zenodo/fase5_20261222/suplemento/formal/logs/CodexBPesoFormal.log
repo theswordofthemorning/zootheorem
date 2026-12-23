@@ -1,0 +1,4 @@
+'CodexBPesoFormal.polinomio' depends on axioms: [propext, Quot.sound]
+'CodexBPesoFormal.particion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPesoFormal.suma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBPesoFormal.saldo' depends on axioms: [propext]

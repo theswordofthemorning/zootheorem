@@ -1,0 +1,5 @@
+'CodexBProlongaLaAltura.coste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProlongaLaAltura.subida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProlongaLaAltura.cita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProlongaLaAltura.extiende' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBProlongaLaAltura.supera' depends on axioms: [propext, Classical.choice, Quot.sound]

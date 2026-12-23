@@ -1,0 +1,5 @@
+'CodexBTritoUniversal.falta14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoUniversal.aislado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoUniversal.queda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoUniversal.cambia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBTritoUniversal.trito' depends on axioms: [propext, Classical.choice, Quot.sound]

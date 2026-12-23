@@ -1,0 +1,4 @@
+'CodexBColaEnAmbosSentidos.menos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaEnAmbosSentidos.caben' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaEnAmbosSentidos.dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBColaEnAmbosSentidos.cola' depends on axioms: [propext, Classical.choice, Quot.sound]

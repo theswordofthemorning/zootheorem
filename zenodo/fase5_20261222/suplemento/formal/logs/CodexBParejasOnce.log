@@ -1,0 +1,3 @@
+'CodexBParejasOnce.clasifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasOnce.unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBParejasOnce.minima' depends on axioms: [propext, Classical.choice, Quot.sound]

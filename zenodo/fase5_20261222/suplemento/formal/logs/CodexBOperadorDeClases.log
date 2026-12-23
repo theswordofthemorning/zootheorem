@@ -1,0 +1,4 @@
+'CodexBOperadorDeClases.mas' depends on axioms: [propext, Quot.sound]
+'CodexBOperadorDeClases.primera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOperadorDeClases.siguiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodexBOperadorDeClases.igual' depends on axioms: [propext, Classical.choice, Quot.sound]
