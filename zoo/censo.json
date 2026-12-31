@@ -1,0 +1,2759 @@
+{
+ "repositorio": "https://github.com/theswordofthemorning/conjeturadecollazpython",
+ "commit": "1cdde78da80d7f189d2256d6f73f323082c49880",
+ "fecha": "2026-12-28",
+ "nota": "Copia congelada del inventario de animales del laboratorio público. Los números son identificadores de afirmaciones en su registro.",
+ "fuera_del_inventario": {
+  "zorro": "Figura en el inventario como fase, no como animal.",
+  "avocetas": "Llegó en la fase 5, después del inventario."
+ },
+ "otros_nombres": {
+  "Focas": [
+   "queltehues"
+  ],
+  "Lurrus": [
+   "truchas",
+   "grullas"
+  ],
+  "Tres Chanchitos": [
+   "chanchitos"
+  ],
+  "Komodo": [
+   "komodo"
+  ],
+  "Libélula": [
+   "libelulas"
+  ],
+  "Teorema de la libélula": [
+   "libelulas"
+  ]
+ },
+ "archivos": {
+  "Alpacas.lean": "depuracion/gao20260920/formal/Alpacas.lean",
+  "COLISIONES.md": "depuracion/perdices20261007/COLISIONES.md",
+  "CasaFugitivo.lean": "depuracion/casa20261005_recuperada/CasaFugitivo.lean",
+  "CasaKorec.lean": "depuracion/casa20261005_recuperada/CasaKorec.lean",
+  "CasaPotencia.lean": "depuracion/casa20261005_recuperada/CasaPotencia.lean",
+  "Condoras.lean": "depuracion/gao20260920/formal/Condoras.lean",
+  "Contraofensiva.lean": "depuracion/raton20261212/Contraofensiva.lean",
+  "CopaTritonas.lean": "depuracion/raton20261212/CopaTritonas.lean",
+  "Erizas.md": "depuracion/frente20260910/Erizas.md",
+  "EscalaTres.lean": "depuracion/raton20261212/EscalaTres.lean",
+  "GaoLiteral.lean": "depuracion/gao20260920/formal/GaoLiteral.lean",
+  "Hienas.lean": "depuracion/gao20260920/formal/Hienas.lean",
+  "Hormigas.lean": "depuracion/gao20260920/formal/Hormigas.lean",
+  "IgualdadIdentitaria.lean": "depuracion/raton20261212/IgualdadIdentitaria.lean",
+  "JinetasPrefijos.lean": "depuracion/jinetas20261010/JinetasPrefijos.lean",
+  "JinetasRachas.lean": "depuracion/jinetas20261010/JinetasRachas.lean",
+  "Lagartijas.lean": "depuracion/gao20260920/formal/Lagartijas.lean",
+  "MINIMOS.md": "depuracion/perdices20261007/MINIMOS.md",
+  "Martas.lean": "depuracion/gao20260920/formal/Martas.lean",
+  "Pandas.lean": "depuracion/pandas20260930/Pandas.lean",
+  "QuinceMenos.lean": "depuracion/zorro20261213/QuinceMenos.lean",
+  "Reloj.lean": "depuracion/gao20260920/formal/Reloj.lean",
+  "Representantes.lean": "depuracion/raton20261212/Representantes.lean",
+  "Supervivencia.lean": "depuracion/gao20260920/formal/Supervivencia.lean",
+  "Tejonas.lean": "depuracion/gao20260920/formal/Tejonas.lean",
+  "Ventana.lean": "depuracion/gao20260920/formal/Ventana.lean",
+  "aterrizajen2.lean": "aterrizajen2.lean",
+  "cabras.lean": "cabras.lean",
+  "cadenakc.lean": "cadenakc.lean",
+  "certificadocw.py": "certificadocw.py",
+  "conejas.lean": "conejas.lean",
+  "contracciondegatas.lean": "contracciondegatas.lean",
+  "invariantes.lean": "depuracion/frente20260910/invariantes.lean",
+  "lecturaracha.lean": "lecturaracha.lean",
+  "lemasdeperras.lean": "lemasdeperras.lean",
+  "pinzacw.py": "pinzacw.py",
+  "recursionvertical.lean": "recursionvertical.lean",
+  "teoremadekomodo3.lean": "teoremadekomodo3.lean",
+  "teoremadelos3chanchitos.txt": "teoremadelos3chanchitos.txt",
+  "teoremav2.txt": "teoremav2.txt",
+  "tortolas.lean": "tortolas.lean",
+  "unionpalabras.lean": "unionpalabras.lean",
+  "urracas.lean": "urracas.lean",
+  "zoologico.lean": "zoologico.lean"
+ },
+ "animales": {
+  "ciervas": {
+   "nombre": "Ciervas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     94
+    ],
+    "medido": [
+     145
+    ]
+   },
+   "nodos": [
+    "ecuacion_vortice"
+   ],
+   "fuentes": [
+    "nuevasfusion.py"
+   ]
+  },
+  "conejas": {
+   "nombre": "Conejas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     36,
+     176
+    ]
+   },
+   "nodos": [
+    "teo_repunit",
+    "nuevas_no_acaban"
+   ],
+   "fuentes": [
+    "conejas.lean"
+   ]
+  },
+  "yeguas": {
+   "nombre": "Yeguas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     37,
+     39,
+     40
+    ]
+   },
+   "nodos": [
+    "unicidad_M2",
+    "M4_ruta_impar"
+   ],
+   "fuentes": [
+    "nuevasfusion.py"
+   ]
+  },
+  "comadrejas": {
+   "nombre": "Comadrejas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     41,
+     42,
+     43,
+     45
+    ]
+   },
+   "nodos": [
+    "coordenadas_DE"
+   ],
+   "fuentes": [
+    "nuevasfusion.py"
+   ]
+  },
+  "leonas": {
+   "nombre": "Leonas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     148,
+     158
+    ],
+    "medido": [
+     149,
+     174
+    ]
+   },
+   "nodos": [
+    "cadena_kc"
+   ],
+   "fuentes": [
+    "cadenakc.lean",
+    "depuracion/zorro20261213/QUINCE_MENOS.md",
+    "depuracion/zorro20261213/ENLACES_POSTERIORES.md",
+    "depuracion/zorro20261213/COCIENTE_VIVAS.md"
+   ]
+  },
+  "tigresas": {
+   "nombre": "Tigresas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     155
+    ]
+   },
+   "nodos": [
+    "tigresas_multiplicador"
+   ],
+   "fuentes": [
+    "subrenovacionc.py"
+   ]
+  },
+  "aranas": {
+   "nombre": "Arañas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     160
+    ],
+    "medido": [
+     162
+    ]
+   },
+   "nodos": [
+    "aranas_sombra"
+   ],
+   "fuentes": [
+    "aranas.py"
+   ]
+  },
+  "moscas": {
+   "nombre": "Moscas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     161,
+     175
+    ]
+   },
+   "nodos": [
+    "moscas_tension"
+   ],
+   "fuentes": [
+    "notamoscas.txt"
+   ]
+  },
+  "palomas": {
+   "nombre": "Palomas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     166
+    ]
+   },
+   "nodos": [
+    "palomas_identidad"
+   ],
+   "fuentes": [
+    "minorizacion.py"
+   ]
+  },
+  "hormigas": {
+   "nombre": "Hormigas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     164,
+     219,
+     226
+    ]
+   },
+   "nodos": [
+    "hormigas_accesibilidad"
+   ],
+   "fuentes": [
+    "accesibilidad.py"
+   ]
+  },
+  "abejas": {
+   "nombre": "Abejas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     165
+    ]
+   },
+   "nodos": [
+    "abejas_bloques"
+   ],
+   "fuentes": [
+    "minorizacion.py"
+   ]
+  },
+  "halconas": {
+   "nombre": "Halconas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {},
+   "nodos": [
+    "halconas_bandas"
+   ],
+   "fuentes": [
+    "minorizacion.py"
+   ]
+  },
+  "golondrinas": {
+   "nombre": "Golondrinas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     167,
+     179
+    ]
+   },
+   "nodos": [
+    "golondrinas_fondo"
+   ],
+   "fuentes": [
+    "oscilacion.py"
+   ]
+  },
+  "aguilas": {
+   "nombre": "Águilas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     168
+    ]
+   },
+   "nodos": [
+    "aguilas_criticidad"
+   ],
+   "fuentes": [
+    "cadenaqnr.py"
+   ]
+  },
+  "lechuzas": {
+   "nombre": "Lechuzas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     169
+    ]
+   },
+   "nodos": [
+    "lechuzas_obstruccion"
+   ],
+   "fuentes": [
+    "cadenaqnr.py"
+   ]
+  },
+  "liebres": {
+   "nombre": "Liebres",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     171
+    ]
+   },
+   "nodos": [
+    "liebres_criterio"
+   ],
+   "fuentes": [
+    "liebres.py"
+   ]
+  },
+  "urracas": {
+   "nombre": "Urracas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     173
+    ]
+   },
+   "nodos": [
+    "urracas_libro"
+   ],
+   "fuentes": [
+    "urracas.lean"
+   ]
+  },
+  "cebras": {
+   "nombre": "Cebras",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     172
+    ]
+   },
+   "nodos": [
+    "cebras_lyapunov"
+   ],
+   "fuentes": [
+    "depuracion/coherencia20260913/registro.json"
+   ]
+  },
+  "cabras": {
+   "nombre": "Cabras",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     156,
+     178
+    ]
+   },
+   "nodos": [
+    "cabras_mod3"
+   ],
+   "fuentes": [
+    "cabras.lean"
+   ]
+  },
+  "tortolas": {
+   "nombre": "Tórtolas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     181
+    ],
+    "medido": [
+     182
+    ]
+   },
+   "nodos": [
+    "tortolas_acoplamiento"
+   ],
+   "fuentes": [
+    "tortolas.lean"
+   ]
+  },
+  "garzas": {
+   "nombre": "Garzas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "medido": [
+     180
+    ]
+   },
+   "nodos": [
+    "garzas_sesgo"
+   ],
+   "fuentes": [
+    "depuracion/oeis20260924/Garzas.md",
+    "monedacondicionada.py"
+   ]
+  },
+  "gaviotas": {
+   "nombre": "Gaviotas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     183
+    ]
+   },
+   "nodos": [
+    "gaviotas_martingala"
+   ],
+   "fuentes": [
+    "gaviotas.py"
+   ]
+  },
+  "queltehues": {
+   "nombre": "Queltehues",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {},
+   "nodos": [
+    "queltehues_mezcla"
+   ],
+   "fuentes": [
+    "lemadelamezcla.txt",
+    "actarevision1008.txt"
+   ]
+  },
+  "suricatas": {
+   "nombre": "Suricatas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     209
+    ]
+   },
+   "nodos": [
+    "suricatas"
+   ],
+   "fuentes": [
+    "depuracion/frente20260910/LEEME.md"
+   ]
+  },
+  "castoras": {
+   "nombre": "Castoras",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     210
+    ]
+   },
+   "nodos": [
+    "castoras"
+   ],
+   "fuentes": [
+    "depuracion/frente20260910/Castoras.md"
+   ]
+  },
+  "erizas": {
+   "nombre": "Erizas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     211
+    ]
+   },
+   "nodos": [
+    "erizas"
+   ],
+   "fuentes": [
+    "depuracion/frente20260910/Erizas.md"
+   ]
+  },
+  "mangostas": {
+   "nombre": "Mangostas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     212,
+     224
+    ]
+   },
+   "nodos": [
+    "mangostas"
+   ],
+   "fuentes": [
+    "depuracion/frente20260910/Mangostas.md"
+   ]
+  },
+  "gacelas": {
+   "nombre": "Gacelas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     213,
+     218,
+     222,
+     225
+    ]
+   },
+   "nodos": [
+    "gacelas"
+   ],
+   "fuentes": [
+    "depuracion/frente20260910/Gacelas.md"
+   ]
+  },
+  "lagartijas": {
+   "nombre": "Lagartijas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     227,
+     229
+    ]
+   },
+   "nodos": [
+    "lagartijas"
+   ],
+   "fuentes": [
+    "depuracion/gao20260920/Lagartijas.md"
+   ]
+  },
+  "martas": {
+   "nombre": "Martas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     230
+    ]
+   },
+   "nodos": [
+    "martas"
+   ],
+   "fuentes": [
+    "depuracion/gao20260920/Martas.md"
+   ]
+  },
+  "tejonas": {
+   "nombre": "Tejonas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     231
+    ]
+   },
+   "nodos": [
+    "tejonas"
+   ],
+   "fuentes": [
+    "depuracion/gao20260920/Tejonas.md"
+   ]
+  },
+  "hienas": {
+   "nombre": "Hienas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     233
+    ]
+   },
+   "nodos": [
+    "hienas"
+   ],
+   "fuentes": [
+    "depuracion/gao20260920/Hienas.md"
+   ]
+  },
+  "alpacas": {
+   "nombre": "Alpacas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     234,
+     379,
+     380,
+     381,
+     382,
+     383,
+     384,
+     385,
+     451,
+     457
+    ]
+   },
+   "nodos": [
+    "alpacas"
+   ],
+   "fuentes": [
+    "depuracion/garner20260926/Alpacas.md",
+    "depuracion/revision20261209/RACHAS_CARGA.md",
+    "depuracion/revision20261209/PIEZAS_CARGA.md",
+    "depuracion/revision20261209/PIEZAS_DOBLADOS.md",
+    "depuracion/revision20261209/PIEZAS_CADA_CARGA.md",
+    "depuracion/revision20261209/PIEZAS_LEY_DEBIL.md",
+    "depuracion/revision20261209/LONGITUDES_PIEZAS.md",
+    "depuracion/revision20261209/ORIENTACION_PIEZAS.md",
+    "depuracion/revision20261210/VECINDADES_DE_CARGA.md",
+    "depuracion/revision20261210/MAYORIA_LOCAL_Y_PIEZAS.md"
+   ]
+  },
+  "condoras": {
+   "nombre": "Cóndoras",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     235,
+     236
+    ]
+   },
+   "nodos": [
+    "condoras"
+   ],
+   "fuentes": [
+    "depuracion/gao20260920/formal/WuEnunciado.lean"
+   ]
+  },
+  "pandas": {
+   "nombre": "Pandas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     50,
+     237,
+     238,
+     371,
+     372,
+     373,
+     374,
+     376,
+     378,
+     394
+    ]
+   },
+   "nodos": [
+    "pandas"
+   ],
+   "fuentes": [
+    "depuracion/pandas20260930/LEEME.md",
+    "depuracion/revision20261209/PANDAS_RESIDUOS.md",
+    "depuracion/revision20261209/PANDAS_SIN_RECORDS.md",
+    "depuracion/revision20261209/PANDAS_MINIMOS_SUFIJO.md",
+    "depuracion/revision20261209/PANDAS_ENTRADAS.md",
+    "depuracion/revision20261209/PANDAS_CARGA_Y_RESIDUO.md",
+    "depuracion/revision20261209/PANDAS_RELOJ_EXTREMO.md",
+    "depuracion/revision20261209/PANDAS_FUGA.md"
+   ]
+  },
+  "marmotas": {
+   "nombre": "Marmotas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     239
+    ]
+   },
+   "nodos": [
+    "marmotas"
+   ],
+   "fuentes": [
+    "depuracion/pandas20260930/Pandas.lean"
+   ]
+  },
+  "ocelotas": {
+   "nombre": "Ocelotas",
+   "situacion": "vigente",
+   "rama": "descenso",
+   "afirmaciones": {
+    "demostrado": [
+     245,
+     246,
+     247,
+     249,
+     250,
+     251,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257,
+     258,
+     259,
+     260,
+     261,
+     262,
+     263,
+     264,
+     265,
+     266,
+     267,
+     268,
+     269,
+     270,
+     271,
+     272,
+     273,
+     274,
+     275,
+     276,
+     347,
+     348,
+     349,
+     424
+    ],
+    "medido": [
+     248
+    ]
+   },
+   "nodos": [
+    "ocelotas"
+   ],
+   "fuentes": [
+    "depuracion/cst20260930/VEINTICUATRO_LEAN.md",
+    "depuracion/cst20260930/SETENTA_Y_SIETE_LEAN.md",
+    "depuracion/cst20260930/PESOS_RACHAS.md",
+    "depuracion/cst20260930/CICLOS_CALIBRACION.md",
+    "depuracion/cst20260930/revision_rozier_20261016/REVISION.md",
+    "depuracion/cst20260930/PLAZO_UNIFORME.md"
+   ]
+  },
+  "perras": {
+   "nombre": "Perras",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     47,
+     80
+    ],
+    "medido": [
+     53
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "teoremadeperras.txt"
+   ]
+  },
+  "gatas": {
+   "nombre": "Gatas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     81,
+     98
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "teoremadegatas.txt",
+    "depuracion/zorro20261213/CONTINUACIONES.md",
+    "depuracion/zorro20261213/TERMINAL.md"
+   ]
+  },
+  "jirafas": {
+   "nombre": "Jirafas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     95,
+     97
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/coherencia20260913/Matematica.md"
+   ]
+  },
+  "chanchitos": {
+   "nombre": "3 Chanchitos",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     51,
+     52,
+     55,
+     59,
+     60,
+     63,
+     65,
+     66,
+     67,
+     68,
+     71
+    ],
+    "medido": [
+     54,
+     56,
+     57,
+     58,
+     61,
+     62,
+     64,
+     69,
+     70,
+     72,
+     73
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "teoremadelos3chanchitos.txt"
+   ]
+  },
+  "komodo": {
+   "nombre": "Komodo 3",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     78,
+     79
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "teoremadekomodo3.lean"
+   ]
+  },
+  "panteras": {
+   "nombre": "Panteras",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     83
+    ],
+    "medido": [
+     82
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "recursionvertical.lean"
+   ]
+  },
+  "vacas": {
+   "nombre": "Vacas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "medido": [
+     49
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "identidadexacta.py"
+   ]
+  },
+  "osas": {
+   "nombre": "Osas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "demostrado": [
+     86
+    ],
+    "medido": [
+     87,
+     88,
+     89,
+     90,
+     91
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "auditoria_rigor.py"
+   ]
+  },
+  "ardillas": {
+   "nombre": "Ardillas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "medido": [
+     151
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "flecosr.py"
+   ]
+  },
+  "nutrias": {
+   "nombre": "Nutrias",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {
+    "medido": [
+     84,
+     85,
+     152
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "estratoscadena.py"
+   ]
+  },
+  "ratas": {
+   "nombre": "Ratas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "medido": [
+     92,
+     93
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "torredeladeuda.lean"
+   ]
+  },
+  "zorras": {
+   "nombre": "Zorras",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "medido": [
+     153
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "retornoslambda.py"
+   ]
+  },
+  "lobas": {
+   "nombre": "Lobas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "matriztransferencia.py"
+   ]
+  },
+  "pumas": {
+   "nombre": "Pumas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     177,
+     187,
+     193
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "certificadocw.py"
+   ]
+  },
+  "langostas": {
+   "nombre": "Langostas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "demostrado": [
+     202
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "pinzacw.py"
+   ]
+  },
+  "ovejas": {
+   "nombre": "Ovejas",
+   "situacion": "vigente",
+   "rama": "cadena",
+   "afirmaciones": {
+    "medido": [
+     154
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "retornoslambda.py"
+   ]
+  },
+  "viboras": {
+   "nombre": "Víboras",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     197
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "lecturaracha.lean"
+   ]
+  },
+  "avispas": {
+   "nombre": "Avispas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     198
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "lecturaracha.lean"
+   ]
+  },
+  "efimeras": {
+   "nombre": "Efímeras",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "medido": [
+     199
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "dominacioncondicionada.py"
+   ]
+  },
+  "piranas": {
+   "nombre": "Pirañas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "medido": [
+     203
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "excesocolision.py"
+   ]
+  },
+  "tortugas": {
+   "nombre": "Tortugas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "conjeturado": [
+     201
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "notalb.txt"
+   ]
+  },
+  "loras": {
+   "nombre": "Loras",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "unionpalabras.lean"
+   ]
+  },
+  "ballenas": {
+   "nombre": "Ballenas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "medido": [
+     200
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "conteoconjunto.py"
+   ]
+  },
+  "truchas": {
+   "nombre": "Truchas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "demostrado": [
+     194
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "teoremav2.txt"
+   ]
+  },
+  "grullas": {
+   "nombre": "Grullas",
+   "situacion": "ruta_anterior",
+   "rama": "transferencia",
+   "afirmaciones": {
+    "medido": [
+     192,
+     195
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "medianauniversal.py"
+   ]
+  },
+  "cigarras": {
+   "nombre": "Cigarras",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     388,
+     390,
+     391,
+     441,
+     443,
+     449,
+     450,
+     453,
+     456,
+     458,
+     459,
+     460,
+     462,
+     511
+    ],
+    "medido": [
+     196
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/gao20260924/Cigarras.md",
+    "rachasreales.py",
+    "depuracion/revision20261209/COTAS_CAPACIDADES.md",
+    "depuracion/revision20261209/BRECHA_TRIANGULOS.md",
+    "depuracion/revision20261209/RELOJES_TRIANGULOS.md",
+    "depuracion/revision20261210/CIGARRAS_ORDEN_DE_LA_COLA.md",
+    "depuracion/revision20261210/CIGARRAS_DISTANCIAS_CRECENTES.md",
+    "depuracion/revision20261210/TRES_TRAYECTORIAS.md",
+    "depuracion/revision20261210/RELOJ_DE_DISCORDANCIAS.md",
+    "depuracion/revision20261210/CAPACIDADES_DE_PARTICIONES.md",
+    "depuracion/revision20261210/CAPACIDAD_Y_DISTANCIA.md",
+    "depuracion/revision20261210/CLASE_COMPLETA_DE_FUSION.md",
+    "depuracion/revision20261210/TASAS_DE_LAS_CLASES.md",
+    "depuracion/revision20261210/DESCENSO_Y_PRIMER_MENOR.md",
+    "depuracion/revision20261210/EXPONENTE_DEL_PRIMER_MENOR.md"
+   ]
+  },
+  "corzas": {
+   "nombre": "Corzas",
+   "situacion": "recuperada",
+   "rama": "fuga",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "depuracion/casa20261005_recuperada/CORZAS.md",
+    "depuracion/jinetas20261010/CONCILIACION.md"
+   ]
+  },
+  "chinchillas": {
+   "nombre": "Chinchillas",
+   "situacion": "recuperada",
+   "rama": "fuga",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "depuracion/casa20261005_recuperada/CHINCHILLAS.md",
+    "depuracion/jinetas20261010/CONCILIACION.md"
+   ]
+  },
+  "perdices": {
+   "nombre": "Perdices",
+   "situacion": "vigente",
+   "rama": "perdices",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "depuracion/perdices20261007/LEEME.md",
+    "depuracion/casa20261005_recuperada/PERDICES.md"
+   ]
+  },
+  "jinetas": {
+   "nombre": "Jinetas",
+   "situacion": "vigente",
+   "rama": "perdices",
+   "afirmaciones": {
+    "demostrado": [
+     290,
+     292,
+     293
+    ],
+    "refutado": [
+     291
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/jinetas20261010/LEEME.md"
+   ]
+  },
+  "libelulas": {
+   "nombre": "Libélulas",
+   "situacion": "vigente",
+   "rama": "fusion",
+   "afirmaciones": {},
+   "nodos": [],
+   "fuentes": [
+    "depuracion/oeis20260924/Garzas.md"
+   ]
+  },
+  "pinguinas": {
+   "nombre": "Pingüinas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     375
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/revision20261209/FRONTERA_CARGA.md"
+   ]
+  },
+  "flamencas": {
+   "nombre": "Flamencas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     377
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/revision20261209/VENTANAS_CARGA.md"
+   ]
+  },
+  "vicunas": {
+   "nombre": "Vicuñas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     386,
+     387,
+     392,
+     393,
+     395,
+     396,
+     397,
+     398,
+     399,
+     400,
+     401,
+     402,
+     403,
+     404,
+     405,
+     406,
+     407,
+     408,
+     410,
+     411,
+     427,
+     428,
+     429,
+     430,
+     431,
+     432,
+     433,
+     434,
+     435,
+     436,
+     437,
+     438,
+     439,
+     440,
+     442,
+     444,
+     445,
+     446,
+     447,
+     448,
+     452,
+     454,
+     455,
+     461,
+     463,
+     464,
+     465,
+     466,
+     467,
+     468,
+     469,
+     470,
+     471,
+     472,
+     473,
+     474,
+     475,
+     476,
+     478,
+     479,
+     480,
+     481,
+     482,
+     483,
+     484,
+     485
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/revision20261209/VECINDADES_Y_TRIANGULOS.md",
+    "depuracion/revision20261209/TERNA_COMUN.md",
+    "depuracion/revision20261209/TACHADORES.md",
+    "depuracion/revision20261209/DESTINOS_TRAS_LA_CRIBA.md",
+    "depuracion/revision20261209/ADELANTO_TRIANGULAR.md",
+    "depuracion/revision20261209/LIMITES_PREDECESORAS.md",
+    "depuracion/revision20261209/VENTANAS_TACHADORES.md",
+    "depuracion/revision20261209/ENCUENTROS_CON_MENORES.md",
+    "depuracion/revision20261209/ANTEPASADOS_POR_FACTOR.md",
+    "depuracion/revision20261209/BORDES_ENCUENTROS.md",
+    "depuracion/revision20261209/DOS_LEYES_PRIMER_CRUCE.md",
+    "depuracion/revision20261209/INVENTARIO_POR_CANDIDATO.md",
+    "depuracion/revision20261209/VISITAS_SIN_TOPE.md",
+    "depuracion/revision20261209/COSTO_PRIMER_PASO.md",
+    "depuracion/revision20261209/RAMPAS_SIN_TOPE.md",
+    "depuracion/revision20261209/VISITAS_POR_VALORACION.md",
+    "depuracion/revision20261209/DESPUES_DE_LA_RAMPA.md",
+    "depuracion/revision20261209/AUDITORIA_EXTERNAS.md",
+    "depuracion/revision20261209/UNA_DIVISION.md",
+    "depuracion/revision20261209/SEGUNDA_SUBIDA.md",
+    "depuracion/revision20261209/ALUMNOS_SINCRONOS.md",
+    "depuracion/revision20261209/ALUMNO_MENOS_TRES.md",
+    "depuracion/revision20261209/RADIO_ANTES_DEL_DESCENSO.md",
+    "depuracion/revision20261210/REVISION_DE_RUTAS.md",
+    "depuracion/revision20261210/VISITA_CONSTRUIDA.md",
+    "depuracion/revision20261210/CITAS_TARDIAS.md",
+    "depuracion/revision20261210/EXCLUSION_DEL_TRIO.md",
+    "depuracion/revision20261210/PRIMER_VISITANTE_ABSOLUTO.md",
+    "depuracion/revision20261210/RADIO_SUBLINEAL.md",
+    "depuracion/revision20261210/QUINTA_DIVISION.md",
+    "depuracion/revision20261210/LIMITE_QUINTA_DIVISION.md",
+    "depuracion/revision20261210/VECINO_TRECE.md",
+    "depuracion/revision20261210/SALIDAS_DEL_CICLO.md",
+    "depuracion/revision20261210/CUENCAS_Y_VECINOS.md",
+    "depuracion/revision20261210/EXPONENTES_VISITANTES.md",
+    "depuracion/revision20261210/RADIO_DE_EXPONENTES.md",
+    "depuracion/revision20261210/INTERVALO_DE_VISITANTES.md",
+    "depuracion/revision20261210/POSICION_EN_EL_INTERVALO.md",
+    "depuracion/revision20261210/PAREJAS_DE_EXPONENTES.md",
+    "depuracion/revision20261210/HUECO_DE_DOS.md",
+    "depuracion/revision20261210/DOCE_VECINOS_ANTES_DEL_DESCENSO.md",
+    "depuracion/revision20261210/VENTANAS_DE_VECINOS.md",
+    "depuracion/revision20261210/FRONTERAS_DE_EXPONENTES.md",
+    "depuracion/revision20261210/COLA_EXACTA_GANANCIA.md",
+    "depuracion/revision20261210/RAICES_DE_GANANCIA_ALTA.md",
+    "depuracion/revision20261210/DECODIFICACION_TERNARIA.md",
+    "depuracion/revision20261210/LISTAS_DE_HISTORIAS.md",
+    "depuracion/revision20261210/CUANTAS_RAMAS_SUPERAN_EL_UMBRAL.md",
+    "depuracion/revision20261210/LEY_DEL_NUMERO_DE_RAMAS.md",
+    "depuracion/revision20261210/PRECISION_DE_LAS_RAICES_ALTAS.md",
+    "depuracion/revision20261210/ANTEPASADA_MINIMA_EN_OCTAVAS.md",
+    "depuracion/revision20261210/CUARTO_PROTEGIDO_HASTA_EL_DESCENSO.md",
+    "depuracion/revision20261210/CICLO_DEL_TRIO_PROTEGIDO.md",
+    "depuracion/revision20261210/RAMPAS_LARGAS_DEL_CUARTO.md",
+    "depuracion/revision20261210/MAXIMO_INVERSO_POR_RESIDUO.md",
+    "depuracion/revision20261210/SALTO_DE_UNO_A_ONCE.md",
+    "depuracion/revision20261210/MAXIMO_INVERSO_POR_GRADOS.md",
+    "depuracion/revision20261210/PRIMERAS_VISITAS_CON_VARIAS_SUBIDAS.md",
+    "depuracion/revision20261210/COBERTURA_DE_VISITAS.md",
+    "depuracion/revision20261210/ANTEPASADAS_ORDENADAS.md",
+    "depuracion/revision20261210/PRESUPUESTO_DE_LAS_ANTEPASADAS.md",
+    "depuracion/revision20261210/MINIMA_FISICA_Y_GANANCIA.md",
+    "depuracion/revision20261210/GANANCIA_ANTES_DEL_DESCENSO.md",
+    "depuracion/revision20261210/DESFASE_EN_LA_FUSION.md",
+    "depuracion/revision20261210/PENULTIMO_Y_GANANCIA.md",
+    "depuracion/revision20261210/UMBRAL_DOS_EN_EL_PENULTIMO.md",
+    "depuracion/revision20261210/LEY_DE_RAMPAS_SIN_VISITA.md",
+    "depuracion/revision20261210/UNA_PROGRESION_SUFICIENTE.md",
+    "depuracion/revision20261210/ANCLAS_ENTERAS_DE_VISITA.md",
+    "depuracion/revision20261210/VicunasCoberturaUniversal.lean",
+    "depuracion/revision20261210/ENLACE_A_CINCO_PASOS.md",
+    "depuracion/revision20261210/VISITA_DESDE_UNA_PROGRESION.md",
+    "depuracion/revision20261210/FLUJO_AL_UNO.md",
+    "depuracion/revision20261210/PRIMERAS_INTERSECCIONES.md",
+    "depuracion/revision20261210/COSTE_DE_CONFLUENCIA.md",
+    "depuracion/revision20261210/DOS_ORIGENES_EN_LA_RAMPA.md",
+    "depuracion/revision20261210/COBERTURA_TERNARIA_ADAPTATIVA.md",
+    "depuracion/revision20261210/ESCALON_SESENTA_Y_CUATRO.md",
+    "depuracion/revision20261210/SEMILLAS_DE_INTERSECCION.md",
+    "depuracion/revision20261210/OPTIMO_DE_LA_PROGRESION.md",
+    "depuracion/revision20261210/VENTANAS_SIN_MENORES.md",
+    "depuracion/revision20261210/ABUNDANCIA_DEL_ESCALON.md",
+    "depuracion/revision20261210/PRECISION_DEL_COSTE_OPTIMO.md",
+    "depuracion/revision20261210/PRIMERA_UNION_CON_MENORES.md",
+    "depuracion/revision20261210/RELOJ_DEL_PRIMER_TRIT_LIBRE.md",
+    "depuracion/revision20261210/DENSIDAD_DEL_PRIMER_FALLO.md",
+    "depuracion/revision20261210/PRESUPUESTO_INVERSO_UNIFORME.md",
+    "depuracion/revision20261210/HOLGURA_DEL_RELOJ.md",
+    "depuracion/revision20261210/CRUCES_ENTRE_PROGRESIONES.md",
+    "depuracion/revision20261210/CITAS_EN_POTENCIAS_DE_DOS.md",
+    "depuracion/revision20261210/UMBRAL_DE_LA_RAMPA.md",
+    "depuracion/revision20261210/ALTURA_DE_LAS_CLASES.md"
+   ]
+  },
+  "luciernagas": {
+   "nombre": "Luciérnagas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "medido": [
+     389
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/revision20261209/MUESTREO_CAPACIDADES.md"
+   ]
+  },
+  "raton": {
+   "nombre": "Ratón",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     517,
+     518,
+     519,
+     520,
+     521,
+     522,
+     523,
+     524,
+     525,
+     526,
+     527,
+     528,
+     529,
+     530,
+     531,
+     532,
+     533,
+     534,
+     535,
+     536,
+     537,
+     538,
+     539,
+     540,
+     541,
+     543,
+     544,
+     545,
+     546,
+     547,
+     548,
+     549,
+     550,
+     551,
+     552,
+     553,
+     554,
+     555,
+     556,
+     557,
+     558,
+     559,
+     560,
+     561,
+     562,
+     563,
+     564,
+     565,
+     567,
+     568,
+     569,
+     570,
+     571,
+     572,
+     573,
+     574,
+     575,
+     576,
+     577,
+     578,
+     579,
+     580,
+     581,
+     582,
+     583,
+     584,
+     585,
+     586,
+     587,
+     588,
+     589,
+     590,
+     591,
+     592,
+     593,
+     594,
+     595,
+     596,
+     597,
+     598,
+     599,
+     600,
+     601,
+     602,
+     603,
+     604,
+     605,
+     606,
+     607,
+     608,
+     609,
+     610,
+     611,
+     612,
+     627,
+     628,
+     629,
+     630,
+     631,
+     632,
+     633,
+     634,
+     635,
+     636,
+     637,
+     638,
+     639,
+     640,
+     641,
+     642,
+     643,
+     644,
+     645,
+     646,
+     647,
+     648,
+     649,
+     650,
+     651,
+     652,
+     653,
+     654,
+     655,
+     656,
+     657,
+     658,
+     659,
+     660,
+     661
+    ],
+    "medido": [
+     542,
+     566
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/raton20261212/RATON.md",
+    "FASE_2_RATON_CON_COLLATZ.md",
+    "depuracion/raton20261212/METODOS_PARA_X.md",
+    "depuracion/raton20261212/IgualdadIdentitaria.lean",
+    "depuracion/raton20261212/Salidas.lean",
+    "depuracion/raton20261212/LECTURA_INTERNA.md",
+    "depuracion/raton20261212/PRUEBA_POR_FASES.md",
+    "depuracion/raton20261212/Copa.lean",
+    "depuracion/raton20261212/PuenteFases.lean",
+    "depuracion/raton20261212/TRES_UNOS.md",
+    "depuracion/raton20261212/FRONTERA_DOBLE.md",
+    "depuracion/raton20261212/TresUnos.lean",
+    "depuracion/raton20261212/CoberturaTres.lean",
+    "depuracion/raton20261212/LimitesTres.lean",
+    "depuracion/raton20261212/ReduccionTres.lean",
+    "depuracion/raton20261212/evidencia_tres_unos.txt",
+    "depuracion/raton20261212/SALIDA_DOCE.md",
+    "depuracion/raton20261212/SalidaDoce.lean",
+    "depuracion/raton20261212/evidencia_doce.txt",
+    "depuracion/raton20261212/evidencia_salida_doce.txt",
+    "depuracion/raton20261212/ALCANCE_DOCE.md",
+    "depuracion/raton20261212/AlcanceDoce.lean",
+    "depuracion/raton20261212/evidencia_alcance_doce.txt",
+    "depuracion/raton20261212/MARGEN_VARIABLE.md",
+    "depuracion/raton20261212/MargenVariable.lean",
+    "depuracion/raton20261212/PrecocesDoce.lean",
+    "depuracion/raton20261212/evidencia_cortes_ampliados.txt",
+    "depuracion/raton20261212/evidencia_precoces_doce.txt",
+    "depuracion/raton20261212/COLA_TERNARIA_DOCE.md",
+    "depuracion/raton20261212/evidencia_cola_ternaria_doce.txt",
+    "depuracion/raton20261212/ULTIMO_REPRESENTANTE.md",
+    "depuracion/raton20261212/evidencia_ultimo_representante.txt",
+    "depuracion/raton20261212/MAPA_FAMILIAS.md",
+    "depuracion/raton20261212/MapaFamilias.lean",
+    "depuracion/raton20261212/evidencia_mapa_familias.txt",
+    "depuracion/raton20261212/BARRERA_INVERSA.md",
+    "depuracion/raton20261212/evidencia_barrera_inversa.txt",
+    "depuracion/raton20261212/VENTANA_FAMILIAS.md",
+    "depuracion/raton20261212/VentanaFamilias.lean",
+    "depuracion/raton20261212/evidencia_ventana_familias.txt",
+    "depuracion/raton20261212/RELOJ_MENOR.md",
+    "depuracion/raton20261212/RelojMenor.lean",
+    "depuracion/raton20261212/evidencia_reloj_menor.txt",
+    "depuracion/raton20261212/LISTA_FAMILIAS.md",
+    "depuracion/raton20261212/evidencia_lista_familias.txt",
+    "depuracion/raton20261212/UN_PASO_MAS.md",
+    "depuracion/raton20261212/UnPasoMas.lean",
+    "depuracion/raton20261212/evidencia_un_paso_mas.txt",
+    "depuracion/raton20261212/FAMILIA_726.md",
+    "depuracion/raton20261212/evidencia_familia_726.txt",
+    "depuracion/raton20261212/INICIO_TERNARIO.md",
+    "depuracion/raton20261212/InicioTernario.lean",
+    "depuracion/raton20261212/EnlacesInicio.lean",
+    "depuracion/raton20261212/evidencia_clases_inicio.txt",
+    "depuracion/raton20261212/FAMILIAS_EXPLICITAS.md",
+    "depuracion/raton20261212/evidencia_inicio_ternario.txt",
+    "depuracion/raton20261212/MASA_COMIENZOS.md",
+    "depuracion/raton20261212/evidencia_masa_comienzos.txt",
+    "depuracion/raton20261212/MEZCLA_RAMPA.md",
+    "depuracion/raton20261212/MezclaRampa.lean",
+    "depuracion/raton20261212/mezcla_rampa.py",
+    "depuracion/raton20261212/evidencia_mezcla_rampa.txt",
+    "depuracion/raton20261212/DIVISIONES_FILAS.md",
+    "depuracion/raton20261212/divisiones_filas.py",
+    "depuracion/raton20261212/evidencia_divisiones_filas.txt",
+    "depuracion/raton20261212/RACHAS_FILAS.md",
+    "depuracion/raton20261212/RachaVeintisiete.lean",
+    "depuracion/raton20261212/rachas_filas.py",
+    "depuracion/raton20261212/evidencia_rachas_filas.txt",
+    "depuracion/raton20261212/DIFERENCIAS_FILAS.md",
+    "depuracion/raton20261212/DiferenciaTrece.lean",
+    "depuracion/raton20261212/diferencias_filas.py",
+    "depuracion/raton20261212/evidencia_diferencias_filas.txt",
+    "depuracion/raton20261212/DesfaseTrece.lean",
+    "depuracion/raton20261212/SIETE_RELOJES.md",
+    "depuracion/raton20261212/COSTE_DESFASE.md",
+    "depuracion/raton20261212/SaltoTrece.lean",
+    "depuracion/raton20261212/BloquesTrece.lean",
+    "depuracion/raton20261212/SieteRelojes.lean",
+    "depuracion/raton20261212/CosteDesfase.lean",
+    "depuracion/raton20261212/siete_relojes.py",
+    "depuracion/raton20261212/evidencia_siete_relojes.txt",
+    "depuracion/raton20261212/BANDA_INTERNA.md",
+    "depuracion/raton20261212/Banda.lean",
+    "depuracion/raton20261212/BandaIntervalo.lean",
+    "depuracion/raton20261212/BandaSiete.lean",
+    "depuracion/raton20261212/BandaEscalas.lean",
+    "depuracion/raton20261212/BandaQuince.lean",
+    "depuracion/raton20261212/BandaRecortes.lean",
+    "depuracion/raton20261212/banda_doce.py",
+    "depuracion/raton20261212/banda_quince.py",
+    "depuracion/raton20261212/comprobar_banda.sh",
+    "depuracion/raton20261212/evidencia_banda_doce.txt",
+    "depuracion/raton20261212/evidencia_banda_quince.txt",
+    "depuracion/raton20261212/FAMILIA_ONCE.md",
+    "depuracion/raton20261212/DescensoRamas.lean",
+    "depuracion/raton20261212/FamiliaOnce.lean",
+    "depuracion/raton20261212/PropagaRamas.lean",
+    "depuracion/raton20261212/FallosRamas.lean",
+    "depuracion/raton20261212/ParOnce.lean",
+    "depuracion/raton20261212/descenso_ramas.py",
+    "depuracion/raton20261212/propaga_ramas.py",
+    "depuracion/raton20261212/control_par_once.py",
+    "depuracion/raton20261212/comprobar_ramas.sh",
+    "depuracion/raton20261212/evidencia_descenso_ramas.txt",
+    "depuracion/raton20261212/evidencia_propaga_ramas.txt",
+    "depuracion/raton20261212/OCHO_RELOJES.md",
+    "depuracion/raton20261212/TransporteOnce.lean",
+    "depuracion/raton20261212/TablasOcho.lean",
+    "depuracion/raton20261212/AlturaTerminal.lean",
+    "depuracion/raton20261212/DemoraOcho.lean",
+    "depuracion/raton20261212/SieteJuntos.lean",
+    "depuracion/raton20261212/CruceOnce.lean",
+    "depuracion/raton20261212/ocho_relojes.py",
+    "depuracion/raton20261212/evidencia_ocho_relojes.txt",
+    "depuracion/raton20261212/comprobar_ocho.sh",
+    "depuracion/raton20261212/CRUCE_INTERACTIVO.html",
+    "depuracion/raton20261212/CADENA_ONCE.md",
+    "depuracion/raton20261212/CadenaOnce.lean",
+    "depuracion/raton20261212/cadena_once.py",
+    "depuracion/raton20261212/evidencia_cadena_once.txt",
+    "depuracion/raton20261212/FUEGO_ONCE.md",
+    "depuracion/raton20261212/FuegoOnce.lean",
+    "depuracion/raton20261212/BarreraOnce.lean",
+    "depuracion/raton20261212/fuego_once.py",
+    "depuracion/raton20261212/evidencia_fuego_once.txt",
+    "depuracion/raton20261212/DIRIGIR_SIETE.md",
+    "depuracion/raton20261212/DENSIDAD_SIETE.md",
+    "depuracion/raton20261212/DirigirOnce.lean",
+    "depuracion/raton20261212/PrefijoOnce.lean",
+    "depuracion/raton20261212/FaseSiete.lean",
+    "depuracion/raton20261212/SieteEnClase.lean",
+    "depuracion/raton20261212/dirigir_siete.py",
+    "depuracion/raton20261212/evidencia_dirigir_siete.txt",
+    "depuracion/raton20261212/densidad_siete.py",
+    "depuracion/raton20261212/control_densidad_siete.py",
+    "depuracion/raton20261212/evidencia_densidad_siete.txt",
+    "depuracion/raton20261212/RETIRO_SIETE.md",
+    "depuracion/raton20261212/RetiroSiete.lean",
+    "depuracion/raton20261212/PosicionesOnce.lean",
+    "depuracion/raton20261212/TreceFases.lean",
+    "depuracion/raton20261212/VeintitresOnce.lean",
+    "depuracion/raton20261212/EsperaOnce.lean",
+    "depuracion/raton20261212/retirar_fases.py",
+    "depuracion/raton20261212/evidencia_retirar_fases.txt",
+    "depuracion/raton20261212/SALIDA_472.md",
+    "depuracion/raton20261212/Salida472.lean",
+    "depuracion/raton20261212/salida_472.py",
+    "depuracion/raton20261212/evidencia_salida_472.txt",
+    "depuracion/raton20261212/ALTURAS_316.md",
+    "depuracion/raton20261212/ReducirAltura.lean",
+    "depuracion/raton20261212/BaseAlturas.lean",
+    "depuracion/raton20261212/SeisMenores.lean",
+    "depuracion/raton20261212/FAMILIA_VEINTE.md",
+    "depuracion/raton20261212/FamiliaVeinte.lean",
+    "depuracion/raton20261212/MultiploRamas.lean",
+    "depuracion/raton20261212/multiplo_ramas.py",
+    "depuracion/raton20261212/evidencia_multiplo_nueve.txt",
+    "depuracion/raton20261212/CUATRO_PUENTES.md",
+    "depuracion/raton20261212/CuatroPuentes.lean",
+    "depuracion/raton20261212/VentanaVeinte.lean",
+    "depuracion/raton20261212/control_veinte.py",
+    "depuracion/raton20261212/evidencia_control_veinte.txt",
+    "depuracion/raton20261212/FRANJA_VEINTE.md",
+    "depuracion/raton20261212/FranjaVeinte.lean",
+    "depuracion/raton20261212/BarreraFranja.lean",
+    "depuracion/raton20261212/control_franja.py",
+    "depuracion/raton20261212/evidencia_franja_veinte.txt",
+    "depuracion/raton20261212/VECINDAD_P.md",
+    "depuracion/raton20261212/VecindadP.lean",
+    "depuracion/raton20261212/PositivasP.lean",
+    "depuracion/raton20261212/VecindadMersenne.lean",
+    "depuracion/raton20261212/MargenP.lean",
+    "depuracion/raton20261212/control_vecindad.py",
+    "depuracion/raton20261212/evidencia_vecindad.txt",
+    "depuracion/raton20261212/MARGEN_SEPARACION.md",
+    "depuracion/raton20261212/MargenSeparacion.lean",
+    "depuracion/raton20261212/MargenEstados.lean",
+    "depuracion/raton20261212/MargenPeriodo.lean",
+    "depuracion/raton20261212/MargenOptimo.lean",
+    "depuracion/raton20261212/MargenEjemplos.lean",
+    "depuracion/raton20261212/MargenFinito.lean",
+    "depuracion/raton20261212/MargenCiclo.lean",
+    "depuracion/raton20261212/MargenIndice.lean",
+    "depuracion/raton20261212/MargenY.lean",
+    "depuracion/raton20261212/control_separacion.py",
+    "depuracion/raton20261212/evidencia_separacion.txt",
+    "depuracion/raton20261212/INDICE_FIJO.md",
+    "depuracion/raton20261212/IndiceFijo.lean",
+    "depuracion/raton20261212/IndiceRapido.lean",
+    "depuracion/raton20261212/IndiceLento.lean",
+    "depuracion/raton20261212/IndiceOscila.lean",
+    "depuracion/raton20261212/control_fijo.py",
+    "depuracion/raton20261212/evidencia_fijo.txt",
+    "depuracion/raton20261212/SALIDA_INDICE.md",
+    "depuracion/raton20261212/SalidaIndice.lean",
+    "depuracion/raton20261212/SalidaPesos.lean",
+    "depuracion/raton20261212/SalidaTestigos.lean",
+    "depuracion/raton20261212/SalidaCifras.lean",
+    "depuracion/raton20261212/SalidaExacta.lean",
+    "depuracion/raton20261212/SalidaSiete.lean",
+    "depuracion/raton20261212/SalidaComun.lean",
+    "depuracion/raton20261212/SalidaVentaja.lean",
+    "depuracion/raton20261212/SalidaEjemplo.lean",
+    "depuracion/raton20261212/control_salida_indice.py",
+    "depuracion/raton20261212/evidencia_salida_indice.txt",
+    "depuracion/raton20261212/ENLACE_SALIDA.md",
+    "depuracion/raton20261212/CotaRama.lean",
+    "depuracion/raton20261212/PuentesSalida.lean",
+    "depuracion/raton20261212/EnlaceSalida.lean",
+    "depuracion/raton20261212/control_enlace_salida.py",
+    "depuracion/raton20261212/evidencia_enlace_salida.txt",
+    "depuracion/raton20261212/SEGUNDA_IMAGEN.md",
+    "depuracion/raton20261212/RELOJES_LIBRES.md",
+    "depuracion/raton20261212/SegundaImagen.lean",
+    "depuracion/raton20261212/RelojesLibres.lean",
+    "depuracion/raton20261212/RamaVeinte.lean",
+    "depuracion/raton20261212/DemoraComun.lean",
+    "depuracion/raton20261212/MinimoLibre.lean",
+    "depuracion/raton20261212/control_veintisiete.py",
+    "depuracion/raton20261212/caminos_veintisiete.txt",
+    "depuracion/raton20261212/control_rama_veinte.py",
+    "depuracion/raton20261212/evidencia_rama_veinte.txt",
+    "depuracion/raton20261212/CORTE_TREINTA_DOS.md",
+    "depuracion/raton20261212/TreintaDos.lean",
+    "depuracion/raton20261212/InicioMersenne.lean",
+    "depuracion/raton20261212/control_treinta_dos.py",
+    "depuracion/raton20261212/evidencia_treinta_dos.txt",
+    "depuracion/raton20261212/Contraofensiva.lean",
+    "depuracion/raton20261212/visuales/mapa-familias.html",
+    "depuracion/zorro20261213/QUINCE_MENOS.md",
+    "depuracion/zorro20261213/CIERRE_FECHAS.md",
+    "depuracion/zorro20261213/UNA_CLASE.md"
+   ]
+  },
+  "camaleonas": {
+   "nombre": "Camaleonas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     745,
+     746,
+     747,
+     749,
+     751,
+     752,
+     753,
+     755,
+     756,
+     757,
+     759,
+     760,
+     761,
+     762,
+     764,
+     765,
+     766,
+     767,
+     768,
+     769,
+     770,
+     772,
+     773,
+     774,
+     775,
+     776,
+     778,
+     780,
+     781,
+     782,
+     783,
+     784,
+     785,
+     787,
+     788,
+     789,
+     790,
+     791,
+     792,
+     793,
+     794,
+     796,
+     797,
+     798,
+     799,
+     801,
+     802,
+     803,
+     804,
+     805,
+     806,
+     807,
+     808,
+     810,
+     811,
+     812,
+     813,
+     814,
+     815,
+     817,
+     818,
+     819,
+     820,
+     821,
+     823,
+     824,
+     825,
+     826,
+     827,
+     828,
+     829,
+     830,
+     831,
+     832,
+     833,
+     835,
+     836,
+     837,
+     838,
+     839,
+     840,
+     841,
+     842,
+     843,
+     846,
+     847,
+     848,
+     849,
+     851,
+     852,
+     853,
+     854,
+     856,
+     857,
+     858,
+     859,
+     860,
+     861,
+     862,
+     864,
+     865,
+     866,
+     867,
+     868,
+     870,
+     871,
+     872,
+     873,
+     874,
+     875,
+     876,
+     877,
+     878,
+     879,
+     880,
+     881,
+     883,
+     884,
+     885,
+     886,
+     887,
+     888,
+     889,
+     890,
+     891,
+     892,
+     894,
+     895,
+     896,
+     897,
+     898,
+     899,
+     900,
+     903,
+     904,
+     905,
+     906,
+     907,
+     908,
+     909,
+     910,
+     911,
+     912,
+     915,
+     916,
+     917,
+     918,
+     919,
+     920,
+     921,
+     922,
+     925,
+     926,
+     927,
+     928,
+     929,
+     930,
+     931,
+     932,
+     933,
+     934,
+     935,
+     936,
+     939,
+     940,
+     941,
+     942,
+     943,
+     944,
+     945,
+     946,
+     947,
+     948,
+     951,
+     952,
+     953,
+     954,
+     955,
+     956,
+     957,
+     958,
+     959,
+     960,
+     961,
+     962
+    ],
+    "medido": [
+     750,
+     754,
+     758,
+     763,
+     771,
+     777,
+     779,
+     786,
+     795,
+     800,
+     809,
+     816,
+     822,
+     834,
+     844,
+     845,
+     850,
+     855,
+     863,
+     869,
+     882,
+     893,
+     901,
+     902,
+     913,
+     914,
+     923,
+     924,
+     937,
+     938,
+     949,
+     950,
+     963,
+     964
+    ],
+    "refutado": [
+     748
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/raton20261212/CAMALEONAS.md",
+    "depuracion/raton20261212/abc/UNIONES_CAMALEONAS.md",
+    "depuracion/raton20261212/abc/ReducirUnion.lean",
+    "depuracion/raton20261212/abc/PrecioUnion.lean",
+    "depuracion/raton20261212/abc/AfinUnion.lean",
+    "depuracion/raton20261212/abc/CocienteUnion.lean",
+    "depuracion/raton20261212/abc/ClasesUnion.lean",
+    "depuracion/raton20261212/abc/EnlaceUnion.lean",
+    "depuracion/raton20261212/abc/EscalaUnion.lean",
+    "depuracion/raton20261212/abc/PotenciaUnion.lean",
+    "depuracion/raton20261212/abc/DosTramosABC.lean",
+    "depuracion/raton20261212/abc/NegativasUnion.lean",
+    "depuracion/raton20261212/abc/ParejasUnion.lean",
+    "depuracion/raton20261212/abc/CadenaUnion.lean",
+    "depuracion/raton20261212/abc/FasesUnion.lean",
+    "depuracion/raton20261212/abc/DosTramosVerificados.lean",
+    "depuracion/raton20261212/abc/axiomas_uniones.txt",
+    "depuracion/raton20261212/abc/comprobar_uniones.py",
+    "depuracion/raton20261212/abc/control_uniones.py",
+    "depuracion/raton20261212/abc/evidencia_uniones.txt",
+    "depuracion/raton20261212/cadenas/ENTRADAS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/AlturaAnterior.lean",
+    "depuracion/raton20261212/cadenas/PrecioEntrada.lean",
+    "depuracion/raton20261212/cadenas/FronterasEntrada.lean",
+    "depuracion/raton20261212/cadenas/RelojImpar.lean",
+    "depuracion/raton20261212/cadenas/PesosEntrada.lean",
+    "depuracion/raton20261212/cadenas/ErrorEntrada.lean",
+    "depuracion/raton20261212/cadenas/MediaEntrada.lean",
+    "depuracion/raton20261212/cadenas/FrecuenciaEntrada.lean",
+    "depuracion/raton20261212/cadenas/MitadEntrada.lean",
+    "depuracion/raton20261212/cadenas/EntradaCiclos.lean",
+    "depuracion/raton20261212/cadenas/axiomas_entradas.txt",
+    "depuracion/raton20261212/cadenas/comprobar_entradas.sh",
+    "depuracion/raton20261212/cadenas/control_entradas.py",
+    "depuracion/raton20261212/cadenas/evidencia_entradas.txt",
+    "depuracion/raton20261212/cadenas/REPETICIONES_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/RetardoRelativo.lean",
+    "depuracion/raton20261212/cadenas/GruposRelativos.lean",
+    "depuracion/raton20261212/cadenas/PalabrasLocales.lean",
+    "depuracion/raton20261212/cadenas/EtiquetasLocales.lean",
+    "depuracion/raton20261212/cadenas/PartirMasa.lean",
+    "depuracion/raton20261212/cadenas/ExtremosPartes.lean",
+    "depuracion/raton20261212/cadenas/PesoPeriodos.lean",
+    "depuracion/raton20261212/cadenas/InversionPeriodos.lean",
+    "depuracion/raton20261212/cadenas/AlturaRepetida.lean",
+    "depuracion/raton20261212/cadenas/PrecioAlturas.lean",
+    "depuracion/raton20261212/cadenas/DilemaAlturas.lean",
+    "depuracion/raton20261212/cadenas/RecortarLectura.lean",
+    "depuracion/raton20261212/cadenas/PeriodoVuelta.lean",
+    "depuracion/raton20261212/cadenas/AlturaSolape.lean",
+    "depuracion/raton20261212/cadenas/SolapePesado.lean",
+    "depuracion/raton20261212/cadenas/TrianguloSolape.lean",
+    "depuracion/raton20261212/cadenas/AhorroCuadratico.lean",
+    "depuracion/raton20261212/cadenas/axiomas_repeticiones.txt",
+    "depuracion/raton20261212/cadenas/comprobar_repeticiones.sh",
+    "depuracion/raton20261212/cadenas/control_repeticiones.py",
+    "depuracion/raton20261212/cadenas/evidencia_repeticiones.txt",
+    "depuracion/raton20261212/cadenas/HUECOS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/HuecoAfin.lean",
+    "depuracion/raton20261212/cadenas/DesfaseAfin.lean",
+    "depuracion/raton20261212/cadenas/FilaHueco.lean",
+    "depuracion/raton20261212/cadenas/PrecioLocal.lean",
+    "depuracion/raton20261212/cadenas/SumaArmonica.lean",
+    "depuracion/raton20261212/cadenas/AgruparHuecos.lean",
+    "depuracion/raton20261212/cadenas/PrecioArmonico.lean",
+    "depuracion/raton20261212/cadenas/BordesHuecos.lean",
+    "depuracion/raton20261212/cadenas/MasaHuecos.lean",
+    "depuracion/raton20261212/cadenas/DensidadHuecos.lean",
+    "depuracion/raton20261212/cadenas/UmbralHuecos.lean",
+    "depuracion/raton20261212/cadenas/RelojHuecos.lean",
+    "depuracion/raton20261212/cadenas/CrecimientoRelativo.lean",
+    "depuracion/raton20261212/cadenas/axiomas_huecos.txt",
+    "depuracion/raton20261212/cadenas/comprobar_huecos.sh",
+    "depuracion/raton20261212/cadenas/control_huecos.py",
+    "depuracion/raton20261212/cadenas/evidencia_huecos.txt",
+    "depuracion/raton20261212/cadenas/control_armonico.py",
+    "depuracion/raton20261212/cadenas/evidencia_armonico.txt",
+    "depuracion/raton20261212/cadenas/INTERVALOS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/IntervalosCortos.lean",
+    "depuracion/raton20261212/cadenas/AcumularIntervalos.lean",
+    "depuracion/raton20261212/cadenas/EscalasIntervalos.lean",
+    "depuracion/raton20261212/cadenas/GirarIntervalos.lean",
+    "depuracion/raton20261212/cadenas/CiclosIntervalos.lean",
+    "depuracion/raton20261212/cadenas/PeriodosIntervalos.lean",
+    "depuracion/raton20261212/cadenas/PatronIntervalos.lean",
+    "depuracion/raton20261212/cadenas/AhorroIntervalos.lean",
+    "depuracion/raton20261212/cadenas/PotenciasIntervalos.lean",
+    "depuracion/raton20261212/cadenas/SumaSeparada.lean",
+    "depuracion/raton20261212/cadenas/DosValoraciones.lean",
+    "depuracion/raton20261212/cadenas/DesfaseIntervalos.lean",
+    "depuracion/raton20261212/cadenas/EnsancheIntervalos.lean",
+    "depuracion/raton20261212/cadenas/FantasmasIntervalos.lean",
+    "depuracion/raton20261212/cadenas/VentanasLocales.lean",
+    "depuracion/raton20261212/cadenas/QuinceFases.lean",
+    "depuracion/raton20261212/cadenas/MezclaIntervalos.lean",
+    "depuracion/raton20261212/cadenas/axiomas_intervalos.txt",
+    "depuracion/raton20261212/cadenas/comprobar_intervalos.sh",
+    "depuracion/raton20261212/cadenas/control_intervalos.py",
+    "depuracion/raton20261212/cadenas/evidencia_intervalos.txt",
+    "depuracion/raton20261212/cadenas/control_mezcla.py",
+    "depuracion/raton20261212/cadenas/evidencia_mezcla.txt",
+    "depuracion/raton20261212/cadenas/SUBESPACIOS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/PrefijosSeparados.lean",
+    "depuracion/raton20261212/cadenas/MuestraSeparada.lean",
+    "depuracion/raton20261212/cadenas/RelacionesSeparadas.lean",
+    "depuracion/raton20261212/cadenas/ValoracionesMuestra.lean",
+    "depuracion/raton20261212/cadenas/AhorroSubespacios.lean",
+    "depuracion/raton20261212/cadenas/PendienteLibre.lean",
+    "depuracion/raton20261212/cadenas/GirosSinExcepcion.lean",
+    "depuracion/raton20261212/cadenas/ConclusionesSubespacios.lean",
+    "depuracion/raton20261212/cadenas/ErroresPeriodicos.lean",
+    "depuracion/raton20261212/cadenas/PlantillasVariables.lean",
+    "depuracion/raton20261212/cadenas/axiomas_subespacios.txt",
+    "depuracion/raton20261212/cadenas/comprobar_subespacios.sh",
+    "depuracion/raton20261212/cadenas/control_subespacios.py",
+    "depuracion/raton20261212/cadenas/evidencia_subespacios.txt",
+    "depuracion/raton20261212/cadenas/control_plantillas.py",
+    "depuracion/raton20261212/cadenas/evidencia_plantillas.txt",
+    "depuracion/raton20261212/cadenas/DOBLES_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/TramoDoble.lean",
+    "depuracion/raton20261212/cadenas/DosDiscrepancias.lean",
+    "depuracion/raton20261212/cadenas/SumaDoble.lean",
+    "depuracion/raton20261212/cadenas/TresTramos.lean",
+    "depuracion/raton20261212/cadenas/BitsDobles.lean",
+    "depuracion/raton20261212/cadenas/LimiteDoble.lean",
+    "depuracion/raton20261212/cadenas/UltimosCortes.lean",
+    "depuracion/raton20261212/cadenas/PlazoDoble.lean",
+    "depuracion/raton20261212/cadenas/VentanasDobles.lean",
+    "depuracion/raton20261212/cadenas/RetornoDoble.lean",
+    "depuracion/raton20261212/cadenas/EscalaDoble.lean",
+    "depuracion/raton20261212/cadenas/OrdenDoble.lean",
+    "depuracion/raton20261212/cadenas/axiomas_dobles.txt",
+    "depuracion/raton20261212/cadenas/control_dobles.py",
+    "depuracion/raton20261212/cadenas/evidencia_dobles.txt",
+    "depuracion/raton20261212/cadenas/GRUPOS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/ORDEN_EXACTO_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/VentanaMovil.lean",
+    "depuracion/raton20261212/cadenas/ErrorMovil.lean",
+    "depuracion/raton20261212/cadenas/ImparMovil.lean",
+    "depuracion/raton20261212/cadenas/CadenaMovil.lean",
+    "depuracion/raton20261212/cadenas/PresupuestoMovil.lean",
+    "depuracion/raton20261212/cadenas/GruposMoviles.lean",
+    "depuracion/raton20261212/cadenas/GruposCopia.lean",
+    "depuracion/raton20261212/cadenas/PlazoExacto.lean",
+    "depuracion/raton20261212/cadenas/RadioExacto.lean",
+    "depuracion/raton20261212/cadenas/GiroMultiple.lean",
+    "depuracion/raton20261212/cadenas/CercaniaMovil.lean",
+    "depuracion/raton20261212/cadenas/OrdenMovil.lean",
+    "depuracion/raton20261212/cadenas/EscalasMoviles.lean",
+    "depuracion/raton20261212/cadenas/OrdenExacto.lean",
+    "depuracion/raton20261212/cadenas/comprobar_moviles.sh",
+    "depuracion/raton20261212/cadenas/axiomas_moviles.txt",
+    "depuracion/raton20261212/cadenas/control_moviles.py",
+    "depuracion/raton20261212/cadenas/evidencia_moviles.txt",
+    "depuracion/raton20261212/cadenas/CADENAS_CAMALEONAS.md",
+    "depuracion/raton20261212/cadenas/BloqueCopia.lean",
+    "depuracion/raton20261212/cadenas/AlturaCopia.lean",
+    "depuracion/raton20261212/cadenas/ParejaCopia.lean",
+    "depuracion/raton20261212/cadenas/DuracionCopia.lean",
+    "depuracion/raton20261212/cadenas/TasasCopia.lean",
+    "depuracion/raton20261212/cadenas/ProductoCopia.lean",
+    "depuracion/raton20261212/cadenas/MillonCopia.lean",
+    "depuracion/raton20261212/cadenas/extraer_base.py",
+    "depuracion/raton20261212/cadenas/control_cadenas.py",
+    "depuracion/raton20261212/cadenas/evidencia_cadenas.txt",
+    "depuracion/raton20261212/cadenas/comprobar_cadenas.sh",
+    "depuracion/raton20261212/cadenas/axiomas_cadenas.txt",
+    "depuracion/raton20261212/ciclos/RAIZ_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/AlturaUno.lean",
+    "depuracion/raton20261212/ciclos/TramoUno.lean",
+    "depuracion/raton20261212/ciclos/FactoresUno.lean",
+    "depuracion/raton20261212/ciclos/AcumularUno.lean",
+    "depuracion/raton20261212/ciclos/ParejasUno.lean",
+    "depuracion/raton20261212/ciclos/SinVueltaUno.lean",
+    "depuracion/raton20261212/ciclos/DesplazamientoUno.lean",
+    "depuracion/raton20261212/ciclos/PeriodoUno.lean",
+    "depuracion/raton20261212/ciclos/RaizGiros.lean",
+    "depuracion/raton20261212/ciclos/AbsorberRaiz.lean",
+    "depuracion/raton20261212/ciclos/ExcesoRaiz.lean",
+    "depuracion/raton20261212/ciclos/control_raiz.py",
+    "depuracion/raton20261212/ciclos/evidencia_raiz.txt",
+    "depuracion/raton20261212/ciclos/AJUSTE_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/PendienteAjustada.lean",
+    "depuracion/raton20261212/ciclos/MinimoAjustado.lean",
+    "depuracion/raton20261212/ciclos/PrecioAjustado.lean",
+    "depuracion/raton20261212/ciclos/DuracionAjustada.lean",
+    "depuracion/raton20261212/ciclos/CientoDos.lean",
+    "depuracion/raton20261212/ciclos/control_ajuste.py",
+    "depuracion/raton20261212/ciclos/evidencia_ajuste.txt",
+    "depuracion/raton20261212/ciclos/CIERRE_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/PendienteCierre.lean",
+    "depuracion/raton20261212/ciclos/SaldoCierre.lean",
+    "depuracion/raton20261212/ciclos/PrecioCierre.lean",
+    "depuracion/raton20261212/ciclos/DuracionCierre.lean",
+    "depuracion/raton20261212/ciclos/CienGiro.lean",
+    "depuracion/raton20261212/ciclos/control_cierre.py",
+    "depuracion/raton20261212/ciclos/evidencia_cierre.txt",
+    "depuracion/raton20261212/ciclos/PESO_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/PrecioParejas.lean",
+    "depuracion/raton20261212/ciclos/AlturaMovil.lean",
+    "depuracion/raton20261212/ciclos/PesoVentana.lean",
+    "depuracion/raton20261212/ciclos/FactoresPareja.lean",
+    "depuracion/raton20261212/ciclos/PresupuestoPeso.lean",
+    "depuracion/raton20261212/ciclos/TramosPeso.lean",
+    "depuracion/raton20261212/ciclos/PisoPeso.lean",
+    "depuracion/raton20261212/ciclos/TablasPeso.lean",
+    "depuracion/raton20261212/ciclos/OchentaOcho.lean",
+    "depuracion/raton20261212/ciclos/RetornoPeso.lean",
+    "depuracion/raton20261212/ciclos/ColaPositiva.lean",
+    "depuracion/raton20261212/ciclos/PrecioRetorno.lean",
+    "depuracion/raton20261212/ciclos/DuracionRetorno.lean",
+    "depuracion/raton20261212/ciclos/TablaRetorno.lean",
+    "depuracion/raton20261212/ciclos/NoventaCuatro.lean",
+    "depuracion/raton20261212/ciclos/control_peso.py",
+    "depuracion/raton20261212/ciclos/evidencia_peso.txt",
+    "depuracion/raton20261212/ciclos/control_retorno.py",
+    "depuracion/raton20261212/ciclos/evidencia_retorno.txt",
+    "depuracion/raton20261212/ciclos/ORDEN_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/VentanasGiro.lean",
+    "depuracion/raton20261212/ciclos/OrdenGiro.lean",
+    "depuracion/raton20261212/ciclos/CantidadGiros.lean",
+    "depuracion/raton20261212/ciclos/PeriodoGiro.lean",
+    "depuracion/raton20261212/ciclos/EscalasGiro.lean",
+    "depuracion/raton20261212/ciclos/DensidadGiros.lean",
+    "depuracion/raton20261212/ciclos/LocalizarGiro.lean",
+    "depuracion/raton20261212/ciclos/FraccionesGiro.lean",
+    "depuracion/raton20261212/ciclos/CotaOrden.lean",
+    "depuracion/raton20261212/ciclos/TablaOrden.lean",
+    "depuracion/raton20261212/ciclos/CotasUniformes.lean",
+    "depuracion/raton20261212/ciclos/control_orden.py",
+    "depuracion/raton20261212/ciclos/evidencia_orden.txt",
+    "depuracion/raton20261212/ciclos/TERCIOS_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/GiroTercio.lean",
+    "depuracion/raton20261212/ciclos/TresFases.lean",
+    "depuracion/raton20261212/ciclos/RazonTercios.lean",
+    "depuracion/raton20261212/ciclos/BandasTercios.lean",
+    "depuracion/raton20261212/ciclos/SumaTercios.lean",
+    "depuracion/raton20261212/ciclos/Pliegue.lean",
+    "depuracion/raton20261212/ciclos/control_tercios.py",
+    "depuracion/raton20261212/ciclos/evidencia_tercios.txt",
+    "depuracion/raton20261212/ciclos/MEDIA_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/MediaVuelta.lean",
+    "depuracion/raton20261212/ciclos/FasesOpuestas.lean",
+    "depuracion/raton20261212/ciclos/BandasMitad.lean",
+    "depuracion/raton20261212/ciclos/TramosMitad.lean",
+    "depuracion/raton20261212/ciclos/SumaMitad.lean",
+    "depuracion/raton20261212/ciclos/control_media.py",
+    "depuracion/raton20261212/ciclos/evidencia_media.txt",
+    "depuracion/raton20261212/ciclos/GIROS_CAMALEONAS.md",
+    "depuracion/raton20261212/ciclos/comprobar_giros.sh",
+    "depuracion/raton20261212/ciclos/axiomas_giros.txt",
+    "depuracion/raton20261212/ciclos/BaseGiros.lean",
+    "depuracion/raton20261212/ciclos/RotacionesCamaleonas.lean",
+    "depuracion/raton20261212/ciclos/PlazoDesacuerdos.lean",
+    "depuracion/raton20261212/ciclos/TramosBajos.lean",
+    "depuracion/raton20261212/ciclos/CargosBajos.lean",
+    "depuracion/raton20261212/ciclos/BandasLog.lean",
+    "depuracion/raton20261212/ciclos/SepararVueltas.lean",
+    "depuracion/raton20261212/ciclos/SumaCargos.lean",
+    "depuracion/raton20261212/ciclos/ProductoVuelta.lean",
+    "depuracion/raton20261212/ciclos/OchentaDos.lean",
+    "depuracion/raton20261212/ciclos/GirosPropios.lean",
+    "depuracion/raton20261212/ciclos/PlazoGiros.lean",
+    "depuracion/raton20261212/ciclos/control_giros.py",
+    "depuracion/raton20261212/ciclos/evidencia_giros.txt",
+    "depuracion/raton20261212/EMPALME_CAMALEONAS.md",
+    "depuracion/raton20261212/SufijoTernario.lean",
+    "depuracion/raton20261212/EmpalmePerfil.lean",
+    "depuracion/raton20261212/VentanasPerfil.lean",
+    "depuracion/raton20261212/control_empalme_camaleonas.py",
+    "depuracion/raton20261212/evidencia_empalme_camaleonas.txt",
+    "depuracion/raton20261212/PERFILES_CAMALEONAS.md",
+    "depuracion/raton20261212/FILTRO_CAMALEONAS.md",
+    "depuracion/raton20261212/PrefijoControlado.lean",
+    "depuracion/raton20261212/MaximosPeso.lean",
+    "depuracion/raton20261212/AjustarMaximos.lean",
+    "depuracion/raton20261212/TechoDelCorte.lean",
+    "depuracion/raton20261212/PerfilMaximos.lean",
+    "depuracion/raton20261212/EquivalenciaCortes.lean",
+    "depuracion/raton20261212/MinimosPerfil.lean",
+    "depuracion/raton20261212/NumeradorVariable.lean",
+    "depuracion/raton20261212/CajaMitades.lean",
+    "depuracion/raton20261212/FiltroMitades.lean",
+    "depuracion/raton20261212/CandidatasPerfil.lean",
+    "depuracion/raton20261212/control_perfil_camaleonas.py",
+    "depuracion/raton20261212/evidencia_perfil_camaleonas.txt",
+    "depuracion/raton20261212/FRACCIONES_CAMALEONAS.md",
+    "depuracion/raton20261212/FraccionMitades.lean",
+    "depuracion/raton20261212/TransporteRacional.lean",
+    "depuracion/raton20261212/ParesOnce.lean",
+    "depuracion/raton20261212/DispersionOnce.lean",
+    "depuracion/raton20261212/FraccionInterior.lean",
+    "depuracion/raton20261212/CadaVeinte.lean",
+    "depuracion/raton20261212/RestosMitades.lean",
+    "depuracion/raton20261212/control_fracciones_camaleonas.py",
+    "depuracion/raton20261212/evidencia_fracciones_camaleonas.txt",
+    "depuracion/raton20261212/MITADES_CAMALEONAS.md",
+    "depuracion/raton20261212/RANGOS_CAMALEONAS.md",
+    "depuracion/raton20261212/TramoComun.lean",
+    "depuracion/raton20261212/QuintaMitades.lean",
+    "depuracion/raton20261212/RangosCamaleonas.lean",
+    "depuracion/raton20261212/SeparacionRangos.lean",
+    "depuracion/raton20261212/MitadesCamaleonas.lean",
+    "depuracion/raton20261212/TamanoMitades.lean",
+    "depuracion/raton20261212/IntervalosRangos.lean",
+    "depuracion/raton20261212/DecimaMitades.lean",
+    "depuracion/raton20261212/ReduccionMitades.lean",
+    "depuracion/raton20261212/control_rangos_camaleonas.py",
+    "depuracion/raton20261212/evidencia_rangos_camaleonas.txt",
+    "depuracion/raton20261212/ESPECTRO_CAMALEONAS.md",
+    "depuracion/raton20261212/TAMANO_CAMALEONAS.md",
+    "depuracion/raton20261212/AutomataCamaleonas.lean",
+    "depuracion/raton20261212/LecturaCamaleonas.lean",
+    "depuracion/raton20261212/IntervaloCamaleonas.lean",
+    "depuracion/raton20261212/TechoCamaleonas.lean",
+    "depuracion/raton20261212/AlcanzarCamaleonas.lean",
+    "depuracion/raton20261212/EspectroCamaleonas.lean",
+    "depuracion/raton20261212/CriterioCamaleonas.lean",
+    "depuracion/raton20261212/ProductoImpares.lean",
+    "depuracion/raton20261212/TamanoCamaleonas.lean",
+    "depuracion/raton20261212/BordeCamaleonas.lean",
+    "depuracion/raton20261212/PrimeraCamaleonas.lean",
+    "depuracion/raton20261212/control_maximo_camaleonas.py",
+    "depuracion/raton20261212/evidencia_maximo_camaleonas.txt",
+    "depuracion/raton20261212/CUENTA_CAMALEONAS.md",
+    "depuracion/raton20261212/TRES_NIVELES.md",
+    "depuracion/raton20261212/PRECIO_DE_LAS_IMITACIONES.md",
+    "depuracion/raton20261212/PARES_FIJOS.md",
+    "depuracion/raton20261212/CuentaCamaleonas.lean",
+    "depuracion/raton20261212/ArmarCamaleonas.lean",
+    "depuracion/raton20261212/RealizarCamaleonas.lean",
+    "depuracion/raton20261212/NivelesCamaleonas.lean",
+    "depuracion/raton20261212/RetornoCamaleonas.lean",
+    "depuracion/raton20261212/control_cuenta_camaleonas.py",
+    "depuracion/raton20261212/evidencia_cuenta_camaleonas.txt",
+    "depuracion/raton20261212/NIVELES_DE_ROZIER.md",
+    "depuracion/raton20261212/abc/VERIFICACION_ABC.md",
+    "depuracion/raton20261212/UN_PAR_DE_ROZIER.md",
+    "depuracion/raton20261212/CuatroNiveles.lean",
+    "depuracion/raton20261212/UnParRozier.lean",
+    "depuracion/raton20261212/CasoRozier.lean",
+    "depuracion/raton20261212/ContraejemploRozier.lean",
+    "depuracion/raton20261212/CertificadoLBH.lean",
+    "depuracion/raton20261212/generar_certificado_rozier.py",
+    "depuracion/raton20261212/control_rozier.py",
+    "depuracion/raton20261212/evidencia_rozier.txt",
+    "depuracion/raton20261212/abc/verificar_abc.py",
+    "depuracion/raton20261212/abc/RozierDesdeABC.lean",
+    "depuracion/raton20261212/abc/RozierVerificado.lean",
+    "depuracion/raton20261212/abc/evidencia_abc.txt",
+    "depuracion/raton20261212/comprobar_clases.sh",
+    "depuracion/raton20261212/PotencialInverso.lean",
+    "depuracion/raton20261212/InterpolarPeso.lean",
+    "depuracion/raton20261212/FrecuenciaSesentaTres.lean",
+    "depuracion/raton20261212/TresNiveles.lean",
+    "depuracion/raton20261212/PlazoTresNiveles.lean",
+    "depuracion/raton20261212/SumaDePares.lean",
+    "depuracion/raton20261212/CadenaDeCortes.lean",
+    "depuracion/raton20261212/PrecioDeCortes.lean",
+    "depuracion/raton20261212/CambiosFantasma.lean",
+    "depuracion/raton20261212/PrecioFantasma.lean",
+    "depuracion/raton20261212/control_tres_niveles.py",
+    "depuracion/raton20261212/evidencia_tres_niveles.txt",
+    "depuracion/raton20261212/control_cambios_fantasma.py",
+    "depuracion/raton20261212/evidencia_cambios_fantasma.txt"
+   ]
+  },
+  "tritonas": {
+   "nombre": "Tritonas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     662,
+     663,
+     664,
+     665,
+     666,
+     667,
+     668,
+     669,
+     670,
+     671,
+     672,
+     673,
+     674,
+     675,
+     676,
+     677,
+     678,
+     679,
+     680,
+     681,
+     682,
+     683,
+     684,
+     685,
+     686,
+     687,
+     688,
+     689,
+     690,
+     691,
+     692,
+     693,
+     694,
+     695,
+     697,
+     698,
+     699,
+     700,
+     702,
+     704,
+     705,
+     966,
+     967,
+     968,
+     970
+    ],
+    "medido": [
+     701,
+     965,
+     969
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/raton20261212/TRITONAS.md",
+    "depuracion/raton20261212/COPA_TRITONAS.md",
+    "depuracion/raton20261212/CopaTritonas.lean",
+    "depuracion/raton20261212/control_copa_tritonas.py",
+    "depuracion/raton20261212/evidencia_copa_tritonas.txt",
+    "depuracion/raton20261212/CORTE_FASES.md",
+    "depuracion/raton20261212/LEY_POSITIVA.md",
+    "depuracion/raton20261212/CadenaFases.lean",
+    "depuracion/raton20261212/CorteFases.lean",
+    "depuracion/raton20261212/DosRaices.lean",
+    "depuracion/raton20261212/LeyPositiva.lean",
+    "depuracion/raton20261212/EscalaTres.lean",
+    "depuracion/raton20261212/BaseExponentes.lean",
+    "depuracion/raton20261212/pasos_fases.txt",
+    "depuracion/raton20261212/cadena_fases.py",
+    "depuracion/raton20261212/control_ley_positiva.py",
+    "depuracion/raton20261212/evidencia_cadena_fases.txt",
+    "depuracion/raton20261212/evidencia_ley_positiva.txt",
+    "depuracion/raton20261212/NUCLEO_POSITIVO.md",
+    "depuracion/raton20261212/NucleoPositivo.lean",
+    "depuracion/raton20261212/DescensoPositivo.lean",
+    "depuracion/raton20261212/ElevarNucleo.lean",
+    "depuracion/raton20261212/EscalaNucleo.lean",
+    "depuracion/raton20261212/FuegoNucleo.lean",
+    "depuracion/raton20261212/CiclosNucleo.lean",
+    "depuracion/raton20261212/pasos_nucleo.txt",
+    "depuracion/raton20261212/control_nucleo.py",
+    "depuracion/raton20261212/control_fuego_nucleo.py",
+    "depuracion/raton20261212/evidencia_nucleo.txt",
+    "depuracion/raton20261212/evidencia_fuego_nucleo.txt",
+    "depuracion/raton20261212/PLAZO_NUCLEO.md",
+    "depuracion/raton20261212/PodaMersenne.lean",
+    "depuracion/raton20261212/RelojCimas.lean",
+    "depuracion/raton20261212/TablaCimas.lean",
+    "depuracion/raton20261212/ClasesCimas.lean",
+    "depuracion/raton20261212/CatorceCimas.lean",
+    "depuracion/raton20261212/SincroniaNucleo.lean",
+    "depuracion/raton20261212/PlazoNucleo.lean",
+    "depuracion/raton20261212/MenoresCimas.lean",
+    "depuracion/raton20261212/RestoNucleo.lean",
+    "depuracion/raton20261212/control_cimas.py",
+    "depuracion/raton20261212/evidencia_cimas.txt",
+    "depuracion/raton20261212/BLOQUES_RAMA.md",
+    "depuracion/raton20261212/FRECUENCIA_NUCLEO.md",
+    "depuracion/raton20261212/LlegadaNucleo.lean",
+    "depuracion/raton20261212/control_bloques_rama.py",
+    "depuracion/raton20261212/evidencia_bloques_rama.txt",
+    "depuracion/raton20261212/PlazoRama.lean",
+    "depuracion/raton20261212/PermutarRama.lean",
+    "depuracion/raton20261212/CuentaRama.lean",
+    "depuracion/raton20261212/CimaRama.lean",
+    "depuracion/raton20261212/ExcepcionesRama.lean",
+    "depuracion/raton20261212/CortesRama.lean",
+    "depuracion/raton20261212/FrecuenciaRama.lean",
+    "depuracion/raton20261212/FrecuenciaMersenne.lean",
+    "depuracion/raton20261212/FrecuenciaNucleo.lean",
+    "depuracion/raton20261212/PeriodoNucleo.lean",
+    "depuracion/raton20261212/VecinoRama.lean",
+    "depuracion/raton20261212/UnBitRama.lean",
+    "depuracion/raton20261212/EjemplosUnBit.lean",
+    "depuracion/raton20261212/comprobar_clases.sh",
+    "depuracion/raton20261212/BloqueFila.lean",
+    "depuracion/raton20261212/CuentaExtensiones.lean",
+    "depuracion/raton20261212/UmbralExtensiones.lean",
+    "depuracion/raton20261212/CosteExtensiones.lean",
+    "depuracion/raton20261212/EXTENSIONES.md"
+   ]
+  },
+  "murcielagas": {
+   "nombre": "Murciélagas",
+   "situacion": "vigente",
+   "rama": "gao",
+   "afirmaciones": {
+    "demostrado": [
+     613,
+     614,
+     615,
+     616,
+     618,
+     619,
+     620,
+     621,
+     622,
+     623,
+     624,
+     625,
+     626,
+     696,
+     703,
+     706,
+     707,
+     708,
+     710,
+     711,
+     712,
+     713,
+     714,
+     715,
+     716,
+     717,
+     718,
+     719,
+     720,
+     721,
+     722,
+     723,
+     724,
+     725,
+     726,
+     727,
+     728,
+     729,
+     730,
+     731,
+     732,
+     733,
+     734,
+     735,
+     736,
+     737,
+     738,
+     739,
+     740,
+     741,
+     742,
+     743,
+     744
+    ],
+    "medido": [
+     617,
+     709
+    ]
+   },
+   "nodos": [],
+   "fuentes": [
+    "depuracion/raton20261212/MURCIELAGAS.md",
+    "depuracion/raton20261212/PRUEBA_MERSENNE.md",
+    "depuracion/raton20261212/PruebaMersenne.lean",
+    "depuracion/raton20261212/BarreraMersenne.lean",
+    "depuracion/raton20261212/OptimoMersenne.lean",
+    "depuracion/raton20261212/control_mersenne.py",
+    "depuracion/raton20261212/evidencia_mersenne.txt",
+    "depuracion/raton20261212/RELOJES_MERSENNE.md",
+    "depuracion/raton20261212/RelojesMersenne.lean",
+    "depuracion/raton20261212/CatorceMersenne.lean",
+    "depuracion/raton20261212/control_catorce.py",
+    "depuracion/raton20261212/evidencia_catorce.txt",
+    "depuracion/raton20261212/COMPARAR_ALTURAS.md",
+    "depuracion/raton20261212/CompararAlturas.lean",
+    "depuracion/raton20261212/VERTICE_MERSENNE.md",
+    "depuracion/raton20261212/ProgresionesMersenne.lean",
+    "depuracion/raton20261212/VerticeMersenne.lean",
+    "depuracion/raton20261212/EjemploVertice.lean",
+    "depuracion/raton20261212/control_vertice.py",
+    "depuracion/raton20261212/evidencia_vertice.txt",
+    "depuracion/raton20261212/EXTENSIONES.md",
+    "depuracion/raton20261212/DESCENSOS_DE_EXPONENTE.md",
+    "depuracion/raton20261212/CuentaExtensiones.lean",
+    "depuracion/raton20261212/UmbralExtensiones.lean",
+    "depuracion/raton20261212/CosteExtensiones.lean",
+    "depuracion/raton20261212/BloqueFila.lean",
+    "depuracion/raton20261212/BloqueMersenne.lean",
+    "depuracion/raton20261212/ExponenteDoce.lean",
+    "depuracion/raton20261212/ClaseDoce.lean",
+    "depuracion/raton20261212/DescensoExtensiones.lean",
+    "depuracion/raton20261212/control_extensiones.py",
+    "depuracion/raton20261212/evidencia_extensiones.txt",
+    "depuracion/raton20261212/BLOQUES_POTENCIA.md",
+    "depuracion/raton20261212/VerticePotencia.lean",
+    "depuracion/raton20261212/CertificadoPotencia.lean",
+    "depuracion/raton20261212/BloquesPotencia.lean",
+    "depuracion/raton20261212/EjemplosPotencia.lean",
+    "depuracion/raton20261212/control_potencias.py",
+    "depuracion/raton20261212/evidencia_potencias.txt",
+    "depuracion/raton20261212/PlazoPotencia.lean",
+    "depuracion/raton20261212/LongitudPotencia.lean",
+    "depuracion/raton20261212/REUNION_POTENCIAS.md",
+    "depuracion/raton20261212/PresupuestoPotencia.lean",
+    "depuracion/raton20261212/control_reunion_potencias.py",
+    "depuracion/raton20261212/evidencia_reunion_potencias.txt",
+    "depuracion/raton20261212/NUEVAS_MARCAS.md",
+    "depuracion/raton20261212/CapasMarcas.lean",
+    "depuracion/raton20261212/NuevasMarcas.lean",
+    "depuracion/raton20261212/RelojesMarcas.lean",
+    "depuracion/raton20261212/CimasSinDescenso.lean",
+    "depuracion/raton20261212/control_nuevas_marcas.py",
+    "depuracion/raton20261212/evidencia_nuevas_marcas.txt",
+    "depuracion/raton20261212/MAS_DEL_DOBLE.md",
+    "depuracion/raton20261212/ParesMarcas.lean",
+    "depuracion/raton20261212/DobleMarcas.lean",
+    "depuracion/raton20261212/SubidasMarcas.lean",
+    "depuracion/raton20261212/control_doble_marcas.py",
+    "depuracion/raton20261212/evidencia_doble_marcas.txt",
+    "depuracion/raton20261212/CitaTardia.lean",
+    "depuracion/raton20261212/control_primera_cita.py",
+    "depuracion/raton20261212/evidencia_primera_cita.txt",
+    "depuracion/raton20261212/CLASES_DE_MARCA.md",
+    "depuracion/raton20261212/FECHAS_DE_MARCA.md",
+    "depuracion/raton20261212/DESFASES_DE_MARCA.md",
+    "depuracion/raton20261212/DefectoMarca.lean",
+    "depuracion/raton20261212/FechasMarca.lean",
+    "depuracion/raton20261212/DesfaseMarca.lean",
+    "depuracion/raton20261212/SumaMarcas.lean",
+    "depuracion/raton20261212/ProductoMarcas.lean",
+    "depuracion/raton20261212/ClasesFinitas.lean",
+    "depuracion/raton20261212/Representantes.lean",
+    "depuracion/raton20261212/DesfasesAislados.lean",
+    "depuracion/raton20261212/control_clases_marca.py",
+    "depuracion/raton20261212/control_fechas_marca.py",
+    "depuracion/raton20261212/evidencia_clases_marca.txt",
+    "depuracion/raton20261212/evidencia_clases_grandes.txt",
+    "depuracion/raton20261212/evidencia_fechas_marca.txt",
+    "depuracion/raton20261212/comprobar_clases.sh",
+    "depuracion/raton20261212/DesfaseInverso.lean",
+    "depuracion/raton20261212/DensidadAdelantos.lean",
+    "depuracion/raton20261212/PARIDADES_DE_ENTRADA.md",
+    "depuracion/raton20261212/DENSIDAD_DE_ENTRADA.md",
+    "depuracion/raton20261212/PrecisionEntrada.lean",
+    "depuracion/raton20261212/SepararEntradas.lean",
+    "depuracion/raton20261212/ParidadesEntrada.lean",
+    "depuracion/raton20261212/EjemploEntradas.lean",
+    "depuracion/raton20261212/ImagenesEntrada.lean",
+    "depuracion/raton20261212/PresupuestoEntrada.lean",
+    "depuracion/raton20261212/AjustesEntrada.lean",
+    "depuracion/raton20261212/BloquesEntrada.lean",
+    "depuracion/raton20261212/control_entradas.py",
+    "depuracion/raton20261212/evidencia_entradas.txt",
+    "depuracion/raton20261212/PodaMersenne.lean",
+    "depuracion/raton20261212/CimaRama.lean",
+    "depuracion/raton20261212/FrecuenciaMersenne.lean",
+    "depuracion/raton20261212/VecindadMersenne.lean",
+    "depuracion/raton20261212/InicioMersenne.lean",
+    "depuracion/raton20261212/FRECUENCIA_NUCLEO.md"
+   ]
+  }
+ }
+}

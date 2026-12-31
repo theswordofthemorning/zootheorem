@@ -1,0 +1,1101 @@
+{
+ "ciervas": {
+  "nivel": "level",
+  "estrena": "new",
+  "pareja antes de juntarse": "pair before they merge",
+  "se juntan en": "they meet at",
+  "con": "with",
+  "Revisados todos los restos módulo": "All residues were checked modulo",
+  "hasta": "up to",
+  "estrenarse y pasar por": "being new and passing through",
+  "coinciden": "coincide"
+ },
+ "conejas": {
+  "Con": "With",
+  "se encuentran en": "they meet after",
+  "pasos y en": "steps, at",
+  "Comprobado para": "Checked for",
+  "siempre es la primera vez y siempre en": "it is always the first time, and always after",
+  "pasos": "steps"
+ },
+ "yeguas": {
+  "nivel": "level",
+  "único resto con dos pasos mixtos": "only residue with two mixed steps"
+ },
+ "comadrejas": {
+  "paso": "step",
+  "chico s": "small s",
+  "grande s+g": "large s+g",
+  "con s impar: es el vórtice. En el paso siguiente los dos valen": "with s odd: that is the vortex. At the next step both are"
+ },
+ "perras": {
+  "números s en": "numbers s in",
+  "que cumplen": "that qualify",
+  "Ejemplo": "Example",
+  "Impares, el primer par es": "Odd numbers, then the first even one is",
+  "y después viene": "and after it comes",
+  "impar": "odd",
+  "Por eso": "That is why",
+  "se junta con sólo dos pasos mixtos": "merges with only two mixed steps"
+ },
+ "gatas": {
+  "Con": "With",
+  "la pareja es": "the pair is",
+  "Dos pasos después vuelven a ser vecinos": "Two steps later they are neighbours again",
+  "Comprobado para": "Checked for"
+ },
+ "jirafas": {
+  "Equilibrada": "Balanced",
+  "se junta en": "merges after",
+  "pasos, con": "steps, with",
+  "impar cada uno": "odd step each",
+  "Lo mismo hacen": "So do",
+  "para": "for",
+  "vale para toda la clase": "it holds for the whole class",
+  "Suelta": "Loose",
+  "impares contra": "odd steps against",
+  "Pero": "But",
+  "que es la misma pareja más": "which is the same pair plus",
+  "no se junta en ese paso": "does not merge at that step",
+  "Módulo": "Modulo",
+  "hay": "there are",
+  "clases que se juntan enteras, y": "classes that merge as a whole, and",
+  "coincidencias sueltas entre los representantes": "loose coincidences among the representatives"
+ },
+ "chanchitos": {
+  "forma {w, 9w+2}": "form {w, 9w+2}",
+  "forma {w, 9w−1}": "form {w, 9w−1}"
+ },
+ "komodo": {
+  "paso": "step",
+  "pareja": "pair",
+  "resto del mayor módulo": "remainder of the larger mod",
+  "antes de empezar": "before starting",
+  "Comprobado en los": "Checked over the",
+  "primeros pasos de las parejas": "first steps of the pairs",
+  "con": "with",
+  "el mayor nunca es múltiplo de": "the larger one is never a multiple of"
+ },
+ "panteras": {
+  "nivel N": "level N",
+  "con 8 mixtos y n≡1 mod 4": "8 mixed and n≡1 mod 4",
+  "con 6 mixtos en el nivel": "6 mixed, at level"
+ },
+ "vacas": {
+  "Cada sumando se contó aparte, mirando todos los restos módulo": "Each term was counted separately, over all the residues modulo"
+ },
+ "osas": {
+  "Con": "With",
+  "Dividiendo por": "Dividing by",
+  "y dejando crecer k sale": "and letting k grow gives",
+  "Las proporciones a los": "The proportions after",
+  "pasos son": "steps are",
+  "para": "for",
+  "y": "and",
+  "Ninguna de las tres puede pasar de": "None of the three can exceed",
+  "Por eso": "So",
+  "sólo si": "only if"
+ },
+ "ardillas": {
+  "suma de retornos": "sum of returns",
+  "término directo": "direct term",
+  "Retornos": "Returns"
+ },
+ "nutrias": {
+  "nivel": "level",
+  "con 8 mixtos": "with 8 mixed",
+  "n par": "n even"
+ },
+ "garzas": {
+  "A": "You reach",
+  "se llega desde": "from",
+  "y desde": "and from",
+  "y a": "and",
+  "sólo se llega desde su doble,": "only from their doubles,",
+  "y": "and",
+  "Comprobado hasta": "Checked up to",
+  "hay dos caminos de entrada justo cuando el resto módulo": "there are two roads in exactly when the remainder modulo",
+  "es": "is"
+ },
+ "libelulas": {
+  "pasos mixtos": "mixed steps",
+  "clases que se estrenan hasta el nivel": "new classes up to level"
+ },
+ "leonas": {
+  "Pareja": "Pair",
+  "paso": "step",
+  "ancla": "anchor",
+  "otro": "other",
+  "estado": "state",
+  "se juntaron": "they merged",
+  "Las reglas acertaron los 14 primeros pasos de todas las parejas": "The rules were right for the first 14 steps of all the pairs",
+  "con": "with"
+ },
+ "tigresas": {
+  "En el estado": "In state",
+  "con bit": "with bit",
+  "pasa a": "it goes to",
+  "y con bit 1 a": "and with bit 1 to",
+  "Al sumar": "Adding",
+  "en la entrada, la salida suma": "to the input adds to the output",
+  "o": "or",
+  "Media de los factores": "Mean of the factors",
+  "Media de sus logaritmos en base": "Mean of their logarithms in base",
+  "negativa": "negative"
+ },
+ "aranas": {
+  "mayor corrección encontrada": "largest correction found"
+ },
+ "moscas": {
+  "Techo para": "Ceiling for",
+  "suma de": "sum of",
+  "sobre las palabras vivas, con peso": "over the live words, with weight"
+ },
+ "palomas": {
+  "clases que se estrenan en t+1": "new classes at t+1",
+  "palabras paradas en": "words standing at",
+  "al paso t": "at step t"
+ },
+ "hormigas": {
+  "estado": "state",
+  "palabra más corta que fusiona": "shortest word that merges",
+  "paso": "step",
+  "pasos": "steps",
+  "Entre los": "Among the",
+  "con": "with",
+  "el peor es": "the worst is",
+  "El teorema garantiza": "The theorem guarantees"
+ },
+ "abejas": {
+  "Colmena": "Hive",
+  "Desde cualquiera de sus celdas se fusiona en": "From any of its cells a merge is possible within",
+  "pasos o menos": "steps",
+  "Ocupación sumada en los pasos": "Occupation added over steps",
+  "Techo del lema": "Ceiling of the lemma"
+ },
+ "halconas": {
+  "peso de las palabras vivas con": "weight of the live words with"
+ },
+ "golondrinas": {
+  "La altura k no tiende a subir ni a bajar, salvo en": "The height k does not tend to rise or to fall, except at",
+  "con c impar y en": "with c odd and at",
+  "donde sube": "where it rises by",
+  "Probabilidad de no haber vuelto todavía a": "Probability of not having returned yet to",
+  "saliendo de": "starting from",
+  "a los": "after",
+  "pasos": "steps"
+ },
+ "aguilas": {
+  "factores": "factors",
+  "media": "mean",
+  "y": "and",
+  "justo": "exactly"
+ },
+ "lechuzas": {
+  "con el primo": "with the prime",
+  "encuentros equilibrados entre vecinos hasta": "balanced meetings between neighbours up to",
+  "en": "in",
+  "pasos": "steps",
+  "Con": "With",
+  "en las mismas condiciones, ya se juntan": "under the same conditions,",
+  "clases módulo": "classes have already merged modulo"
+ },
+ "liebres": {
+  "Madriguera": "Burrow",
+  "Visitas esperadas acumuladas en la cadena modificada": "Expected visits so far in the modified chain",
+  "hasta el paso": "up to step",
+  "El criterio pregunta si esta suma crece sin tope. Una tabla finita no lo decide": "The criterion asks whether this sum grows without bound. A finite table does not decide it"
+ },
+ "urracas": {
+  "Palabra": "Word",
+  "desde": "from",
+  "crecidas − encogidas": "growths − shrinks",
+  "rebotes + monedas + altura inicial − altura final": "bounces + coins + initial height − final height",
+  "La cuenta cuadró en las": "The ledger balanced on all",
+  "palabras de": "words of",
+  "bits desde cinco estados distintos": "bits from five different states"
+ },
+ "cabras": {
+  "Estados con": "States with",
+  "alcanzados en": "reached within",
+  "pasos desde las distancias 1 a": "steps from distances 1 to",
+  "Resto de c módulo": "Remainder of c modulo",
+  "dan": "give",
+  "y": "and",
+  "Desde la distancia": "From distance",
+  "las dos puertas dan": "the two doors give",
+  "Las dos dejan resto": "Both leave remainder"
+ },
+ "ratas": {
+  "Pareja": "Pair",
+  "altura en cada paso": "height at each step",
+  "Las": "The",
+  "palabras de": "words of",
+  "bits desde": "bits from",
+  "según cuánto cambió la altura": "by how much the height changed",
+  "El cambio medio es exactamente": "The mean change is exactly",
+  "aunque la tabla no sea simétrica": "although the table is not symmetric"
+ },
+ "zorras": {
+  "estrenos en t+3": "new at t+3",
+  "palabras en": "words at",
+  "al paso t": "at step t",
+  "parte de las vivas": "share of the live"
+ },
+ "lobas": {
+  "torre k": "tower k",
+  "pasos": "steps",
+  "palabras vivas": "live words",
+  "de": "of"
+ },
+ "pumas": {
+  "caja": "box",
+  "estados": "states",
+  "el crecimiento es al menos": "growth is at least",
+  "Registro del laboratorio con": "Laboratory record with",
+  "y": "and",
+  "No se repite aquí": "It is not repeated here"
+ },
+ "langostas": {
+  "caja": "box",
+  "una tenaza": "one claw",
+  "otra tenaza": "other claw",
+  "Las dos cuentas usan fracciones exactas. El valor verdadero de la caja queda en medio": "Both computations use exact fractions. The true value of the box lies in between"
+ },
+ "ovejas": {
+  "largo": "length",
+  "vuelven": "returns",
+  "La tesis de": "The thesis of",
+  "anotaba": "listed",
+  "de largo": "of length",
+  "La cuenta da": "The count gives",
+  "La palabra sobrante ya había vuelto en el paso": "The extra word had already returned at step",
+  "así que no era un primer retorno": "so it was not a first return"
+ },
+ "tortolas": {
+  "Desde": "From",
+  "nacen": "come",
+  "y": "and",
+  "Su diferencia es": "Their difference is",
+  "diferencia": "difference",
+  "Se acabaron los doses: tras": "The twos ran out: after",
+  "pasos uno es par y el otro impar, y ahí se separan": "steps one is even and the other odd, and there they part"
+ },
+ "avispas": {
+  "los dos hijos": "two children",
+  "¿distinta paridad?": "different parity?",
+  "y": "and",
+  "sí": "yes",
+  "Comprobado hasta": "Checked up to",
+  "con todos los c pares entre": "with every even c between"
+ },
+ "viboras": {
+  "Su hijo con bit": "Its child with bit",
+  "es": "is",
+  "Los ceros del hijo ya estaban escritos en las últimas cifras de c": "The zeros of the child were already written in the last digits of c",
+  "Pero basta un bit compartido 1 para que el valor siguiente sea": "But a single shared bit 1 is enough to make the next value",
+  "impar": "odd",
+  "Por eso muchos ceros no obligan a una racha larga": "That is why many zeros do not force a long run"
+ },
+ "loras": {
+  "largo j": "length j",
+  "palabras": "words",
+  "restos que siguen vivos por palabra": "residues still alive per word",
+  "exactamente": "exactly",
+  "de los": "of the",
+  "restos impares módulo": "odd residues modulo"
+ },
+ "suricatas": {
+  "módulo": "modulo",
+  "grupos que quedan conectados": "connected groups left",
+  "Módulo": "Modulo",
+  "desde": "from",
+  "con": "with",
+  "se va a": "you go to",
+  "y con": "and with",
+  "Combinando las dos se conectan los ocho restos": "Combining the two connects all eight residues"
+ },
+ "gaviotas": {
+  "lo que se quiere acotar": "what is to be bounded",
+  "la cota": "the bound"
+ },
+ "truchas": {
+  "Subir de k a": "Going up from k to",
+  "al leer la excursión desde el final (peso": "when reading the excursion from the end (weight",
+  "desde": "from",
+  "probabilidad": "probability",
+  "Seguir vivo a los": "Still alive after",
+  "pasos, por": "steps, times",
+  "El límite de esa columna es": "The limit of that column is"
+ },
+ "grullas": {
+  "excursiones simuladas al revés en el modelo": "excursions simulated backwards in model",
+  "semilla fija: mediana": "fixed seed: median",
+  "Registro del laboratorio con": "Laboratory record with",
+  "mediana": "median",
+  "En la cadena real, registro del laboratorio, mediana de": "In the real chain, laboratory record, median of",
+  "al volver": "on return",
+  "desde": "from"
+ },
+ "efimeras": {
+  "arranque": "start",
+  "tras bit": "after bit",
+  "racha": "run",
+  "fija": "fixed",
+  "o más": "or more",
+  "La primera racha está escrita en las cifras de": "The first run is written in the digits of",
+  "y cambia de un arranque a otro": "and changes from one start to another",
+  "Registro del laboratorio": "Laboratory record",
+  "excursiones: la diferencia entre bits de apertura era de": "excursions: the difference between opening bits was",
+  "con": "with",
+  "En las rachas que cierran después del paso": "In the runs that close after step",
+  "se anuló": "it vanished",
+  "y": "and"
+ },
+ "mangostas": {
+  "Con": "With",
+  "se tiene": "we have",
+  "así que": "so",
+  "racha": "run",
+  "con prob.": "with prob.",
+  "Comprobado para": "Checked for",
+  "y": "and"
+ },
+ "gacelas": {
+  "Excursión desde": "Excursion from",
+  "hasta llegar a": "until it reaches",
+  "probabilidad de seguir fuera": "probability of still out"
+ },
+ "lagartijas": {
+  "cota": "bound",
+  "con": "with",
+  "Con": "With",
+  "la probabilidad de no haber tenido": "the probability of not having had",
+  "oportunidades es menor que": "chances is less than"
+ },
+ "martas": {
+  "pasos h": "steps h",
+  "parejas que aún no se juntan": "pairs not yet merged",
+  "esa parte por": "that share times",
+  "Hasta": "Up to",
+  "se recalculó aquí. Los demás valores son de": "it was recomputed here. The other values are from",
+  "hasta": "up to"
+ },
+ "tejonas": {
+  "estado a los": "state after",
+  "pasos": "steps",
+  "parejas": "pairs",
+  "palabras de": "words of",
+  "juntos": "merged",
+  "Coinciden en los": "They agree on the",
+  "estados distintos, sin excepción": "different states, without exception"
+ },
+ "hienas": {
+  "números hasta x": "numbers up to x",
+  "parte con n y n+1 juntos (mapa clásico)": "share with n and n+1 merged (classical map)",
+  "Primeros": "First",
+  "Con": "With",
+  "a los": "after",
+  "pasos": "steps"
+ },
+ "alpacas": {
+  "números seguidos, todos con": "consecutive numbers, all with",
+  "pasos clásicos y": "classical steps and",
+  "divisiones": "halvings"
+ },
+ "condoras": {
+  "Entre": "Between",
+  "y": "and",
+  "números tienen un vecino con su misma altura": "numbers have a neighbour of the same height",
+  "del total": "of the total",
+  "Los": "The",
+  "números seguidos desde": "consecutive numbers from",
+  "tienen todos altura": "all have height"
+ },
+ "cigarras": {
+  "paso h": "step h",
+  "parejas sin juntarse": "pairs not merged",
+  "multiplicado por": "multiplied by",
+  "Hasta": "Up to",
+  "la última columna aún crece. El teorema dice que nunca pasa de cierto tope": "the last column still grows. The theorem says that it never exceeds a certain ceiling",
+  "ni se acerca a cero: ése es el sentido de «la cola tiene orden": "and does not approach zero: that is the meaning of “the tail has order",
+  "»": "”"
+ },
+ "pinguinas": {
+  "divisiones": "halvings",
+  "impares, carga": "odd steps, load",
+  "Cada vez más al sur (primer n con esa carga)": "Further and further south (first n with that load)"
+ },
+ "flamencas": {
+  "ventana": "window",
+  "cuántos con carga": "how many with load",
+  "el primero": "the first",
+  "ninguno": "none",
+  "Abajo hay ventanas vacías. El teorema promete visitas en las suficientemente altas, y no dice desde dónde": "Low down there are empty windows. The theorem promises visits in the high enough ones, and does not say from where"
+ },
+ "luciernagas": {
+  "Salidas futuras medias, intervalos conjuntos del 99 % (registro del laboratorio)": "Mean future departures, joint 99 % intervals (laboratory record)",
+  "desde": "from",
+  "a": "to",
+  "con": "with",
+  "de cadenas de Ladin": "Ladin chains",
+  "La identidad": "The identity",
+  "regala otro intervalo": "gives another interval for free"
+ },
+ "perdices": {
+  "Restos módulo": "Residues modulo",
+  "tras leer una palabra, saliendo de": "after reading a word, starting from",
+  "impares": "odd",
+  "Con dos impares ya da igual dónde se empezó": "With two odd steps it no longer matters where you started",
+  "Tres pasos sin bajar de": "Three steps without dropping below",
+  "dejan a": "leave",
+  "y a": "and",
+  "y": "and"
+ },
+ "jinetas": {
+  "palabra": "word",
+  "semilla": "seed",
+  "aditivo": "additive",
+  "margen": "margin",
+  "¿paradoja?": "paradox?",
+  "sí": "yes",
+  "Cada palabra sale de la anterior cambiando un": "Each word comes from the previous one by changing one",
+  "por": "into",
+  "El margen baja y luego sube": "The margin falls and then rises"
+ },
+ "corzas": {
+  "pasos K": "steps K",
+  "restos sin bajar nunca de": "residues never below",
+  "de": "of",
+  "Todos los que aguantan dejan resto": "All those that hold out leave remainder",
+  "módulo": "modulo",
+  "Como": "Since",
+  "un fugitivo tendría que subir en más de": "a fugitive would have to climb in more than",
+  "de cada": "of every",
+  "pasos": "steps"
+ },
+ "chinchillas": {
+  "y": "and",
+  "Como": "Since",
+  "vale el exponente": "we may take the exponent",
+  "casi todo número n baja en algún momento de": "almost every number n drops at some moment below",
+  "El límite del método es": "The limit of the method is",
+  "En": "In",
+  "números entre": "numbers between",
+  "tras": "after",
+  "pasos, el exponente mediano fue": "steps, the median exponent was"
+ },
+ "ocelotas": {
+  "el pronóstico 3^impares/2^pasos baja de": "the forecast 3^odd/2^steps drops below",
+  "en el paso": "at step",
+  "tras": "after",
+  "rachas de impares": "runs of odd steps",
+  "El número baja de": "The number drops below",
+  "el mismo": "the same one",
+  "De 2 a": "From 2 to",
+  "coincidieron siempre. El que más rachas usó fue": "they always agreed. The one with the most runs was",
+  "con": "with"
+ },
+ "pandas": {
+  "llega a": "reaches",
+  "con": "with",
+  "divisiones y": "halvings and",
+  "pasos impares: residuo": "odd steps: residue",
+  "El mayor residuo hasta": "The largest residue up to",
+  "es": "is",
+  "en": "at",
+  "y sus dobles": "and its doubles",
+  "Hasta": "Up to",
+  "hay": "there are",
+  "parejas vecinas con la misma altura. En todas coinciden también las divisiones": "neighbouring pairs of equal height. In all of them the halvings agree too"
+ },
+ "marmotas": {
+  "baja por primera vez de": "first drops below",
+  "en": "at",
+  "tras": "after",
+  "pasos impares": "odd steps",
+  "residuo arriba": "residue above",
+  "techo": "ceiling",
+  "residuo abajo": "residue below",
+  "residuo total": "total residue",
+  "producto de los dos": "product of the two"
+ },
+ "vicunas": {
+  "El 13, que es menor, ya estaba en": "13, which is smaller, was already at",
+  "antes de que el 15 bajara a": "before 15 dropped to",
+  "Lo mismo pasa con": "The same happens with",
+  "y": "and",
+  "que se ven en": "which meet at",
+  "Comprobado para": "Checked for"
+ },
+ "raton": {
+  "se encuentra con el menor 13 en": "meets the smaller 13 at",
+  "llega en": "arrives in",
+  "pasos y 13 en": "steps and 13 in",
+  "es más terco: con": "is more stubborn: with",
+  "pasos por lado no encuentra a ningún menor. En el paso": "steps per side it meets no smaller number. At step",
+  "cae justo sobre": "it lands exactly on",
+  "y 28892475 se encuentran en": "and 28892475 meet at",
+  "a los 159 y a los": "after 159 and",
+  "pasos": "steps",
+  "De": "Out of",
+  "familias, el certificado da un gemelo menor en 583009: el": "families, the certificate gives a smaller twin in 583009:",
+  "Quedaron 6815 sin regla": "6815 were left without a rule"
+ },
+ "zorro": {
+  "Padre": "Parent",
+  "Primer paso en que cada miembro baja de sí mismo": "First step at which each member drops below itself",
+  "baja en el paso": "drops at step",
+  "Cada uno baja, pero cada uno a su hora. Falta una regla que sirva para todos los t a la vez": "Each one comes down, but each at its own time. A rule that works for every t at once is missing",
+  "Lista publicada": "Published list",
+  "padres, del": "parents, from",
+  "al": "to"
+ },
+ "camaleonas": {
+  "Los 70 pasos del 27, cortados en copias de los fantasmas": "The 70 steps of 27, cut into copies of the ghosts",
+  "de": "of",
+  "Son 17 tramos. Tomar siempre la copia más larga da el mínimo": "That makes 17 stretches. Always taking the longest copy gives the minimum"
+ },
+ "tritonas": {
+  "se encuentran en": "they meet at",
+  "pasos de n": "steps of n",
+  "pasos de 3n": "steps of 3n",
+  "Pieza clave con": "Key piece with",
+  "y": "and"
+ },
+ "murcielagas": {
+  "Los dos llegan a": "Both reach",
+  "tres pasos después de su cima": "three steps after their peak",
+  "y": "and",
+  "sube": "climbs for",
+  "pasos y después tarda": "steps and then takes",
+  "en llegar a": "to reach",
+  "Ahí también pasan": "These pass there too:"
+ },
+ "avocetas": {
+  "origen": "origin",
+  "esquinas (pasos del origen, pasos del rival menor)": "corners (steps of the origin, steps of the smaller rival)",
+  "Se miraron": "We looked at",
+  "pasos por lado. Bajar a un menor sin que éste se mueva es la última esquina": "steps per side. Dropping onto a smaller number that has not moved is the last corner"
+ },
+ "cebras": {
+  "Umbral": "Threshold",
+  "parte de factores": "share of factors",
+  "exponente medio": "mean exponent",
+  "Lo que se cayó: en el fondo": "What fell: at the bottom",
+  "con": "with",
+  "se tiene": "we have",
+  "Ahí la parte sumada manda": "There the added part rules",
+  "y la deriva medida fue de": "and the measured drift was",
+  "por paso (en logaritmo natural), no de": "per step (in natural logarithm), not",
+  "como daba la fórmula": "as the formula said"
+ },
+ "queltehues": {
+  "Desde": "From",
+  "las": "the",
+  "palabras de": "words of",
+  "bits hacen": "bits make",
+  "caminos de alturas distintos": "different paths of heights",
+  "En": "In",
+  "de ellos el camino ya sesga algún bit compartido": "of them the path already biases some shared bit",
+  "De": "Of",
+  "posiciones compartidas": "shared positions",
+  "quedan decididas del todo por el camino": "are completely decided by the path",
+  "Una moneda libre no podría hacer eso": "A free coin could not do that"
+ },
+ "castoras": {
+  "Reparto inventado en": "Invented distribution at",
+  "sobre los restos": "over the residues",
+  "Un paso después": "One step later",
+  "Exceso antes": "Excess before",
+  "Exceso después": "Excess after",
+  "Razón": "Ratio",
+  "mayor que": "greater than",
+  "Bastó un ejemplo para saber que el balance, solo, no hace encoger el exceso": "One example was enough to know that the balance, alone, does not make the excess shrink"
+ },
+ "erizas": {
+  "pasos t": "steps t",
+  "cifras binarias de la caja": "binary digits of the box",
+  "por paso": "per step",
+  "La mitad de las excursiones vivas cabe en una caja con": "Half of the live excursions fit in a box with",
+  "esas cifras": "those digits",
+  "lugares": "places",
+  "Como las cifras por paso tienden a": "Since the digits per step tend to",
+  "los choques no pueden bajar a un ritmo geométrico fijo": "collisions cannot fall at a fixed geometric rate"
+ },
+ "piranas": {
+  "exceso de choques módulo": "collision excess modulo",
+  "desde": "from",
+  "Ritmo medio entre": "Mean rate between",
+  "y": "and",
+  "por paso": "per step",
+  "Registro del laboratorio hasta": "Laboratory record up to",
+  "exceso": "excess",
+  "y ritmo medio cercano a": "and mean rate close to"
+ },
+ "ballenas": {
+  "exceso mezclando alturas": "excess, heights mixed",
+  "exceso separado por altura": "excess, height by height",
+  "La segunda columna nunca queda por debajo de la primera": "The second column is never below the first"
+ },
+ "tortugas": {
+  "excursiones": "excursions",
+  "plazo": "limit",
+  "Son las excursiones que se esperan fuera de plazo si durar más de T tiene probabilidad cercana a": "These are the excursions expected over the limit if lasting more than T has probability close to",
+  "Con": "With",
+  "la suma se queda por debajo de": "the sum stays below",
+  "crece sin tope": "it grows without bound"
+ },
+ "a398792": {
+  "cuenta un resto, el": "counts one residue,",
+  "y": "and",
+  "cuenta tres, el 2, el 4 y el": "counts three: 2, 4 and",
+  "Cada resto que entra ya no sale, y se parte en dos": "Each residue that enters never leaves, and splits in two",
+  "Contados de n = 1 a": "Counted from n = 1 to",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a398793": {
+  "De n = 4 a": "From n = 4 to",
+  "los restos pasan de 3 a": "the residues go from 3 to",
+  "Heredados": "Inherited",
+  "Nuevos": "New",
+  "Calculados de n = 1 a": "Computed from n = 1 to",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a398794": {
+  "Con": "With",
+  "hay que esperar a": "we must wait until",
+  "para ver el primero, el": "to see the first one,",
+  "Contados de n = 1 a": "Counted from n = 1 to",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a398795": {
+  "Con": "With",
+  "el primero aparece en n = 4, el": "the first one appears at n = 4. It is",
+  "y": "and",
+  "Contados de n = 1 a": "Counted from n = 1 to",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a400486": {
+  "cuenta uno, el": "counts one,",
+  "y": "and",
+  "Contados de n = 1 a": "Counted from n = 1 to",
+  "con el mapa": "with map",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a400487": {
+  "cuenta cuatro. El 12 y el": "counts four. 12 and",
+  "tardan": "take",
+  "pasos en llegar a": "steps to reach",
+  "El 14 y el": "14 and",
+  "Contados de n = 1 a": "Counted from n = 1 to",
+  "con el mapa": "with map",
+  "iguales a los publicados": "equal to the published ones"
+ },
+ "a400983": {
+  "Parejas con la misma altura": "Pairs of equal height",
+  "La primera se junta en el paso": "The first merges at step",
+  "y la segunda en el": "and the second at",
+  "Las que tardan": "Those that take",
+  "son las de resto": "are the ones with remainder",
+  "módulo": "modulo",
+  "Las 30 primeras": "The first 30",
+  "iguales a las publicadas": "equal to the published ones"
+ },
+ "a400985": {
+  "Por debajo de": "Below",
+  "la fila más larga es": "the longest run is",
+  "los tres tardan": "all three take",
+  "pasos": "steps",
+  "Calculadas de n = 1 a": "Computed from n = 1 to",
+  "con el mapa": "with map",
+  "iguales a las publicadas": "equal to the published ones"
+ },
+ "muro1": {
+  "da cinco pasos impares seguidos, como el": "takes five odd steps in a row, like",
+  "aguanta": "holds out for",
+  "y llega a": "and reaches",
+  "Los cinco padres que copian al": "The five parents that copy",
+  "durante": "for",
+  "pasos": "steps"
+ },
+ "muro2": {
+  "De 2 a": "From 2 to",
+  "hay": "there are",
+  "números que tardan más de": "numbers that take more than",
+  "pasos en citarse con uno menor": "steps to meet a smaller one",
+  "son de los": "belong to the",
+  "padres. Los otros": "parents. The other",
+  "son de las": "belong to the",
+  "familias que se cerraron aparte": "families that were closed separately",
+  "Los récords de espera": "The waiting records",
+  "el 27, 59 pasos": "27, 59 steps",
+  "el 703, 81 pasos": "703, 81 steps",
+  "el 35655, 135 pasos": "35655, 135 steps",
+  "Esta lista es finita. Que la espera no tenga tope lo dice el teorema": "This list is finite. That the wait has no ceiling is what the theorem says"
+ },
+ "muro3": {
+  "y": "and",
+  "se enlazan a través de": "are linked through",
+  "que es mayor que los dos": "which is larger than both",
+  "Ninguno tiene un enlace directo de": "Neither has a direct link of",
+  "pasos con un viajero menor (revisados los 6800 primeros miembros)": "steps to a smaller traveller (the 6800 first members were checked)",
+  "Quien sólo mire a los vecinos directos creerá que cada uno es el menor de su grupo": "Anyone who looks only at the direct neighbours will think that each is the least of its group"
+ },
+ "muro4": {
+  "y": "and",
+  "Mirando hacia atrás desde ahí": "Looking backwards from there",
+  "números llegan en": "numbers arrive in",
+  "pasos o menos. Ninguno es viajero": "steps or fewer. None is a traveller",
+  "Por eso todo el grupo de 17 pasos de": "So the whole 17-step group of",
+  "tiene que pasar por": "has to pass through"
+ },
+ "muro5": {
+  "padre": "parent",
+  "e": "and",
+  "y =": "y =",
+  "Con 45 pasos se enlazan": "With 45 steps they link",
+  "Con 44 no. El paso 44 de x es": "With 44 they do not. Step 44 of x is",
+  "y nadie más llega ahí antes: se revisaron los": "and nobody else gets there earlier: we checked the",
+  "números que lo pisan en 43 pasos o menos y ninguno es viajero": "numbers that step on it within 43 steps, and none is a traveller",
+  "Por eso todo el grupo de x pasa por ese punto. El camino de y no pasa, así que no está en el grupo": "So the whole group of x passes through that point. The path of y does not, so it is not in the group"
+ },
+ "muro6": {
+  "Tiene": "It has",
+  "cifras y vive en el padre": "digits and lives in parent",
+  "Hace": "It makes",
+  "cruces: diez caen en el padre": "crossings: ten land in parent",
+  "y el último en el": "and the last in",
+  "En los pasos 1 a": "In steps 1 to",
+  "siempre está por encima de donde salió. En el": "it is always above where it started. At step",
+  "baja por primera vez": "it comes down for the first time"
+ },
+ "muro7": {
+  "El original:": "Original:   ",
+  "La copia 1:": "Copy 1:    ",
+  "padre": "parent",
+  "Mismos padres y mismas flechas. Se comprobaron las copias 1 a": "Same parents and same arrows. Checked for copies 1 to"
+ },
+ "muro8": {
+  "Supón que otro grupo tuviera": "Suppose that another group had",
+  "de cada": "of every",
+  "números, igual de repartido en todas las clases de restos": "numbers, spread equally over all the residue classes",
+  "la regla dice «sí» en": "the rule says “yes” on",
+  "se equivoca en": "it is wrong on",
+  "de las clases": "of the classes",
+  "de los números": "of the numbers",
+  "Contestar siempre «no» es lo mejor que se puede hacer, y eso no mira ningún dato": "Always answering “no” is the best one can do, and that looks at no data at all"
+ },
+ "piso1": {
+  "Con el mapa": "With map",
+  "El 27 y el 221 se tocan más tarde y a horas distintas: 27 llega a": "27 and 221 touch later and at different times: 27 reaches",
+  "en 77 pasos y 221 en": "in 77 steps and 221 in"
+ },
+ "piso2": {
+  "De 327679 a": "From 327679 to",
+  "con enlaces de a lo más": "with links of at most",
+  "pasos por lado": "steps per side",
+  "da": "in",
+  "pasos": "steps",
+  "De los 6800 primeros miembros": "Of the 6800 first members",
+  "encuentran a un viajero menor con un solo enlace": "meet a smaller traveller with a single link"
+ },
+ "piso3": {
+  "y": "and",
+  "se tocan en": "touch at",
+  "con desfase": "with offset",
+  "Sumando": "Adding",
+  "Y 447 con 111, medido directamente, da": "And 447 with 111, measured directly, gives",
+  "no tienen ningún punto común en": "have no common point within",
+  "pasos por lado: el 511 hace de puente": "steps per side: 511 acts as a bridge",
+  "El lazo del": "The loop of",
+  "dos pasos y uno impar. Su desfase es": "two steps, one of them odd. Its offset is"
+ },
+ "p25075500": {
+  "Tres pasos de T desde": "Three steps of T from",
+  "De cada uno se apunta (dónde acaba, cuántos impares pisó)": "For each one we write down (where it ends, how many odd numbers it stepped on)",
+  "El 4 y el 5 repiten etiqueta, así que hay 7 distintas y no": "4 and 5 repeat a label, so there are 7 different ones and not",
+  "Distintas con": "Different ones with",
+  "pasos y": "steps and",
+  "salidas": "starts"
+ },
+ "p25075511": {
+  "Ocho números seguidos y tres pasos. Etiquetas distintas según dónde empiece la ventana": "Eight consecutive numbers and three steps. Different labels, depending on where the window starts",
+  "La ventana": "The window",
+  "separa al 4 del 5 y consigue las 8": "separates 4 from 5 and gets all 8",
+  "El máximo con": "The maximum with"
+ },
+ "p25499827": {
+  "El caso más pequeño: salir de un número par o de uno impar, a elección de otro, y llegar a y con 2 pasos impares": "The smallest case: start from an even number or from an odd one, as someone else chooses, and reach y with 2 odd steps",
+  "Con 7 pasos exactos siempre se puede (revisado para todo y < 400 no divisible por 3). Con 6 ya falla y = 4": "With exactly 7 steps it can always be done (checked for every y < 400 not divisible by 3). With 6 it already fails at y = 4",
+  "La fórmula del paper da ese": "The formula in the paper gives that",
+  "Para el módulo": "For modulus",
+  "da": "it gives"
+ },
+ "p25501036": {
+  "El 13 pasa por el 20 en su primer paso. Así que 15 se cita con alguien menor en el paso": "13 passes through 20 on its first step. So 15 meets someone smaller at step",
+  "y baja en el": "and comes down at",
+  "Entre 16384 y 32767, cuántos números tienen su primera cita en el paso j": "Between 16384 and 32767, how many numbers have their first meeting at step j",
+  "más tarde": "later"
+ },
+ "p25500472": {
+  "Hacia atrás desde": "Backwards from",
+  "Son dos pasos impares, con ganancia": "They are two odd steps, with gain",
+  "Con dos pasos, la ganancia máxima según el resto de y módulo": "With two steps, the largest gain according to the remainder of y modulo",
+  "Con diez pasos, qué parte de los restos módulo": "With ten steps, what share of the residues modulo",
+  "supera a K, y K² por esa parte": "exceeds K, and K² times that share",
+  "Con caminos sin límite de pasos, el paper prueba que esa última columna tiende a una constante entre": "With paths of any number of steps, the paper proves that this last column tends to a constant between",
+  "y": "and"
+ },
+ "p25501296": {
+  "pasos": "steps",
+  "impares": "odd",
+  "El 7 está junto a la mitad de 15. Llega al mismo sitio un paso antes y con los mismos impares": "7 is next to half of 15. It reaches the same place one step earlier and with the same odd steps",
+  "No siempre sirve cualquier vecino: 8, 10 y 12 llegan a 1 en 3, 5 y 7 pasos, y 11 en 10. Nunca coinciden con él en hora": "Not every neighbour works: 8, 10 and 12 reach 1 in 3, 5 and 7 steps, and 11 in 10. They never coincide with it at the same time"
+ },
+ "p25501594": {
+  "Para cada número hasta N se cuenta": "For each number up to N we count",
+  "módulo": "modulo",
+  "con d pasos de T y w impares hasta llegar a": "with d steps of T and w odd ones until it reaches",
+  "Las seis columnas se van igualando. El paper prueba que en el límite son iguales": "The six columns even out. The paper proves that in the limit they are equal"
+ },
+ "c_equilibrio": {
+  "Las potencias de 3 y de 2 se acercan, pero nunca coinciden": "Powers of 3 and of 2 come close, but never agree",
+  "El 7 con C, tras 5 multiplicaciones y 8 divisiones": "7 with C, after 5 multiplications and 8 halvings",
+  "pasa del equilibrio, y 8 no es menor que 7.": "is past the balance point, and 8 is not below 7."
+ },
+ "c_paso": {
+  "Diez pasos de cada uno de los 1024 números desde": "Ten steps of each of the 1024 numbers from",
+  "Media geométrica de lo que multiplica un paso": "Geometric mean of what one step multiplies by",
+  "y √": "and √",
+  "Con 5n + 1 la media sube, y aun así hay quien vuelve a su sitio": "With 5n + 1 the mean goes up, and still someone comes back home"
+ },
+ "c_escalera": {
+  "Se miden 6000 caminos desde 2^30 y otros 6000 desde 2^60, y se mira cuánto crece la media por unidad de ln n.": "We measure 6000 paths from 2^30 and another 6000 from 2^60, and look at how much the mean grows per unit of ln n.",
+  "medido": "measured",
+  "la constante": "the constant",
+  "impares": "odd steps",
+  "pasos de T": "steps of T",
+  "pasos de C": "steps of C",
+  "Los pasos de C son los de T más los impares, porque C hace el 3n + 1 y la división por separado.": "The steps of C are those of T plus the odd ones, because C does the 3n + 1 and the halving separately."
+ },
+ "c_wagon": {
+  "Se suman los pasos de C de cada grupo de restos impares por la parte de números que le toca": "We add the steps of C of each group of odd residues times its share of the numbers",
+  "hasta": "up to",
+  "pasos de T": "steps of T",
+  "sin bajar todavía": "not yet below",
+  "casi ninguno": "almost none",
+  "Con los pares dentro, que bajan en 1 paso, la media de todos es": "Including even numbers, which go down in 1 step, the overall mean is",
+  "El 27 tarda 96 pasos de C en bajar de 27.": "27 takes 96 steps of C to drop below 27."
+ },
+ "c_dos": {
+  "Los 32768 impares menores que 2^16, según cuántas veces se divide 3n + 1 entre 2": "The 32768 odd numbers below 2^16, by how many times 3n + 1 can be divided by 2",
+  "Media": "Mean",
+  "Cada columna es la mitad de la anterior.": "Each column is half of the previous one.",
+  "La media de los cocientes de cada camino, con los impares hasta 60000, da": "The mean of each path's quotient, over odd numbers up to 60000, gives"
+ },
+ "c_993": {
+  "Camino del 993 con C: 32 impares y 61 divisiones, así que": "Path of 993 with C: 32 odd steps and 61 halvings, so",
+  "Los cuatro mayores residuos de impares por debajo de": "The four largest residues of odd numbers below"
+ },
+ "c_everett": {
+  "Se siguen con T los caminos de 3 a 2999 hasta llegar a 1. El listón es": "We follow with T the paths of 3 to 2999 until they reach 1. The bar is",
+  "Momentos con menos impares que el listón": "Moments with fewer odd steps than the bar",
+  "En todos, el número ya estaba por debajo de donde salió.": "In all of them, the number was already below where it started.",
+  "Al revés no vale": "The converse fails",
+  "números bajan por primera vez sin pasar aún el listón. El primero es el": "numbers go down for the first time before passing the bar. The first is"
+ },
+ "c_mitad": {
+  "Los 4096 restos módulo 2^12 dan 12 pasos de T cada uno": "The 4096 residues modulo 2^12 take 12 steps of T each",
+  "pasos, y": "steps, and",
+  "son impares. Justo la mitad.": "are odd. Exactly half.",
+  "Los caminos completos hasta 1 de los números menores que": "The complete paths to 1 of the numbers below",
+  "de impares con T y": "odd steps with T and",
+  "con C.": "with C."
+ },
+ "c_43": {
+  "Parejas n y n + 1 que ya se han juntado, contando n módulo": "Pairs n and n + 1 that have already merged, counting n modulo",
+  "Hasta k = 13 se vuelven a contar aquí. Las demás son las publicadas en la OEIS.": "Up to k = 13 they are counted again here. The rest are the ones published in the OEIS."
+ },
+ "c_criba": {
+  "Restos módulo": "Residues modulo",
+  "que aún no han cruzado, escritos como": "that have not crossed yet, written as",
+  "El límite es": "The limit is",
+  "y se tarda en llegar. Con": "and it takes long to get there. With",
+  "quedan 2114 restos de": "there remain 2114 residues out of"
+ },
+ "c_filo": {
+  "el 7 tras 300 pasos": "7 after 300 steps",
+  "vale": "equals",
+  "tiene": "has",
+  "cifras": "digits",
+  "La media pasa de 1 justo cuando q pasa de 4, y entre los impares eso separa el 3 del 5.": "The mean passes 1 exactly when q passes 4, and among odd numbers that separates 3 from 5."
+ },
+ "c_familias": {
+  "Las quince que se cerraron en la fase 3": "The fifteen that were closed in phase 3",
+  "El padre más pequeño es el 27. Su familia": "The smallest parent is 27. Its family"
+ },
+ "error7": {
+  "restos": "residues",
+  "patrones con T": "patterns with T",
+  "patrones con C": "patterns with C",
+  "Los de C son 8, 55 y 377: números de Fibonacci.": "Those of C are 8, 55 and 377: Fibonacci numbers."
+ },
+ "error16": {
+  "El 10:": "10:",
+  "Sube hasta 16, y la fórmula pedía 20.": "It climbs to 16, and the formula asked for 20.",
+  "Hasta 100000 la fórmula falla en 28325 pares y en ningún impar mayor que 1.": "Up to 100000 the formula fails for 28325 even numbers and for no odd number above 1."
+ },
+ "error25": {
+  "De 3 a 20000, 17433 números pasan en algún momento el listón equivocado,": "From 3 to 20000, 17433 numbers pass at some moment the wrong bar,",
+  "sin estar por debajo de donde salieron. El primero es el 3": "without being below where they started. The first is 3",
+  "una multiplicación y una división, y 5 es mayor que 3.": "one multiplication and one halving, and 5 is larger than 3."
+ },
+ "error30": {
+  "y": "and",
+  "alturas": "heights",
+  "Sólo falla la primera. De k = 1 a 4999 coinciden todas, y las dos se encuentran siempre en 6k + 4.": "Only the first one fails. From k = 1 to 4999 they all agree, and the two always meet at 6k + 4."
+ },
+ "error34": {
+  "De 136696632 a 136696751: 120 números seguidos, todos con altura": "From 136696632 to 136696751: 120 consecutive numbers, all with height",
+  "El de antes tiene altura": "The one before has height",
+  "y el de después": "and the one after"
+ },
+ "a_rachas": {
+  "De 2 a 50000, todos bajan justo en el paso en que lo anuncia el pronóstico.": "From 2 to 50000, everybody goes down exactly at the step announced by the forecast.",
+  "Según las rachas de subida que llevaban": "By the number of climbing runs so far",
+  "El que más rachas necesita es el 35655, con 32. El teorema que sólo usa la cota de logaritmos llega a 24.": "The one that needs most runs is 35655, with 32. The theorem that only uses the bound on logarithms reaches 24."
+ },
+ "a_residuo": {
+  "Impares con residuo mayor que 1,2 por debajo de": "Odd numbers with residue above 1.2 below",
+  "El mayor es el del": "The largest is that of",
+  "Es una comprobación hasta 131071. Las búsquedas publicadas llegan muchísimo más lejos.": "This is a check up to 131071. Published searches go very much further."
+ },
+ "a_q25": {
+  "Restos módulo": "Residues modulo",
+  "que se juntan con su vecino, con los mismos impares": "that merge with their neighbour, with the same number of odd steps",
+  "Con 25 y con 29 no aparece ninguno. El paper llegó hasta k = 36.": "With 25 and 29 none appears. The paper went up to k = 36."
+ },
+ "h_estado": {
+  "La misma cadena sirve para 5n + 1. La pareja 6 y 7, con el atajo (5n + 1)/2 en los impares:": "The same chain works for 5n + 1. The pair 6 and 7, with the shortcut (5n + 1)/2 on odd numbers:",
+  "paso": "step",
+  "la pareja": "the pair",
+  "y": "and",
+  "En la última fila,": "In the last row,",
+  "que es el otro número de la pareja.": "which is the other number of the pair.",
+  "Comprobado con 3n + 1, 5n + 1 y 7n + 1 en 1999 parejas de vecinos y 40 pasos de cada una.": "Checked with 3n + 1, 5n + 1 and 7n + 1 on 1999 pairs of neighbours and 40 steps of each."
+ },
+ "h_momentos": {
+  "Se empieza en 0. En cada paso se lanza una moneda, se multiplica por 1/2 o por 3/2 y se suma 1/2.": "Start at 0. At each step toss a coin, multiply by 1/2 or by 3/2 and add 1/2.",
+  "Con todas las tiradas posibles:": "With every possible sequence of tosses:",
+  "pasos": "steps",
+  "la mayor": " largest",
+  "la media": "the mean",
+  "media de la raíz": "mean of the root",
+  "La media crece sin parar. La media de la raíz cuadrada nunca pasa de": "The mean grows without stopping. The mean of the square root never exceeds",
+  "por muchos pasos que se den.": "however many steps are taken."
+ },
+ "h_diferencias": {
+  "Restos módulo 2^14 en los que x y x + d acaban igual en 14 pasos o menos, con los mismos impares:": "Remainders modulo 2^14 for which x and x + d end up the same within 14 steps, with the same number of odd steps:",
+  "restos": "counts",
+  "de cada 100": " out of 100",
+  "Las distancias pares salen de las impares. Para d = 2:": "Even distances come from odd ones. For d = 2:",
+  "con las cuentas de d = 1 y d = 3 en un paso menos.": "using the counts for d = 1 and d = 3 with one step less."
+ },
+ "h_contar": {
+  "¿Qué parte de los vecinos se junta en 14 pasos?": "What share of neighbours merges within 14 steps?",
+  "Tres sorteos de 1000 parejas:": "Three random draws of 1000 pairs:",
+  "Contándolas todas:": "Counting them all:",
+  "de": "out of",
+  "que es": "which is",
+  "sin margen de error.": "with no margin of error."
+ },
+ "h_espejo": {
+  "Restos módulo 2^k que se juntan con su vecino:": "Remainders modulo 2^k that merge with their neighbour:",
+  "Las mismas cuentas. Pero mira dónde acaban los números del 1 al 1000:": "The same counts. But look where the numbers from 1 to 1000 end up:",
+  "todos en el 1.": "all of them at 1.",
+  "en la vuelta del": "in the loop of"
+ },
+ "h_cuadre": {
+  "Los vecinos que se juntan en 12 pasos se reparten en cuatro montones, y cada uno se cuenta por su lado:": "The neighbours that merge within 12 steps are split into four heaps, and each one is counted separately:",
+  "y contados de una vez son": "and counted all at once they are",
+  "Cuadra.": "It balances.",
+  "El tercer montón son parejas (w, 9w + 2). Con la familia equivocada, (w, 6w + 2):": "The third heap is made of pairs (w, 9w + 2). With the wrong family, (w, 6w + 2):",
+  "No cuadra. Una cuenta como ésta descubrió el error.": "It does not balance. A count like this one uncovered the mistake."
+ },
+ "h_rango": {
+  "Si n empieza con r impares seguidos, con C sube al menos hasta 2·(3/2)^r·n. ¿Por cuánto lo pasa, como poco? En logaritmos de base 2:": "If n starts with r odd numbers in a row, with C it climbs at least to 2·(3/2)^r·n. By how much does it exceed that, at the very least? In base 2 logarithms:",
+  "hasta": "up to",
+  "el más justo": "the tightest",
+  "holgura": "  slack",
+  "No es una constante: si el rango se multiplica por 10, la holgura se divide por 10, más o menos.": "It is not a constant: if the range is multiplied by 10, the slack is divided by 10, more or less.",
+  "La fórmula lo dice de una vez:": "The formula says it all at once:",
+  "para los n que sólo suben un paso.": "for the n that climb for a single step."
+ },
+ "s_coral": {
+  "Cada división gira 16 grados a un lado y cada multiplicación, 8 al otro. Con el camino entero hasta 1:": "Each halving turns 16 degrees to one side and each multiplication, 8 to the other. With the whole path down to 1:",
+  "impares": "    odd",
+  "divisiones": "  halvings",
+  "rumbo": "faces",
+  "El 12 y el 13 llevan las mismas cuentas, así que sus ramas acaban mirando al mismo lado, aunque giren en otro orden.": "12 and 13 have the same counts, so their branches end up facing the same way, even though they turn in a different order."
+ },
+ "s_espejo": {
+  "El espejo de n en 128 es 128 − n. Con C:": "The mirror image of n in 128 is 128 − n. With C:",
+  "su espejo,": "its mirror,",
+  "la mitad de 128": "half of 128",
+  "que es": "which is",
+  "En los pares, el reflejo sigue siendo un reflejo. En los impares sobra un 2, y el espejo se rompe.": "On even numbers, the reflection stays a reflection. On odd numbers a 2 is left over, and the mirror breaks.",
+  "Comprobado con todos los números menores que 4096.": "Checked with every number below 4096."
+ },
+ "s_red": {
+  "¿Será par o impar el número después de 8 pasos? La mejor apuesta posible, si sólo se ven las últimas cifras binarias de n:": "Will the number be even or odd after 8 steps? The best possible bet, if only the last binary digits of n are seen:",
+  "cifras vistas": "digits seen",
+  "aciertos": "   right",
+  "Con 8 cifras se acierta lo mismo que con una moneda. Con 9 se acierta siempre. No hay término medio.": "With 8 digits you are right as often as with a coin. With 9 you are always right. There is nothing in between."
+ },
+ "s_ciclos": {
+  "Si n vuelve a sí mismo en k pasos, n sale de una división exacta, y hay a lo sumo un candidato por cada resto módulo 2^k.": "If n returns to itself in k steps, n comes out of an exact division, and there is at most one candidate for each remainder modulo 2^k.",
+  "Se prueban todos los restos hasta k = 14. Éstos son todos los que vuelven, positivos, negativos y el 0:": "Every remainder up to k = 14 is tried. These are all the ones that return, positive, negative and 0:",
+  "vuelta del": "loop of",
+  "Entre los positivos sólo sale la vuelta del 1.": "Among the positive ones, only the loop of 1 comes out."
+ },
+ "s_antepasados": {
+  "Caminos que llegan a un número con tantos impares. ¿Cuántos pasos pares de T llevan, como poco?": "Paths that reach a number with a given count of odd steps. How many even steps of T do they take, at the very least?",
+  "impares": "odd",
+  "hasta el": "to",
+  "Para llegar al 34 con entre 2 y 9 impares, los pasos pares son siempre más que los impares. La idea pedía que a veces bastara con los mismos.": "To reach 34 with between 2 and 9 odd steps, there are always more even steps than odd ones. The idea needed an equal number to be enough at times."
+ },
+ "s_mahler": {
+  "La máquina: multiplicar por 3/2 y redondear hacia arriba. Se pierde al pisar un número que deja resto 3 al dividir por 4.": "The machine: multiply by 3/2 and round up. You lose on landing on a number that leaves remainder 3 when divided by 4.",
+  "El 13:": "13:",
+  "Pierde en el paso": "It loses at step",
+  "Los que más aguantan de los primeros 131071:": "The ones that last longest among the first 131071:",
+  "empieza en": "starts at",
+  "pasos": "steps"
+ },
+ "s_judas": {
+  "La máquina: si z es par, 3z/2. Si z deja resto 7 al dividir por 8, (9z + 1)/8. En los demás casos, se para.": "The machine: if z is even, 3z/2. If z leaves remainder 7 when divided by 8, (9z + 1)/8. In every other case, it stops.",
+  "El 7:": "7:",
+  "y se para, porque 27 deja resto 3.": "and it stops, because 27 leaves remainder 3.",
+  "Los que más tardan en pararse de los primeros 131071:": "The ones that take longest to stop among the first 131071:",
+  "empieza en": "starts at",
+  "pasos": "steps",
+  "Todos se paran. La pregunta es si se paran siempre.": "All of them stop. The question is whether they always do."
+ },
+ "s_llevadas": {
+  "En binario, 3n + 1 es sumar n, su doble y 1. Si al sumar no se lleva nada (1 + 1 = 0), sale otra regla.": "In binary, 3n + 1 means adding n, its double and 1. If nothing is carried when adding (1 + 1 = 0), another rule comes out.",
+  "El 27 sin llevadas:": "27 without carrying:",
+  "Llega en": "It arrives in",
+  "pasos y no pasa de": "steps and never exceeds",
+  "Con llevadas tarda": "With carrying it takes",
+  "pasos y sube a": "steps and climbs to",
+  "Sin llevadas llegan a 1 los 4095 primeros, y está demostrado que llegan todos.": "Without carrying the first 4095 all reach 1, and it is proved that every one does.",
+  "Con 7n + 1 sin llevadas ya no:": "With 7n + 1 without carrying, not any more:"
+ },
+ "s_destinos": {
+  "Se toman 65536 números seguidos y se dan 16 pasos. ¿Cuántos finales distintos quedan, contando también los impares gastados?": "Take 65536 consecutive numbers and make 16 steps. How many different ends are left, counting the odd steps used as well?",
+  "desde": "from",
+  "finales distintos": "different ends",
+  "Da igual dónde se empiece: el laboratorio probó que nunca pasan de 19283.": "It does not matter where you start: the laboratory proved that there are never more than 19283."
+ }
+}

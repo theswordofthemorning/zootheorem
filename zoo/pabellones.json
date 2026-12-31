@@ -1,0 +1,2648 @@
+{
+ "pabellones": [
+  {
+   "id": "biblioteca",
+   "emoji": "📚",
+   "nombre": "La biblioteca",
+   "nombre_en": "The library",
+   "mapa": "Biblioteca",
+   "mapa_en": "Library",
+   "lema": "Las 24 publicaciones, contadas en sencillo.",
+   "lema_en": "The 24 publications, each in plain words.",
+   "intro": [
+    "Todo lo publicado, del primero al último. Son 23 preprints y un archivo de pruebas en Lean, todos en Zenodo y de acceso abierto. Ninguno ha pasado revisión por pares.",
+    "Si sólo vas a leer uno, que sea el último: [The Same Integer](#the-same-integer) cuenta toda la historia."
+   ]
+  },
+  {
+   "id": "secuencias",
+   "emoji": "🔢",
+   "nombre": "Las ocho secuencias",
+   "nombre_en": "The eight sequences",
+   "mapa": "Secuencias",
+   "mapa_en": "Sequences",
+   "lema": "Lo que se contó, guardado en la OEIS.",
+   "lema_en": "What was counted, kept in the OEIS.",
+   "intro": [
+    "La [OEIS](https://oeis.org) es la enciclopedia de sucesiones de enteros. Ocho llevan la firma de Omar Said. Cinco cuentan vecinos que se juntan y tres miran la altura, que es el número de pasos de C hasta llegar a 1.",
+    "Cada ejemplo vuelve a contar los primeros términos desde la definición y los compara con los publicados."
+   ]
+  },
+  {
+   "id": "muros",
+   "emoji": "🧱",
+   "nombre": "Los ocho muros",
+   "nombre_en": "The eight walls",
+   "mapa": "Los ocho muros",
+   "mapa_en": "Eight walls",
+   "lema": "Dónde se detuvo cada método, con un número que lo enseña.",
+   "lema_en": "Where each method stopped, with a number that shows it.",
+   "intro": [
+    "Un muro tiene tres piezas: un método, un número concreto en el que se detiene y una prueba de que ahí se detiene. Sirve al que viene detrás, porque le dice dónde mirar.",
+    "Un muro es el límite de **un método**, no de las matemáticas. Algunos se rodearon después por otro lado. El paper completo es [Where the methods stop](https://doi.org/10.5281/zenodo.25530793).",
+    "Aquí un **viajero** es cualquier miembro de los 6800 padres."
+   ]
+  },
+  {
+   "id": "pisos",
+   "emoji": "🏠",
+   "nombre": "La casa de los tres pisos",
+   "nombre_en": "The house of three floors",
+   "mapa": "Los tres pisos",
+   "mapa_en": "Three floors",
+   "lema": "La igualdad identitaria, construida piso a piso: números, uves y un mapa.",
+   "lema_en": "Identity equality, built floor by floor: numbers, V's and a map.",
+   "intro": [
+    "Omar propuso tres cosas: llamar iguales a dos números cuando sus caminos se tocan, comparar también los puntos donde se tocan y dibujarlos en un mapa. Codex B convirtió cada propuesta en teoremas con prueba en Lean.",
+    "El techo de la casa es la conjetura: que todos los números sean iguales a 1. Sigue abierto. El paper completo es [Three floors of Collatz identity](https://doi.org/10.5281/zenodo.25530845)."
+   ]
+  },
+  {
+   "id": "historia",
+   "emoji": "📅",
+   "nombre": "El calendario",
+   "nombre_en": "The calendar",
+   "mapa": "El calendario",
+   "mapa_en": "Calendar",
+   "lema": "De julio a diciembre de 2026, mes a mes.",
+   "lema_en": "July to December 2026, month by month.",
+   "intro": [
+    "Los animales están ordenados por tema. Aquí están por fecha. Cada entrada dice qué pasó y qué quedó sin resolver.",
+    "Las entradas marcadas M01 a M28 vienen del registro de episodios del laboratorio. La historia completa, en inglés, está en [The Same Integer](https://doi.org/10.5281/zenodo.25618137)."
+   ]
+  },
+  {
+   "id": "ideas",
+   "emoji": "💡",
+   "nombre": "Las sesenta ideas de Omar",
+   "nombre_en": "Omar's sixty ideas",
+   "mapa": "Las sesenta ideas",
+   "mapa_en": "Sixty ideas",
+   "lema": "Qué preguntó, qué propuso y qué salió de cada cosa.",
+   "lema_en": "The questions, the proposals and what came of each.",
+   "intro": [
+    "Omar dirigía la investigación: hacía las preguntas, proponía los caminos y pedía los controles. Con eso, las inteligencias artificiales del laboratorio desarrollaron los resultados. El sello de cada uno está en la ficha de su animal.",
+    "Aquí están las sesenta aportaciones que recoge el registro del laboratorio, con lo que salió y hasta dónde llega. Algunas las preparó junto a Claude u Opus, y así se dice."
+   ]
+  }
+ ],
+ "articulos": [
+  {
+   "id": "23003524",
+   "fecha": "2026-09-27",
+   "titulo": "Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao",
+   "corto": "Casi todos los vecinos se juntan",
+   "idea": "Toma un número y el siguiente y ponlos a caminar a la vez. Casi siempre pisan el mismo sitio en el mismo paso, y lo hacen pronto: en no más de log₂ n pasos de C. Gao lo conjeturó en 1993.",
+   "en": "Almost every n meets n+1 at the same step, within log₂ n steps. This is Gao's 1993 conjecture.",
+   "sellos": [
+    [
+     "lean",
+     "La conjetura en sus dos formas, la que recogió Lagarias y la literal de Gao."
+    ]
+   ],
+   "limite": "«Casi todos» es densidad 1 y deja excepciones. Que dos vecinos se junten no dice que lleguen a 1.",
+   "animales": [
+    "hienas",
+    "martas",
+    "mangostas",
+    "gacelas",
+    "lagartijas",
+    "tejonas",
+    "hormigas"
+   ]
+  },
+  {
+   "id": "23003526",
+   "fecha": "2026-09-27",
+   "titulo": "Arbitrarily long runs of consecutive integers with the same Collatz height",
+   "corto": "Filas de la misma altura, tan largas como quieras",
+   "idea": "La altura de un número es lo que tarda en llegar a 1. Hay filas de números seguidos con la misma altura, y las hay de cualquier longitud. Garner lo conjeturó en 1985.",
+   "en": "There are arbitrarily long runs of consecutive integers with the same height, as Garner conjectured in 1985.",
+   "sellos": [
+    [
+     "lean",
+     "La conjetura de Garner completa."
+    ]
+   ],
+   "limite": "La prueba dice que las filas existen. No dice que tu número esté en una.",
+   "animales": [
+    "alpacas"
+   ]
+  },
+  {
+   "id": "23003528",
+   "fecha": "2026-09-27",
+   "titulo": "On two conjectures of Wu on consecutive integers of the same height in the Collatz problem",
+   "corto": "Las dos preguntas de Wu",
+   "idea": "Wu dejó dos conjeturas en 1992. La segunda, que la fila más larga de altura constante crece sin límite, queda demostrada. La primera, que casi todos los números viven en una de esas filas, resulta equivalente a otra: que casi todos llegan a 1.",
+   "en": "Wu's second conjecture (longest runs grow without bound) is proved; the first is shown equivalent to 'almost all integers reach 1'.",
+   "sellos": [
+    [
+     "lean",
+     "La segunda conjetura y la equivalencia de la primera."
+    ],
+    [
+     "abierto",
+     "La primera conjetura."
+    ]
+   ],
+   "limite": "No demuestra que casi todos los números lleguen a 1. Eso sigue abierto.",
+   "animales": [
+    "condoras"
+   ]
+  },
+  {
+   "id": "25028197",
+   "fecha": "2026-12-09",
+   "titulo": "On Terras's coefficient stopping time conjecture for Collatz sequences with few local maxima",
+   "corto": "El pronóstico de bajada",
+   "idea": "Contando pares e impares se puede pronosticar en qué paso debería bajar un número. Terras conjeturó en 1976 que el pronóstico siempre acierta. Aquí se prueba cuando hubo pocas rachas de subida: hasta 24 con una cota externa, y hasta 81 si se añade el cálculo de Rozier y Terracol.",
+   "en": "Terras's coefficient stopping time conjecture holds for orbits with at most 24 runs of odd steps under an external bound, and 81 with an external computation.",
+   "sellos": [
+    [
+     "condicional",
+     "En Lean, con la cota de Laurent, Mignotte y Nesterenko y los cálculos como hipótesis a la vista."
+    ]
+   ],
+   "limite": "Supone que el momento pronosticado existe. No prueba que todo número baje.",
+   "animales": [
+    "ocelotas"
+   ],
+   "archivo": "zenodo/ocelotas/said-duran-2026-ocelotas-cst-few-local-maxima.pdf"
+  },
+  {
+   "id": "25028395",
+   "fecha": "2026-12-09",
+   "titulo": "Lean 4 formalization of partial results on the Collatz problem (snapshot of 23 November 2026)",
+   "corto": "El archivo de pruebas en Lean",
+   "idea": "No es un artículo. Es la foto de todos los archivos Lean del laboratorio al 23 de noviembre de 2026, con sus notas y registros de compilación. Sirve para revisar las pruebas aunque el repositorio cambie.",
+   "en": "Not a paper: a snapshot of every Lean file in the laboratory as of 23 November 2026, with notes and build records.",
+   "sellos": [
+    [
+     "lean",
+     "Los resultados que enumera su guía, cada uno con sus hipótesis."
+    ]
+   ],
+   "limite": "También guarda material a medias. Sólo cuenta como resultado lo que enumera su guía.",
+   "animales": [
+    "hienas",
+    "alpacas",
+    "condoras",
+    "ocelotas",
+    "pandas"
+   ],
+   "archivo": "zenodo/lean-2.0.0/README_archivo.md"
+  },
+  {
+   "id": "25058809",
+   "fecha": "2026-12-10",
+   "titulo": "A formally verified balance criterion for Gao's question on consecutive integers of equal Collatz height",
+   "corto": "¿Misma altura, mismas divisiones?",
+   "idea": "Gao preguntó si dos vecinos con la misma altura hacen siempre el mismo número de divisiones. La respuesta es sí y es de D. Leen, de octubre de 2026. Esta nota guarda un criterio que el laboratorio había probado antes: si los residuos son pequeños, coinciden.",
+   "en": "Do neighbours of equal height halve equally often? Leen answered yes; this note records an earlier machine-checked balance criterion.",
+   "sellos": [
+    [
+     "lean",
+     "El criterio, y que las excepciones tendrían densidad 0."
+    ]
+   ],
+   "limite": "La respuesta completa a la pregunta de Gao es de Leen, no de esta nota.",
+   "animales": [
+    "pandas",
+    "marmotas"
+   ],
+   "archivo": "zenodo/pandas/said-duran-2026-gao-balance-criterion.pdf"
+  },
+  {
+   "id": "25061681",
+   "fecha": "2026-12-10",
+   "titulo": "Balanced merging of consecutive integers under the maps (qx+r)/2: the merging equation, single-step families and exact counts beyond negative drift",
+   "corto": "Cambiar el 3 por otro número",
+   "idea": "¿Qué pasa con los vecinos si en vez de 3x+1 se usa 5x+1 o 7x+1? Se juntan mucho menos. El paper da la ecuación que cumple todo encuentro equilibrado y cuenta los casos exactos hasta 40 pasos.",
+   "en": "What happens to neighbours under (qx+r)/2? The paper gives the merging equation and exact counts through n = 40 for q = 5 and 7.",
+   "sellos": [
+    [
+     "escrita",
+     "La ecuación, la obstrucción por primos y las familias de un solo paso impar."
+    ],
+    [
+     "exacto",
+     "Los conteos para q = 5 y q = 7 hasta n = 40."
+    ]
+   ],
+   "limite": "Que la proporción se quede por debajo de 1 para q ≥ 5 es una conjetura del paper.",
+   "animales": [
+    "aguilas",
+    "lechuzas",
+    "conejas",
+    "yeguas"
+   ],
+   "archivo": "zenodo/mapas/said-duran-2026-qxr-balanced-merging.pdf"
+  },
+  {
+   "id": "25071970",
+   "fecha": "2026-12-10",
+   "titulo": "Injective Collatz orbits: an explicit collision count, a finite normalized limit, and a formally verified reduction to the coefficient stopping time",
+   "corto": "El retrato de quien no repite",
+   "idea": "Supón que un número escapa y nunca pisa dos veces el mismo sitio. Entonces la suma de los inversos de sus valores es finita y su crecimiento multiplicativo se va a infinito. Es un retrato robot: dice cómo tendría que ser, no que exista.",
+   "en": "If a Collatz orbit never repeats, the sum of the reciprocals of its values converges and its multiplier tends to infinity.",
+   "sellos": [
+    [
+     "lean",
+     "El retrato completo, sin hipótesis externas."
+    ]
+   ],
+   "limite": "No excluye a ese número. Sólo estrecha dónde podría esconderse.",
+   "animales": [
+    "corzas",
+    "perdices",
+    "chinchillas"
+   ],
+   "archivo": "zenodo/orbitas/said-duran-2026-injective-collatz-orbits.pdf"
+  },
+  {
+   "id": "25075274",
+   "fecha": "2026-12-11",
+   "titulo": "Three lower neighbours before the first descent of a Collatz trajectory",
+   "corto": "Los tres vecinos de abajo",
+   "idea": "Un número que sube mucho recibe visitas de los que tiene justo debajo. En ciertas poblaciones, los tres primeros vecinos de abajo casi siempre pasan por su camino antes de que baje, y el cuarto casi nunca.",
+   "en": "For seeds with a long initial climb, the first three lower neighbours almost always visit before the first descent, and the fourth almost never does.",
+   "sellos": [
+    [
+     "escrita",
+     "El teorema en densidad."
+    ],
+    [
+     "lean",
+     "La reducción de los tres vecinos."
+    ],
+    [
+     "exacto",
+     "Los conteos de los dos sectores."
+    ]
+   ],
+   "limite": "Habla de una población concreta y en densidad. No de cada número.",
+   "animales": [
+    "vicunas"
+   ],
+   "archivo": "zenodo/codex_20261210/vecinos/three-neighbours.pdf"
+  },
+  {
+   "id": "25075358",
+   "fecha": "2026-12-11",
+   "titulo": "A sharp affine bound for Collatz visitors from the progression 3 mod 24",
+   "corto": "Un visitante que no cueste mucho",
+   "idea": "Todo número no divisible por 3 se encuentra con alguno de la lista 3, 27, 51, 75, … y ese visitante no pasa de 64 veces su tamaño más 35. La cota es justa: infinitas veces hace falta llegar a ella.",
+   "en": "Every x coprime to three meets some a ≡ 3 (mod 24) with a ≤ 64x + 35, and the bound is attained infinitely often.",
+   "sellos": [
+    [
+     "exacto",
+     "Una tabla de 8384 progresiones que un programa corto verifica."
+    ],
+    [
+     "escrita",
+     "Que la cota no se puede mejorar."
+    ]
+   ],
+   "limite": "El visitante puede ser mayor que x. Así que esto no hace bajar a nadie.",
+   "animales": [
+    "vicunas"
+   ],
+   "archivo": "zenodo/codex_20261210/coste/sharp-visitors.pdf"
+  },
+  {
+   "id": "25075500",
+   "fecha": "2026-12-11",
+   "titulo": "Counting labelled Collatz images in an initial dyadic block",
+   "corto": "Cuántas etiquetas distintas hay",
+   "idea": "Suelta los números 0, 1, …, 2^k − 1 y deja que den k pasos. A cada uno ponle una etiqueta: dónde acabó y cuántos impares pisó. ¿Cuántas etiquetas distintas salen? Empieza 1, 2, 4, 7, 12, 21, 38, 69, y el paper da la regla para pasar de un nivel al siguiente.",
+   "en": "Start 2^k consecutive integers from 0, take k steps and label each by endpoint and odd count. How many labels? 1, 2, 4, 7, 12, 21, 38, 69, …",
+   "sellos": [
+    [
+     "escrita",
+     "La regla de recurrencia y las cotas."
+    ],
+    [
+     "exacto",
+     "Los términos de k = 0 a 20."
+    ]
+   ],
+   "limite": "Dos números con la misma etiqueta comparten el futuro. Eso no dice cuál es.",
+   "animales": [
+    "vacas",
+    "conejas"
+   ],
+   "archivo": "zenodo/codex_20261210/oeis/bloque-inicial.pdf",
+   "vitrina": "p25075500"
+  },
+  {
+   "id": "25075511",
+   "fecha": "2026-12-11",
+   "titulo": "The largest labelled Collatz image of a translated dyadic interval",
+   "corto": "La mejor ventana",
+   "idea": "La misma cuenta, pero ahora puedes elegir dónde empieza la ventana de 2^k números. Moverla ayuda muy poco. Con k = 20 el máximo es 246924 y la ventana que empieza en 0 ya daba 246912.",
+   "en": "The same count, but the window may start anywhere. Moving it helps very little: at k = 20 the maximum exceeds the aligned count by 12.",
+   "sellos": [
+    [
+     "escrita",
+     "La fórmula del máximo para todo k."
+    ],
+    [
+     "exacto",
+     "La tabla de k = 0 a 20."
+    ]
+   ],
+   "limite": "La ganancia pequeña está medida hasta k = 20. No es una ley para todo k.",
+   "animales": [
+    "vacas"
+   ],
+   "archivo": "zenodo/codex_20261210/oeis/maximo-traslaciones.pdf",
+   "vitrina": "p25075511"
+  },
+  {
+   "id": "25173189",
+   "fecha": "2026-12-13",
+   "titulo": "Merging with smaller numbers in the Collatz problem: a Lean-verified residue-class certificate and an obstruction from the negative cycles",
+   "corto": "Basta con encontrar a uno menor",
+   "idea": "El centro del laboratorio. Collatz equivale a que cada número mayor que 1 se encuentre con uno menor, aunque sea a otra hora. Una tabla finita lo consigue para 583009 de 589824 familias.",
+   "en": "Collatz is equivalent to every N ≥ 2 merging with a smaller integer. A finite Lean-checked table settles 583009 of 589824 residue classes.",
+   "sellos": [
+    [
+     "lean",
+     "La equivalencia y la tabla."
+    ],
+    [
+     "escrita",
+     "Ninguna tabla de ese tipo cubre todas las familias (es el muro 1)."
+    ]
+   ],
+   "limite": "Las familias que faltan son infinitas por dentro. Cerrar el 98,84 % de las familias no es cerrar el 98,84 % del problema.",
+   "animales": [
+    "raton",
+    "camaleonas",
+    "tritonas"
+   ],
+   "archivo": "zenodo/raton/said-duran-2026-merging-smaller-collatz.pdf"
+  },
+  {
+   "id": "25220569",
+   "fecha": "2026-12-15",
+   "titulo": "A four-step threshold for visits from smaller integers before balanced Collatz coalescence",
+   "corto": "Cuatro pasos antes",
+   "idea": "Cuando n y n+1 van a juntarse, alguien más pequeño suele haber pasado antes por el camino de n. El paper da el plazo justo, con dos condiciones: que n no baje antes y que nadie suba de 17n/2. Si el visitante da a lo sumo 3 pasos, llega al menos 4 pasos antes del encuentro. Si puede dar más, al menos 41 antes.",
+   "en": "Before n and n+1 merge, a smaller integer has already visited the path of n: at least 4 steps earlier, or 41 if the visitor may take more than three steps. Height conditions apply.",
+   "sellos": [
+    [
+     "lean",
+     "Los dos plazos y las cotas."
+    ],
+    [
+     "escrita",
+     "Que la cota del tamaño del visitante es la mejor posible."
+    ]
+   ],
+   "limite": "Necesita que n y n+1 se junten y que se cumplan las dos condiciones de altura.",
+   "animales": [
+    "gatas",
+    "raton"
+   ],
+   "archivo": "zenodo/gatas_raton/said-duran-2026-four-steps.pdf"
+  },
+  {
+   "id": "25330581",
+   "fecha": "2026-12-17",
+   "titulo": "Two rotations and the first connection to a smaller integer in a Collatz graph",
+   "corto": "¿Qué altura hay que subir?",
+   "idea": "Para conectar un número con otro menor a veces hay que pasar por números más grandes. ¿Hasta dónde? El paper estudia una red con cuatro reglas y calcula la proporción: algo más de la mitad de los casos difíciles se resuelve sin llegar al doble.",
+   "en": "How high must a path climb to connect an integer to a smaller one? In a graph of four reductions, a fraction 0.535… of terminals needs less than twice its size.",
+   "sellos": [
+    [
+     "escrita",
+     "Los límites y las cotas."
+    ],
+    [
+     "lean",
+     "Las reglas locales."
+    ],
+    [
+     "exacto",
+     "La comparación con la red completa hasta 4800000."
+    ]
+   ],
+   "limite": "Mide una red concreta de cuatro reglas. Algunos números podrían no conectar nunca dentro de ella.",
+   "animales": [
+    "zorro"
+   ],
+   "archivo": "zenodo/zorro/said-duran-2026-two-rotations.pdf"
+  },
+  {
+   "id": "25471307",
+   "fecha": "2026-12-21",
+   "titulo": "A sharp dichotomy for Collatz meeting times modulo 589824",
+   "corto": "Dieciséis pasos o ningún plazo",
+   "idea": "Ponle a cada familia un reloj: cuántos pasos hacen falta para que todos sus miembros encuentren a uno menor. Sólo hay dos casos. O bastan 16 pasos, o no hay plazo que sirva para todos. El segundo caso son 6815 familias, y 15 de ellas se cierran con un plazo distinto para cada miembro.",
+   "en": "On every class modulo 589824 either 16 steps are enough for every member, or no deadline is. The second case is exactly 6815 classes.",
+   "sellos": [
+    [
+     "escrita",
+     "La clasificación en dos casos."
+    ],
+    [
+     "lean",
+     "Las cuentas finitas y las 15 familias."
+    ],
+    [
+     "exacto",
+     "Los conteos finos dentro de los 6800 padres."
+    ]
+   ],
+   "limite": "No cierra ningún padre. Que no haya un plazo común no impide que cada miembro tenga el suyo.",
+   "animales": [
+    "zorro",
+    "raton"
+   ],
+   "archivo": "zenodo/fase4_20261221/CodexBPaperF4.pdf",
+   "pabellon": "muros"
+  },
+  {
+   "id": "25499827",
+   "fecha": "2026-12-21",
+   "titulo": "Sharp deadlines for Collatz preimages with prescribed odd counts",
+   "corto": "Llegar a tiempo y con la cuenta exacta",
+   "idea": "Otro elige una familia y un destino. Tú debes encontrar un miembro de esa familia que llegue al destino en exactamente d pasos y con exactamente w impares. ¿Con qué d se puede siempre? Para el módulo 589824 hacen falta 774840994 pasos si w = 17, y sólo 238977 si w = 18.",
+   "en": "Given any residue class and any target prime to three, when can some member reach it in exactly d steps with exactly w odd ones? The sharp thresholds are found.",
+   "sellos": [
+    [
+     "lean",
+     "Los plazos justos y la reducción a comprobaciones finitas."
+    ]
+   ],
+   "limite": "Tú eliges quién sale dentro de la familia. No dice nada de un número ya elegido.",
+   "animales": [
+    "garzas",
+    "zorro"
+   ],
+   "archivo": "zenodo/cosecha_20261221/plazos/said-duran-2026-deadlines.pdf",
+   "vitrina": "p25499827"
+  },
+  {
+   "id": "25501036",
+   "fecha": "2026-12-21",
+   "titulo": "The first meeting with a smaller Collatz orbit at each sufficiently large time",
+   "corto": "La hora de la primera cita",
+   "idea": "¿Qué parte de los números se encuentra por primera vez con uno menor justo en el paso j? El paper da el tamaño exacto de esa proporción cuando j es grande, salvo una constante. Es del mismo orden que la de todos los que aún esperan.",
+   "en": "What fraction of integers first meets a smaller orbit exactly at step j? The paper gives its order for every large j.",
+   "sellos": [
+    [
+     "escrita",
+     "La estimación por arriba y por abajo."
+    ],
+    [
+     "lean",
+     "La comparación entre dos palabras de paridad."
+    ],
+    [
+     "exacto",
+     "Las comprobaciones finitas."
+    ]
+   ],
+   "limite": "Cuenta proporciones. No dice que cada número tenga su cita.",
+   "animales": [
+    "raton",
+    "zorro"
+   ],
+   "archivo": "zenodo/cosecha_20261221/encuentros/said-duran-2026-meetings.pdf",
+   "vitrina": "p25501036"
+  },
+  {
+   "id": "25500472",
+   "fecha": "2026-12-21",
+   "titulo": "The tail constant for maximum gain in the inverse Collatz tree",
+   "corto": "Cuánto se puede haber crecido",
+   "idea": "Mira un número y camina hacia atrás. ¿Cuánto pudo multiplicarse para llegar hasta ahí? Las ganancias grandes son raras, y el paper mide cómo de raras: la parte que supera a K se parece a c/K², con c entre 0,3524 y 0,5404.",
+   "en": "Walk backwards: how much can the path have grown? The share of roots with gain above K behaves like c/K², with 0.3524 < c < 0.5404.",
+   "sellos": [
+    [
+     "escrita",
+     "La existencia de la constante."
+    ],
+    [
+     "exacto",
+     "Las dos cotas, con enteros."
+    ],
+    [
+     "lean",
+     "Algunos pasos algebraicos."
+    ]
+   ],
+   "limite": "La proporción se toma sobre los enteros 3-ádicos. Pasarla a los enteros corrientes pide otro argumento.",
+   "animales": [
+    "garzas",
+    "zorro"
+   ],
+   "archivo": "zenodo/cosecha_20261221/ganancia/said-duran-2026-gain.pdf",
+   "vitrina": "p25500472"
+  },
+  {
+   "id": "25501296",
+   "fecha": "2026-12-21",
+   "titulo": "Synchronized Collatz blocks near dyadic fractions of a prescribed start",
+   "corto": "Un vecino en la mitad del camino",
+   "idea": "Dado un número x, cerca de x/2, de x/4, de x/8… hay grupos de números que acaban en el mismo sitio que x, con un paso menos por cada mitad y los mismos impares. Vale para casi todos los x.",
+   "en": "Near x/2, x/4, x/8, … there are blocks of integers that end where x ends, one step earlier per halving and with the same odd count, for all x outside a sparse set.",
+   "sellos": [
+    [
+     "escrita",
+     "Los dos teoremas."
+    ],
+    [
+     "lean",
+     "La tabla de 2187 filas y la cota de las excepciones."
+    ]
+   ],
+   "limite": "Deja un conjunto pequeño de excepciones. Y «cerca» no puede ser una distancia fija: el paper prueba que ninguna sirve siempre.",
+   "animales": [
+    "tejonas",
+    "alpacas"
+   ],
+   "archivo": "zenodo/cosecha_20261221/bloques/said-duran-2026-blocks.pdf",
+   "vitrina": "p25501296"
+  },
+  {
+   "id": "25501594",
+   "fecha": "2026-12-21",
+   "titulo": "Relative clock residues within Collatz meeting classes",
+   "corto": "¿A qué hora se llega?",
+   "idea": "Entre los números que llegan a 1, mira la hora de llegada con un reloj de 6 marcas que cuenta los pasos y descuenta dos por cada impar. Las seis marcas salen igual de repartidas, y lo mismo pasa con cualquier número de marcas.",
+   "en": "Among the starts that meet a given orbit, the difference of clocks is uniformly distributed modulo any fixed number.",
+   "sellos": [
+    [
+     "escrita",
+     "El teorema."
+    ],
+    [
+     "condicional",
+     "Usa la ley de encuentro de Banthia como dato externo."
+    ],
+    [
+     "exacto",
+     "La tabla hasta 65536."
+    ]
+   ],
+   "limite": "Reparte a los que ya llegaron. No dice cuántos llegan.",
+   "animales": [
+    "pinguinas",
+    "flamencas"
+   ],
+   "archivo": "zenodo/cosecha_20261221/relojes/said-duran-2026-clocks.pdf",
+   "vitrina": "p25501594"
+  },
+  {
+   "id": "25530793",
+   "fecha": "2026-12-22",
+   "titulo": "Where the methods stop: eight walls of a Collatz laboratory, each with a witness",
+   "corto": "Donde se detienen los métodos",
+   "idea": "Ocho muros, cada uno con un número que lo enseña. Tienen su propio pabellón.",
+   "en": "Eight walls, each with a numerical witness. They have their own pavilion.",
+   "sellos": [
+    [
+     "lean",
+     "Los seis muros nuevos, salvo donde el paper dice otra cosa."
+    ],
+    [
+     "escrita",
+     "Los dos muros anteriores."
+    ]
+   ],
+   "limite": "Un muro detiene un método. No prueba que el problema sea imposible.",
+   "animales": [
+    "camaleonas",
+    "zorro"
+   ],
+   "archivo": "zenodo/fase5_20261222/muros/said-duran-2026-walls.pdf",
+   "pabellon": "muros"
+  },
+  {
+   "id": "25530845",
+   "fecha": "2026-12-22",
+   "titulo": "Three floors of Collatz identity: numbers, V's and a map",
+   "corto": "La casa de los tres pisos",
+   "idea": "La igualdad identitaria contada en tres alturas: números, uves y un mapa. También tiene su pabellón.",
+   "en": "Identity equality in three floors: numbers, V's and a map. It has its own pavilion.",
+   "sellos": [
+    [
+     "lean",
+     "Los teoremas de los tres pisos."
+    ],
+    [
+     "exacto",
+     "El censo de los 6800 primeros miembros."
+    ]
+   ],
+   "limite": "Cada piso dice la conjetura de otra manera. Ninguno la demuestra.",
+   "animales": [
+    "raton",
+    "avocetas"
+   ],
+   "archivo": "zenodo/fase5_20261222/pisos/said-duran-2026-three-floors.pdf",
+   "pabellon": "pisos"
+  },
+  {
+   "id": "25618137",
+   "fecha": "2026-12-25",
+   "titulo": "The Same Integer. Infinite families and finite certificates in the 3x+1 problem",
+   "corto": "The Same Integer",
+   "idea": "El cuaderno de Navidad. Recorre quince líneas de trabajo, de julio a la Nochebuena, y prueba algo que las une: si hubiera un contraejemplo, siete maneras distintas de buscarlo acabarían señalando el mismo entero, el menor.",
+   "en": "The Christmas notebook. It retraces fifteen lines of work and proves that seven kinds of certificate would all end up pointing at the same least counterexample.",
+   "sellos": [
+    [
+     "lean",
+     "La comparación de las siete pruebas y el árbol de reglas."
+    ],
+    [
+     "escrita",
+     "Partes del relato, que las distingue."
+    ]
+   ],
+   "limite": "No dice que ese entero exista ni que no exista.",
+   "animales": [
+    "avocetas",
+    "conejas",
+    "raton"
+   ],
+   "archivo": "zenodo/navidad_20261225/The_same_integer.pdf",
+   "pabellon": "historia"
+  }
+ ],
+ "secuencias": [
+  {
+   "id": "A398792",
+   "corto": "Los vecinos que ya se juntaron",
+   "cuenta": "Mapa T. Para cada n, cuántos restos r módulo 2^n cumplen que r y r+1 están en el mismo sitio en el paso n, con el mismo número de impares. Cada resto representa a infinitas parejas.",
+   "en": "Residues r mod 2^n whose path agrees with that of r+1 at step n, with equal odd counts.",
+   "terminos": [
+    0,
+    0,
+    1,
+    3,
+    8,
+    18,
+    39,
+    82,
+    170,
+    351,
+    721,
+    1476,
+    3012,
+    6130,
+    12450,
+    25241,
+    51105
+   ],
+   "animales": [
+    "martas",
+    "vacas",
+    "jirafas"
+   ],
+   "limite": "Nada de una pareja concreta. Y la proporción sube muy despacio: con n = 36 va por el 44,4 %.",
+   "archivo": "seqs/bfile_merging_classes_3x1.txt",
+   "nota": "Que la proporción tiende a 1 es el teorema de las [Martas](../fichas/martas.md). El primer término que no es cero es la pareja de Garner, 8k+4 y 8k+5."
+  },
+  {
+   "id": "A398793",
+   "corto": "Los que se estrenan",
+   "cuenta": "Mapa T. De los que cuenta la anterior, los nuevos: los que se juntan en el nivel n+1 y no venían de antes. Es a(n) = A398792(n+1) − 2·A398792(n).",
+   "en": "The new ones at each level: A398792(n+1) − 2·A398792(n).",
+   "terminos": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    6,
+    11,
+    19,
+    34,
+    60,
+    106,
+    190,
+    341,
+    623,
+    1148,
+    2124,
+    3963,
+    7451
+   ],
+   "animales": [
+    "ciervas",
+    "palomas",
+    "panteras"
+   ],
+   "limite": "La razón entre términos seguidos se acerca a 2 en los datos. De ahí no se deduce que casi todas las parejas se junten.",
+   "archivo": "seqs/bfile_new_classes_3x1.txt"
+  },
+  {
+   "id": "A398794",
+   "corto": "Lo mismo con 5x+1",
+   "cuenta": "La misma cuenta con el mapa que lleva x a x/2 o a (5x+1)/2. Los encuentros tardan en aparecer y son pocos.",
+   "en": "The same count for the map (5x+1)/2. Meetings come late and are rare.",
+   "terminos": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    11,
+    28,
+    70,
+    161,
+    370,
+    835,
+    1840,
+    4021,
+    8621,
+    18401
+   ],
+   "animales": [
+    "aguilas"
+   ],
+   "limite": "La cuenta tiene sentido aunque los caminos de 5x+1 no lleguen a ningún sitio. Por eso no dice nada de su destino.",
+   "archivo": "seqs/bfile_merging_classes_5x1.txt"
+  },
+  {
+   "id": "A398795",
+   "corto": "Lo mismo con 7x+1",
+   "cuenta": "La misma cuenta con (7x+1)/2. Se juntan más que con 5x+1 y menos que con 3x+1.",
+   "en": "The same count for (7x+1)/2: more than 5x+1, fewer than 3x+1.",
+   "terminos": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    5,
+    11,
+    23,
+    48,
+    99,
+    203,
+    413,
+    838,
+    1694,
+    3419,
+    6881,
+    13843,
+    27811,
+    55818
+   ],
+   "animales": [
+    "aguilas",
+    "lechuzas"
+   ],
+   "limite": "El orden no sigue a q: 7 junta más que 5.",
+   "archivo": "seqs/bfile_merging_classes_7x1.txt"
+  },
+  {
+   "id": "A400486",
+   "corto": "La cuenta de Gao",
+   "cuenta": "Mapa C. Cuántos m por debajo de 2^n − 1 se juntan con m+1 en a lo sumo n pasos, con las mismas divisiones y antes de que ninguno llegue a 1. Es la tabla de Gao de 1993, con enteros y más larga.",
+   "en": "Gao's 1993 count of coalescing pairs, with exact integers.",
+   "terminos": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    11,
+    29,
+    65,
+    145,
+    305,
+    641,
+    1317,
+    2733,
+    5565,
+    11397,
+    23181,
+    47181
+   ],
+   "animales": [
+    "hienas",
+    "tejonas"
+   ],
+   "limite": "La proporción crece muy despacio: 0,389 con n = 24. Que tiende a 1 lo dice el teorema, no la tabla."
+  },
+  {
+   "id": "A400487",
+   "corto": "La cuenta de Wu",
+   "cuenta": "Mapa C. Cuántos k por debajo de 2^n tardan en llegar a 1 lo mismo que alguno de sus dos vecinos.",
+   "en": "Integers below 2^n with the same height as a neighbour; Wu computed this in 1992.",
+   "terminos": [
+    0,
+    0,
+    0,
+    4,
+    13,
+    32,
+    69,
+    147,
+    303,
+    620,
+    1270,
+    2618,
+    5340,
+    10802,
+    21925,
+    44511,
+    90024
+   ],
+   "animales": [
+    "condoras"
+   ],
+   "limite": "Que la proporción tienda a 1 es la primera conjetura de Wu. Implicaría que casi todos los números llegan a 1, así que sigue abierta."
+  },
+  {
+   "id": "A400983",
+   "corto": "Cuánto tardan en encontrarse",
+   "cuenta": "Mapa C. Se toman en orden las parejas de vecinos con la misma altura y se anota en qué paso se juntan.",
+   "en": "For consecutive integers of equal height, the step at which their paths first coincide.",
+   "terminos": [
+    3,
+    9,
+    5,
+    3,
+    7,
+    3,
+    10,
+    5,
+    3,
+    6,
+    3,
+    8,
+    9,
+    5,
+    3,
+    7,
+    3,
+    13,
+    12,
+    5,
+    3,
+    6,
+    3,
+    9,
+    5,
+    3,
+    7,
+    3,
+    11,
+    5,
+    10,
+    3
+   ],
+   "animales": [
+    "hienas",
+    "pandas"
+   ],
+   "limite": "El 4 no sale nunca, y tiene explicación: las parejas que coinciden en el paso 4 ya lo habían hecho en el 3."
+  },
+  {
+   "id": "A400985",
+   "corto": "La fila más larga",
+   "cuenta": "Mapa C. La fila más larga de números seguidos con la misma altura, por debajo de 2^n.",
+   "en": "The longest run of consecutive integers of equal height below 2^n.",
+   "terminos": [
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    5,
+    5,
+    6,
+    7,
+    9,
+    14,
+    17,
+    17,
+    17,
+    25,
+    25,
+    27,
+    29,
+    40,
+    40,
+    52,
+    65,
+    77,
+    96,
+    96
+   ],
+   "animales": [
+    "alpacas",
+    "condoras"
+   ],
+   "limite": "Que crece sin límite está demostrado. A qué velocidad, no."
+  }
+ ],
+ "muros": [
+  {
+   "id": "muro1",
+   "num": 1,
+   "corto": "Los fantasmas",
+   "corto_en": "Ghosts",
+   "metodo": "Dar una regla fija por familia de restos, como hace la tabla del Ratón.",
+   "para": "Hay positivos que copian a un ciclo negativo tanto tiempo como se quiera. Los de la forma 2^a·s − 1 copian al −1 durante a pasos. Por fina que sea la tabla, le quedan cinco clases sin cubrir.",
+   "en": "A positive integer can copy a negative cycle for as long as we like, so no residue table covers everything.",
+   "sellos": [
+    [
+     "escrita",
+     "Teorema C del paper del Ratón."
+    ]
+   ],
+   "limite": "Ningún número positivo copia para siempre. Al acabarse la copia, puede bajar.",
+   "animales": [
+    "camaleonas",
+    "raton"
+   ]
+  },
+  {
+   "id": "muro2",
+   "num": 2,
+   "corto": "Los plazos",
+   "corto_en": "Deadlines",
+   "metodo": "Poner una fecha límite: «en D pasos, todos se han encontrado con alguien menor».",
+   "para": "En 6815 familias no hay plazo que sirva para todos los miembros. En los cinco padres que más imitan al −1 tampoco basta un plazo distinto por casilla: con 373 bits, más de 100 de cada mil millones de casillas contienen a alguien que lo rompe.",
+   "en": "No common deadline works on 6815 classes; in five parents, not even one deadline per cell.",
+   "sellos": [
+    [
+     "escrita",
+     "La división en dos casos."
+    ],
+    [
+     "exacto",
+     "Las cotas de los cinco padres."
+    ]
+   ],
+   "limite": "Que no haya un plazo común no impide que cada número tenga su cita.",
+   "animales": [
+    "zorro",
+    "raton"
+   ]
+  },
+  {
+   "id": "muro3",
+   "num": 3,
+   "corto": "Diecisiete pasos y una tabla",
+   "corto_en": "Seventeen steps and a table",
+   "metodo": "Enlazar viajeros que se tocan en 17 pasos por lado y decidir con una tabla de restos quién es el menor de cada grupo.",
+   "para": "En el padre 31483 ninguna tabla lo decide. Por grande que sea el módulo, hay dos subfamilias infinitas con los mismos restos: en una todos son el menor de su grupo y en la otra ninguno lo es.",
+   "en": "In parent 31483, no finite table of residues decides who is the least member of a 17-step group.",
+   "sellos": [
+    [
+     "lean",
+     "El teorema para toda tabla."
+    ]
+   ],
+   "limite": "Excluye las tablas de tamaño fijo. Una fórmula que lea tantas cifras como necesite queda fuera del muro.",
+   "animales": [
+    "zorro",
+    "avocetas"
+   ]
+  },
+  {
+   "id": "muro4",
+   "num": 4,
+   "corto": "El punto común",
+   "corto_en": "The common point",
+   "metodo": "Cerrar la red de 17 pasos en los cinco padres más duros.",
+   "para": "En esos padres, todo el grupo de x tiene que pasar por un mismo punto, el paso 17 de x. Si x todavía no se ha citado con nadie menor en ese paso, es el menor de su grupo y la red no le ayuda.",
+   "en": "In the five hardest parents, a whole 17-step group must pass through one point, so a lonely traveller stays lonely.",
+   "sellos": [
+    [
+     "lean",
+     "El punto común."
+    ],
+    [
+     "condicional",
+     "Que eso deje casillas sin cerrar usa las cotas del muro 2."
+    ]
+   ],
+   "limite": "Habla de la red de 17 pasos. Con más pasos hay más enlaces.",
+   "animales": [
+    "zorro"
+   ]
+  },
+  {
+   "id": "muro5",
+   "num": 5,
+   "corto": "Cuarenta y cuatro pasos",
+   "corto_en": "Forty-four steps",
+   "metodo": "Reconstruir la igualdad identitaria entre viajeros con enlaces cortos, de a lo más D pasos por lado.",
+   "para": "Con D = 44 falta algún enlace de verdad. Con D = 45 no falta ninguno. El umbral es exacto.",
+   "en": "Links of at most 44 steps miss some true meetings; 45 steps catch them all.",
+   "sellos": [
+    [
+     "lean",
+     "El umbral, en las dos direcciones."
+    ]
+   ],
+   "limite": "Con 45 pasos cada enlace es corto, pero hacen falta cadenas tan largas como se quiera.",
+   "animales": [
+    "zorro",
+    "raton"
+   ]
+  },
+  {
+   "id": "muro6",
+   "num": 6,
+   "corto": "Diez cruces",
+   "corto_en": "Ten crossings",
+   "metodo": "Encadenar cruces: saltos de 28 pasos que llevan a un viajero algo menor sin que el camino baje todavía.",
+   "para": "Once cruces seguidos obligan a bajar en el paso 298. Con diez se puede tardar tanto como se quiera.",
+   "en": "Eleven protected crossings force a descent at step 298; ten allow any delay.",
+   "sellos": [
+    [
+     "lean",
+     "Las dos partes."
+    ]
+   ],
+   "limite": "Para cada plazo se elige otra subfamilia. No hay aquí un número que espere para siempre.",
+   "animales": [
+    "zorro",
+    "gacelas"
+   ]
+  },
+  {
+   "id": "muro7",
+   "num": 7,
+   "corto": "Las copias",
+   "corto_en": "Copies",
+   "metodo": "Buscar en el dibujo de la red algo que delate a un contraejemplo.",
+   "para": "Cada grupo finito de la red de 14 y 28 pasos se repite infinitas veces, con los mismos padres y las mismas flechas. Y las copias se pueden poner en el grupo de Collatz que uno quiera.",
+   "en": "Every finite picture of the 14/28-step network repeats infinitely often, inside any Collatz class we choose.",
+   "sellos": [
+    [
+     "lean",
+     "El teorema de las copias."
+    ]
+   ],
+   "limite": "Habla de los dibujos finitos de una red concreta.",
+   "animales": [
+    "zorro",
+    "avocetas"
+   ]
+  },
+  {
+   "id": "muro8",
+   "num": 8,
+   "corto": "Los relojes",
+   "corto_en": "Clocks",
+   "metodo": "Leer dos relojes completos de cada viajero, además de todos sus restos, y adivinar a qué grupo pertenece.",
+   "para": "Si hubiera un segundo grupo, estaría repartido igual en todas las clases de restos. Ninguna regla de ese tipo ganaría a contestar siempre lo mismo.",
+   "en": "If a second Collatz class existed, no rule built on periodic data would beat a constant guess.",
+   "sellos": [
+    [
+     "lean",
+     "El teorema."
+    ],
+    [
+     "condicional",
+     "Usa la ley de encuentro de Banthia, un desarrollo formal externo."
+    ]
+   ],
+   "limite": "No dice que ese segundo grupo exista.",
+   "animales": [
+    "tejonas",
+    "zorro"
+   ]
+  }
+ ],
+ "pisos": [
+  {
+   "id": "piso1",
+   "num": 1,
+   "corto": "Los números",
+   "corto_en": "Numbers",
+   "idea": "Dos personas son parientes si sus árboles se cruzan en algún antepasado. Aquí, dos números son **iguales** si sus caminos se tocan alguna vez, aunque lleguen a horas distintas. Omar lo llamó igualdad identitaria.",
+   "en": "Two numbers are the same when their paths meet; Collatz says that everybody is the same as 1.",
+   "resultados": [
+    [
+     "lean",
+     "Es una relación de equivalencia, y es la misma con T que con C."
+    ],
+    [
+     "lean",
+     "Collatz dice que hay un solo grupo. Equivale a que cada número mayor que 1 sea igual a uno menor."
+    ],
+    [
+     "lean",
+     "Una tabla resuelve 583009 de 589824 familias y otras 15 se cierran aparte. Quedan 6800 padres."
+    ]
+   ],
+   "limite": "Saber que dos números son iguales no dice si llegan a 1.",
+   "animales": [
+    "raton",
+    "tritonas"
+   ]
+  },
+  {
+   "id": "piso2",
+   "num": 2,
+   "corto": "Las uves",
+   "corto_en": "V's",
+   "idea": "Dos caminos que se encuentran dibujan una V. Omar preguntó si dos uves podían compararse entre sí. De ahí salió la red: cada viajero mira 45 pasos adelante, saluda a quien haya pasado por el mismo sitio y pasa el mensaje.",
+   "en": "If every traveller may look 45 steps ahead and pass the message on, the whole relation appears.",
+   "resultados": [
+    [
+     "lean",
+     "Con enlaces de 45 pasos por lado aparece toda la igualdad identitaria entre viajeros. Con 44, no."
+    ],
+    [
+     "lean",
+     "A todo punto que no sea múltiplo de 3 llega a tiempo un viajero «ligero», de los padres con 11 o 12 impares en los 16 primeros pasos. Sólo se escapa una progresión, 87377889166 + 3^24·n, y a ella llegan justo los dos brazos de una V."
+    ],
+    [
+     "lean",
+     "En la red de 14 y 28 pasos, los 6800 padres siguen sólo 39 patrones. Con 38 no alcanza."
+    ],
+    [
+     "lean",
+     "327679 y 27 necesitan seis enlaces, y no hay cadena más corta. En general no hay tope: existen parejas que piden más de los que digas."
+    ],
+    [
+     "exacto",
+     "En el censo de los 6800 primeros miembros, 5078 encuentran a un viajero menor con un enlace, y el que más necesita es 35655, con siete."
+    ]
+   ],
+   "limite": "Que la red de 45 tenga un solo grupo es exactamente la conjetura. No está demostrado.",
+   "animales": [
+    "raton",
+    "zorro"
+   ]
+  },
+  {
+   "id": "piso3",
+   "num": 3,
+   "corto": "El mapa",
+   "corto_en": "The map",
+   "idea": "Omar propuso dibujar varias ramas como ejes y apuntar a qué altura aparece cada V. Codex B lo llamó cartografía identitaria. A cada encuentro se le ponen dos coordenadas: la diferencia de pasos y la diferencia de impares. Ese par es el **desfase**.",
+   "en": "Give every meeting two coordinates; a closed loop on the map is a cycle of the orbit.",
+   "resultados": [
+    [
+     "lean",
+     "Los desfases se suman a lo largo de una cadena, y la red de 45 los reproduce sin error."
+    ],
+    [
+     "lean",
+     "Un viajero llega a 1 justo cuando tiene un lazo de desfase (2, 1). Otro lazo distinto de cero sería un ciclo nuevo. Si todos valen cero, el camino no se repite nunca."
+    ],
+    [
+     "lean",
+     "Basta un lazo de a lo más 81 enlaces con altura distinta de cero para saber que llega a 1."
+    ],
+    [
+     "lean",
+     "Hay puntos muy hondos: si 3^26 divide a z + 1, ningún viajero llega a z en menos de 25 pasos."
+    ]
+   ],
+   "limite": "El mapa copia los encuentros que ya existen. No inventa otros nuevos.",
+   "animales": [
+    "avocetas",
+    "raton"
+   ]
+  }
+ ],
+ "historia": [
+  {
+   "mes": "Julio",
+   "lema": "Once caminos y una pregunta.",
+   "entradas": [
+    {
+     "fecha": "29 jul.",
+     "titulo": "Empieza el registro",
+     "texto": "Se guarda el primer cambio en Git. Al principio hay dibujos: una retícula y un coral con ramas que parecían preferir unas direcciones.",
+     "queda": "El dibujo dependía de los ángulos elegidos, y esa lectura se abandonó el 1 de agosto.",
+     "animales": [],
+     "clave": ""
+    },
+    {
+     "fecha": "30 jul.",
+     "titulo": "Once caminos",
+     "texto": "Se guardan los recorridos de 100000 a 100010. Los seis números de 100002 a 100007 tardan lo mismo, 53 pasos de C. De ahí sale la idea de contar encuentros.",
+     "queda": "Seis números seguidos son una coincidencia que pide explicación, no una ley.",
+     "animales": [
+      "conejas",
+      "alpacas"
+     ],
+     "clave": ""
+    },
+    {
+     "fecha": "30 jul.",
+     "titulo": "La razón entre clases nuevas",
+     "texto": "El cociente entre las clases que se estrenan sube de 1,8427 a 1,9390. Parecía bastar para concluir que todos los vecinos se juntan.",
+     "queda": "No basta: que esa razón tienda a 2 no fija la suma.",
+     "animales": [
+      "palomas",
+      "vacas"
+     ],
+     "clave": "M01",
+     "fuentes": [
+      "archivo/contexto_20260913/derivados.md.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "mes": "Agosto",
+   "lema": "Nacen los animales, y con ellos los controles.",
+   "entradas": [
+    {
+     "fecha": "1 ago.",
+     "titulo": "La primera prueba en Lean",
+     "texto": "`cotatramos.lean` es la primera demostración que revisa una máquina.",
+     "queda": "Un verificador comprueba lo escrito. Leer qué dice sigue siendo cosa nuestra.",
+     "animales": [],
+     "clave": "",
+     "fuentes": [
+      "cotatramos.lean"
+     ]
+    },
+    {
+     "fecha": "3 ago.",
+     "titulo": "La masa sin clasificar",
+     "texto": "Se miden con cotas exactas las clases que quedan sin decidir en cada nivel. La cantidad baja en lo revisado.",
+     "queda": "La velocidad de una ventana no controla lo que pasa a toda profundidad.",
+     "animales": [
+      "halconas"
+     ],
+     "clave": "M02",
+     "fuentes": [
+      "archivo/contexto_20260913/bitacora.md.txt"
+     ]
+    },
+    {
+     "fecha": "9 ago.",
+     "titulo": "El espejo de los signos",
+     "texto": "3x+1 y 3x−1 tienen el mismo número de encuentros equilibrados de vecinos, en todos los niveles.",
+     "queda": "Un recuento igual en los dos mapas no distingue sus ciclos.",
+     "animales": [],
+     "clave": "M03",
+     "enlace": [
+      "La prueba en Lean",
+      "../../lean/mirror_theorem.lean"
+     ],
+     "fuentes": [
+      "espejoak.lean"
+     ]
+    },
+    {
+     "fecha": "9 ago.",
+     "titulo": "Las primeras secuencias",
+     "texto": "Omar propone a la OEIS las cuentas de vecinos que se juntan. Son A398792, A398793 y A398794.",
+     "queda": "",
+     "animales": [],
+     "clave": "",
+     "enlace": [
+      "Las ocho secuencias",
+      "secuencias.md"
+     ]
+    },
+    {
+     "fecha": "9 ago.",
+     "titulo": "Un representante por bloque",
+     "texto": "Si los vecinos de un bloque están conectados, basta seguir a uno.",
+     "queda": "Los representantes pueden ser muy pocos y aun así esconder al primer contraejemplo.",
+     "animales": [
+      "hienas"
+     ],
+     "clave": "M04",
+     "fuentes": [
+      "archivo/contexto_20260913/RutaTeoremas.md.txt",
+      "depuracion/gao20260920/Hienas.md"
+     ]
+    },
+    {
+     "fecha": "9 ago.",
+     "titulo": "Volver al fondo de la cadena",
+     "texto": "Se relaciona juntarse con regresar una y otra vez a una ventana finita.",
+     "queda": "Volver a un nivel no es volver al mismo estado. La prueba completa llegó en septiembre.",
+     "animales": [
+      "golondrinas",
+      "liebres",
+      "martas"
+     ],
+     "clave": "M05",
+     "fuentes": [
+      "archivo/contexto_20260913/RutaTeoremas.md.txt",
+      "depuracion/gao20260920/Martas.md"
+     ]
+    },
+    {
+     "fecha": "10 ago.",
+     "titulo": "La función de Foster",
+     "texto": "Se prueba una fórmula que debería bajar en promedio. Falla cerca del borde.",
+     "queda": "Cae esa fórmula, no todas las de su tipo.",
+     "animales": [],
+     "clave": "M06",
+     "fuentes": [
+      "archivo/contexto_20260913/bitacora.md.txt"
+     ]
+    },
+    {
+     "fecha": "11 ago.",
+     "titulo": "Una barrera pasajera",
+     "texto": "Se escribe el mismo modelo sin mencionar Collatz y aparece el mismo efecto. Así que el efecto no venía de Collatz.",
+     "queda": "Se retiró la interpretación. La pregunta original siguió abierta.",
+     "animales": [],
+     "clave": "M07",
+     "fuentes": [
+      "archivo/contexto_20260913/bitacora.md.txt"
+     ]
+    },
+    {
+     "fecha": "12 ago.",
+     "titulo": "La auditoría de los controles",
+     "texto": "Algo que se cumplía en el paso 24 se rompe al mirar otros pasos.",
+     "queda": "Comprobar una fecha no es comprobarlas todas.",
+     "animales": [],
+     "clave": "M08",
+     "fuentes": [
+      "archivo/contexto_20260913/bitacora.md.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "mes": "Septiembre",
+   "lema": "Casi todos los vecinos se juntan.",
+   "entradas": [
+    {
+     "fecha": "10 sep.",
+     "titulo": "Una velocidad común",
+     "texto": "Se prueba que no hay una velocidad de mezcla que valga para todas las escalas.",
+     "queda": "Cae ese enunciado. Otra norma u otro calendario son otra pregunta.",
+     "animales": [
+      "erizas"
+     ],
+     "clave": "M09",
+     "fuentes": [
+      "depuracion/frente20260910/Erizas.md"
+     ]
+    },
+    {
+     "fecha": "17 sep.",
+     "titulo": "La ventana de salida",
+     "texto": "La parte que multiplica daba buena cola. La que suma había que controlarla en el mismo instante.",
+     "queda": "Dos cotas de fechas distintas no se pueden pegar sin más.",
+     "animales": [],
+     "clave": "M10",
+     "fuentes": [
+      "depuracion/frente20260910/LEEME.md",
+      "archivo/contexto_20260913/ESTADO_INVESTIGACION.md.txt"
+     ]
+    },
+    {
+     "fecha": "25–27 sep.",
+     "titulo": "Gao, Garner y Wu",
+     "texto": "Se completan las pruebas en Lean de la conjetura de Gao, la de Garner y la segunda de Wu.",
+     "queda": "Las filas de Garner se eligen: tu número puede quedar fuera. La primera de Wu sigue abierta.",
+     "animales": [
+      "hienas",
+      "alpacas",
+      "condoras"
+     ],
+     "clave": "M11",
+     "fuentes": [
+      "depuracion/gao20260920/formal/GaoLiteral.lean",
+      "depuracion/garner20260926/Alpacas.md",
+      "depuracion/gao20260920/formal/WuEnunciado.lean"
+     ]
+    }
+   ]
+  },
+  {
+   "mes": "Octubre",
+   "lema": "¿Y si alguien no bajara nunca?",
+   "entradas": [
+    {
+     "fecha": "30 sep.–16 oct.",
+     "titulo": "El primer cruce",
+     "texto": "Se prueba que el pronóstico de bajada acierta con pocas rachas de subida. Se llega a 83.",
+     "queda": "Con un número cualquiera de rachas no se sabe. Y hay que asegurar que el cruce ocurre.",
+     "animales": [
+      "ocelotas"
+     ],
+     "clave": "M12",
+     "fuentes": [
+      "depuracion/cst20260930/RHIN_LEAN.md"
+     ]
+    },
+    {
+     "fecha": "4 oct.",
+     "titulo": "Las dos entradas de la Casa",
+     "texto": "Omar propone suponer que alguien no baja nunca. Se separan los dos modos de fallar: dar vueltas o escapar.",
+     "queda": "Hay que excluir los dos.",
+     "animales": [
+      "corzas"
+     ],
+     "clave": "M13",
+     "fuentes": [
+      "depuracion/casa20261004/LEEME.md",
+      "depuracion/perdices20261007/MINIMOS.md"
+     ]
+    },
+    {
+     "fecha": "6 oct.",
+     "titulo": "El tablero del choque",
+     "texto": "Se compara Collatz con mapas parecidos que sí tienen otros ciclos. Obliga a decir qué propiedad se está usando.",
+     "queda": "Si un argumento también vale para el mapa malo, le falta algo.",
+     "animales": [
+      "camaleonas"
+     ],
+     "clave": "M14",
+     "fuentes": [
+      "depuracion/casa20261004/LEEME.md"
+     ]
+    },
+    {
+     "fecha": "7–10 oct.",
+     "titulo": "El planeador",
+     "texto": "Si un camino no se repite, la suma de los inversos es finita y su multiplicador se va a infinito.",
+     "queda": "Un camino que cumpla las dos cosas sigue siendo posible.",
+     "animales": [
+      "corzas",
+      "perdices"
+     ],
+     "clave": "M15",
+     "fuentes": [
+      "depuracion/perdices20261007/COLISIONES.md"
+     ]
+    },
+    {
+     "fecha": "10 oct.",
+     "titulo": "Un orden tentador",
+     "texto": "Intercambiar dos pasos parecía abaratar un camino. Tres palabras lo desmienten.",
+     "queda": "Al cambiar la palabra cambia también el número que la recorre.",
+     "animales": [
+      "jinetas"
+     ],
+     "clave": "M16",
+     "fuentes": [
+      "depuracion/jinetas20261010/LEEME.md"
+     ]
+    },
+    {
+     "fecha": "12 oct.",
+     "titulo": "Tres saltos",
+     "texto": "Una revisión señala tres pasos en falso: de casi todos a cada uno, de los comienzos a un número fijo y de igual a mayor.",
+     "queda": "Un argumento puede salvar uno y tropezar en los otros dos.",
+     "animales": [],
+     "clave": "M17",
+     "fuentes": [
+      "depuracion/coherencia20260913/RUTA_339_20261012.md"
+     ]
+    },
+    {
+     "fecha": "14 oct.",
+     "titulo": "Las recargas",
+     "texto": "Una familia de presupuestos proporcionales a la longitud falla en el ensayo.",
+     "queda": "Cae esa plantilla.",
+     "animales": [
+      "perdices"
+     ],
+     "clave": "M18",
+     "fuentes": [
+      "depuracion/perdices20261007/RECARGAS.md"
+     ]
+    },
+    {
+     "fecha": "16–19 oct.",
+     "titulo": "La ruta de Judas",
+     "texto": "Unos programas demuestran solos que ciertas piezas de un mapa auxiliar terminan. Con las piezas mezcladas, no.",
+     "queda": "Que una búsqueda limitada no encuentre prueba no significa que no la haya.",
+     "animales": [],
+     "clave": "M19",
+     "fuentes": [
+      "depuracion/judas20261016/escalera/yah/INFORME_YAH.md"
+     ]
+    },
+    {
+     "fecha": "25 oct.",
+     "titulo": "Mil trescientas noventa y una desigualdades",
+     "texto": "El 23 cumple todas las desigualdades de una palabra. Al seguir por 35 y 53, la cuenta pide un valor que no es entero, 241/4.",
+     "queda": "Cumplir todas las desigualdades no garantiza la divisibilidad.",
+     "animales": [],
+     "clave": "M20",
+     "fuentes": [
+      "depuracion/balance20261025/BALANCE.md"
+     ]
+    },
+    {
+     "fecha": "26 oct.",
+     "titulo": "Dos límites que no casan",
+     "texto": "En los modelos de palabras se comparan series con límites −3/2 y −2.",
+     "queda": "Que una serie converja no dice que venga de un número entero positivo.",
+     "animales": [],
+     "clave": "M21",
+     "fuentes": [
+      "depuracion/balance20261025/BALANCE.md",
+      "depuracion/exploracionriemann20261122/EXPLORACION.md"
+     ]
+    }
+   ]
+  },
+  {
+   "mes": "Noviembre",
+   "lema": "Un mes de repaso.",
+   "entradas": [
+    {
+     "fecha": "22 nov.",
+     "titulo": "Una idea de otra disciplina",
+     "texto": "Omar pide leer sobre Riemann por si inspira algo. Se estudia un modelo con polinomios.",
+     "queda": "No se adoptó ninguna hipótesis de ahí.",
+     "animales": [],
+     "clave": ""
+    },
+    {
+     "fecha": "23 nov.",
+     "titulo": "La foto del archivo",
+     "texto": "Se congela la versión del laboratorio que se publicará como archivo Lean 2.0.0.",
+     "queda": "",
+     "animales": [],
+     "clave": "",
+     "enlace": [
+      "El archivo en la biblioteca",
+      "biblioteca.md#el-archivo-de-pruebas-en-lean"
+     ]
+    }
+   ]
+  },
+  {
+   "mes": "Diciembre",
+   "lema": "Basta con encontrar a uno menor.",
+   "entradas": [
+    {
+     "fecha": "10 dic.",
+     "titulo": "Alguien pasó antes",
+     "texto": "Para probar Collatz basta hallar un visitante menor en dos clases, 3 y 7 módulo 12.",
+     "queda": "Dos clases no son dos números: cada una tiene infinitos.",
+     "animales": [
+      "vicunas"
+     ],
+     "clave": "M22",
+     "fuentes": [
+      "depuracion/revision20261210/COBERTURA_DE_VISITAS.md"
+     ]
+    },
+    {
+     "fecha": "11–12 dic.",
+     "titulo": "La igualdad identitaria",
+     "texto": "Omar propone llamar iguales a dos números cuyos caminos se tocan. Una tabla resuelve 583009 de 589824 familias.",
+     "queda": "Los que imitan a ciclos negativos se resisten a toda tabla.",
+     "animales": [
+      "raton",
+      "camaleonas"
+     ],
+     "clave": "M23",
+     "fuentes": [
+      "depuracion/raton20261212/Contraofensiva.lean",
+      "depuracion/raton20261212/CAMALEONAS.md"
+     ]
+    },
+    {
+     "fecha": "13 dic.",
+     "titulo": "Alturas y ecuaciones",
+     "texto": "Se exploran ideas alrededor de la conjetura abc, que quedan como pista. La idea de una lista finita vuelve después con las Avocetas.",
+     "queda": "La finitud que se usó después es otra, con hipótesis propias.",
+     "animales": [
+      "avocetas"
+     ],
+     "clave": "M24",
+     "fuentes": [
+      "codexB/CodexBFase5/CodexBMuros.md",
+      "codexB/CodexBFase5/CodexBAvocetasTempranas.md"
+     ]
+    },
+    {
+     "fecha": "13–18 dic.",
+     "titulo": "El Zorro",
+     "texto": "Empieza la caza de un padre entre 6815. Se cierran quince familias y quedan 6800.",
+     "queda": "Ningún padre se cierra.",
+     "animales": [
+      "zorro"
+     ],
+     "clave": "M25",
+     "fuentes": [
+      "depuracion/zorro20261213/QUINCE_MENOS.md",
+      "depuracion/zorro20261213/DEMORA_LOGARITMICA.md",
+      "FASE_3_EL_ZORRO_DE_3_COLLATZ.md"
+     ]
+    },
+    {
+     "fecha": "18–21 dic.",
+     "titulo": "Las ganancias se achican",
+     "texto": "En la fase 4 la cobertura mejora cada vez menos. Se guardan 365 entradas, también las que salieron mal.",
+     "queda": "Que las ganancias se achiquen no dice dónde está el límite.",
+     "animales": [
+      "zorro"
+     ],
+     "clave": "M26",
+     "fuentes": [
+      "depuracion/fase4_20261218/tandas.json",
+      "depuracion/fase4_20261218/RECIBO_16.md"
+     ]
+    },
+    {
+     "fecha": "20 dic.",
+     "titulo": "El límite de los plazos",
+     "texto": "En los cinco padres más duros se excluye llegar al 99,99999 % de cobertura si cada casilla tiene su plazo.",
+     "queda": "No excluye reglas cuyo plazo cambie dentro de la casilla.",
+     "animales": [
+      "zorro"
+     ],
+     "clave": "M27",
+     "enlace": [
+      "El muro 2",
+      "muros.md#muro-2--los-plazos"
+     ],
+     "fuentes": [
+      "depuracion/fase4_20261218/LIMITE_RELOJ.md"
+     ]
+    },
+    {
+     "fecha": "20 dic.",
+     "titulo": "La OEIS cierra la puerta",
+     "texto": "La enciclopedia pide ahora una referencia revisada por pares para las secuencias de Collatz. Rechaza A403797 y A403798.",
+     "queda": "Las ocho anteriores siguen publicadas.",
+     "animales": [],
+     "clave": "",
+     "enlace": [
+      "Las ocho secuencias",
+      "secuencias.md"
+     ]
+    },
+    {
+     "fecha": "21 dic.",
+     "titulo": "El primer nombre pendiente",
+     "texto": "Se puede cubrir tanto como se quiera. El 27 fue el primero de la lista de pendientes durante seis niveles y al séptimo desapareció.",
+     "queda": "Una espera larga no es un obstáculo fijo.",
+     "animales": [
+      "avocetas"
+     ],
+     "clave": "M28",
+     "fuentes": [
+      "codexB/CodexBFase5/CodexBNueves.md",
+      "codexB/CodexBFase5/CodexBMinimo.md"
+     ]
+    },
+    {
+     "fecha": "22 dic.",
+     "titulo": "Muros, pisos y nota de cierre",
+     "texto": "Se publican los ocho muros y los tres pisos.",
+     "queda": "",
+     "animales": [],
+     "clave": "",
+     "enlace": [
+      "Los ocho muros",
+      "muros.md"
+     ]
+    },
+    {
+     "fecha": "25 dic.",
+     "titulo": "The Same Integer",
+     "texto": "El cuaderno de Navidad reúne quince líneas de trabajo.",
+     "queda": "La conjetura sigue abierta.",
+     "animales": [
+      "avocetas"
+     ],
+     "clave": "",
+     "enlace": [
+      "En la biblioteca",
+      "biblioteca.md#the-same-integer"
+     ]
+    },
+    {
+     "fecha": "31 dic.",
+     "titulo": "Se abre el zoo",
+     "texto": "Omar cierra la investigación y convierte este repositorio en un zoológico con sus 78 animales.",
+     "queda": "",
+     "animales": [],
+     "clave": ""
+    }
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "id": "O01",
+   "fecha": "Julio",
+   "tipo": "Propuesta",
+   "titulo": "El cuarto camino",
+   "idea": "Buscar reglas que expliquen caminos enteros sin recorrerlos uno por uno.",
+   "salio": "Sumar una potencia de dos convierte una igualdad en infinitas. Meses después, con esa idea se cerraron quince familias completas.",
+   "limite": "Una lista de familias sólo sirve si en cada una se prueba para todos sus miembros.",
+   "animales": [
+    "zorro",
+    "jirafas"
+   ],
+   "fuentes": [
+    "PREMISA_DE_INVESTIGACION.md"
+   ]
+  },
+  {
+   "id": "O02",
+   "fecha": "Julio y agosto",
+   "tipo": "Petición",
+   "titulo": "Una segunda lectura de la prueba",
+   "idea": "¿Hay una máquina que revise las demostraciones? La primera respuesta del asistente fue equivocada.",
+   "salio": "Sí la había. El 1 de agosto se escribió la primera prueba en Lean, y en diciembre Lean rechazó, entre otros borradores, una cuenta de impares mal hecha.",
+   "limite": "La máquina revisa lo que está escrito. Que diga lo que uno cree hay que leerlo.",
+   "animales": [],
+   "fuentes": [
+    "archivo/contexto_20260913/derivados.md.txt"
+   ]
+  },
+  {
+   "id": "O03",
+   "fecha": "1 y 2 ago.",
+   "tipo": "Método",
+   "titulo": "Tres miradas sobre cada cuenta",
+   "idea": "Contrastar cada resultado de tres maneras: con una deducción, con un cálculo aparte y con una comparación.",
+   "salio": "Se revisaron cien entradas del registro y se separó lo confirmado, lo corregido y lo dudoso.",
+   "limite": "Dos programas pueden compartir el mismo malentendido. Las entradas posteriores no pasaron todas por los tres controles.",
+   "animales": [],
+   "fuentes": [
+    "archivo/contexto_20260913/derivados.md.txt"
+   ]
+  },
+  {
+   "id": "O04",
+   "fecha": "3 ago.",
+   "tipo": "Pregunta",
+   "titulo": "¿Qué añade la coordenada H?",
+   "idea": "Antes de seguir una cantidad nueva, mirar si añade algo.",
+   "salio": "Una tercera coordenada, H, resultó ser el mayor de la pareja menos 1. No añadía nada.",
+   "limite": "Descubrir que sobraba no cerró el problema que se estudiaba.",
+   "animales": [],
+   "fuentes": [
+    "archivo/contexto_20260913/bitacora.md.txt"
+   ]
+  },
+  {
+   "id": "O05",
+   "fecha": "3 ago.",
+   "tipo": "Hipótesis",
+   "titulo": "Un catálogo de órbitas auxiliares",
+   "idea": "¿Los caminos de un mapa auxiliar caen todos en unas pocas familias?",
+   "salio": "Entre −100000 y 100000 salieron diez comportamientos periódicos, y eso cambió el rumbo del trabajo.",
+   "limite": "Es una medición y de otro mapa. No clasifica a Collatz.",
+   "animales": [],
+   "fuentes": [
+    "archivo/contexto_20260913/bitacora.md.txt"
+   ]
+  },
+  {
+   "id": "O06",
+   "fecha": "9 ago.",
+   "tipo": "Método",
+   "titulo": "De las ramas al tronco",
+   "idea": "Seguir las dependencias hacia atrás y revisar lo que sostiene a lo demás.",
+   "salio": "La revisión volvió a Leonas, Tigresas, Arañas y Moscas, y encontró la condición que hacía falta para usar su resultado.",
+   "limite": "Un mapa de conexiones ordena. No hace más fuerte la conclusión.",
+   "animales": [
+    "leonas",
+    "tigresas",
+    "aranas",
+    "moscas"
+   ],
+   "fuentes": [
+    "archivo/contexto_20260913/bitacora.md.txt"
+   ]
+  },
+  {
+   "id": "O07",
+   "fecha": "9 ago.",
+   "tipo": "Filtro",
+   "titulo": "Una clase y un individuo",
+   "idea": "¿Lo que se dice de una clase se ha aplicado por error a un número?",
+   "salio": "Se separó lo que hace una cadena al azar de lo que hacen dos números dados.",
+   "limite": "Una ley de probabilidad necesita un puente para hablar de un número concreto.",
+   "animales": [
+    "tejonas"
+   ],
+   "fuentes": [
+    "archivo/contexto_20260913/bitacora.md.txt"
+   ]
+  },
+  {
+   "id": "O08",
+   "fecha": "9 ago.",
+   "tipo": "Con Opus",
+   "titulo": "¿Y después de la densidad uno?",
+   "idea": "Encadenar vecinos que se juntan y quedarse con un representante por bloque.",
+   "salio": "En septiembre se probó que casi todos los vecinos se juntan y que hay bloques tan largos como se quiera.",
+   "limite": "Entre bloque y bloque puede haber cortes. Falta saber qué hace cada representante.",
+   "animales": [
+    "hienas",
+    "alpacas"
+   ],
+   "fuentes": [
+    "archivo/contexto_20260913/RutaTeoremas.md.txt"
+   ]
+  },
+  {
+   "id": "O09",
+   "fecha": "9 ago.",
+   "tipo": "Con Opus",
+   "titulo": "Volver a mirar el valor",
+   "idea": "No mirar sólo diferencias: guardar también la altura del viajero.",
+   "salio": "El espejo entre 3x+1 y 3x−1 mostró que la cuenta de encuentros no distingue los signos. El orden de los números sí ayudó: permitió descartar a quien tiene un socio menor.",
+   "limite": "El espejo habla de una cuenta concreta, no de todo lo que comparten los dos mapas.",
+   "animales": [
+    "raton"
+   ],
+   "fuentes": [
+    "archivo/contexto_20260913/RutaTeoremas.md.txt"
+   ]
+  },
+  {
+   "id": "O10",
+   "fecha": "11 ago.",
+   "tipo": "Prueba de control",
+   "titulo": "Escribir el argumento sin Collatz",
+   "idea": "Escribir el argumento sin nombrar Collatz, para ver si ya suponía lo que quería probar.",
+   "salio": "El modelo sin Collatz daba el mismo efecto. La señal no venía de Collatz.",
+   "limite": "Quedó pendiente la pregunta original.",
+   "animales": [],
+   "fuentes": [
+    "archivo/contexto_20260913/bitacora.md.txt"
+   ]
+  },
+  {
+   "id": "O11",
+   "fecha": "25 sep.",
+   "tipo": "Aporte documental",
+   "titulo": "Volver a la formulación de Gao",
+   "idea": "Leer el artículo original de Gao, que había costado consultar. Omar lo aportó.",
+   "salio": "Se aclaró qué cuenta el reloj y qué pasa con el 1. Con eso se probó la forma literal.",
+   "limite": "La conjetura es de Gao. La prueba no decide una pareja dada.",
+   "animales": [
+    "hienas"
+   ],
+   "pabellon": "secuencias",
+   "fuentes": [
+    "depuracion/gao20260920/ficha_gao_lagarias.md"
+   ]
+  },
+  {
+   "id": "O12",
+   "fecha": "28 sep.",
+   "tipo": "Estrategia",
+   "titulo": "Cerrar un cerco por varios lados",
+   "idea": "Pedir una segunda opinión y cercar el primer cruce por varios lados a la vez.",
+   "salio": "Las Ocelotas encontraron un intervalo para ese cruce que vale para números de cualquier tamaño.",
+   "limite": "Acota cuándo ocurre el cruce, suponiendo que ocurra.",
+   "animales": [
+    "ocelotas"
+   ],
+   "fuentes": [
+    "depuracion/transversal20260927/SEGUNDA_OPINION_20260928.md"
+   ]
+  },
+  {
+   "id": "O13",
+   "fecha": "4 oct.",
+   "tipo": "Propuesta",
+   "titulo": "La Casa",
+   "idea": "Suponer que alguien nunca baja y hacer inventario de lo que necesitaría para vivir así.",
+   "salio": "Collatz quedó partido en dos tareas: que no haya otros ciclos y que el coeficiente de cada número caiga alguna vez por debajo de 1.",
+   "limite": "Son dos tareas distintas y hacen falta las dos.",
+   "animales": [
+    "corzas"
+   ],
+   "fuentes": [
+    "depuracion/casa20261004/LEEME.md"
+   ]
+  },
+  {
+   "id": "O14",
+   "fecha": "4 y 6 oct.",
+   "tipo": "Objeción",
+   "titulo": "La racha 25 y la vuelta completa",
+   "idea": "Si después de 24 rachas hacen falta 25 y luego 26, ¿qué impide volver al principio?",
+   "salio": "La objeción separó «probar un caso más» de «estudiar el camino entero». Ese mismo mes salió una condición sobre el camino completo.",
+   "limite": "Subir el límite prueba casos nuevos, pero no los prueba todos.",
+   "animales": [
+    "ocelotas",
+    "corzas"
+   ],
+   "fuentes": [
+    "depuracion/casa20261004/LEEME.md"
+   ]
+  },
+  {
+   "id": "O15",
+   "fecha": "6 oct.",
+   "tipo": "Propuesta",
+   "titulo": "Hacer chocar propiedades",
+   "idea": "Ir añadiendo rasgos al retrato del fugitivo hasta que dos no puedan convivir.",
+   "salio": "Quedó excluido el que no repite y cuyo multiplicador vuelve una y otra vez a una zona acotada.",
+   "limite": "Uno con multiplicador que se va a infinito sigue siendo posible. Falta un choque más.",
+   "animales": [
+    "corzas",
+    "perdices"
+   ],
+   "fuentes": [
+    "depuracion/casa20261004/LEEME.md"
+   ]
+  },
+  {
+   "id": "O16",
+   "fecha": "12 oct.",
+   "tipo": "Ruta acordada",
+   "titulo": "Guardar la semilla en la salida",
+   "idea": "Concentrarse en una cota para el número de partida que no use la hora que se quiere adivinar.",
+   "salio": "Las Perdices aislaron los casos con pocos cambios y la prueba más dura: las palabras hechas con 1 y 110.",
+   "limite": "La receta para pocos cambios no llega a cualquier cantidad de cambios.",
+   "animales": [
+    "perdices"
+   ],
+   "fuentes": [
+    "depuracion/coherencia20260913/RUTA_339_20261012.md"
+   ]
+  },
+  {
+   "id": "O17",
+   "fecha": "16 oct.",
+   "tipo": "Aporte documental",
+   "titulo": "Comprobar la constante de Rhin",
+   "idea": "Localizar el artículo de Rhin para no inventar una constante.",
+   "salio": "Se fijó el exponente correcto, 13,3, y su condición. Con esa cota como hipótesis, el pronóstico se formalizó hasta 83 rachas.",
+   "limite": "La cota de Rhin entra como dato externo. Aquí no se vuelve a probar.",
+   "animales": [
+    "ocelotas"
+   ],
+   "fuentes": [
+    "depuracion/cst20260930/RHIN_LEAN.md"
+   ]
+  },
+  {
+   "id": "O18",
+   "fecha": "25 y 26 oct.",
+   "tipo": "Petición de contraste",
+   "titulo": "Reabrir Perdices después del balance",
+   "idea": "Reabrir la vía de las Perdices y ver si sus recargas daban la condición que faltaba.",
+   "salio": "No la dieron. Se distinguió que una serie converja de que venga de un número entero.",
+   "limite": "La vía sigue sin excluir a todos los fugitivos.",
+   "animales": [
+    "perdices"
+   ],
+   "fuentes": [
+    "depuracion/balance20261025/BALANCE.md"
+   ]
+  },
+  {
+   "id": "O19",
+   "fecha": "22 nov.",
+   "tipo": "Petición",
+   "titulo": "Mirar una idea de otra disciplina",
+   "idea": "Mirar una idea de otra disciplina, a partir de una lectura sobre Riemann.",
+   "salio": "Se estudió un modelo con polinomios y aparecieron marcas que conservan tres divisibilidades.",
+   "limite": "No se adoptó ninguna hipótesis sobre Riemann.",
+   "animales": [
+    "perdices"
+   ],
+   "fuentes": [
+    "depuracion/exploracionriemann20261122/EXPLORACION.md"
+   ]
+  },
+  {
+   "id": "O20",
+   "fecha": "11–12 dic.",
+   "tipo": "Propuesta",
+   "titulo": "La copa de un árbol infinito",
+   "idea": "Fijarse en lo que se conserva cuando dos ramas se unen. Omar llamó copa al mapa de esos encuentros.",
+   "salio": "Nació la **igualdad identitaria**: dos números son iguales si sus caminos se tocan, aunque sea a otra hora. Desde ahí comparten el futuro.",
+   "limite": "Que dos ramas se junten no dice si llegan a 1.",
+   "animales": [
+    "raton"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O21",
+   "fecha": "12 dic.",
+   "tipo": "Pregunta",
+   "titulo": "El alcance de la igualdad",
+   "idea": "¿Encontrar la igualdad identitaria sería ya resolver Collatz?",
+   "salio": "Lo sería probar que **cada** número mayor que 1 es igual a uno menor. Esa frase equivale a la conjetura.",
+   "limite": "La palabra «cada» no se puede quitar.",
+   "animales": [
+    "raton"
+   ],
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O22",
+   "fecha": "12 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Un umbral X",
+   "idea": "Buscar un tamaño X a partir del cual ya no aparezca nada nuevo.",
+   "salio": "Cada viajero se reconoce con una vista finita. Pero antes de reconocerlo pueden aparecer infinitas copias suyas.",
+   "limite": "Reconocer a uno no da una lista acotada con todos.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "FASE_2_RATON_CON_COLLATZ.md"
+   ]
+  },
+  {
+   "id": "O23",
+   "fecha": "12 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Una base X de familias",
+   "idea": "Que la referencia no sea un número, sino una colección de familias.",
+   "salio": "Primero fueron 96 familias, r + 96k. De ahí se pasó a las 589824.",
+   "limite": "Que las familias cubran todos los números no significa que los de una misma familia estén conectados.",
+   "animales": [
+    "raton",
+    "zorro"
+   ],
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O24",
+   "fecha": "12 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Las V y la línea que las une",
+   "idea": "Localizar dónde entran dos ramas distintas y pedir de antemano el sitio de la unión.",
+   "salio": "En el mapa C, dos ramas se unen en números de resto 4 módulo 6. Para muchos de ellos se puede elegir el sitio y las dos familias de salida.",
+   "limite": "Se elige a quién sale. Exigir un número concreto cambia la pregunta.",
+   "animales": [
+    "garzas"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O25",
+   "fecha": "12 dic.",
+   "tipo": "Método",
+   "titulo": "Releer los resultados con otra pregunta",
+   "idea": "Releer los resultados viejos con la pregunta nueva.",
+   "salio": "Una sola progresión, 589807 + 589824t, tiene representantes de todos los grupos.",
+   "limite": "Tocar todos los grupos no los une.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O26",
+   "fecha": "12–13 dic.",
+   "tipo": "Pregunta",
+   "titulo": "¿Basta con abatir el núcleo duro?",
+   "idea": "¿Basta con derrotar a los más duros?",
+   "salio": "Se identificó a los imitadores de −1, −5 y −17.",
+   "limite": "No agotan lo pendiente. Quitarlos no cierra el resto.",
+   "animales": [
+    "camaleonas"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "FASE_2_RATON_CON_COLLATZ.md"
+   ]
+  },
+  {
+   "id": "O27",
+   "fecha": "12–13 dic.",
+   "tipo": "Prueba propuesta",
+   "titulo": "Someter los siete saltos al fuego",
+   "idea": "Poner a prueba un criterio de siete saltos con copias de los ciclos negativos.",
+   "salio": "En trece de las quince fases, ninguno de los siete saltos sirve mientras dura la copia.",
+   "limite": "Descarta un plazo fijo para ese criterio. Las otras dos fases van por otro lado.",
+   "animales": [
+    "camaleonas"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O28",
+   "fecha": "13 dic.",
+   "tipo": "Con Claude",
+   "titulo": "La prueba de Mersenne",
+   "idea": "Mirar la larga subida que sigue a los primeros pasos de 27·2^A − 88.",
+   "salio": "Tras ocho pasos se une al camino de un número de Mersenne, uno menos que una potencia de dos.",
+   "limite": "Une dos familias. No prueba que los Mersenne lleguen a 1.",
+   "animales": [
+    "murcielagas"
+   ],
+   "fuentes": [
+    "depuracion/raton20261212/MENSAJES_DE_OMAR.md"
+   ]
+  },
+  {
+   "id": "O29",
+   "fecha": "13 dic.",
+   "tipo": "Intuición documentada",
+   "titulo": "La altura de la copa puede crecer",
+   "idea": "Dejar que el coste de la prueba dependa del tamaño del número.",
+   "salio": "Así funciona la regla que cerró quince familias: es finita, aunque los pasos crezcan sin tope.",
+   "limite": "Hay que probar que la fecha existe para todos. Pedir una sola por familia es pedir demasiado.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBMuros.md"
+   ]
+  },
+  {
+   "id": "O30",
+   "fecha": "13–18 dic.",
+   "tipo": "Método acordado",
+   "titulo": "El Zorro y los dos ángulos",
+   "idea": "Mirar a la vez la fórmula y la parte de la copa que conecta.",
+   "salio": "En una imitación del −5 el visitante útil cambia a mitad de camino. Aun así, la visita vale para toda la progresión.",
+   "limite": "Mejorar el plazo o el testigo puede no cerrar nada nuevo.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "FASE_3_EL_ZORRO_DE_3_COLLATZ.md"
+   ]
+  },
+  {
+   "id": "O31",
+   "fecha": "15 dic.",
+   "tipo": "Método acordado",
+   "titulo": "Tres preguntas en cada paso",
+   "idea": "Tres exigencias en cada paso: que todo hable del mismo número, que la precisión alcance para cerrar y que se diga qué familias quedan ganadas.",
+   "salio": "El modelo a seguir fue el cierre de las quince familias.",
+   "limite": "Ganar la primera casilla de cada padre no es ganar los padres.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "FASE_3_EL_ZORRO_DE_3_COLLATZ.md"
+   ]
+  },
+  {
+   "id": "O32",
+   "fecha": "Fase 3",
+   "tipo": "Con Claude",
+   "titulo": "Sumar los dos ángulos",
+   "idea": "Sumar dos coberturas, a ver si juntas pasan de 1.",
+   "salio": "La cuenta exacta es F + C = 1 + solape − hueco. En un tablero una suma de 1 lo cubría todo, y en otro 5/4 dejaba un hueco.",
+   "limite": "La suma sola no basta: importa cuánto se pisan.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "FASE_3_EL_ZORRO_DE_3_COLLATZ.md"
+   ]
+  },
+  {
+   "id": "O33",
+   "fecha": "18 dic.",
+   "tipo": "Propuesta",
+   "titulo": "El salón y sus tres horas",
+   "idea": "El salón de baile: mirar a todos desde la primera canción, también a los que se sientan pronto.",
+   "salio": "En dos vecinos de 2472 cifras se anotaron tres horas: cuándo baja cada uno, cuándo se juntan y cuándo llegan a 1.",
+   "limite": "Es un ejemplo. Quedarse sólo con los que aguantan cambia la población.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "depuracion/zorro20261213/cruce20261218/SALON.md"
+   ]
+  },
+  {
+   "id": "O34",
+   "fecha": "18–21 dic.",
+   "tipo": "Método",
+   "titulo": "Seis niveles de abstracción",
+   "idea": "Subir de una pareja a un padre, a todos los padres, a los números con signo y a otros mapas, y volver siempre al mismo caso.",
+   "salio": "La fase 4 dejó 365 fichas y el límite de los plazos por casilla.",
+   "limite": "Lo que funciona en otro nivel necesita un camino de vuelta.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "FASE_4_NIVELES_DE_ABSTRACCION.md"
+   ]
+  },
+  {
+   "id": "O35",
+   "fecha": "18–21 dic.",
+   "tipo": "Método",
+   "titulo": "La caja de cambios",
+   "idea": "Una caja de cambios: explorar, controlar, leer o formalizar según lo que falte.",
+   "salio": "En las primeras veinte entradas salieron cuatro avances, cuatro obstáculos y doce controles. Se empezó a ver también lo que no salía.",
+   "limite": "La muestra no demuestra que se rinda más así.",
+   "animales": [],
+   "fuentes": [
+    "FASE_4_NIVELES_DE_ABSTRACCION.md"
+   ]
+  },
+  {
+   "id": "O36",
+   "fecha": "20–21 dic.",
+   "tipo": "Pregunta",
+   "titulo": "Las capas que se conservan",
+   "idea": "Al doblar la precisión, seguir la rama donde vive el mismo viajero.",
+   "salio": "Una rama es un número de verdad justo cuando sus cifras nuevas acaban siendo todas cero.",
+   "limite": "Hay ramas infinitas que no son ningún número positivo.",
+   "animales": [
+    "zorro",
+    "camaleonas"
+   ],
+   "fuentes": [
+    "fase5.md"
+   ]
+  },
+  {
+   "id": "O37",
+   "fecha": "21 dic.",
+   "tipo": "Experimento mental",
+   "titulo": "La carretera de los nueves",
+   "idea": "Una carretera de nueves: suponer que la cobertura mejora siempre y ver qué pasaría si Collatz fuera falso.",
+   "salio": "Se pueden tener tantos nueves como se quiera. Con casillas de tamaño fijo, un hueco menor que una casilla obliga a cubrirlo todo.",
+   "limite": "Si las casillas se achican, siempre puede quedar una.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "fase5.md"
+   ]
+  },
+  {
+   "id": "O38",
+   "fecha": "21 dic.",
+   "tipo": "Pregunta",
+   "titulo": "Entre un nueve y el siguiente",
+   "idea": "¿Cada nueve que se gana señala una V nueva?",
+   "salio": "Entre un avance y el siguiente se pueden elegir filas de encuentros emparejados.",
+   "limite": "El porcentaje, por sí solo, no dice qué V es.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "fase5.md"
+   ]
+  },
+  {
+   "id": "O39",
+   "fecha": "21 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Dos V lejanas",
+   "idea": "Buscar igualdad entre dos V muy alejadas.",
+   "salio": "Lejos dentro de un mismo grupo es fácil: si v es una V, 4v también lo es y vuelve a v en dos pasos de C.",
+   "limite": "Lo difícil es unir los grupos que otro elija.",
+   "animales": [
+    "garzas"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "fase5.md"
+   ]
+  },
+  {
+   "id": "O40",
+   "fecha": "21 dic.",
+   "tipo": "Propuesta",
+   "titulo": "El árbol de las preguntas",
+   "idea": "Dibujar el árbol de las preguntas: dónde se bifurcó el trabajo y dónde volvió una idea.",
+   "salio": "Salió un mapa que separa las dependencias reales de los parecidos.",
+   "limite": "Que dos temas se parezcan no hace que uno pruebe al otro.",
+   "animales": [],
+   "pabellon": "historia",
+   "fuentes": [
+    "MapaDeAportacionesEInvestigaciones.md"
+   ]
+  },
+  {
+   "id": "O41",
+   "fecha": "21 dic.",
+   "tipo": "Pregunta",
+   "titulo": "El primer nombre que queda",
+   "idea": "Si alguien sobrevive al final de la carretera, ¿se queda ahí para siempre?",
+   "salio": "El 27 fue el primer pendiente durante seis niveles. En el nivel 13 le tocó al 447.",
+   "limite": "Una espera larga no demuestra que sea eterna.",
+   "animales": [
+    "avocetas"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBMinimo.md"
+   ]
+  },
+  {
+   "id": "O42",
+   "fecha": "21 y 22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Comparar todos los muros",
+   "idea": "Comparar todos los muros desde julio, por si son el mismo.",
+   "salio": "Se reunieron 28 episodios. Siete maneras de buscar acaban señalando el mismo primer fallo.",
+   "limite": "Algunas vías estudiaban otras cosas y no entran en esa comparación.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "historia",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBMuros.md"
+   ]
+  },
+  {
+   "id": "O43",
+   "fecha": "21 y 22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Tachar como en una fracción",
+   "idea": "Tachar como en una fracción: cancelar una familia si su respuesta se puede pasar a otra.",
+   "salio": "Una parte del padre 327679 se encuentra siempre con miembros menores del padre 34459.",
+   "limite": "Tachar en una lista no cubre a los que quedaron fuera de ella.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBListaLibre.md"
+   ]
+  },
+  {
+   "id": "O44",
+   "fecha": "22 dic.",
+   "tipo": "Exigencia",
+   "titulo": "Una red que no deje a nadie fuera",
+   "idea": "Una red que no pierda a nadie.",
+   "salio": "Con enlaces de 45 pasos por lado se recupera toda la igualdad entre viajeros.",
+   "limite": "Cada enlace es corto. Cuántos hacen falta, no se sabe de antemano.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBTandas20261222.md"
+   ]
+  },
+  {
+   "id": "O45",
+   "fecha": "22 dic.",
+   "tipo": "Principio",
+   "titulo": "Que la reducción traiga su comprobación",
+   "idea": "Que la reducción traiga su propia comprobación: pasar de lo infinito a lo finito y saber volver.",
+   "salio": "Para un radio dado la lista es finita. Y para un número fijo de reglas hay una decisión completa.",
+   "limite": "Falta un radio, o un número de reglas, que valga para todos.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBDeLoInfinitoALoFinito.md"
+   ]
+  },
+  {
+   "id": "O46",
+   "fecha": "22 dic.",
+   "tipo": "Pregunta",
+   "titulo": "Agrupar más allá de un padre",
+   "idea": "Buscar una operación que conserve el mapa entero al cambiar de familia.",
+   "salio": "El mapa de los viajeros se copia dentro de cada subfamilia, con sus alturas y sus impares.",
+   "limite": "La copia también copiaría un segundo grupo, si lo hubiera.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "muros",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBCuartoPiso.md"
+   ]
+  },
+  {
+   "id": "O47",
+   "fecha": "22 dic.",
+   "tipo": "Pregunta",
+   "titulo": "Reducir 6800 calendarios",
+   "idea": "Agrupar los 6800 padres sin perder ningún sí ni ningún no.",
+   "salio": "Para una pregunta concreta sobre plazos y pesos, los 6800 se comportan de sólo seis maneras.",
+   "limite": "Son seis respuestas a esa pregunta, no seis grupos de Collatz.",
+   "animales": [
+    "zorro"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBSeisCalendarios.md"
+   ]
+  },
+  {
+   "id": "O48",
+   "fecha": "22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Imponer el bucle primero",
+   "idea": "Dar por repetido un bucle antes de medirlo y deducir qué exige.",
+   "salio": "Se decide si un dibujo dado puede repetirse para siempre. Como mucho hay un punto de partida que lo haga.",
+   "limite": "Hay infinitos dibujos, y caminos que no repiten ninguno.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBBuclesDeUves.md"
+   ]
+  },
+  {
+   "id": "O49",
+   "fecha": "22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Mezclar patrones",
+   "idea": "Mezclar patrones y ver si la mezcla obliga a subir o a bajar.",
+   "salio": "Un mismo tramo admite dos finales de 801 pasos, uno con 80 impares y otro con 628.",
+   "limite": "El comienzo no decide hacia dónde va el resto.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBMezclaDeUves.md"
+   ]
+  },
+  {
+   "id": "O50",
+   "fecha": "22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Conservar los enlaces en orden",
+   "idea": "Pasar del dibujo que vuelve a una repetición dentro de un mismo camino, con su orden real.",
+   "salio": "Se describió con exactitud cómo tendrían que reaparecer los tramos en un número que escapara.",
+   "limite": "Reaparecer no es repetirse seguido para siempre.",
+   "animales": [
+    "corzas"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBCircuitosSinSaltos.md"
+   ]
+  },
+  {
+   "id": "O51",
+   "fecha": "22 dic.",
+   "tipo": "Propuesta",
+   "titulo": "Triangular tres ramas",
+   "idea": "Triangular: comparar a la vez varias ramas por las cifras que dejan sus V.",
+   "salio": "Con suficientes cifras, el dibujo reconoce todas las coincidencias de una ventana.",
+   "limite": "Reconoce las que ocurren ahí. No promete una cita futura.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "pisos",
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBTriangulacion.md"
+   ]
+  },
+  {
+   "id": "O52",
+   "fecha": "22–23 dic.",
+   "tipo": "Pregunta",
+   "titulo": "Reconocer al mismo viajero por dos caminos",
+   "idea": "Reconocer al mismo viajero por dos caminos: el menor por tamaño y el elegido por su multiplicador.",
+   "salio": "En un grupo que no repitiera valores, las dos listas compartirían números tan altos como se quiera.",
+   "limite": "Habla de un grupo hipotético.",
+   "animales": [
+    "corzas"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBMismoNombre.md"
+   ]
+  },
+  {
+   "id": "O53",
+   "fecha": "23 dic.",
+   "tipo": "Intuición",
+   "titulo": "Que las excepciones se repitan",
+   "idea": "Pedir que las excepciones se repitan, para tratarlas juntas.",
+   "salio": "Si Collatz fallara, habría una cadena de fallos con bloques de instrucciones que reaparecen.",
+   "limite": "Repetir instrucciones no es volver al mismo número.",
+   "animales": [
+    "avocetas"
+   ],
+   "fuentes": []
+  },
+  {
+   "id": "O54",
+   "fecha": "23 dic.",
+   "tipo": "Objetivo",
+   "titulo": "Amarrar cuatro ramas",
+   "idea": "Amarrar cuatro ramas: en cada tramo de longitud fija, dos parejas que se encuentren de verdad.",
+   "salio": "Las dos parejas se pudieron cambiar por una, la de las dos ramas altas a la misma altura.",
+   "limite": "La hora aún depende del nivel. Comprobar uno no prueba el siguiente.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "historia",
+   "fuentes": []
+  },
+  {
+   "id": "O55",
+   "fecha": "23 y 24 dic.",
+   "tipo": "Petición",
+   "titulo": "Mapas tan grandes como permitiera el equipo",
+   "idea": "Hacer los mapas tan grandes como permitiera el ordenador.",
+   "salio": "Se contaron 231582132260 columnas en 59 tableros.",
+   "limite": "Es una cuenta con repeticiones y finita. No se extiende al infinito.",
+   "animales": [
+    "avocetas"
+   ],
+   "fuentes": []
+  },
+  {
+   "id": "O56",
+   "fecha": "23 y 24 dic.",
+   "tipo": "Petición",
+   "titulo": "Otras maneras de volver finito el infinito",
+   "idea": "Comparar otras maneras de volver finito lo infinito.",
+   "salio": "Se ordenaron restos, palomar, compacidad y lectores de memoria finita según lo que cada uno conserva.",
+   "limite": "Un teorema puede decir «es finito» sin decir cuánto.",
+   "animales": [
+    "avocetas"
+   ],
+   "fuentes": []
+  },
+  {
+   "id": "O57",
+   "fecha": "23 y 24 dic.",
+   "tipo": "Diseño",
+   "titulo": "Quince métodos en un mismo mapa",
+   "idea": "Poner quince métodos sobre los mismos casos, en vez de comparar resúmenes.",
+   "salio": "Salieron 64 cruces. La red ganó al socio directo en 550 casos de una muestra y en 13 de otra.",
+   "limite": "Ningún padre ganó en las dos.",
+   "animales": [
+    "zorro"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/CodexBAtaqueMultiple.md"
+   ]
+  },
+  {
+   "id": "O58",
+   "fecha": "23 y 24 dic.",
+   "tipo": "Ingeniería",
+   "titulo": "Guardar los cruces junto a las afirmaciones",
+   "idea": "Guardar los cruces junto a las afirmaciones, con su nombre propio.",
+   "salio": "Quedaron 381819 observaciones de 75072 casos.",
+   "limite": "Muchas filas no son muchos teoremas.",
+   "animales": [],
+   "fuentes": []
+  },
+  {
+   "id": "O59",
+   "fecha": "24 dic.",
+   "tipo": "Pregunta crítica",
+   "titulo": "¿Hasta dónde llegó cada ataque?",
+   "idea": "¿Hasta dónde llegó cada ataque?",
+   "salio": "Se vio que no hay una sola escala: un porcentaje, una equivalencia y una cota óptima miden cosas distintas.",
+   "limite": "Por eso no se pueden poner en un ranking.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "historia",
+   "fuentes": []
+  },
+  {
+   "id": "O60",
+   "fecha": "24 y 25 dic.",
+   "tipo": "Síntesis",
+   "titulo": "¿Es el infinito el mismo muro?",
+   "idea": "¿Es el infinito el mismo muro en todos los ataques?",
+   "salio": "Siete procedimientos comparten el primer fallo. En ellos el salto difícil es el mismo: pasar de un plazo a cada número.",
+   "limite": "No prueba que un camino finito sea imposible.",
+   "animales": [
+    "avocetas"
+   ],
+   "pabellon": "historia",
+   "fuentes": []
+  }
+ ]
+}

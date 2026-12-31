@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif">
+<title>La casa de la igualdad identitaria</title>
+<rect x="1" y="1" width="898" height="424" rx="18" fill="#ffffff" stroke="#d9d4c7" stroke-width="2"/>
+<text x="40" y="44" font-size="22" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">La casa de la igualdad identitaria</text>
+<path d="M110 176 L450 70 L790 176 Z" fill="#f3e6f5" stroke="#d9d4c7" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="450" y="132" font-size="17" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Todos los números son iguales a 1</text>
+<text x="450" y="156" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">es la conjetura, y sigue abierta</text>
+<rect x="140" y="182" width="620" height="68" rx="8" fill="#e4e9f7" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="160" y="224" font-size="24" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">3</text>
+<text x="200" y="212" font-size="17" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">El mapa</text>
+<text x="200" y="234" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Cada encuentro tiene dos coordenadas: pasos e impares.</text>
+<rect x="140" y="256" width="620" height="68" rx="8" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="160" y="298" font-size="24" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">2</text>
+<text x="200" y="286" font-size="17" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">Las uves</text>
+<text x="200" y="308" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Con enlaces de 45 pasos por lado aparece toda la relación.</text>
+<rect x="140" y="330" width="620" height="68" rx="8" fill="#fdf0cf" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="160" y="372" font-size="24" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">1</text>
+<text x="200" y="360" font-size="17" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">Los números</text>
+<text x="200" y="382" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Dos números son iguales si sus caminos se tocan.</text>
+</svg>

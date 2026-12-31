@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="900" height="356" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif">
+<title>The eight walls</title>
+<rect x="1" y="1" width="898" height="354" rx="18" fill="#ffffff" stroke="#d9d4c7" stroke-width="2"/>
+<text x="40" y="44" font-size="22" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">The eight walls</text>
+<text x="40" y="70" font-size="15" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Each brick is a method and the place where it stopped.</text>
+<rect x="40" y="92" width="266" height="64" rx="8" fill="#fbe3dc" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="54" y="119" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">1</text>
+<text x="54" y="142" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Ghosts</text>
+<rect x="316" y="92" width="266" height="64" rx="8" fill="#fbe3dc" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="330" y="119" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">2</text>
+<text x="330" y="142" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Deadlines</text>
+<rect x="592" y="92" width="268" height="64" rx="8" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="606" y="119" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">3</text>
+<text x="606" y="142" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Seventeen steps and a table</text>
+<rect x="40" y="166" width="200" height="64" rx="8" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="54" y="193" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">4</text>
+<text x="54" y="216" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">The common point</text>
+<rect x="250" y="166" width="400" height="64" rx="8" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="264" y="193" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">5</text>
+<text x="264" y="216" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Forty-four steps</text>
+<rect x="660" y="166" width="200" height="64" rx="8" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="674" y="193" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">6</text>
+<text x="674" y="216" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Ten crossings</text>
+<rect x="40" y="240" width="330" height="64" rx="8" fill="#f3e6f5" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="54" y="267" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">7</text>
+<text x="54" y="290" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Copies</text>
+<rect x="380" y="240" width="480" height="64" rx="8" fill="#f3e6f5" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="394" y="267" font-size="18" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">8</text>
+<text x="394" y="290" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">Clocks</text>
+<text x="40" y="336" font-size="13" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Top left, the two walls known before. Bottom row, the two about a hypothetical second class.</text>
+</svg>

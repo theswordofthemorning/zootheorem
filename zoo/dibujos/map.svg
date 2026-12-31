@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1054" width="1000" height="1054" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif">
+<title>Map of the zoo with its eight rooms and one picture per animal</title>
+<rect x="1" y="1" width="998" height="1052" rx="18" fill="#ffffff" stroke="#d9d4c7" stroke-width="2"/>
+<text x="32" y="48" font-size="30" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">The Collatz zoo</text>
+<text x="32" y="74" font-size="16" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">78 animals in eight rooms. Follow the arrows.</text>
+<text x="968" y="48" font-size="16" fill="#5c5c5c" font-weight="400" text-anchor="end" font-style="italic">The Collatz conjecture remains open.</text>
+<rect x="30" y="96" width="230" height="236" rx="16" fill="#e3f1dc" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/1-el-arbol.md"/>
+<text x="46" y="126" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">1 · The tree</text>
+<text x="46" y="148" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Where everything is,</text>
+<text x="46" y="166" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">and the idea behind it.</text>
+<text x="145" y="264" font-size="82" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">🌳</text>
+<text x="145" y="294" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">589824 families</text>
+<text x="145" y="314" font-size="15" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">6800 open parents</text>
+<rect x="300" y="96" width="670" height="236" rx="16" fill="#fdf0cf" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/2-la-granja.md"/>
+<text x="316" y="126" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">2 · The farm</text>
+<text x="316" y="148" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Two neighbours go for a walk. Do they meet?</text>
+<rect x="314" y="162" width="210" height="158" rx="12" fill="#ffffff" fill-opacity=".72"/>
+<text x="326" y="184" font-size="15" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">The merging yard</text>
+<text x="323" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ciervas.md"><title>Ciervas</title>🦌</text>
+<text x="355.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/conejas.md"><title>Conejas</title>🐇</text>
+<text x="388" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/yeguas.md"><title>Yeguas</title>🐎</text>
+<text x="420.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/comadrejas.md"><title>Comadrejas</title>🦡</text>
+<text x="453" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/perras.md"><title>Perras</title>🐕</text>
+<text x="485.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/gatas.md"><title>Gatas</title>🐈</text>
+<text x="323" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/jirafas.md"><title>Jirafas</title>🦒</text>
+<text x="355.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/chanchitos.md"><title>3 Chanchitos</title>🐷</text>
+<text x="388" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/komodo.md"><title>Komodo 3</title>🦎</text>
+<text x="420.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/panteras.md"><title>Panteras</title>🐆</text>
+<text x="453" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/vacas.md"><title>Vacas</title>🐄</text>
+<text x="485.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/osas.md"><title>Osas</title>🐻</text>
+<text x="323" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ardillas.md"><title>Ardillas</title>🐿️</text>
+<text x="355.5" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/nutrias.md"><title>Nutrias</title>🦦</text>
+<text x="388" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/garzas.md"><title>Garzas</title>🪿</text>
+<text x="420.5" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/libelulas.md"><title>Libélulas</title>🪰</text>
+<rect x="530" y="162" width="210" height="158" rx="12" fill="#ffffff" fill-opacity=".72"/>
+<text x="542" y="184" font-size="15" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">The chain</text>
+<text x="539" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/leonas.md"><title>Leonas</title>🦁</text>
+<text x="571.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/tigresas.md"><title>Tigresas</title>🐯</text>
+<text x="604" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/aranas.md"><title>Arañas</title>🕷️</text>
+<text x="636.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/moscas.md"><title>Moscas</title>🪰</text>
+<text x="669" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/palomas.md"><title>Palomas</title>🕊️</text>
+<text x="701.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/hormigas.md"><title>Hormigas</title>🐜</text>
+<text x="539" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/abejas.md"><title>Abejas</title>🐝</text>
+<text x="571.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/halconas.md"><title>Halconas</title>🦅</text>
+<text x="604" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/golondrinas.md"><title>Golondrinas</title>🪽</text>
+<text x="636.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/aguilas.md"><title>Águilas</title>🦅</text>
+<text x="669" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/lechuzas.md"><title>Lechuzas</title>🦉</text>
+<text x="701.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/liebres.md"><title>Liebres</title>🐇</text>
+<text x="539" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/urracas.md"><title>Urracas</title>🐦‍⬛</text>
+<text x="571.5" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/cabras.md"><title>Cabras</title>🐐</text>
+<text x="604" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ratas.md"><title>Ratas</title>🐀</text>
+<text x="636.5" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/zorras.md"><title>Zorras</title>🦊</text>
+<text x="669" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/lobas.md"><title>Lobas</title>🐺</text>
+<text x="701.5" y="279" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/pumas.md"><title>Pumas</title>🐈‍⬛</text>
+<text x="539" y="311.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/langostas.md"><title>Langostas</title>🦞</text>
+<text x="571.5" y="311.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ovejas.md"><title>Ovejas</title>🐑</text>
+<rect x="746" y="162" width="210" height="158" rx="12" fill="#ffffff" fill-opacity=".72"/>
+<text x="758" y="184" font-size="15" fill="#191919" font-weight="600" text-anchor="start" font-style="normal">The bridges</text>
+<text x="755" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/tortolas.md"><title>Tórtolas</title>🕊️</text>
+<text x="787.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/avispas.md"><title>Avispas</title>🐝</text>
+<text x="820" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/viboras.md"><title>Víboras</title>🐍</text>
+<text x="852.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/loras.md"><title>Loras</title>🦜</text>
+<text x="885" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/suricatas.md"><title>Suricatas</title>🔭</text>
+<text x="917.5" y="214" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/gaviotas.md"><title>Gaviotas</title>🕊️</text>
+<text x="755" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/truchas.md"><title>Truchas</title>🐟</text>
+<text x="787.5" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/grullas.md"><title>Grullas</title>🦩</text>
+<text x="820" y="246.5" font-size="24" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/efimeras.md"><title>Efímeras</title>🪰</text>
+<rect x="680" y="372" width="290" height="152" rx="16" fill="#fbe3dc" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/3-los-vecinos-famosos.md"/>
+<text x="696" y="402" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">3 · The famous neighbours</text>
+<text x="696" y="424" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">The questions of Gao, Garner and Wu.</text>
+<text x="694" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/mangostas.md"><title>Mangostas</title>🦡</text>
+<text x="738" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/gacelas.md"><title>Gacelas</title>🦌</text>
+<text x="782" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/lagartijas.md"><title>Lagartijas</title>🦎</text>
+<text x="826" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/martas.md"><title>Martas</title>🐾</text>
+<text x="870" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/tejonas.md"><title>Tejonas</title>🦡</text>
+<text x="914" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/hienas.md"><title>Hienas</title>🐺</text>
+<text x="694" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/alpacas.md"><title>Alpacas</title>🦙</text>
+<text x="738" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/condoras.md"><title>Cóndoras</title>🦅</text>
+<text x="782" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/cigarras.md"><title>Cigarras</title>🦗</text>
+<text x="826" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/pinguinas.md"><title>Pingüinas</title>🐧</text>
+<text x="870" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/flamencas.md"><title>Flamencas</title>🦩</text>
+<text x="914" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/luciernagas.md"><title>Luciérnagas</title>🪲</text>
+<rect x="355" y="372" width="290" height="152" rx="16" fill="#e4e9f7" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/4-la-casa.md"/>
+<text x="371" y="402" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">4 · The House</text>
+<text x="371" y="424" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">What if someone never came down?</text>
+<text x="369" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/perdices.md"><title>Perdices</title>🐦</text>
+<text x="413" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/jinetas.md"><title>Jinetas</title>🐱</text>
+<text x="457" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/corzas.md"><title>Corzas</title>🦌</text>
+<text x="501" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/chinchillas.md"><title>Chinchillas</title>🐭</text>
+<text x="545" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ocelotas.md"><title>Ocelotas</title>🐆</text>
+<text x="589" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/pandas.md"><title>Pandas</title>🐼</text>
+<text x="369" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/marmotas.md"><title>Marmotas</title>🐹</text>
+<text x="413" y="510" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/vicunas.md"><title>Vicuñas</title>🦙</text>
+<rect x="30" y="372" width="290" height="152" rx="16" fill="#f3e6f5" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/5-el-raton-y-el-zorro.md"/>
+<text x="46" y="402" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">5 · The Mouse and the Fox</text>
+<text x="46" y="424" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">It is enough to meet someone smaller.</text>
+<text x="44" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/raton.md"><title>Ratón</title>🐭</text>
+<text x="88" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/zorro.md"><title>El Zorro de 3 Collatz</title>🦊</text>
+<text x="132" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/camaleonas.md"><title>Camaleonas</title>🦎</text>
+<text x="176" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/tritonas.md"><title>Tritonas</title>🧜</text>
+<text x="220" y="466" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/murcielagas.md"><title>Murciélagas</title>🦇</text>
+<rect x="30" y="564" width="290" height="128" rx="16" fill="#dff1ee" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/6-la-cartografia.md"/>
+<text x="46" y="594" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">6 · The map room</text>
+<text x="46" y="616" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Drawing the 6800 parents.</text>
+<text x="44" y="658" font-size="32" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/avocetas.md"><title>Avocetas</title>🪶</text>
+<rect x="355" y="564" width="290" height="128" rx="16" fill="#dce9f3" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/7-el-foso.md"/>
+<text x="371" y="594" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">7 · The moat</text>
+<text x="371" y="616" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">What failed, and what it taught.</text>
+<text x="369" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/cebras.md"><title>Cebras</title>🦓</text>
+<text x="406.714" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/queltehues.md"><title>Queltehues</title>🐦</text>
+<text x="444.429" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/castoras.md"><title>Castoras</title>🦫</text>
+<text x="482.143" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/erizas.md"><title>Erizas</title>🦔</text>
+<text x="519.857" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/piranas.md"><title>Pirañas</title>🐟</text>
+<text x="557.571" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/ballenas.md"><title>Ballenas</title>🐋</text>
+<text x="595.286" y="658" font-size="28" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="fichas/tortugas.md"><title>Tortugas</title>🐢</text>
+<rect x="680" y="564" width="290" height="128" rx="16" fill="#ececec" stroke="#d9d4c7" stroke-width="1.5" data-ir="salas/8-sala-cerrada.md"/>
+<text x="696" y="594" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">8 · Closed room</text>
+<text x="696" y="616" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Opens when there is a paper.</text>
+<text x="825" y="668" font-size="36" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">🚧</text>
+<text x="280" y="220" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">→</text>
+<text x="825" y="360" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">↓</text>
+<text x="662" y="454" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">←</text>
+<text x="337" y="454" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">←</text>
+<text x="175" y="552" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">↓</text>
+<text x="337" y="634" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">→</text>
+<text x="662" y="634" font-size="24" fill="#8a7f66" font-weight="700" text-anchor="middle" font-style="normal">→</text>
+<text x="32" y="738" font-size="20" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">The pavilions</text>
+<rect x="30" y="754" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/biblioteca.md"/>
+<text x="119.2" y="794" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/biblioteca.md">📚</text>
+<text x="119.2" y="822" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Library</text>
+<rect x="220.4" y="754" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/secuencias.md"/>
+<text x="309.6" y="794" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/secuencias.md">🔢</text>
+<text x="309.6" y="822" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Sequences</text>
+<rect x="410.8" y="754" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/muros.md"/>
+<text x="500" y="794" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/muros.md">🧱</text>
+<text x="500" y="822" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Eight walls</text>
+<rect x="601.2" y="754" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/pisos.md"/>
+<text x="690.4" y="794" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/pisos.md">🏠</text>
+<text x="690.4" y="822" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Three floors</text>
+<rect x="791.6" y="754" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/historia.md"/>
+<text x="880.8" y="794" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/historia.md">📅</text>
+<text x="880.8" y="822" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Calendar</text>
+<rect x="30" y="850" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/ideas.md"/>
+<text x="119.2" y="890" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/ideas.md">💡</text>
+<text x="119.2" y="918" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Sixty ideas</text>
+<rect x="220.4" y="850" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/fases.md"/>
+<text x="309.6" y="890" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/fases.md">🛤️</text>
+<text x="309.6" y="918" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Five phases</text>
+<rect x="410.8" y="850" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/lean.md"/>
+<text x="500" y="890" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/lean.md">🔬</text>
+<text x="500" y="918" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Lean</text>
+<rect x="601.2" y="850" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/visitantes.md"/>
+<text x="690.4" y="890" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/visitantes.md">🤝</text>
+<text x="690.4" y="918" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Visitors</text>
+<rect x="791.6" y="850" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/constantes.md"/>
+<text x="880.8" y="890" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/constantes.md">⚖️</text>
+<text x="880.8" y="918" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Constants</text>
+<rect x="30" y="946" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/metodo.md"/>
+<text x="119.2" y="986" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/metodo.md">🧭</text>
+<text x="119.2" y="1014" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Method</text>
+<rect x="220.4" y="946" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/herramientas.md"/>
+<text x="309.6" y="986" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/herramientas.md">🧰</text>
+<text x="309.6" y="1014" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Toolbox</text>
+<rect x="410.8" y="946" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/senderos.md"/>
+<text x="500" y="986" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/senderos.md">🥾</text>
+<text x="500" y="1014" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Trails</text>
+<rect x="601.2" y="946" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/archivo.md"/>
+<text x="690.4" y="986" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/archivo.md">🗄️</text>
+<text x="690.4" y="1014" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Archive</text>
+<rect x="791.6" y="946" width="178.4" height="84" rx="14" fill="#f6f1e6" stroke="#d9d4c7" stroke-width="1.5" data-ir="pabellones/abiertas.md"/>
+<text x="880.8" y="986" font-size="30" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" data-ir="pabellones/abiertas.md">🚪</text>
+<text x="880.8" y="1014" font-size="14" fill="#191919" font-weight="600" text-anchor="middle" font-style="normal">Open doors</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="900" height="306" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif">
+<title>From infinitely many numbers to 6800 pending families</title>
+<rect x="1" y="1" width="898" height="304" rx="18" fill="#ffffff" stroke="#d9d4c7" stroke-width="2"/>
+<text x="40" y="44" font-size="22" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">From infinitely many numbers to 6800 pending families</text>
+<text x="40" y="70" font-size="15" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">The positive integers, split into 589824 families by their remainder</text>
+<rect x="40" y="92" width="809.53" height="28" rx="4" fill="#257de0"/>
+<rect x="851.53" y="92" width="8.47" height="28" rx="3" fill="#f47230"/>
+<text x="40" y="142" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">583009 families closed by the Mouse’s table (98.84457%)</text>
+<text x="860" y="142" font-size="15" fill="#191919" font-weight="400" text-anchor="end" font-style="normal">6815 without a rule</text>
+<path d="M851.53 150 L40 200 H860 V150 Z" fill="#f47230" fill-opacity=".10"/>
+<text x="848" y="188" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="end" font-style="normal">Those 6815, up close</text>
+<rect x="40" y="204" width="1.80" height="28" fill="#257de0"/>
+<rect x="43.80" y="204" width="816.20" height="28" rx="4" fill="#f47230"/>
+<text x="40" y="254" font-size="15" fill="#191919" font-weight="400" text-anchor="start" font-style="normal">15 closed in phase 3</text>
+<text x="860" y="254" font-size="15" fill="#191919" font-weight="600" text-anchor="end" font-style="normal">6800 parents, still open</text>
+<text x="40" y="286" font-size="13" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Each parent has infinitely many members. Widths are proportional to the number of families.</text>
+</svg>

@@ -1,0 +1,852 @@
+{
+ "salas": {
+  "arbol": {
+   "archivo": "1-the-tree"
+  },
+  "granja": {
+   "archivo": "2-the-farm",
+   "intro": [
+    "Here we study pairs of neighbouring numbers, n and n+1, that walk at the same time. The question is whether they ever step on the same number at the same step.",
+    "This room is beside the tree of parents, not inside it. Its branches are **residue classes** modulo 2^k: each new bit is one generation."
+   ],
+   "patios": {
+    "fusion": {
+     "nombre": "The merging yard",
+     "intro": "Meetings that can be written down and counted by hand."
+    },
+    "cadena": {
+     "nombre": "The chain",
+     "intro": "The Lionesses sum up any pair in a state (k, c). The other animals in this yard study how that state moves."
+    },
+    "puente": {
+     "nombre": "The bridges",
+     "intro": "Tools from the old route, which tried to pass from a simple model to the real chain. They are still valid in what they say. Its main programme was called **Lurrus** and brought together Trout and Cranes."
+    }
+   }
+  },
+  "vecinos": {
+   "archivo": "3-the-famous-neighbours",
+   "intro": [
+    "Three mathematicians left questions about neighbouring numbers: Garner in 1985, Wu in 1992 and Gao in 1993. This room holds the laboratory's answers.",
+    "The main road is walked in this order: Mongooses, Gazelles, Lizards, Martens, Badgers, Hyenas. Alpacas and Condors branch off from there.",
+    "The Lean proofs are published and await independent human review."
+   ]
+  },
+  "casa": {
+   "archivo": "4-the-house",
+   "intro": [
+    "The House was a proposal of Omar's: suppose that there is a number that never comes down, and take stock of everything it would need to live like that.",
+    "A number could fail in two ways: by escaping without limit, or by going round in a cycle other than 1 → 2 → 1. These animals narrow down both."
+   ]
+  },
+  "raton": {
+   "archivo": "5-the-mouse-and-the-fox",
+   "intro": [
+    "Here lives Omar's **igualdad identitaria** (identity equality): two numbers are equal, in this sense, if their paths ever touch, even if they arrive at different times.",
+    "With it, Collatz can be said in one sentence: every number greater than 1 meets a smaller one. A finite table settles 583009 of 589824 families. After that 6800 were left, the **parents** (*padres*)."
+   ]
+  },
+  "mapa": {
+   "archivo": "6-the-map-room",
+   "intro": [
+    "Phase 5 stopped chasing one parent and set out to draw them all. It found a network of links of at most 45 steps per side, 39 patterns and eight walls.",
+    "All of that can be visited in two pavilions: [the house of three floors](../pabellones/pisos.md) and [the eight walls](../pabellones/muros.md). The animal that stayed to live here is the Avocet."
+   ]
+  },
+  "foso": {
+   "archivo": "7-the-moat",
+   "intro": [
+    "An honest laboratory also keeps its mistakes. These animals defended an idea that fell, wholly or in part.",
+    "Nobody is being punished here. Each card says what broke, what survived and what was learned. Several tools from the moat are still in use."
+   ]
+  },
+  "cerrada": {
+   "archivo": "8-closed-room"
+  }
+ },
+ "animales": {
+  "ciervas": {
+   "dice": "When two different paths join, one step earlier they were always in the same pose: {b, 3b+1}, with b odd. We call that pair the **vortex**.",
+   "exacto": "Map T. If a ≠ b and T(a) = T(b), then {a, b} = {b, 3b+1} with b odd. A class modulo 2^(k+1) is new at level k+1 exactly when n and n+1 meet for the first time at step k+1, through a vortex and with the same number of odd steps.",
+   "arbol": "Residue classes modulo 2^(k+1), outside the tree of parents. It says in which binary generation each meeting is born.",
+   "sellos": [
+    "The vortex lemma, in `lemasdeperras.lean`.",
+    "The full equivalence with the new classes, for k = 3, …, 15."
+   ],
+   "limite": "The equivalence with the new classes was checked in that range. Outside it, what is proved is the vortex lemma."
+  },
+  "conejas": {
+   "dice": "The neighbours 2^j − 2 and 2^j − 1, with j even, always meet. Since there are infinitely many j, new meetings keep being born.",
+   "exacto": "Map T, j ≥ 2 even. The paths of 2^j − 2 and 2^j − 1 meet for the first time after j+2 steps, at (3^j − 1)/4, with j odd steps each.",
+   "arbol": "One residue class modulo 2^(j+2) for each even j: endless offspring, outside the tree of parents.",
+   "sellos": [
+    "The two paths and the value where they end (`conejas.lean`).",
+    "That this meeting is the first one."
+   ],
+   "limite": "It is a constructed family. It does not cover all numbers."
+  },
+  "yeguas": {
+   "dice": "A step is **mixed** if one of the two travellers stands on an even number and the other on an odd one. At each level exactly one class is born that merges with only two mixed steps, and it has a formula.",
+   "exacto": "Map T, k ≥ 3. At level k+1 the only new class with two mixed steps is 2^(k−1) − 2 if k is odd, and 3·2^(k−1) − 2 if k is even.",
+   "arbol": "One residue class per binary generation, always even.",
+   "sellos": [
+    "Uniqueness with two mixed steps, and with four mixed steps when n is odd."
+   ],
+   "limite": "With four mixed steps and n even, uniqueness was left aside and open."
+  },
+  "comadrejas": {
+   "dice": "Instead of looking at the two numbers, they look at how far the pair is from the vortex. That distance is D. When D reaches 0 and the smaller number is odd, they merge at the next step.",
+   "exacto": "Pair {s, s+g} under map T. Define D = g − 2s − 1. There is a vortex exactly when D = 0 and s is odd. At shared steps D becomes (D−1)/2 or (3D−1)/2, and once D is negative it stays negative. The coordinate E = D − 3s evolves on its own along each shared stretch.",
+   "arbol": "They walk beside one particular pair along its path. They do not form a branch of their own.",
+   "sellos": [
+    "The rules for D and E, and the bounce from {2w, 6w+1} to {w, 9w+2}."
+   ],
+   "limite": "The catalogue of families of E is a separate measurement.",
+   "historia": "Omar asked what a third coordinate, H, would add. The answer saved work: nothing new, because H = 2D − E is the larger of the pair minus 1."
+  },
+  "perras": {
+   "dice": "Among the even numbers, exactly half merge with their neighbour in the fastest way: with only two mixed steps. You recognise them by looking at the first even number that appears on their path.",
+   "exacto": "Map T. With n = 2s, the pair (n, n+1) merges with two mixed steps if and only if, on the path of s, the first even value is followed by an odd one. Among s = 1, …, 2^m − 1 exactly 2^(m−1) qualify, for every m ≥ 2.",
+   "arbol": "Classes of even residues. It is exactly half of a generation, not an approximation.",
+   "sellos": [
+    "The theorem and its count.",
+    "The vortex lemma and the steps of the stretch (`lemasdeperras.lean`)."
+   ],
+   "limite": "Merging with a neighbour does not prove that either of them reaches 1.",
+   "historia": "Omar chose the name, almost in honour of Terras (*perras* is Spanish for female dogs)."
+  },
+  "gatas": {
+   "dice": "Some pairs of neighbours become neighbours again after two steps. The problem starts over, and one can write an equation about itself.",
+   "exacto": "Map T. For every t ≥ 0, two steps take (4t+1, 4t+2) to (3t+1, 3t+2). If f, g and h are the merging probabilities of a pair of neighbours, of {w, 9w+2} and of {w, 9w−1}, then f = 1/4 + f/4 + g/4 + h/4.",
+   "arbol": "The class 1 modulo 4 returns whole to the root of the pairs, two generations further down.",
+   "sellos": [
+    "The two-step contraction (`contracciondegatas.lean`).",
+    "The renewal equation and the bound f ≥ 1/3."
+   ],
+   "limite": "The equation alone does not determine the value of f.",
+   "historia": "Omar chose the name. In phase 3 the Cats went back to work beside the Mouse."
+  },
+  "jirafas": {
+   "dice": "From high up you can see the difference between a coincidence of two numbers and a meeting of their whole class. The sign is simple: both paths must have taken the same number of odd steps.",
+   "exacto": "Map T. A meeting of n and m at step t holds for every pair (n + 2^t·u, m + 2^t·u) if and only if the two paths have the same number of odd steps up to t.",
+   "arbol": "It lets you climb from a number to its class modulo 2^t. It is the step from one member to the whole family.",
+   "sellos": [
+    "The full equivalence.",
+    "Its algebraic core (`zoologico.lean`)."
+   ],
+   "limite": "It speaks about classes. It does not, by itself, turn a probability into a density of integers.",
+   "historia": "Omar chose the name. An old version turned a limit into a density without permission. That step was withdrawn and the characterisation stood."
+  },
+  "chanchitos": {
+   "dice": "Reducing the problem brings out two little houses: the pairs {w, 9w+2} and {w, 9w−1}. In each one we can count exactly how many classes merge in the shortest way.",
+   "exacto": "Map T, m ≥ 7. Among the classes w modulo 2^m that merge within m steps with four mixed ones, and with two more odd steps in the first number, there are 7·2^(m−7) − m + 4 of the form {w, 9w+2} and 6·2^(m−7) − m + 4 of the form {w, 9w−1}.",
+   "arbol": "They are the two reduced floors that hang from the Cats, counted by binary generation.",
+   "sellos": [
+    "Both formulas for every m ≥ 7 (`teoremadelos3chanchitos.txt`).",
+    "The counts for m = 7, …, 14."
+   ],
+   "limite": "It only counts the stratum with four mixed steps. The later strata are separate.",
+   "historia": "The second formula agrees with OEIS sequence A079583. The numbers agree; that entry does not mention Collatz."
+  },
+  "komodo": {
+   "dice": "Take one step with any two neighbours. From then on, the larger of the two is never a multiple of 3 again.",
+   "exacto": "Map T. After the first step of (n, n+1) the larger number leaves remainder 2 modulo 3. Later its remainder can be 1 or 2, but never 0.",
+   "arbol": "It is a rule about ternary generations that holds in all binary classes at once.",
+   "sellos": [
+    "The base case and the invariance (`teoremadekomodo3.lean`)."
+   ],
+   "limite": "It forbids some remainders. It does not force the pair to merge.",
+   "historia": "An outside review found that the heading said “always remainder 2”. That is false: when it divides by 2 it alternates between 2 and 1. The correct theorem is “never 0”."
+  },
+  "panteras": {
+   "dice": "The classes that are 1 modulo 4 copy, two levels higher, all the classes of the level below. They climb the table diagonally.",
+   "exacto": "Map T. If e_s(N) counts the new classes at level N with s mixed steps, those that are 1 modulo 4 are exactly e_{s−2}(N−2).",
+   "arbol": "It relates one binary generation to the one two levels up.",
+   "sellos": [
+    "The engine: the pair merges in k+2 steps if and only if the contracted pair merges in k (`recursionvertical.lean`).",
+    "The counts with eight mixed steps, N = 12, …, 15."
+   ],
+   "limite": "The full count also uses that t ↦ 3t+1 runs through all residues. That step is not in that Lean file."
+  },
+  "vacas": {
+   "dice": "They count all the classes that have already merged and sort them into four piles. The account always balances, with no rounding.",
+   "exacto": "Map T. If a(k) is the number of classes modulo 2^k that merge within k steps, a(k+2) = a(k) + (2^k − 1) + G(k) + H(k). The terms come from n ≡ 1 modulo 4, from the even numbers with two mixed steps, from the other even numbers and from n ≡ 3 modulo 4.",
+   "arbol": "It splits the root of the pairs by its first two binary generations.",
+   "sellos": [
+    "The identity with the four piles counted separately, k = 3, …, 14.",
+    "The first two piles come from Cats and Dogs. Bears uses the identity as a theorem."
+   ],
+   "limite": "G and H are known by counting. They have no closed formula here."
+  },
+  "osas": {
+   "dice": "They take the Cows' account to the limit. The result: almost all pairs merge if and only if the same happens on the two floors of the Little Pigs.",
+   "exacto": "Let φ, β and γ be the limiting proportions of merged classes for (n, n+1), {w, 9w+2} and {w, 9w−1}. Then φ = (1 + β + γ)/3, and φ = 1 if and only if β = γ = 1.",
+   "arbol": "It hangs the root of the pairs from two smaller branches.",
+   "sellos": [
+    "The equation for φ and its consequence.",
+    "The other equations of the system, in finite ranges."
+   ],
+   "limite": "By itself it does not say what φ is.",
+   "historia": "For weeks φ = 1 was the goal. The Martens proved it later, by another road."
+  },
+  "ardillas": {
+   "dice": "They kept nuts in two places and part of them was missing from the inventory. Once the forgotten term was added, the account closed number by number.",
+   "exacto": "Let c(m) be the number of m-bit words merged when starting from state (2, −1). Then c(m) = Σ F(j)·a(m−j) + D(m), where F(j) counts the first arrivals at (0, 1) and D(m) the merges that never pass through there.",
+   "arbol": "It breaks up one of the reduced floors by when it returns to the root of the pairs.",
+   "sellos": [
+    "The full equality in integers, m = 3, …, 26."
+   ],
+   "limite": "It was checked in that window. It is unwise to extend it by looking only at the table.",
+   "historia": "The old series, called R, gave 14, 25, 47, 89 from j = 10 on. It was missing D. The corrected values are 13, 24, 45, 81."
+  },
+  "nutrias": {
+   "dice": "They split the water into three channels by the first two bits of n. In each channel runs a smaller count of the same river.",
+   "exacto": "Map T. With e_s(N) as in Panthers, e_s(N) = e_{s−2}(N−2) + e^h_s(N−2) + e^par_s(N−1): the channels are n ≡ 1 modulo 4, n ≡ 3 modulo 4 and n even (*par*).",
+   "arbol": "The first two binary generations below the root of the pairs.",
+   "sellos": [
+    "All levels and strata with s ≤ 12 and N ≤ 29."
+   ],
+   "limite": "This reading was checked in those ranges."
+  },
+  "garzas": {
+   "dice": "They wait at the crossroads. A number can be reached by two roads only if it leaves remainder 2 when divided by 3.",
+   "exacto": "Map T. You always reach m from 2m. You also reach it from (2m−1)/3 if and only if m ≡ 2 modulo 3. If two different paths join, they do so at such a number.",
+   "arbol": "It looks at the tree backwards: which numbers have two children behind them.",
+   "sellos": [
+    "The lemma of the two roads in.",
+    "The first stage of the name: the bias of a conditioned coin, almost all of it at heights k ≤ 3 and up to about 0.03 per coin."
+   ],
+   "limite": "The name was used in two stages. The old measurement is not the later proof."
+  },
+  "libelulas": {
+   "dice": "Each mixed step gives an odd step to one of the two and not to the other. If in the end both have the same number, the mixed steps were paid two by two.",
+   "exacto": "Map T. If n ≠ m merge with the same number of odd steps, the number of mixed steps is even and at least 2.",
+   "arbol": "It holds in any branch where there is a balanced meeting.",
+   "sellos": [
+    "The balance of the steps.",
+    "All levels up to 2^26."
+   ],
+   "limite": "This balance had been documented before. The laboratory claims no priority."
+  },
+  "leonas": {
+   "dice": "They are the queens of the farm. Any pair of travellers is summed up in two numbers, (k, c), and moves by six rules. A coin, the parity of one of the two, decides which rule applies.",
+   "exacto": "Map T. Every live pair can be written {v, 3^k·v + c}. The state (k, c) changes according to its value and the parity of the anchor v. The only merge of a class happens at (1, 1) with v odd.",
+   "arbol": "From (0, 1), the pair of neighbours, come all the residue classes: each bit is one binary generation.",
+   "sellos": [
+    "The six rules, with any odd coefficient in place of 3^k (`cadenakc.lean`).",
+    "The chain reproduces the published counts a(k), and extends them up to a(34) = 7 558 807 251."
+   ],
+   "limite": "The coin is the parity of the anchor, not of the smaller number. Two loose numbers can also coincide in the final cycle 1 → 2 → 1 without passing through (1, 1).",
+   "historia": "The Lionesses gathered the Cats, the Dogs and the floors of the Little Pigs into one table. A later review made clear that “the only merge is the vortex” holds for classes, not for every loose pair."
+  },
+  "tigresas": {
+   "dice": "At each step the coordinate c shrinks to half or grows to one and a half times, on a fair coin. On average it neither gains nor loses.",
+   "exacto": "In the Lionesses' chain, the factors of c are 1/2 and 3/2 with fair bits. Their mean is 1 and the mean of their logarithm is negative.",
+   "arbol": "It describes how much the coordinate changes when going down one binary generation.",
+   "sellos": [
+    "The factors and their two means."
+   ],
+   "limite": "A mean of 1 does not decide the fate of a particular number. The border k = 0 with c odd is separate."
+  },
+  "aranas": {
+   "dice": "They look at the shadow of the chain. If you divide c by 3^k, almost the whole drawing reduces to two threads, and the error at each step is small.",
+   "exacto": "With u = c/3^k and k ≥ 1, the step is u/2 + δ with bit 0 and (3u−1)/2 + δ with bit 1, with |δ| ≤ 3^(−k)/2.",
+   "arbol": "It holds at every step, whatever the height k.",
+   "sellos": [
+    "The exact table of δ."
+   ],
+   "limite": "The error is bounded at each step. Nothing is claimed about its sum being finite along every path.",
+   "historia": "The word “summable” appeared in the first version. A review brought it down and it was withdrawn; the identity stayed."
+  },
+  "moscas": {
+   "dice": "They prove that the rescaled coordinate does not blow up: at any time, the weight of the huge values stays under a fixed ceiling.",
+   "exacto": "For 0 < θ < 1, the sum of 2^(−t)·|u|^θ over the live words of t bits never exceeds a number B(θ) that does not depend on t. For example, 21.8 for θ = 1/2 and 46.2 for θ = 0.9.",
+   "arbol": "It holds in all generations at once.",
+   "sellos": [
+    "The bound, also in the modified chain."
+   ],
+   "limite": "It is a bound under that probability law. It does not allow changing conditions halfway."
+  },
+  "palomas": {
+   "dice": "To know how many classes will be new tomorrow, just count how many doves are perched today on the square (1, 1).",
+   "exacto": "The new classes at level t+1 are as many as the words of t bits that leave the chain at (1, 1).",
+   "arbol": "It joins one binary generation to the next.",
+   "sellos": [
+    "The identity.",
+    "Comparison with the published series, t = 3, …, 15."
+   ],
+   "limite": "It is an equality of counts. Alone, it does not say how fast they grow."
+  },
+  "hormigas": {
+   "dice": "From any corner of the anthill there is a finite path to the exit. And we know how long it can be at most.",
+   "exacto": "Every state (k, c) of the chain has a finite word of bits that merges. From (1, c) a word of length at most 16·(⌈log₂(2+|c|)⌉ + 1)² is enough.",
+   "arbol": "Under any residue class there is some deeper generation where the pair merges.",
+   "sellos": [
+    "The word and its length (`Hormigas.lean`)."
+   ],
+   "limite": "That the path exists does not force a particular number to take it.",
+   "historia": "The first constant announced, 2.5, was only a sample. A case that breaks it was found, g = 163841, which needs 50 steps. The current bound is larger and it is proved."
+  },
+  "abejas": {
+   "dice": "Each visit to a finite hive uses up a little honey: there is an exit nearby. Since the honey is finite, the visits have a ceiling too.",
+   "exacto": "If from every state of a finite set G one can merge within T steps, the live occupation of G, added over steps 0, T, 2T, …, is at most 2^T.",
+   "arbol": "It speaks about a finite set of states, seen in all generations.",
+   "sellos": [
+    "The block lemma."
+   ],
+   "limite": "The bound always holds, whatever the merging probability is. That is why it does not decide it.",
+   "historia": "A criterion for φ = 1 was once drawn from here. A review showed that it was empty, because the sum is finite whatever happens."
+  },
+  "halconas": {
+   "dice": "From on high they watch a band of heights. The weight of the pairs still alive in it fades with time.",
+   "exacto": "For each K, the proportion of words of t bits still alive with k ≤ K tends to 0 as t grows.",
+   "arbol": "A fixed band of heights, followed through all generations.",
+   "sellos": [
+    "A corollary of Bees, Ants and Flies."
+   ],
+   "limite": "It is weight over the total. That is not the same as weight among those still alive."
+  },
+  "golondrinas": {
+   "dice": "They always come back. In the modified chain, where one bounces instead of merging, the traveller returns to the bottom again and again.",
+   "exacto": "The modified chain replaces the merge at (1, 1) with a step to (2, 2). From any state it visits k ≤ 1 infinitely often, with probability 1.",
+   "arbol": "It returns to low heights in infinitely many generations.",
+   "sellos": [
+    "The theorem.",
+    "The 2-adic landing used in the proof (`aterrizajen2.lean`)."
+   ],
+   "limite": "Reaching the bottom is not the same as landing on the state that merges."
+  },
+  "aguilas": {
+   "dice": "From above they compare the whole family of maps qx+r. Only Collatz sits right on the edge: with q = 3 the mean factor is exactly 1.",
+   "exacto": "For (qx+r)/2 with q and r odd, the shared steps multiply by 1/2 or q/2. The mean is (1+q)/4, which equals 1 only if q = 3.",
+   "arbol": "It is not a branch of this tree: it compares the trees of different maps.",
+   "sellos": [
+    "The mean and its case of equality."
+   ],
+   "limite": "Being on the edge does not prove that the orbits end."
+  },
+  "lechuzas": {
+   "dice": "They see at night what others miss: in some cousin maps of Collatz, two neighbours never merge with matching odd steps.",
+   "exacto": "Map (qx+r)/2. If an odd prime p divides r and does not divide 2q, then n and n+1 never meet at the same time with the same number of odd steps.",
+   "arbol": "It speaks about the trees of other maps, such as 5x+3 or 7x+3.",
+   "sellos": [
+    "The obstruction modulo p.",
+    "Zero meetings up to k = 22 in 5x+3 and 7x+3."
+   ],
+   "limite": "The condition on the prime is needed. An unbalanced meeting is not excluded."
+  },
+  "liebres": {
+   "dice": "They trade a huge question for a more manageable one: watch a single finite burrow and ask whether the expected visits add up to infinity.",
+   "exacto": "In the modified chain, for any finite set C that contains (1, 1): φ = 1 if and only if the sum of P(X_t ∈ C) is infinite.",
+   "arbol": "It reduces a question about all generations to a finite set of states.",
+   "sellos": [
+    "The criterion. It uses an exact mixing constant, 17887/131072."
+   ],
+   "limite": "It is an equivalence. The condition has to be checked some other way."
+  },
+  "urracas": {
+   "dice": "They collect every step and write it in a ledger. Growths, shrinks, bounces and height: the sum always balances.",
+   "exacto": "In the modified chain, for every word: growths − shrinks = 2V + (Ee − E0) + k₀ − k_t. V counts the bounces at (1, 1), and Ee − E0 is the difference of bits at the steps with c even.",
+   "arbol": "It holds for each particular path, of any length.",
+   "sellos": [
+    "The complete ledger, with its nine kinds of step (`urracas.lean`)."
+   ],
+   "limite": "The ledger is exact. The thresholds that were tried with it are separate measurements."
+  },
+  "cabras": {
+   "dice": "They climb the whole tower and never step on a multiple of 3.",
+   "exacto": "Starting from the border k = 0, in every state reached with k ≥ 1 the number 3 does not divide c. In particular, (k, 0) is never reached.",
+   "arbol": "A ternary rule that is preserved in all binary generations.",
+   "sellos": [
+    "The invariant along the whole chain (`cabras.lean`)."
+   ],
+   "limite": "The sign of c has to be kept. The rule does not say through which door the merge happens."
+  },
+  "ratas": {
+   "dice": "They go up and down the tower carrying a debt. Each mixed step adds or subtracts one, on a fair coin.",
+   "exacto": "In the tower, shared steps do not change the height k and each mixed step changes it by +1 or −1 according to the parity of the anchor.",
+   "arbol": "The height k travels with the pair, generation after generation.",
+   "sellos": [
+    "The three local laws, in 14 000 cases.",
+    "The growth of the tower channel at several levels."
+   ],
+   "limite": "That a walk is fair step by step was not enough, alone, to prove that it came back.",
+   "historia": "It was the ancestor of the Lionesses. The jump from “fair walk” to “always returns” was an intuition, and it was recorded as such."
+  },
+  "zorras": {
+   "dice": "They know a short cut: whoever stands on the square (1, 2) can merge in two steps. That is why the new classes are never fewer than those waiting there.",
+   "exacto": "If b(t) counts the words of t bits at (1, 1) and N_t(1,2) those at (1, 2), then b(t+2) ≥ N_t(1, 2).",
+   "arbol": "It compares one generation with the one two levels down.",
+   "sellos": [
+    "The inequality.",
+    "That (1, 2) holds at least 1.5% of the live words, t = 8, …, 32."
+   ],
+   "limite": "The percentage is a measurement. It is not a proof about density.",
+   "historia": "Not to be confused with The Fox (El Zorro de 3 Collatz), which is phase 3. The Vixens came first."
+  },
+  "lobas": {
+   "dice": "High up in the tower nobody can catch them: while k is at least 2, no step can merge. That is why looking at only part of the tower is not enough.",
+   "exacto": "From a state of height k ≥ 2 the merge takes at least k steps. Before that, all continuations stay alive. No finite box can prove that the growth rate λ is less than 2.",
+   "arbol": "Large heights give many generations in a row without any merge.",
+   "sellos": [
+    "The freedom of the tower and its consequence."
+   ],
+   "limite": "It is a limit of the box method. It does not say what λ is."
+  },
+  "pumas": {
+   "dice": "They corner the growth rate with larger and larger boxes. Each box gives a safe floor, and the floor rises towards 2.",
+   "exacto": "Let λ be the growth rate of the new classes b(t), that is, the limit of b(t)^(1/t). If the chain is restricted to k ≤ K and |c| ≤ C, its rate is a lower bound for λ. With K = 19 and 22 536 304 states it gives λ ≥ 1.989042.",
+   "arbol": "Each box is a finite piece of states, followed through all generations.",
+   "sellos": [
+    "Ten boxes with integer certificates (`certificadocw.py`)."
+   ],
+   "limite": "It is a bound from below. It does not prove that λ is less than 2, nor does it settle Collatz."
+  },
+  "langostas": {
+   "dice": "With one claw from below and another from above, they trap the exact value of each of the Pumas' boxes.",
+   "exacto": "For each of the Pumas' ten boxes, the growth of the box lies between two exact fractions. In the largest, between 1.989042 and 1.989176.",
+   "arbol": "The same finite boxes as the Pumas.",
+   "sellos": [
+    "The ten claws, in integer arithmetic (`pinzacw.py`)."
+   ],
+   "limite": "The upper claw traps the box, not the infinite chain."
+  },
+  "ovejas": {
+   "dice": "They count when a pair becomes neighbours again for the first time. On comparing with a thesis from 2007, one sheep too many turned up in the count.",
+   "exacto": "The first returns of the chain to state (0, 1), by length starting at 2, are 1, 0, 0, 1, 1, 3, 5, 6, 11, 19, 31, … They correspond to the blocks and strings of LaTourette's thesis (2007).",
+   "arbol": "It returns to the root of the pairs after several generations.",
+   "sellos": [
+    "47 of 48 entries of the thesis agree. The remaining one, of length 11, is an error in the table."
+   ],
+   "limite": "It is a catalogue up to a finite length.",
+   "historia": "The extra entry, (00011100101, 10110100010), had already returned at step 9. This was verified in three different ways."
+  },
+  "tortolas": {
+   "dice": "Two sisters are born from the same coin, heads or tails. They fly together for an exact number of steps and then part. We know how many from the start.",
+   "exacto": "From (k, c) with c even, the two children differ by Δ = c + (1 − 3^k)/2. Reading the same word, the number of factors 2 in the difference drops by one per step, and the parities part exactly when they run out.",
+   "arbol": "It compares two sister branches, generation by generation.",
+   "sellos": [
+    "The law of the difference (`tortolas.lean`).",
+    "How much the separation weighs, with numerical approximations."
+   ],
+   "limite": "There are two named exceptions: the vortex and the change of sign. It does not give independence under any condition whatever."
+  },
+  "avispas": {
+   "dice": "Their sting puts in a new bit. At odd heights, the coin of the step is written into the last digit of the result.",
+   "exacto": "From (k, c) with c even, the two children have different parity if and only if k is odd.",
+   "arbol": "It says at which heights a generation adds new information.",
+   "sellos": [
+    "The injection of the bit (`lecturaracha.lean`)."
+   ],
+   "limite": "It needs an odd height and a shared step. At even height there is no immediate sting."
+  },
+  "viboras": {
+   "dice": "They read the near future in the last digits: how many zeros the child will have is already written in the current state.",
+   "exacto": "Let h be the child of a mixed step from (k, c), with c odd. With bit 0, 2^j divides h if and only if 2^(j+1) divides 3c+1. With bit 1 and k ≥ 3, if and only if 2^(j+1) divides c − 3^(k−1).",
+   "arbol": "It turns a condition on the child into a residue class of the current state.",
+   "sellos": [
+    "The two congruences (`lecturaracha.lean`)."
+   ],
+   "limite": "Many zeros do not guarantee a long run: a single shared bit 1 can break it. The Mongooses settle the length."
+  },
+  "loras": {
+   "dice": "They repeat the whole word. If two starts recite the same word for j steps, they began in the same residue class.",
+   "exacto": "After a mixed step, the odd starts c that follow one given word of j shared steps occupy at most one class modulo 2^(j+1).",
+   "arbol": "Each word of j generations gets at most one residue class.",
+   "sellos": [
+    "Uniqueness (`unionpalabras.lean`)."
+   ],
+   "limite": "Knowing that the class is unique does not say how much weight it has. That control was missing from the old route."
+  },
+  "suricatas": {
+   "dice": "They stand up and look around: with only two moves, all residues are connected. No corner stays hidden.",
+   "exacto": "If a function that is periodic modulo 2^m does not change under x ↦ 3x − 4 nor under x ↦ 3x − 13, then it is constant. This holds for every m.",
+   "arbol": "It visits all the residue classes of one binary generation.",
+   "sellos": [
+    "The rigidity for every m (`invariantes.lean`)."
+   ],
+   "limite": "Being connected at each scale does not give one common speed for all of them."
+  },
+  "gaviotas": {
+   "dice": "If you look only at the paths that end at the bottom, the coin seems loaded. The Gulls prove that the trick cannot be large.",
+   "exacto": "If F is the event “ending at k ≤ 1”, then |E[(Ee − E0)·1_F]| ≤ √(N·V), where N is the expected number of shared coins and V the variance contributed by F.",
+   "arbol": "It averages over all the paths of a given generation.",
+   "sellos": [
+    "The inequality.",
+    "The full sum stays below the threshold 0.2446 at T = 16, 20, 24 and 28."
+   ],
+   "limite": "The limits as T grows still carry a local hypothesis."
+  },
+  "truchas": {
+   "dice": "They swim against the current: they read the excursion from the end to the beginning. In a simplified model, called V2, everything can be proved this way.",
+   "exacto": "In V2 the height is a lazy walk and there is no arithmetic. Reversing time brings out the walk with weight h(k) = k − 1. The probability of staying alive for t steps behaves like 2/√(πt) from k = 2.",
+   "arbol": "It is a toy model, beside the tree and not inside it.",
+   "sellos": [
+    "The theorem of model V2 (`teoremav2.txt`)."
+   ],
+   "limite": "V2 is not the real chain. The result does not carry over by itself.",
+   "historia": "Trout, Cranes and time reversal formed a programme called **Lurrus**. It was a sub-theory, not one more animal."
+  },
+  "grullas": {
+   "dice": "They migrate from very different places and arrive at almost the same spot. This was measured in the model and in the real chain.",
+   "exacto": "In V2, the median absolute value at the end of a long excursion is close to 17.50. In the real chain, the median of log₁₀|u| on return goes from 1.195 to 1.263 for starts from 997 to 999 999 937.",
+   "arbol": "It compares excursions born in states that are far apart.",
+   "sellos": [
+    "The two medians."
+   ],
+   "limite": "It is a measurement. The uniform control needed to turn it into a theorem is missing.",
+   "historia": "It was part of the **Lurrus** programme, with the Trout."
+  },
+  "efimeras": {
+   "dice": "They live for one day. A striking bias, of 7 sigmas, vanished when we looked later on: it came from the digits of the starting number.",
+   "exacto": "The real chain from (2, c₀). The first run is decided by the last digits of c₀. In the runs that close after step 100, the difference between the two opening bits vanishes.",
+   "arbol": "The effect lives in the first generations and is erased in the next ones.",
+   "sellos": [
+    "260 000 excursions, two starts."
+   ],
+   "limite": "It holds for those windows and those starts."
+  },
+  "mangostas": {
+   "dice": "They face the viper: they say exactly how long a run of shared steps lasts.",
+   "exacto": "At (k, c) with k ≥ 2, let A = v₂(3^k − 1) and let r be the smaller of v₂(c) and A, with r = A if c = 0. If r < A, the run lasts exactly r. If r = A, it lasts A plus a geometric number with a fair coin.",
+   "arbol": "It counts how many generations in a row the pair goes without changing height.",
+   "sellos": [
+    "The law of the run.",
+    "The ingredients and the clock of the excursion (`Reloj.lean`)."
+   ],
+   "limite": "v₂ counts the factors 2. The random part assumes that the future bits are fair."
+  },
+  "gacelas": {
+   "dice": "They run away for a long time, but not for ever. They give a guaranteed minimum of escape and a time window for the return.",
+   "exacto": "An excursion from (2, c₀) down to height k = 1. The function k − 1 is preserved on average, and the probability of still being out after t steps is at least 1/(t+1). There is also an explicit return window with |c| bounded.",
+   "arbol": "An excursion: it leaves the low heights and comes back several generations later.",
+   "sellos": [
+    "The survival and the joint window (`Supervivencia.lean`, `Ventana.lean`)."
+   ],
+   "limite": "Each window has its own hypotheses. They are not mixed with one another."
+  },
+  "lagartijas": {
+   "dice": "They lose their tail and try again. They prove that there will almost always be a great many chances to merge.",
+   "exacto": "With N = 2^m, h = N^6 and m ≥ 10, the probability of not having merged after h steps and having had fewer than N chances is at most 3/N + 66/h + 1/(4h³).",
+   "arbol": "It counts entries into the low heights over h generations.",
+   "sellos": [
+    "The bound (`Lagartijas.lean`)."
+   ],
+   "limite": "It is a finite bound. The Martens take the limit. Human review is pending."
+  },
+  "martas": {
+   "dice": "Here the big door of September was closed: the probability that two neighbours remain unmerged tends to zero.",
+   "exacto": "In the chain that starts at (0, 1) with fair bits, for every ε > 0 there is an h₀ such that the probability of not having merged after h steps is less than ε for every h ≥ h₀.",
+   "arbol": "The root of the pairs: almost all classes end up merged as the generations go down.",
+   "sellos": [
+    "φ = 1 (`Martas.lean`)."
+   ],
+   "limite": "“Almost all” leaves room for exceptions, and merging is not reaching 1. Human review is pending.",
+   "historia": "The proof is correct but extremely slow: it guarantees something useful only at enormous heights. The real numbers go much faster."
+  },
+  "tejonas": {
+   "dice": "They dig the tunnel between chance and actual numbers. What holds for the coins holds, by counting, for the pairs of integers.",
+   "exacto": "For every t, the states of the pairs (n, n+1), with n running through a complete residue system modulo 2^t, are distributed exactly like those of the 2^t words of t bits.",
+   "arbol": "It identifies each word of t bits with one residue class of generation t.",
+   "sellos": [
+    "The exact transport (`Tejonas.lean`)."
+   ],
+   "limite": "It is an equality of complete counts. It does not say what a particular number will do. Human review is pending."
+  },
+  "hienas": {
+   "dice": "They arrive last and keep the prize: Gao's 1993 conjecture, written exactly as Gao wrote it.",
+   "exacto": "Classical map C. Two neighbours coalesce if they reach the same value at the same step, with the same number of halvings and without having passed through 1. The proportion of n that coalesce with n+1 tends to 1.",
+   "arbol": "The root: almost all positive integers, in density.",
+   "sellos": [
+    "The literal form (`Hienas.lean`, `GaoLiteral.lean`)."
+   ],
+   "limite": "Density 1 does not mean all. Human review is pending.",
+   "historia": "Omar obtained Gao's original text when there was no way to consult it. With it, the exact meaning of “coalesce” was settled."
+  },
+  "alpacas": {
+   "dice": "They walk in a line, all at the same height. There are lines of consecutive numbers, as long as you like, that take exactly the same time to reach 1.",
+   "exacto": "Classical map C. For each L and each N there is an n ≥ N such that n, n+1, …, n+L reach 1 with the same number of steps and of halvings. It is a conjecture of Garner from 1985.",
+   "arbol": "Blocks of neighbours that share the same fate.",
+   "sellos": [
+    "Garner's conjecture (`Alpacas.lean`).",
+    "The results about loads use theorems of Leen and of Mazur."
+   ],
+   "limite": "These are constructed runs. It is not proved that every given integer reaches 1. Human review is pending."
+  },
+  "condoras": {
+   "dice": "They glide over two conjectures of Wu from 1992. One of them they prove. For the other they explain exactly what is missing.",
+   "exacto": "Classical map C. Let L be the longest run of consecutive numbers of the same height below M. Then L tends to infinity (Wu 2). That almost all numbers lie in some run (Wu 1) is equivalent to almost all of them reaching 1.",
+   "arbol": "It looks at the whole root, up to a ceiling M.",
+   "sellos": [
+    "Wu 2 and the equivalence of Wu 1 (`Condoras.lean`).",
+    "A bridge with Nashida's bounds, under their hypothesis."
+   ],
+   "limite": "That almost all numbers reach 1 is still open. Human review is pending."
+  },
+  "cigarras": {
+   "dice": "They sing long after the rest have gone quiet. They measure how slowly the last unmerged pairs disappear.",
+   "exacto": "For a fixed non-zero distance, the probability that the pair is still unmerged after h steps has order 1/√h: it lies between two positive constants divided by √h.",
+   "arbol": "The tail of the root: what stays open after going down h generations.",
+   "sellos": [
+    "The order 1/√h and its versions for growing distances.",
+    "In 3 860 014 real runs, the law of the runs fell slightly below the ideal coin."
+   ],
+   "limite": "The order holds for the law and the starts stated. The runs measured in August do not prove a general domination.",
+   "historia": "The name had two stages: the runs of August and the tail of December."
+  },
+  "pinguinas": {
+   "dice": "Always further south. They subtract twice the odd steps from the halvings, and that number goes down without limit.",
+   "exacto": "Map T. Let λ = E − 2O, with E the halvings and O the odd steps up to the first arrival at 1. Under Leen's Gaussian law, λ takes every negative integer value.",
+   "arbol": "It labels each number that reaches 1 with its load.",
+   "sellos": [
+    "It uses Leen's law, an external result."
+   ],
+   "limite": "It speaks only about the numbers that reach 1. The external result still has to be revalidated."
+  },
+  "flamencas": {
+   "dice": "They return to the same lagoon every season. Each load reappears again and again, without skipping any window that is high enough.",
+   "exacto": "Map T, λ as in Penguins. Once a load is fixed, every sufficiently high interval [Y, 1.065·Y) contains numbers with that load, even inside a fixed progression modulo 2^b·3^a.",
+   "arbol": "It finds members of each load inside any fixed subfamily.",
+   "sellos": [
+    "It uses Leen's local law and Mazur's density of predecessors."
+   ],
+   "limite": "We do not know from which Y on it starts to hold."
+  },
+  "luciernagas": {
+   "dice": "They shine a light on other people's data. They analysed again the simulations published by Ladin and obtained intervals with a guarantee.",
+   "exacto": "Let M be the number of future departures of a pair from level zero. With Ladin's chains and independent bits, the joint 99% intervals for the mean of M are shown below.",
+   "arbol": "It compares the root of the pairs with two of its branches, (2, 1) and (2, −1).",
+   "sellos": [
+    "A reanalysis of 20 million simulated chains."
+   ],
+   "limite": "These are sampling intervals. They depend on the model of independent bits."
+  },
+  "perdices": {
+   "dice": "They have a bad memory, and that helps. Modulo 3^m, after m odd steps you can no longer tell where you started.",
+   "exacto": "Map T on the residues modulo 3^m. Reading a word with s ones multiplies the differences by 3^s. With s ≥ m, the result does not depend on the start. Moreover, if a positive orbit never repeats, the sum of the reciprocals of its values converges.",
+   "arbol": "It works in the ternary generations.",
+   "sellos": [
+    "The forgetting.",
+    "The sum of reciprocals and the future minima (`COLISIONES.md`, `MINIMOS.md`)."
+   ],
+   "limite": "It narrows the portrait of an exception. It does not exclude it: escape and cycles remain open.",
+   "historia": "The convergence of the sum has a precedent in García and Tal (1999). No priority is claimed."
+  },
+  "jinetas": {
+   "dice": "They jump from one word to another by changing 01 into 10. It looked as if each jump always moved the count in the same direction. It does not.",
+   "exacto": "Map T. When a 01 in a word is changed into 10, its additive term drops by exactly 2^i·3^q. The margin D·n − B of the least seed, in contrast, can fall and then rise.",
+   "arbol": "It compares neighbouring residue classes of the same generation.",
+   "sellos": [
+    "The law of the exchange.",
+    "Prefixes and runs (`JinetasPrefijos.lean`, `JinetasRachas.lean`).",
+    "That the margin always changes in the same direction."
+   ],
+   "limite": "Compatible prefixes do not force a fixed positive seed to exist.",
+   "historia": "**What it taught:** changing the word also changes the seed. Three words of eight bits were enough to see it."
+  },
+  "corzas": {
+   "dice": "They draw the fugitive without ever having seen one. If it existed it would have to be very strange, and here are its features.",
+   "exacto": "Map T. A fugitive satisfies 3^(odd steps up to k) ≥ 2^k for every k. Then its orbit is unbounded, never repeats, never returns below its start, leaves remainder 3 modulo 4 and climbs in more than 63 of every 100 steps. Fugitives have density 0.",
+   "arbol": "It survives in an ever smaller part of each binary generation.",
+   "sellos": [
+    "The full portrait (`CasaFugitivo.lean`)."
+   ],
+   "limite": "It is a portrait. It does not prove that there are no fugitives."
+  },
+  "chinchillas": {
+   "dice": "They are soft but firm: almost all numbers come down a lot, not just a little. They recover in Lean a theorem of Korec.",
+   "exacto": "Map T. For p ≤ q with 3^q < 4^p, almost every n has some value of its orbit below n^(p/q). This covers every exponent greater than log 3/log 4 ≈ 0.79248.",
+   "arbol": "The root, in density.",
+   "sellos": [
+    "Korec's theorem and versions with a saving (`CasaKorec.lean`, `CasaPotencia.lean`)."
+   ],
+   "limite": "“Almost all” is not “all”. The result is Korec's (1994); the laboratory's part is the formalisation."
+  },
+  "ocelotas": {
+   "dice": "They stalk the moment of the descent. The forecast says when a number should come down, and they prove that it is right if there were few runs of climbing.",
+   "exacto": "Map T. Let τ be the first step at which 3^odd < 2^steps. Terras's conjecture says that n drops below itself exactly at step τ. Here it holds if up to τ there are at most 83 runs of odd steps.",
+   "arbol": "It accompanies each n to its own date of descent.",
+   "sellos": [
+    "83 runs: it uses an external bound (LMN or Rhin) and Roosendaal's computation up to 46 645 791 847 966 786 687.",
+    "The implications, with those hypotheses in plain sight."
+   ],
+   "limite": "It assumes that τ exists. It does not prove Collatz. Human review is pending.",
+   "historia": "The road was long: 2 runs, 10, 17, 24, 46 and 83. Each jump says which new hypothesis it uses."
+  },
+  "pandas": {
+   "dice": "Black and white: if two neighbours take the same time to reach 1, did they make the same halvings? If the residue is small, yes.",
+   "exacto": "Classical map C. The residue is Res(n) = 2^halvings/(3^odd·n). If n and n+1 have equal height and both residues are less than 3, their halvings also agree. The exceptions to that question of Gao have density 0.",
+   "arbol": "It compares neighbours that arrive at the root together.",
+   "sellos": [
+    "The criterion and the density version (`Pandas.lean`)."
+   ],
+   "limite": "It does not answer Gao's question for all numbers. Human review is pending.",
+   "historia": "An old version equated two densities without justification. It was corrected and the counterexample is kept."
+  },
+  "marmotas": {
+   "dice": "They sleep soundly up there: while the path goes through large numbers, the residue hardly moves.",
+   "exacto": "Classical map C. If in a stretch all odd steps happen at values of at least B, that stretch multiplies the residue by at most (1 + 1/(3B))^S, with S the number of odd steps.",
+   "arbol": "It splits a path in two: what happens above and what happens below.",
+   "sellos": [
+    "The transport between scales (`Pandas.lean`).",
+    "The finite base below 2^20."
+   ],
+   "limite": "With that base, a counterexample to Gao's question would need more than 2^21 odd steps above 2^20. It does not exclude one."
+  },
+  "vicunas": {
+   "dice": "They look at who passed by before. Sometimes, while a number is still climbing, a smaller one has already visited the same place. That is enough.",
+   "exacto": "Map T. For every k ≥ 0, 64k+15 and the smaller 54k+13 reach 81k+20, in 6 steps and in 1. In those 6 steps the first has not dropped below its start.",
+   "arbol": "A rule for meeting a smaller number, for a whole class modulo 64.",
+   "sellos": [
+    "Several families and their costs.",
+    "Censuses of classes without visitors, up to 32 steps and nine odd ones."
+   ],
+   "limite": "Covering every number is still open in 3 and 7 modulo 12. The density of direct ancestors has a precedent in Weaver.",
+   "historia": "They have 66 claims in the record, the third largest number of any animal. They prepared the ground for the Mouse."
+  },
+  "raton": {
+   "dice": "Omar's idea that changed the game: there is no need to follow a number down to 1. It is enough that at some point it **meets a smaller one**, even if they arrive at different times.",
+   "exacto": "Collatz is equivalent to this: every n > 1 shares some value of its path with a smaller positive integer, with independent clocks. A finite table modulo 589824 = 9·2^16 gives that smaller number in 583009 families.",
+   "arbol": "It is the trunk: root → 589824 families. It leaves 6815 open.",
+   "sellos": [
+    "The equivalence (`IgualdadIdentitaria.lean`) and the table modulo 589824 (`Contraofensiva.lean`)."
+   ],
+   "limite": "A meeting is still missing for each number in the open families. The equivalence is not a proof of Collatz.",
+   "historia": "Omar proposed it on 11 December 2026, as a treetop where the branches join. It is an equality relation: if two paths touch, they share their whole future."
+  },
+  "zorro": {
+   "dice": "It was a hunt with a clear goal: out of 6800 pending parents, close one. None was closed. The search showed that the stronger goal, proving that a whole parent is identical to its base, is already worth as much as the full problem.",
+   "exacto": "A parent is P(t) = r + 589824t, with t ≥ 0. It is closed when each of its members meets a smaller integer. For parent 212383, proving that all of them are identical to its base would be enough to prove Collatz.",
+   "arbol": "The parents: 589824 families → 6800 parents. It starts at parent 212383.",
+   "sellos": [
+    "Fifteen families fewer: from 6815 to 6800 (`QuinceMenos.lean`).",
+    "The paper “Two rotations”.",
+    "The 6800 parents are still open."
+   ],
+   "limite": "The members in the example come down, but at different times. A rule that works for every t is missing.",
+   "historia": "Idea and name by Omar, 13 December 2026: to watch at once the formula and the part of the tree that connects. In phase 4 it was proved that more than 99.99995% of the 373-bit subfamilies of each parent are closed.",
+   "registro": "It appears in the inventory as a phase, not as an animal."
+  },
+  "camaleonas": {
+   "dice": "They wear disguises. For a while, a positive number copies step by step one of the ghosts: the cycles of −1, −5 and −17. Then it has to change its disguise.",
+   "exacto": "Map T. A stretch copies one of the 15 phases of the cycles of −1, −5 and −17 if it has the same parities. If j > 0 steps end at a value no larger than the starting one, more than j/352 stretches are needed.",
+   "arbol": "They show up among the most stubborn open families of the Mouse's table.",
+   "sellos": [
+    "The finite bounds and the 17 stretches of 27.",
+    "The passage to the limit.",
+    "A bound of Rozier with constant 1, even with a single even entry in the stretch: it fails at j = 643 918."
+   ],
+   "limite": "Each change of disguise has a cost, and controlling many changes in a row is still missing.",
+   "historia": "It is the animal with the most claims in the record: 220."
+  },
+  "tritonas": {
+   "dice": "They sing in pairs. Collatz is equivalent to every number meeting its triple.",
+   "exacto": "Collatz is equivalent to n and 3n sharing some value for every n ≥ 1, with independent clocks. It is enough to ask that t meets 729t for t = 18k + 4, k ≥ 0.",
+   "arbol": "It joins each number to another one outside its family.",
+   "sellos": [
+    "Both equivalences (`EscalaTres.lean`, `CopaTritonas.lean`)."
+   ],
+   "limite": "It is another way of saying the same thing. The meetings along the whole progression are still unproved.",
+   "historia": "Roy Burson had earlier asked a close question: whether n meets 3n + 2 for every odd n (arXiv:1906.10566)."
+  },
+  "murcielagas": {
+   "dice": "They come out at night and fly high. The numbers 2^e − 1 climb for e steps in a row. They go in pairs, and sometimes they meet the earlier ones very late.",
+   "exacto": "Map T, M(e) = 2^e − 1. For each b ≥ 1, M(2b−1) and M(2b) reach (9^b − 1)/8 three steps after their peaks. All the M(e) reach 1 if and only if each principal index greater than 1 meets an earlier one.",
+   "arbol": "A very thin family: one number for each exponent.",
+   "sellos": [
+    "The equivalence for the Mersenne numbers (`Representantes.lean`).",
+    "The meeting of 7093 and 7094 with the earlier ones at 470."
+   ],
+   "limite": "It speaks only about the Mersenne numbers, and the general meetings are missing."
+  },
+  "avocetas": {
+   "dice": "With their curved beak they pick out what matters. For each number they keep a very short list: the best possible meetings with a smaller one. And they can decide how many rules a branch needs.",
+   "exacto": "Map T. The list of n keeps the pairs (d, k) that cannot be improved such that T^d(n) = T^k(x) for some x < n. Once a number of fixed-date rules is set, a finite computation decides whether they are enough for a progression. With at most 16 steps of the origin, each of the 6800 parents has a subfamily that requires exactly three rules and another that requires five.",
+   "arbol": "Parents → subfamilies. It works inside the 6800 parents, fixing t modulo powers of 3.",
+   "sellos": [
+    "The decision and the minima of three and five rules.",
+    "The lists of meetings in finite ranges.",
+    "Deciding without fixing the number of rules in advance."
+   ],
+   "limite": "No parent was closed. Collatz is still open.",
+   "historia": "It is the last animal that came in. Codex B raised it in phase 5, within the multiple attack proposed by Omar, and closed the crossing on 24 December 2026.",
+   "registro": "It arrived in phase 5, after the inventory."
+  },
+  "cebras": {
+   "dice": "They have two colours. The white half survived the review: an exact classification with its threshold. The black half was false and was withdrawn.",
+   "exacto": "If a fraction q of the factors is 3/2 and the rest 1/2, the product decays when q < log 2/log 3 ≈ 0.6309. This had been read as the drift of log|u| in the real chain, and that is not true.",
+   "arbol": "The valid part speaks about factors, not about a branch of the tree.",
+   "sellos": [
+    "The affine classification and the threshold of the factors.",
+    "The reading as the drift of the real chain."
+   ],
+   "limite": "Near the bottom the part that is added weighs as much as the part that multiplies.",
+   "historia": "**What it taught:** a correct threshold for one part of the formula is not a threshold for the whole formula. At the bottom |u| cannot go below 1/3, so the announced descent was impossible."
+  },
+  "queltehues": {
+   "dice": "They cried out too soon. It was believed that, once the path of heights is known, the remaining coins were still free. They are not.",
+   "exacto": "Fallen claim: “given the path of heights k₀, k₁, …, the bits of the shared steps are fair and independent”.",
+   "arbol": "It looked at whole branches grouped by their path of heights.",
+   "sellos": [
+    "The independence of the coins given the path: 10 648 of 10 649 groups violate it.",
+    "The mixing between excursions without conditioning, with three starts."
+   ],
+   "limite": "The unconditioned measurement is kept as a tool.",
+   "historia": "They used to be called **Focas** (seals). **What it taught:** conditioning spends information. The Turtle Doves showed why: the last digit decides the next step, and the path of heights gives it away."
+  },
+  "castoras": {
+   "dice": "They built a dam with every current written down. The balance is exact, but it does not force the water to go down.",
+   "exacto": "The collision excess after one step is written with four exact currents. An invented distribution on the eight residues modulo 8 makes the excess grow by 48/25.",
+   "arbol": "A single generation, with a distribution chosen by hand.",
+   "sellos": [
+    "The balance and the counterexamples.",
+    "Its algebraic ingredients.",
+    "That the balance, alone, makes any distribution shrink."
+   ],
+   "limite": "The counterexample is an invented distribution. It does not say that the real chain ever produces it.",
+   "historia": "**What it taught:** before looking for a general proof it pays to test the smallest possible distribution. Here eight numbers were enough."
+  },
+  "erizas": {
+   "dice": "They curl into a ball and let nobody through. They prove that a certain mixing speed, the same for all scales and all times, does not exist.",
+   "exacto": "For no fixed start is there a ρ < 1/2 that makes the collision excess shrink by that factor at all scales and all large times.",
+   "arbol": "It holds for each start, in all generations at once.",
+   "sellos": [
+    "The obstruction (`Erizas.md`).",
+    "Some ingredients."
+   ],
+   "limite": "It does not rule out controls at one fixed scale.",
+   "historia": "**What it taught:** half of the live excursions fit in a small box. In a small box collisions are unavoidable. That closed the uniform version of the route of Piranhas and Whales."
+  },
+  "piranas": {
+   "dice": "They eat up the excess bite by bite. On average they leave 7 out of every 10 at each step, although some days the plate grows.",
+   "exacto": "The collision excess of c modulo 2^m among live excursions is measured. With m = 8 it drops from 255 to 0.025 in 26 steps, with a mean factor close to 0.7.",
+   "arbol": "A fixed scale of residues, followed through several generations.",
+   "sellos": [
+    "Three starts, t up to 26."
+   ],
+   "limite": "It is a trend. At some steps the excess goes up.",
+   "historia": "**What it taught:** the table was so pretty that it looked like a law. The Hedgehogs proved that it could not be one uniformly."
+  },
+  "ballenas": {
+   "dice": "They dive to each depth separately, so that mixing heights hides nothing.",
+   "exacto": "The collision excess is computed inside each height k and then averaged. It is never less than the excess with all heights mixed together.",
+   "arbol": "The same generations as Piranhas, separated by height.",
+   "sellos": [
+    "Integer counts of words, with three starts.",
+    "The uniform contraction that was going to be proposed."
+   ],
+   "limite": "The measurements are kept. The uniform contraction is ruled out by the Hedgehogs.",
+   "historia": "**What it taught:** separating by height cleans up the measurement, but it does not create a law."
+  },
+  "tortugas": {
+   "dice": "They wanted to prove that each excursion arrives on time. They managed it under a condition that was never proved. Other animals built the clock in another way.",
+   "exacto": "If the real runs were dominated as in the model, excursion number i would end before i^(2+ε) from some point on. The domination was left unproved.",
+   "arbol": "It measured the times between excursions, along all the generations.",
+   "sellos": [
+    "It depends on a domination of runs that is not proved."
+   ],
+   "limite": "It is still a conjecture in the record. It is not used in the published results.",
+   "historia": "**What it taught:** it came late, but it made clear which piece was missing. Mongooses and Gazelles later built a clock with its own proof."
+  }
+ }
+}

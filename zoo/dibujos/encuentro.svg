@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 376" width="980" height="376" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif">
+<title>El 14 y el 15 se encuentran en el 20</title>
+<rect x="1" y="1" width="978" height="374" rx="18" fill="#ffffff" stroke="#d9d4c7" stroke-width="2"/>
+<text x="40" y="44" font-size="22" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">El 14 y el 15 se encuentran en el 20</text>
+<line x1="130" y1="78" x2="130" y2="304" stroke="#ececec"/>
+<text x="130" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">0</text>
+<line x1="242" y1="78" x2="242" y2="304" stroke="#ececec"/>
+<text x="242" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">1</text>
+<line x1="354" y1="78" x2="354" y2="304" stroke="#ececec"/>
+<text x="354" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">2</text>
+<line x1="466" y1="78" x2="466" y2="304" stroke="#ececec"/>
+<text x="466" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">3</text>
+<line x1="578" y1="78" x2="578" y2="304" stroke="#ececec"/>
+<text x="578" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">4</text>
+<line x1="690" y1="78" x2="690" y2="304" stroke="#ececec"/>
+<text x="690" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">5</text>
+<line x1="802" y1="78" x2="802" y2="304" stroke="#ececec"/>
+<text x="802" y="326" font-size="14" fill="#5c5c5c" font-weight="400" text-anchor="middle" font-style="normal">6</text>
+<text x="830" y="326" font-size="13" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">pasos dados</text>
+<polyline points="130,264.3 242,282.1 354,271.9 466,256.6 578,233.7 690,266.9 802,249.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="130" cy="264.3" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="242" cy="282.1" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="242" y="303.15" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">7</text>
+<circle cx="354" cy="271.9" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="354" y="292.95" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">11</text>
+<circle cx="466" cy="256.6" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="277.65" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">17</text>
+<circle cx="578" cy="233.7" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="254.7" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">26</text>
+<circle cx="690" cy="266.9" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="690" y="287.85" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">13</text>
+<text x="118" y="280.3" font-size="15" fill="#191919" font-weight="600" text-anchor="end" font-style="normal">sale el 14</text>
+<polyline points="130,261.8 242,241.3 354,210.8 466,164.9 578,96.0 690,198.0 802,249.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="130" cy="261.8" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="242" cy="241.3" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="242" y="229.35" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">23</text>
+<circle cx="354" cy="210.8" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="354" y="198.75" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">35</text>
+<circle cx="466" cy="164.9" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="466" y="152.85" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">53</text>
+<circle cx="578" cy="96.0" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="84" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">80</text>
+<circle cx="690" cy="198.0" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="690" y="186" font-size="15" fill="#191919" font-weight="400" text-anchor="middle" font-style="normal">40</text>
+<text x="118" y="255.75" font-size="15" fill="#191919" font-weight="600" text-anchor="end" font-style="normal">sale el 15</text>
+<circle cx="802" cy="249.0" r="9" fill="#ffffff" stroke="#191919" stroke-width="3"/>
+<text x="819" y="245" font-size="19" fill="#191919" font-weight="700" text-anchor="start" font-style="normal">20</text>
+<text x="819" y="263" font-size="13" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">los dos, en el paso 6</text>
+<text x="40" y="356" font-size="13" fill="#5c5c5c" font-weight="400" text-anchor="start" font-style="normal">Par: se divide por 2. Impar: se multiplica por 3, se suma 1 y se divide por 2.</text>
+</svg>

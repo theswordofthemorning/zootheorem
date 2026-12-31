@@ -1,0 +1,2340 @@
+{
+ "salas": [
+  {
+   "id": "arbol",
+   "num": 1,
+   "nombre": "El árbol",
+   "archivo": "1-el-arbol",
+   "lema": "Dónde está cada cosa, y la idea que lo ordena todo.",
+   "nombre_en": "The tree",
+   "lema_en": "Where everything is, and the idea that orders it."
+  },
+  {
+   "id": "granja",
+   "num": 2,
+   "nombre": "La granja",
+   "archivo": "2-la-granja",
+   "lema": "Dos vecinos salen a caminar. ¿Se juntan?",
+   "intro": [
+    "Aquí se estudian parejas de números vecinos, n y n+1, que caminan a la vez. La pregunta es si algún día pisan el mismo número en el mismo paso.",
+    "Esta sala está junto al árbol de padres, no dentro. Sus ramas son **clases de restos** módulo 2^k: cada bit nuevo es una generación."
+   ],
+   "patios": [
+    {
+     "id": "fusion",
+     "nombre": "El corral de la fusión",
+     "intro": "Encuentros que se pueden escribir y contar a mano."
+    },
+    {
+     "id": "cadena",
+     "nombre": "La cadena",
+     "intro": "Las Leonas resumen a cualquier pareja en un estado (k, c). Los demás animales de este patio estudian cómo se mueve ese estado."
+    },
+    {
+     "id": "puente",
+     "nombre": "Los puentes",
+     "intro": "Herramientas de la ruta antigua, la que intentaba pasar de un modelo sencillo a la cadena real. Siguen siendo válidas en lo que dicen. Su programa principal se llamó **Lurrus** y reunía a Truchas y Grullas."
+    }
+   ],
+   "nombre_en": "The farm",
+   "lema_en": "Two neighbours go for a walk. Do they meet?",
+   "mapa": "Dos vecinos salen a caminar. ¿Se juntan?",
+   "mapa_en": "Two neighbours go for a walk. Do they meet?"
+  },
+  {
+   "id": "vecinos",
+   "num": 3,
+   "nombre": "Los vecinos famosos",
+   "archivo": "3-los-vecinos-famosos",
+   "lema": "Las preguntas de Gao, Garner y Wu.",
+   "intro": [
+    "Tres matemáticos dejaron preguntas sobre números vecinos: Garner en 1985, Wu en 1992 y Gao en 1993. En esta sala están las respuestas del laboratorio.",
+    "El camino principal se recorre en este orden: Mangostas, Gacelas, Lagartijas, Martas, Tejonas, Hienas. De ahí salen Alpacas y Cóndoras.",
+    "Las pruebas en Lean están publicadas y esperan revisión humana independiente."
+   ],
+   "nombre_en": "The famous neighbours",
+   "lema_en": "The questions of Gao, Garner and Wu.",
+   "mapa": "Las preguntas de Gao, Garner y Wu.",
+   "mapa_en": "The questions of Gao, Garner and Wu."
+  },
+  {
+   "id": "casa",
+   "num": 4,
+   "nombre": "La Casa",
+   "archivo": "4-la-casa",
+   "lema": "¿Y si alguien no bajara nunca?",
+   "intro": [
+    "La Casa fue una propuesta de Omar: suponer que existe un número que nunca baja y hacer el inventario de lo que necesitaría para vivir así.",
+    "Un número podría fallar de dos maneras: escapando sin límite o dando vueltas en un ciclo distinto de 1 → 2 → 1. Estos animales estrechan las dos."
+   ],
+   "nombre_en": "The House",
+   "lema_en": "What if someone never came down?",
+   "mapa": "¿Y si alguien no bajara nunca?",
+   "mapa_en": "What if someone never came down?"
+  },
+  {
+   "id": "raton",
+   "num": 5,
+   "nombre": "El Ratón y el Zorro",
+   "archivo": "5-el-raton-y-el-zorro",
+   "lema": "Basta con encontrar a alguien más pequeño.",
+   "intro": [
+    "Aquí vive la **igualdad identitaria** de Omar: dos números son iguales, en este sentido, si sus caminos se tocan alguna vez, aunque lleguen a horas distintas.",
+    "Con ella Collatz se dice en una frase: todo número mayor que 1 se encuentra con uno menor. Una tabla finita resuelve 583009 de 589824 familias. Después quedaron 6800, los **padres**."
+   ],
+   "nombre_en": "The Mouse and the Fox",
+   "lema_en": "It is enough to meet someone smaller.",
+   "mapa": "Basta con encontrar a un menor.",
+   "mapa_en": "It is enough to meet someone smaller."
+  },
+  {
+   "id": "mapa",
+   "num": 6,
+   "nombre": "La cartografía",
+   "archivo": "6-la-cartografia",
+   "lema": "Dibujar los 6800 padres para no perderse.",
+   "intro": [
+    "La fase 5 dejó de perseguir a un padre y quiso dibujarlos a todos. Encontró una red de enlaces de a lo más 45 pasos por lado, 39 patrones y ocho muros.",
+    "Todo eso se visita en dos pabellones: [la casa de los tres pisos](../pabellones/pisos.md) y [los ocho muros](../pabellones/muros.md). El animal que quedó viviendo aquí es la Avoceta."
+   ],
+   "nombre_en": "The map room",
+   "lema_en": "Drawing the 6800 parents so as not to get lost.",
+   "mapa": "Dibujar los 6800 padres.",
+   "mapa_en": "Drawing the 6800 parents."
+  },
+  {
+   "id": "foso",
+   "num": 7,
+   "nombre": "El foso",
+   "archivo": "7-el-foso",
+   "lema": "Lo que no funcionó, y lo que enseñó.",
+   "intro": [
+    "Un laboratorio honesto guarda también sus errores. Estos animales defendieron una idea que cayó, entera o en parte.",
+    "Nadie está aquí castigado. Cada ficha dice qué se rompió, qué sobrevivió y qué se aprendió. Varias herramientas del foso siguen en uso."
+   ],
+   "nombre_en": "The moat",
+   "lema_en": "What did not work, and what it taught.",
+   "mapa": "Lo que falló y lo que enseñó.",
+   "mapa_en": "What failed, and what it taught."
+  },
+  {
+   "id": "cerrada",
+   "num": 8,
+   "nombre": "Sala cerrada",
+   "archivo": "8-sala-cerrada",
+   "lema": "Se abre cuando haya paper.",
+   "nombre_en": "Closed room",
+   "lema_en": "It opens when there is a paper."
+  }
+ ],
+ "animales": [
+  {
+   "id": "ciervas",
+   "nombre": "Ciervas",
+   "nombre_en": "Does",
+   "emoji": "🦌",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Dos caminos distintos sólo se juntan pasando por {b, 3b+1}.",
+   "en": "Two different numbers can only meet through the pair {b, 3b+1}.",
+   "dice": "Cuando dos caminos distintos se juntan, un paso antes estaban siempre en la misma postura: {b, 3b+1}, con b impar. A esa pareja la llamamos **vórtice**.",
+   "exacto": "Mapa T. Si a ≠ b y T(a) = T(b), entonces {a, b} = {b, 3b+1} con b impar. Una clase módulo 2^(k+1) se estrena en el nivel k+1 justo cuando n y n+1 se encuentran por primera vez en el paso k+1, por un vórtice y con igual número de pasos impares.",
+   "arbol": "Clases de restos módulo 2^(k+1), fuera del árbol de padres. Dice en qué generación binaria nace cada encuentro.",
+   "sellos": [
+    [
+     "lean",
+     "El lema del vórtice, en `lemasdeperras.lean`."
+    ],
+    [
+     "exacto",
+     "La equivalencia completa con las clases nuevas, para k = 3, …, 15."
+    ]
+   ],
+   "limite": "La equivalencia con las clases nuevas se cotejó en ese rango. Fuera de él, lo demostrado es el lema del vórtice.",
+   "vecinas": [
+    "palomas",
+    "conejas",
+    "perras"
+   ]
+  },
+  {
+   "id": "conejas",
+   "nombre": "Conejas",
+   "nombre_en": "Rabbits",
+   "emoji": "🐇",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Una familia infinita de vecinos que siempre se juntan.",
+   "en": "An infinite family of neighbours that always meet: new merging classes never run out.",
+   "dice": "Los vecinos 2^j − 2 y 2^j − 1, con j par, siempre se juntan. Como hay infinitos j, siempre nacen encuentros nuevos.",
+   "exacto": "Mapa T, j ≥ 2 par. Los caminos de 2^j − 2 y 2^j − 1 se encuentran por primera vez a los j+2 pasos, en (3^j − 1)/4, con j pasos impares cada uno.",
+   "arbol": "Una clase de restos módulo 2^(j+2) por cada j par: una descendencia sin fin, fuera del árbol de padres.",
+   "sellos": [
+    [
+     "lean",
+     "Los dos caminos y el valor donde terminan (`conejas.lean`)."
+    ],
+    [
+     "escrita",
+     "Que ese encuentro es el primero."
+    ]
+   ],
+   "limite": "Es una familia construida. No cubre a todos los números.",
+   "vecinas": [
+    "yeguas",
+    "ciervas",
+    "perras"
+   ],
+   "doi": [
+    "25061681"
+   ]
+  },
+  {
+   "id": "yeguas",
+   "nombre": "Yeguas",
+   "nombre_en": "Mares",
+   "emoji": "🐎",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Una sola clase nueva por nivel con dos pasos mixtos.",
+   "en": "Exactly one new class per level merges with only two mixed steps.",
+   "dice": "Un paso es **mixto** si uno de los dos viajeros está en un par y el otro en un impar. En cada nivel nace una sola clase que se junta con sólo dos pasos mixtos, y tiene fórmula.",
+   "exacto": "Mapa T, k ≥ 3. En el nivel k+1 la única clase nueva con dos pasos mixtos es 2^(k−1) − 2 si k es impar, y 3·2^(k−1) − 2 si k es par.",
+   "arbol": "Una clase de restos por generación binaria, siempre par.",
+   "sellos": [
+    [
+     "escrita",
+     "La unicidad con dos pasos mixtos, y la de cuatro pasos mixtos cuando n es impar."
+    ]
+   ],
+   "limite": "Con cuatro pasos mixtos y n par la unicidad quedó aparte y abierta.",
+   "vecinas": [
+    "conejas",
+    "perras",
+    "nutrias"
+   ],
+   "doi": [
+    "25061681"
+   ]
+  },
+  {
+   "id": "comadrejas",
+   "nombre": "Comadrejas",
+   "nombre_en": "Weasels",
+   "emoji": "🦡",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Dos medidas de cuánto le falta a una pareja para juntarse.",
+   "en": "Two coordinates that measure how far a pair is from the meeting point.",
+   "dice": "En vez de mirar los dos números, miran cuánto les falta para el vórtice. Esa distancia es D. Cuando D llega a 0 con el menor impar, se juntan en el paso siguiente.",
+   "exacto": "Pareja {s, s+g} con el mapa T. Se define D = g − 2s − 1. Hay vórtice exactamente cuando D = 0 y s es impar. En los pasos compartidos D pasa a (D−1)/2 o (3D−1)/2, y si D es negativo nunca deja de serlo. La coordenada E = D − 3s evoluciona sola en cada tramo compartido.",
+   "arbol": "Acompañan a una pareja concreta por su camino. No forman una rama propia.",
+   "sellos": [
+    [
+     "escrita",
+     "Las reglas de D y de E, y el rebote de {2w, 6w+1} a {w, 9w+2}."
+    ]
+   ],
+   "limite": "El catálogo de familias de E es una medición aparte.",
+   "historia": "Omar preguntó qué aportaba una tercera coordenada, H. La respuesta ahorró trabajo: nada nuevo, porque H = 2D − E es el mayor de la pareja menos 1.",
+   "vecinas": [
+    "ciervas",
+    "leonas",
+    "chanchitos"
+   ]
+  },
+  {
+   "id": "perras",
+   "nombre": "Perras",
+   "nombre_en": "Dogs",
+   "emoji": "🐕",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Justo la mitad de los pares se junta por la vía rápida.",
+   "en": "Exactly half of the even starts merge with their neighbour in the fastest way.",
+   "dice": "Entre los números pares, justo la mitad se junta con su vecino de la manera más rápida: con sólo dos pasos mixtos. Se reconocen mirando el primer par que aparece en su camino.",
+   "exacto": "Mapa T. Con n = 2s, la pareja (n, n+1) se junta con dos pasos mixtos si y sólo si, en el camino de s, el primer valor par va seguido de un impar. Entre s = 1, …, 2^m − 1 cumplen exactamente 2^(m−1), para todo m ≥ 2.",
+   "arbol": "Clases de restos pares. Es la mitad exacta de una generación, no una aproximación.",
+   "sellos": [
+    [
+     "escrita",
+     "El teorema y su conteo."
+    ],
+    [
+     "lean",
+     "El lema del vórtice y los pasos del tramo (`lemasdeperras.lean`)."
+    ]
+   ],
+   "limite": "Juntarse con el vecino no demuestra que ninguno de los dos llegue a 1.",
+   "historia": "El nombre se lo puso Omar, casi en honor a Terras.",
+   "vecinas": [
+    "gatas",
+    "yeguas",
+    "vacas"
+   ]
+  },
+  {
+   "id": "gatas",
+   "nombre": "Gatas",
+   "nombre_en": "Cats",
+   "emoji": "🐈",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Dos pasos convierten vecinos en otros vecinos.",
+   "en": "Two steps turn a pair of neighbours into another pair of neighbours.",
+   "dice": "Hay parejas de vecinos que en dos pasos vuelven a ser vecinos. El problema se reinicia y se puede escribir una ecuación sobre sí mismo.",
+   "exacto": "Mapa T. Para todo t ≥ 0, dos pasos llevan (4t+1, 4t+2) a (3t+1, 3t+2). Si f, g y h son las probabilidades de fusión de una pareja de vecinos, de {w, 9w+2} y de {w, 9w−1}, entonces f = 1/4 + f/4 + g/4 + h/4.",
+   "arbol": "La clase 1 módulo 4 vuelve entera a la raíz de las parejas, dos generaciones más abajo.",
+   "sellos": [
+    [
+     "lean",
+     "La contracción en dos pasos (`contracciondegatas.lean`)."
+    ],
+    [
+     "escrita",
+     "La ecuación de renovación y la cota f ≥ 1/3."
+    ]
+   ],
+   "limite": "La ecuación, sola, no determina el valor de f.",
+   "historia": "El nombre es de Omar. En la fase 3 las Gatas volvieron a trabajar junto al Ratón.",
+   "vecinas": [
+    "panteras",
+    "vacas",
+    "osas",
+    "raton"
+   ],
+   "doi": [
+    "25220569"
+   ]
+  },
+  {
+   "id": "jirafas",
+   "nombre": "Jirafas",
+   "nombre_en": "Giraffes",
+   "emoji": "🦒",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Cuándo un encuentro vale para toda la clase.",
+   "en": "A merge is shared by a whole residue class exactly when odd steps are balanced.",
+   "dice": "Desde arriba se ve la diferencia entre una coincidencia de dos números y un encuentro de toda su clase. La señal es simple: los dos caminos deben haber dado el mismo número de pasos impares.",
+   "exacto": "Mapa T. Un encuentro de n y m en el paso t vale para todas las parejas (n + 2^t·u, m + 2^t·u) si y sólo si los dos caminos tienen igual número de pasos impares hasta t.",
+   "arbol": "Permite subir de un número a su clase módulo 2^t. Es el paso de un miembro a toda la familia.",
+   "sellos": [
+    [
+     "escrita",
+     "La equivalencia completa."
+    ],
+    [
+     "lean",
+     "Su núcleo algebraico (`zoologico.lean`)."
+    ]
+   ],
+   "limite": "Habla de clases. No convierte sola una medida de probabilidad en una densidad de enteros.",
+   "historia": "El nombre es de Omar. Una versión antigua cambiaba un límite por una densidad sin permiso. Ese paso se retiró y la caracterización quedó en pie.",
+   "vecinas": [
+    "ciervas",
+    "leonas",
+    "tejonas"
+   ]
+  },
+  {
+   "id": "chanchitos",
+   "nombre": "3 Chanchitos",
+   "nombre_en": "Three Little Pigs",
+   "alias": [
+    "Tres Chanchitos"
+   ],
+   "emoji": "🐷",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Dos fórmulas exactas para los encuentros de cuatro pasos mixtos.",
+   "en": "Exact formulas for two families of pairs that merge in four mixed steps.",
+   "dice": "Al reducir el problema aparecen dos casitas: las parejas {w, 9w+2} y {w, 9w−1}. En cada una se puede contar exactamente cuántas clases se juntan de la manera más corta.",
+   "exacto": "Mapa T, m ≥ 7. Entre las clases w módulo 2^m que se juntan en a lo sumo m pasos con cuatro mixtos, y con dos pasos impares más en el primero, hay 7·2^(m−7) − m + 4 de la forma {w, 9w+2} y 6·2^(m−7) − m + 4 de la forma {w, 9w−1}.",
+   "arbol": "Son los dos pisos reducidos que cuelgan de Gatas, contados por generación binaria.",
+   "sellos": [
+    [
+     "escrita",
+     "Las dos fórmulas para todo m ≥ 7 (`teoremadelos3chanchitos.txt`)."
+    ],
+    [
+     "exacto",
+     "Los conteos de m = 7, …, 14."
+    ]
+   ],
+   "limite": "Sólo cuenta el estrato de cuatro pasos mixtos. Los estratos siguientes van aparte.",
+   "historia": "La segunda fórmula coincide con la sucesión A079583 de la OEIS. Coinciden los números; esa entrada no habla de Collatz.",
+   "vecinas": [
+    "gatas",
+    "osas",
+    "perras"
+   ]
+  },
+  {
+   "id": "komodo",
+   "nombre": "Komodo 3",
+   "nombre_en": "Komodo Dragon",
+   "alias": [
+    "Komodo"
+   ],
+   "emoji": "🦎",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Tras un paso, el mayor nunca es múltiplo de 3.",
+   "en": "After one step, the larger number of the pair is never a multiple of 3.",
+   "dice": "Da un paso con dos vecinos cualesquiera. Desde ahí, el mayor de los dos nunca vuelve a ser múltiplo de 3.",
+   "exacto": "Mapa T. Tras el primer paso de (n, n+1) el mayor deja resto 2 módulo 3. Después su resto puede ser 1 o 2, pero nunca 0.",
+   "arbol": "Es una regla de generaciones ternarias que vale en todas las clases binarias a la vez.",
+   "sellos": [
+    [
+     "lean",
+     "La base y la invariancia (`teoremadekomodo3.lean`)."
+    ]
+   ],
+   "limite": "Prohíbe algunos restos. No obliga a la pareja a juntarse.",
+   "historia": "Una revisión externa encontró que el encabezado decía «siempre resto 2». Es falso: al dividir por 2 alterna entre 2 y 1. El teorema correcto es «nunca 0».",
+   "vecinas": [
+    "cabras",
+    "garzas",
+    "comadrejas"
+   ]
+  },
+  {
+   "id": "panteras",
+   "nombre": "Panteras",
+   "nombre_en": "Panthers",
+   "emoji": "🐆",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Las clases nuevas suben de dos en dos niveles.",
+   "en": "Merging classes climb two levels at a time through the Gatas contraction.",
+   "dice": "Las clases que son 1 módulo 4 copian, dos niveles más arriba, a todas las clases del nivel de abajo. Suben por la tabla en diagonal.",
+   "exacto": "Mapa T. Si e_s(N) cuenta las clases nuevas del nivel N con s pasos mixtos, las que son 1 módulo 4 son exactamente e_{s−2}(N−2).",
+   "arbol": "Relaciona una generación binaria con la que está dos más arriba.",
+   "sellos": [
+    [
+     "lean",
+     "El motor: la pareja se junta en k+2 pasos si y sólo si la contraída se junta en k (`recursionvertical.lean`)."
+    ],
+    [
+     "exacto",
+     "Los conteos con ocho pasos mixtos, N = 12, …, 15."
+    ]
+   ],
+   "limite": "El conteo completo usa además que t ↦ 3t+1 recorre todos los restos. Ese paso no está en ese archivo Lean.",
+   "vecinas": [
+    "gatas",
+    "nutrias",
+    "vacas"
+   ]
+  },
+  {
+   "id": "vacas",
+   "nombre": "Vacas",
+   "nombre_en": "Cows",
+   "emoji": "🐄",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "La cuenta exacta de quién se junta en cada nivel.",
+   "en": "An exact accounting identity for how many classes merge at each level.",
+   "dice": "Cuentan todas las clases que ya se juntaron y las reparten en cuatro montones. La cuenta cuadra siempre, sin redondeos.",
+   "exacto": "Mapa T. Si a(k) es el número de clases módulo 2^k que se juntan en a lo sumo k pasos, a(k+2) = a(k) + (2^k − 1) + G(k) + H(k). Los sumandos vienen de n ≡ 1 módulo 4, de los pares con dos mixtos, de los demás pares y de n ≡ 3 módulo 4.",
+   "arbol": "Reparte la raíz de las parejas según sus dos primeras generaciones binarias.",
+   "sellos": [
+    [
+     "exacto",
+     "La identidad con los cuatro montones contados aparte, k = 3, …, 14."
+    ],
+    [
+     "escrita",
+     "Los dos primeros montones salen de Gatas y Perras. Osas usa la identidad como teorema."
+    ]
+   ],
+   "limite": "G y H se conocen por conteo. No tienen aquí una fórmula cerrada.",
+   "vecinas": [
+    "osas",
+    "gatas",
+    "perras",
+    "ardillas"
+   ]
+  },
+  {
+   "id": "osas",
+   "nombre": "Osas",
+   "nombre_en": "Bears",
+   "emoji": "🐻",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "La probabilidad total, repartida en dos pisos más pequeños.",
+   "en": "The merging probability is one exactly when it is one on two smaller floors.",
+   "dice": "Pasan al límite la cuenta de las Vacas. Resultado: casi todas las parejas se juntan si y sólo si eso mismo ocurre en los dos pisos de los Chanchitos.",
+   "exacto": "Sean φ, β y γ las proporciones límite de clases fusionadas para (n, n+1), {w, 9w+2} y {w, 9w−1}. Entonces φ = (1 + β + γ)/3, y φ = 1 si y sólo si β = γ = 1.",
+   "arbol": "Cuelga la raíz de las parejas de dos ramas más pequeñas.",
+   "sellos": [
+    [
+     "escrita",
+     "La ecuación de φ y su consecuencia."
+    ],
+    [
+     "medido",
+     "Las otras ecuaciones del sistema, en rangos finitos."
+    ]
+   ],
+   "limite": "Por sí misma no dice cuánto vale φ.",
+   "historia": "Durante semanas φ = 1 fue la meta. La demostraron después las Martas, por otro camino.",
+   "vecinas": [
+    "vacas",
+    "chanchitos",
+    "martas"
+   ]
+  },
+  {
+   "id": "ardillas",
+   "nombre": "Ardillas",
+   "nombre_en": "Squirrels",
+   "emoji": "🐿️",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "El término que faltaba en la serie de retornos.",
+   "en": "They found the missing term in the series of returns.",
+   "dice": "Guardaban nueces en dos sitios y una parte no aparecía en el inventario. Al sumar el término olvidado, la cuenta cerró número por número.",
+   "exacto": "Sea c(m) el número de palabras de m bits fusionadas al salir del estado (2, −1). Entonces c(m) = Σ F(j)·a(m−j) + D(m), donde F(j) cuenta las primeras llegadas a (0, 1) y D(m) las fusiones que nunca pasan por ahí.",
+   "arbol": "Descompone uno de los pisos reducidos según cuándo vuelve a la raíz de las parejas.",
+   "sellos": [
+    [
+     "exacto",
+     "La igualdad entera, m = 3, …, 26."
+    ]
+   ],
+   "limite": "Se comprobó en esa ventana. No conviene extenderla mirando sólo la tabla.",
+   "historia": "La serie antigua, llamada R, daba 14, 25, 47, 89 a partir de j = 10. Le faltaba D. Los valores corregidos son 13, 24, 45, 81.",
+   "vecinas": [
+    "vacas",
+    "osas",
+    "ovejas"
+   ]
+  },
+  {
+   "id": "nutrias",
+   "nombre": "Nutrias",
+   "nombre_en": "Otters",
+   "emoji": "🦦",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "Tres canales según los dos primeros bits.",
+   "en": "Splitting merging classes into three channels by their first two bits.",
+   "dice": "Separan el agua en tres canales según los dos primeros bits de n. En cada canal corre un conteo más pequeño del mismo río.",
+   "exacto": "Mapa T. Con e_s(N) como en Panteras, e_s(N) = e_{s−2}(N−2) + e^h_s(N−2) + e^par_s(N−1): los canales son n ≡ 1 módulo 4, n ≡ 3 módulo 4 y n par.",
+   "arbol": "Las dos primeras generaciones binarias bajo la raíz de las parejas.",
+   "sellos": [
+    [
+     "exacto",
+     "Todos los niveles y estratos con s ≤ 12 y N ≤ 29."
+    ]
+   ],
+   "limite": "La lectura está cotejada en esos rangos.",
+   "vecinas": [
+    "panteras",
+    "yeguas",
+    "vacas"
+   ]
+  },
+  {
+   "id": "garzas",
+   "nombre": "Garzas",
+   "nombre_en": "Herons",
+   "emoji": "🪿",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "A qué números se llega por dos caminos.",
+   "en": "Where two roads arrive at the same number: exactly at 2 mod 3.",
+   "dice": "Esperan en los cruces. A un número se puede llegar por dos caminos sólo si deja resto 2 al dividirlo por 3.",
+   "exacto": "Mapa T. A m se llega siempre desde 2m. También se llega desde (2m−1)/3 si y sólo si m ≡ 2 módulo 3. Si dos caminos distintos se juntan, lo hacen en un número así.",
+   "arbol": "Mira el árbol al revés: qué números tienen dos hijos hacia atrás.",
+   "sellos": [
+    [
+     "escrita",
+     "El lema de los dos caminos de entrada."
+    ],
+    [
+     "medido",
+     "La primera etapa del nombre: el sesgo de una moneda condicionada, casi todo en alturas k ≤ 3 y de hasta unos 0,03 por moneda."
+    ]
+   ],
+   "limite": "El nombre se usó en dos etapas. La medición antigua no es la prueba posterior.",
+   "vecinas": [
+    "libelulas",
+    "ciervas",
+    "komodo"
+   ]
+  },
+  {
+   "id": "libelulas",
+   "nombre": "Libélulas",
+   "nombre_en": "Dragonflies",
+   "alias": [
+    "Libélula",
+    "Teorema de la libélula"
+   ],
+   "emoji": "🪰",
+   "sala": "granja",
+   "patio": "fusion",
+   "lema": "En un encuentro equilibrado, los pasos mixtos son siempre pares.",
+   "en": "The number of mixed steps in a balanced merge is always even.",
+   "dice": "Cada paso mixto le da un paso impar a uno de los dos y no al otro. Si al final los dos tienen los mismos, los pasos mixtos se pagaron de dos en dos.",
+   "exacto": "Mapa T. Si n ≠ m se juntan con igual número de pasos impares, la cantidad de pasos mixtos es par y al menos 2.",
+   "arbol": "Vale en cualquier rama donde haya un encuentro equilibrado.",
+   "sellos": [
+    [
+     "escrita",
+     "El balance de los pasos."
+    ],
+    [
+     "exacto",
+     "Todos los niveles hasta 2^26."
+    ]
+   ],
+   "limite": "Es un balance ya documentado antes. El laboratorio no reclama prioridad.",
+   "vecinas": [
+    "garzas",
+    "yeguas",
+    "jirafas"
+   ]
+  },
+  {
+   "id": "leonas",
+   "nombre": "Leonas",
+   "nombre_en": "Lionesses",
+   "emoji": "🦁",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Seis reglas mueven a cualquier pareja.",
+   "en": "Six exact rules move any pair of travellers, driven by one coin.",
+   "dice": "Son las reinas de la granja. Cualquier pareja de viajeros se resume en dos números, (k, c), y se mueve con seis reglas. Una moneda, la paridad de uno de los dos, decide cuál toca.",
+   "exacto": "Mapa T. Toda pareja viva se escribe {v, 3^k·v + c}. El estado (k, c) cambia según su valor y la paridad del ancla v. La única fusión de clase ocurre en (1, 1) con v impar.",
+   "arbol": "Desde (0, 1), la pareja de vecinos, salen todas las clases de restos: cada bit es una generación binaria.",
+   "sellos": [
+    [
+     "lean",
+     "Las seis reglas, con cualquier coeficiente impar en lugar de 3^k (`cadenakc.lean`)."
+    ],
+    [
+     "exacto",
+     "La cadena reproduce los conteos a(k) publicados, y los extiende hasta a(34) = 7 558 807 251."
+    ]
+   ],
+   "limite": "La moneda es la paridad del ancla, no la del menor. Dos números sueltos también pueden coincidir en el ciclo final 1 → 2 → 1 sin pasar por (1, 1).",
+   "historia": "Las Leonas reunieron en una sola tabla a Gatas, Perras y los pisos de los Chanchitos. Una revisión precisó después que «la única fusión es el vórtice» vale para clases, no para cada pareja suelta.",
+   "vecinas": [
+    "tigresas",
+    "aranas",
+    "palomas",
+    "tejonas"
+   ]
+  },
+  {
+   "id": "tigresas",
+   "nombre": "Tigresas",
+   "nombre_en": "Tigresses",
+   "emoji": "🐯",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Factores 1/2 y 3/2 con media exactamente 1.",
+   "en": "Each shared step multiplies the state by 1/2 or 3/2, with average exactly 1.",
+   "dice": "En cada paso la coordenada c se encoge a la mitad o crece vez y media, con una moneda justa. En promedio, ni gana ni pierde.",
+   "exacto": "En la cadena de Leonas, los factores de c son 1/2 y 3/2 con bits justos. Su media es 1 y la media de su logaritmo es negativa.",
+   "arbol": "Describe cuánto cambia la coordenada al bajar una generación binaria.",
+   "sellos": [
+    [
+     "escrita",
+     "Los factores y sus dos medias."
+    ]
+   ],
+   "limite": "Que la media sea 1 no decide el destino de un número concreto. La frontera k = 0 con c impar va aparte.",
+   "vecinas": [
+    "leonas",
+    "aranas",
+    "aguilas"
+   ]
+  },
+  {
+   "id": "aranas",
+   "nombre": "Arañas",
+   "nombre_en": "Spiders",
+   "emoji": "🕷️",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "La sombra de la cadena son dos hilos y un error pequeño.",
+   "en": "Rescaled, the whole chain becomes two simple maps plus a tiny error.",
+   "dice": "Miran la sombra de la cadena. Si se divide c entre 3^k, casi todo el dibujo se reduce a dos hilos, y el error de cada paso es pequeño.",
+   "exacto": "Con u = c/3^k y k ≥ 1, el paso es u/2 + δ con bit 0 y (3u−1)/2 + δ con bit 1, con |δ| ≤ 3^(−k)/2.",
+   "arbol": "Vale en cada paso, sin importar la altura k.",
+   "sellos": [
+    [
+     "escrita",
+     "La tabla exacta de δ."
+    ]
+   ],
+   "limite": "El error está acotado en cada paso. No se afirma que su suma sea finita a lo largo de todo camino.",
+   "historia": "La palabra «sumable» aparecía en la primera versión. Una revisión la hizo caer y se retiró; la identidad quedó.",
+   "vecinas": [
+    "leonas",
+    "moscas",
+    "cebras"
+   ]
+  },
+  {
+   "id": "moscas",
+   "nombre": "Moscas",
+   "nombre_en": "Flies",
+   "emoji": "🪰",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "La coordenada reescalada no se dispara.",
+   "en": "The rescaled coordinate stays under control at every time.",
+   "dice": "Demuestran que la coordenada reescalada no se dispara: a cualquier hora, el peso de los valores enormes está bajo un techo fijo.",
+   "exacto": "Para 0 < θ < 1, la suma de 2^(−t)·|u|^θ sobre las palabras vivas de t bits nunca pasa de un número B(θ) que no depende de t. Por ejemplo, 21,8 para θ = 1/2 y 46,2 para θ = 0,9.",
+   "arbol": "Vale en todas las generaciones a la vez.",
+   "sellos": [
+    [
+     "escrita",
+     "La cota, también en la cadena modificada."
+    ]
+   ],
+   "limite": "Es una cota bajo esa ley de probabilidad. No permite cambiar de condiciones a mitad de camino.",
+   "vecinas": [
+    "aranas",
+    "gacelas",
+    "abejas"
+   ]
+  },
+  {
+   "id": "palomas",
+   "nombre": "Palomas",
+   "nombre_en": "Doves",
+   "emoji": "🕊️",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Las clases nuevas son las palabras posadas en (1, 1).",
+   "en": "New merging classes are exactly the words sitting at state (1, 1).",
+   "dice": "Para saber cuántas clases se estrenan mañana, basta contar cuántas palomas están hoy posadas en la casilla (1, 1).",
+   "exacto": "Las clases que se estrenan en el nivel t+1 son tantas como las palabras de t bits que dejan la cadena en (1, 1).",
+   "arbol": "Une una generación binaria con la siguiente.",
+   "sellos": [
+    [
+     "escrita",
+     "La identidad."
+    ],
+    [
+     "exacto",
+     "Contraste con la serie publicada, t = 3, …, 15."
+    ]
+   ],
+   "limite": "Es una igualdad de conteos. Sola, no dice a qué ritmo crecen.",
+   "vecinas": [
+    "leonas",
+    "ciervas",
+    "zorras"
+   ]
+  },
+  {
+   "id": "hormigas",
+   "nombre": "Hormigas",
+   "nombre_en": "Ants",
+   "emoji": "🐜",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Desde todo estado hay un camino finito a la fusión.",
+   "en": "From every state there is a finite path to a merge.",
+   "dice": "Desde cualquier rincón del hormiguero hay un camino finito hasta la salida. Y se sabe cuánto mide como mucho.",
+   "exacto": "Todo estado (k, c) de la cadena tiene una palabra finita de bits que fusiona. Desde (1, c) basta una de largo a lo sumo 16·(⌈log₂(2+|c|)⌉ + 1)².",
+   "arbol": "Bajo cualquier clase de restos existe alguna generación más profunda donde la pareja se junta.",
+   "sellos": [
+    [
+     "lean",
+     "La palabra y su largo (`Hormigas.lean`)."
+    ]
+   ],
+   "limite": "Que el camino exista no obliga a un número concreto a tomarlo.",
+   "historia": "La primera constante anunciada, 2,5, era sólo una muestra. Se encontró un caso que la rompe, g = 163841, que necesita 50 pasos. La cota actual es más grande y está demostrada.",
+   "vecinas": [
+    "abejas",
+    "gacelas",
+    "martas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "abejas",
+   "nombre": "Abejas",
+   "nombre_en": "Bees",
+   "emoji": "🐝",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Las visitas a un conjunto finito tienen tope.",
+   "en": "The total time spent in any finite set of states is bounded.",
+   "dice": "Cada visita a una colmena finita gasta un poco de miel: hay una salida cercana. Como la miel es finita, las visitas también tienen tope.",
+   "exacto": "Si desde cada estado de un conjunto finito G se puede fusionar en T pasos, la ocupación viva de G, sumada en los pasos 0, T, 2T, …, es a lo sumo 2^T.",
+   "arbol": "Habla de un conjunto finito de estados, visto en todas las generaciones.",
+   "sellos": [
+    [
+     "escrita",
+     "El lema de bloques."
+    ]
+   ],
+   "limite": "La cota vale siempre, sea cual sea la probabilidad de fusión. Por eso no la decide.",
+   "historia": "De aquí se quiso sacar un criterio para φ = 1. Una revisión mostró que era vacío, porque la suma es finita pase lo que pase.",
+   "vecinas": [
+    "hormigas",
+    "halconas",
+    "liebres"
+   ]
+  },
+  {
+   "id": "halconas",
+   "nombre": "Halconas",
+   "nombre_en": "Falcons",
+   "emoji": "🦅",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "El peso vivo en cada franja de alturas se apaga.",
+   "en": "The live weight in any finite band of heights fades to zero.",
+   "dice": "Desde lo alto vigilan una franja de alturas. El peso de las parejas que siguen vivas en ella se apaga con el tiempo.",
+   "exacto": "Para cada K, la proporción de palabras de t bits que siguen vivas con k ≤ K tiende a 0 cuando t crece.",
+   "arbol": "Una franja de alturas fija, seguida por todas las generaciones.",
+   "sellos": [
+    [
+     "escrita",
+     "Corolario de Abejas, Hormigas y Moscas."
+    ]
+   ],
+   "limite": "Es peso sobre el total. No es lo mismo que el peso entre las que siguen vivas.",
+   "vecinas": [
+    "abejas",
+    "moscas",
+    "liebres"
+   ]
+  },
+  {
+   "id": "golondrinas",
+   "nombre": "Golondrinas",
+   "nombre_en": "Swallows",
+   "emoji": "🪽",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "La cadena modificada vuelve siempre al fondo.",
+   "en": "The modified chain keeps coming back to the bottom.",
+   "dice": "Siempre vuelven. En la cadena modificada, donde en lugar de fusionar se rebota, el viajero regresa al fondo una y otra vez.",
+   "exacto": "La cadena modificada cambia la fusión en (1, 1) por un paso a (2, 2). Desde cualquier estado visita k ≤ 1 infinitas veces, con probabilidad 1.",
+   "arbol": "Vuelve a las alturas bajas en infinitas generaciones.",
+   "sellos": [
+    [
+     "escrita",
+     "El teorema."
+    ],
+    [
+     "lean",
+     "El aterrizaje 2-ádico que usa la prueba (`aterrizajen2.lean`)."
+    ]
+   ],
+   "limite": "Llegar al fondo no es lo mismo que caer en el estado que fusiona.",
+   "vecinas": [
+    "liebres",
+    "ratas",
+    "mangostas"
+   ]
+  },
+  {
+   "id": "aguilas",
+   "nombre": "Águilas",
+   "nombre_en": "Eagles",
+   "emoji": "🦅",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Entre los mapas qx+r, sólo q=3 queda justo en el filo.",
+   "en": "Among the maps qx+r, only q = 3 is perfectly balanced.",
+   "dice": "Desde arriba comparan a toda la familia de mapas qx+r. Sólo Collatz queda justo en el filo: con q = 3 el factor medio es exactamente 1.",
+   "exacto": "Para (qx+r)/2 con q y r impares, los pasos compartidos multiplican por 1/2 o q/2. La media es (1+q)/4, que vale 1 sólo si q = 3.",
+   "arbol": "No es una rama de este árbol: compara árboles de mapas distintos.",
+   "sellos": [
+    [
+     "escrita",
+     "La media y su caso de igualdad."
+    ]
+   ],
+   "limite": "Estar en el filo no demuestra que las órbitas terminen.",
+   "vecinas": [
+    "tigresas",
+    "lechuzas"
+   ],
+   "doi": [
+    "25061681"
+   ]
+  },
+  {
+   "id": "lechuzas",
+   "nombre": "Lechuzas",
+   "nombre_en": "Owls",
+   "emoji": "🦉",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "En algunos mapas primos, los vecinos nunca se juntan equilibrados.",
+   "en": "In some cousin maps, neighbours can never merge in a balanced way.",
+   "dice": "Ven de noche lo que otros no: en algunos mapas primos de Collatz, dos vecinos no se juntan nunca con los pasos impares igualados.",
+   "exacto": "Mapa (qx+r)/2. Si un primo impar p divide a r y no divide a 2q, entonces n y n+1 nunca se encuentran a la misma hora con igual número de pasos impares.",
+   "arbol": "Habla de los árboles de otros mapas, como 5x+3 o 7x+3.",
+   "sellos": [
+    [
+     "escrita",
+     "La obstrucción módulo p."
+    ],
+    [
+     "exacto",
+     "Cero encuentros hasta k = 22 en 5x+3 y 7x+3."
+    ]
+   ],
+   "limite": "Hace falta la condición sobre el primo. Un encuentro desigual no queda excluido.",
+   "vecinas": [
+    "aguilas",
+    "suricatas"
+   ],
+   "doi": [
+    "25061681"
+   ]
+  },
+  {
+   "id": "liebres",
+   "nombre": "Liebres",
+   "nombre_en": "Hares",
+   "emoji": "🐇",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Fusionar casi siempre equivale a visitar una madriguera infinitas veces.",
+   "en": "Almost sure merging is the same as visiting one burrow infinitely often.",
+   "dice": "Cambian una pregunta enorme por otra más manejable: mirar una sola madriguera finita y preguntar si las visitas esperadas suman infinito.",
+   "exacto": "En la cadena modificada, para cualquier conjunto finito C que contenga (1, 1): φ = 1 si y sólo si la suma de P(X_t ∈ C) es infinita.",
+   "arbol": "Reduce una pregunta sobre todas las generaciones a un conjunto finito de estados.",
+   "sellos": [
+    [
+     "escrita",
+     "El criterio. Usa una constante de mezcla exacta, 17887/131072."
+    ]
+   ],
+   "limite": "Es una equivalencia. Hay que comprobar la condición por otro lado.",
+   "vecinas": [
+    "golondrinas",
+    "halconas",
+    "martas"
+   ]
+  },
+  {
+   "id": "urracas",
+   "nombre": "Urracas",
+   "nombre_en": "Magpies",
+   "emoji": "🐦‍⬛",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Un libro de cuentas que cuadra en cada palabra.",
+   "en": "A ledger that balances exactly for every word.",
+   "dice": "Coleccionan cada paso y lo apuntan en un libro. Crecidas, encogidas, rebotes y altura: la suma cuadra siempre.",
+   "exacto": "En la cadena modificada, para toda palabra: crecidas − encogidas = 2V + (Ee − E0) + k₀ − k_t. V cuenta los rebotes en (1, 1), y Ee − E0 es la diferencia de bits en los pasos con c par.",
+   "arbol": "Vale para cada camino concreto, de cualquier largo.",
+   "sellos": [
+    [
+     "lean",
+     "El libro completo, con sus nueve tipos de paso (`urracas.lean`)."
+    ]
+   ],
+   "limite": "El libro es exacto. Los umbrales que se probaron con él son mediciones aparte.",
+   "vecinas": [
+    "gaviotas",
+    "leonas",
+    "cebras"
+   ]
+  },
+  {
+   "id": "cabras",
+   "nombre": "Cabras",
+   "nombre_en": "Goats",
+   "emoji": "🐐",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Por encima del suelo, c nunca es múltiplo de 3.",
+   "en": "Above the ground floor, c is never a multiple of 3.",
+   "dice": "Trepan toda la torre y nunca pisan un múltiplo de 3.",
+   "exacto": "Saliendo de la frontera k = 0, todo estado alcanzado con k ≥ 1 cumple que 3 no divide a c. En particular, (k, 0) no se alcanza nunca.",
+   "arbol": "Una regla ternaria que se conserva en todas las generaciones binarias.",
+   "sellos": [
+    [
+     "lean",
+     "El invariante a lo largo de toda la cadena (`cabras.lean`)."
+    ]
+   ],
+   "limite": "Hay que conservar el signo de c. La regla no dice por qué puerta se fusiona.",
+   "vecinas": [
+    "komodo",
+    "leonas"
+   ]
+  },
+  {
+   "id": "ratas",
+   "nombre": "Ratas",
+   "nombre_en": "Rats",
+   "emoji": "🐀",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "La altura sube y baja con una moneda justa.",
+   "en": "The height of the tower is a fair walk up and down.",
+   "dice": "Suben y bajan por la torre llevando una deuda. Cada paso mixto suma o resta uno, con una moneda justa.",
+   "exacto": "En la torre, los pasos compartidos no cambian la altura k y cada paso mixto la cambia en +1 o −1 según la paridad del ancla.",
+   "arbol": "La altura k acompaña a la pareja, generación tras generación.",
+   "sellos": [
+    [
+     "exacto",
+     "Las tres leyes locales, en 14 000 casos."
+    ],
+    [
+     "medido",
+     "El crecimiento del canal de la torre en varios niveles."
+    ]
+   ],
+   "limite": "Que un paseo sea justo paso a paso no bastaba, solo, para probar que volvía.",
+   "historia": "Fue la antecesora de las Leonas. El salto de «paseo justo» a «vuelve siempre» era una intuición, y así quedó anotado.",
+   "vecinas": [
+    "leonas",
+    "golondrinas",
+    "gacelas"
+   ]
+  },
+  {
+   "id": "zorras",
+   "nombre": "Zorras",
+   "nombre_en": "Vixens",
+   "emoji": "🦊",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Quien espera en (1, 2) puede fusionar en dos pasos.",
+   "en": "Every word at state (1, 2) becomes a merge two steps later.",
+   "dice": "Conocen un atajo: quien está en la casilla (1, 2) puede fusionar en dos pasos. Por eso los estrenos nunca son menos que los que esperan ahí.",
+   "exacto": "Si b(t) cuenta las palabras de t bits en (1, 1) y N_t(1,2) las que están en (1, 2), entonces b(t+2) ≥ N_t(1, 2).",
+   "arbol": "Compara una generación con la que está dos más abajo.",
+   "sellos": [
+    [
+     "escrita",
+     "La desigualdad."
+    ],
+    [
+     "medido",
+     "Que (1, 2) guarda al menos el 1,5 % de las vivas, t = 8, …, 32."
+    ]
+   ],
+   "limite": "El porcentaje es una medición. No es una prueba de densidad.",
+   "historia": "No confundir con El Zorro de 3 Collatz, que es la fase 3. Las Zorras llegaron primero.",
+   "vecinas": [
+    "palomas",
+    "pumas",
+    "zorro"
+   ]
+  },
+  {
+   "id": "lobas",
+   "nombre": "Lobas",
+   "nombre_en": "She-wolves",
+   "emoji": "🐺",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Ninguna caja finita puede probar que el crecimiento sea menor que 2.",
+   "en": "No finite window can prove that growth is slower than 2.",
+   "dice": "En lo alto de la torre nadie las alcanza: mientras k sea al menos 2, ningún paso puede fusionar. Por eso mirar sólo una parte de la torre no basta.",
+   "exacto": "Desde un estado con altura k ≥ 2 la fusión tarda al menos k pasos. Antes, todas las continuaciones siguen vivas. Ninguna caja finita puede demostrar que el crecimiento λ sea menor que 2.",
+   "arbol": "Las alturas grandes dan muchas generaciones seguidas sin ninguna fusión.",
+   "sellos": [
+    [
+     "escrita",
+     "La libertad de la torre y su consecuencia."
+    ]
+   ],
+   "limite": "Es un límite del método de cajas. No dice cuánto vale λ.",
+   "vecinas": [
+    "pumas",
+    "langostas"
+   ]
+  },
+  {
+   "id": "pumas",
+   "nombre": "Pumas",
+   "nombre_en": "Pumas",
+   "emoji": "🐈‍⬛",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Un suelo certificado para el crecimiento: 1,989042.",
+   "en": "Certified lower bounds for the growth rate, in larger and larger boxes.",
+   "dice": "Acorralan el ritmo de crecimiento con cajas cada vez mayores. Cada caja da un suelo seguro, y el suelo sube hacia 2.",
+   "exacto": "Sea λ el ritmo de crecimiento de las clases nuevas b(t), es decir, el límite de b(t)^(1/t). Limitada la cadena a k ≤ K y |c| ≤ C, su ritmo es una cota inferior de λ. Con K = 19 y 22 536 304 estados da λ ≥ 1,989042.",
+   "arbol": "Cada caja es un trozo finito de estados, seguido por todas las generaciones.",
+   "sellos": [
+    [
+     "exacto",
+     "Diez cajas con certificado de enteros (`certificadocw.py`)."
+    ]
+   ],
+   "limite": "Es una cota por debajo. No demuestra que λ sea menor que 2 ni resuelve Collatz.",
+   "vecinas": [
+    "langostas",
+    "lobas",
+    "zorras"
+   ]
+  },
+  {
+   "id": "langostas",
+   "nombre": "Langostas",
+   "nombre_en": "Lobsters",
+   "emoji": "🦞",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Dos pinzas exactas alrededor de cada caja.",
+   "en": "Two exact claws trap the growth rate of each box.",
+   "dice": "Con una pinza por abajo y otra por arriba, encierran el valor exacto de cada caja de los Pumas.",
+   "exacto": "Para cada una de las diez cajas de Pumas, el crecimiento de la caja queda entre dos fracciones exactas. En la mayor, entre 1,989042 y 1,989176.",
+   "arbol": "Las mismas cajas finitas de Pumas.",
+   "sellos": [
+    [
+     "exacto",
+     "Las diez pinzas, en aritmética entera (`pinzacw.py`)."
+    ]
+   ],
+   "limite": "La pinza de arriba encierra a la caja, no a la cadena infinita.",
+   "vecinas": [
+    "pumas",
+    "lobas"
+   ]
+  },
+  {
+   "id": "ovejas",
+   "nombre": "Ovejas",
+   "nombre_en": "Sheep",
+   "emoji": "🐑",
+   "sala": "granja",
+   "patio": "cadena",
+   "lema": "Primeros regresos, y un error corregido en una tabla de 2007.",
+   "en": "Counting first returns, and correcting one entry in a 2007 table.",
+   "dice": "Cuentan cuándo una pareja vuelve a ser de vecinos por primera vez. Al comparar con una tesis de 2007, apareció una oveja contada de más.",
+   "exacto": "Los primeros regresos de la cadena al estado (0, 1), por largo desde 2, son 1, 0, 0, 1, 1, 3, 5, 6, 11, 19, 31, … Corresponden a los bloques y cadenas de la tesis de LaTourette (2007).",
+   "arbol": "Vuelve a la raíz de las parejas después de varias generaciones.",
+   "sellos": [
+    [
+     "exacto",
+     "47 de 48 entradas de la tesis coinciden. La restante, de largo 11, es un error de la tabla."
+    ]
+   ],
+   "limite": "Es un catálogo hasta un largo finito.",
+   "historia": "La entrada sobrante, (00011100101, 10110100010), ya había vuelto en el paso 9. Se verificó de tres maneras distintas.",
+   "vecinas": [
+    "ardillas",
+    "gatas"
+   ]
+  },
+  {
+   "id": "tortolas",
+   "nombre": "Tórtolas",
+   "nombre_en": "Turtle Doves",
+   "emoji": "🕊️",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Dos futuros de una moneda viajan juntos un número exacto de pasos.",
+   "en": "Two futures of one coin stay together for an exact number of steps.",
+   "dice": "Dos hermanas nacen de la misma moneda, cara o cruz. Vuelan juntas un número exacto de pasos y después se separan. Se sabe cuántos desde el principio.",
+   "exacto": "Desde (k, c) con c par, los dos hijos difieren en Δ = c + (1 − 3^k)/2. Leyendo la misma palabra, el número de factores 2 de la diferencia baja uno por paso, y las paridades se separan justo cuando se acaban.",
+   "arbol": "Compara dos ramas hermanas, generación por generación.",
+   "sellos": [
+    [
+     "lean",
+     "La ley de la diferencia (`tortolas.lean`)."
+    ],
+    [
+     "medido",
+     "Cuánto pesa la separación, con aproximaciones numéricas."
+    ]
+   ],
+   "limite": "Hay dos excepciones con nombre: el vórtice y el cambio de signo. No da independencia bajo cualquier condición.",
+   "vecinas": [
+    "avispas",
+    "viboras",
+    "queltehues"
+   ]
+  },
+  {
+   "id": "avispas",
+   "nombre": "Avispas",
+   "nombre_en": "Wasps",
+   "emoji": "🐝",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "En altura impar, el paso escribe un bit nuevo.",
+   "en": "At odd heights, a shared step injects a fresh random bit.",
+   "dice": "Su aguijón mete un bit nuevo. En las alturas impares, la moneda del paso queda escrita en la última cifra del resultado.",
+   "exacto": "Desde (k, c) con c par, los dos hijos tienen distinta paridad si y sólo si k es impar.",
+   "arbol": "Dice en qué alturas una generación añade información nueva.",
+   "sellos": [
+    [
+     "lean",
+     "La inyección del bit (`lecturaracha.lean`)."
+    ]
+   ],
+   "limite": "Necesita altura impar y un paso compartido. En altura par no hay aguijón inmediato.",
+   "vecinas": [
+    "viboras",
+    "tortolas",
+    "mangostas"
+   ]
+  },
+  {
+   "id": "viboras",
+   "nombre": "Víboras",
+   "nombre_en": "Vipers",
+   "emoji": "🐍",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Los ceros del hijo ya están en las cifras del padre.",
+   "en": "The trailing zeros of the child are already written in the parent.",
+   "dice": "Leen el futuro cercano en las últimas cifras: cuántos ceros tendrá el hijo ya está escrito en el estado actual.",
+   "exacto": "Sea h el hijo de un paso mixto desde (k, c), con c impar. Con bit 0, 2^j divide a h si y sólo si 2^(j+1) divide a 3c+1. Con bit 1 y k ≥ 3, si y sólo si 2^(j+1) divide a c − 3^(k−1).",
+   "arbol": "Convierte una condición sobre el hijo en una clase de restos del estado actual.",
+   "sellos": [
+    [
+     "lean",
+     "Las dos congruencias (`lecturaracha.lean`)."
+    ]
+   ],
+   "limite": "Muchos ceros no aseguran una racha larga: un solo bit compartido 1 puede romperla. La duración la resuelven las Mangostas.",
+   "vecinas": [
+    "mangostas",
+    "avispas",
+    "loras"
+   ]
+  },
+  {
+   "id": "loras",
+   "nombre": "Loras",
+   "nombre_en": "Parrots",
+   "emoji": "🦜",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Una palabra repetida viene de una sola clase.",
+   "en": "A fixed word that survives a run comes from at most one residue class.",
+   "dice": "Repiten la palabra entera. Si dos arranques recitan la misma palabra durante j pasos, empezaron en la misma clase de restos.",
+   "exacto": "Tras un paso mixto, los arranques impares c que siguen una misma palabra de j pasos compartidos ocupan a lo sumo una clase módulo 2^(j+1).",
+   "arbol": "A cada palabra de j generaciones le toca como mucho una clase de restos.",
+   "sellos": [
+    [
+     "lean",
+     "La unicidad (`unionpalabras.lean`)."
+    ]
+   ],
+   "limite": "Saber que la clase es única no dice cuánto peso tiene. Ese control faltaba en la ruta antigua.",
+   "vecinas": [
+    "viboras",
+    "hormigas",
+    "piranas"
+   ]
+  },
+  {
+   "id": "suricatas",
+   "nombre": "Suricatas",
+   "nombre_en": "Meerkats",
+   "emoji": "🔭",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Dos movimientos bastan para conectar todos los restos.",
+   "en": "No nontrivial pattern mod 2^m survives two simple maps.",
+   "dice": "Se ponen de pie y miran alrededor: con sólo dos movimientos se comunican todos los restos. No queda ningún rincón escondido.",
+   "exacto": "Si una función periódica módulo 2^m no cambia al aplicar x ↦ 3x − 4 ni x ↦ 3x − 13, entonces es constante. Vale para todo m.",
+   "arbol": "Recorre todas las clases de restos de una misma generación binaria.",
+   "sellos": [
+    [
+     "lean",
+     "La rigidez para todo m (`invariantes.lean`)."
+    ]
+   ],
+   "limite": "Que todo esté conectado en cada escala no da una velocidad común para todas.",
+   "vecinas": [
+    "erizas",
+    "castoras",
+    "lechuzas"
+   ]
+  },
+  {
+   "id": "gaviotas",
+   "nombre": "Gaviotas",
+   "nombre_en": "Gulls",
+   "emoji": "🕊️",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "El sesgo de una moneda condicionada tiene tope.",
+   "en": "A martingale bound for the bias of a conditioned coin.",
+   "dice": "Al mirar sólo los caminos que terminan en el fondo, la moneda parece trucada. Las Gaviotas demuestran que el truco no puede ser grande.",
+   "exacto": "Si F es el suceso «terminar en k ≤ 1», |E[(Ee − E0)·1_F]| ≤ √(N·V), donde N es el número esperado de monedas compartidas y V la varianza que aporta F.",
+   "arbol": "Promedia sobre todos los caminos de una generación dada.",
+   "sellos": [
+    [
+     "escrita",
+     "La desigualdad."
+    ],
+    [
+     "exacto",
+     "La suma completa queda bajo el umbral 0,2446 en T = 16, 20, 24 y 28."
+    ]
+   ],
+   "limite": "Los límites cuando T crece conservan una hipótesis local.",
+   "vecinas": [
+    "urracas",
+    "garzas",
+    "tortolas"
+   ]
+  },
+  {
+   "id": "truchas",
+   "nombre": "Truchas",
+   "nombre_en": "Trout",
+   "emoji": "🐟",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Un teorema completo para un modelo simplificado.",
+   "en": "A full theorem for a simplified model, swimming backwards in time.",
+   "dice": "Nadan contra la corriente: leen la excursión desde el final hacia el principio. En un modelo simplificado, llamado V2, así se demuestra todo.",
+   "exacto": "En V2 la altura es un paseo perezoso y no hay aritmética. Al invertir el tiempo aparece el paseo con peso h(k) = k − 1. La probabilidad de seguir vivo t pasos se comporta como 2/√(πt) desde k = 2.",
+   "arbol": "Es un modelo de juguete, junto al árbol y no dentro.",
+   "sellos": [
+    [
+     "escrita",
+     "El teorema del modelo V2 (`teoremav2.txt`)."
+    ]
+   ],
+   "limite": "V2 no es la cadena real. El resultado no se traslada solo.",
+   "historia": "Truchas, Grullas y la reversión del tiempo formaban un programa llamado **Lurrus**. Era una subteoría, no un animal más.",
+   "vecinas": [
+    "grullas",
+    "gacelas",
+    "tortugas"
+   ]
+  },
+  {
+   "id": "grullas",
+   "nombre": "Grullas",
+   "nombre_en": "Cranes",
+   "emoji": "🦩",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Se sale de lejos y se llega casi al mismo sitio.",
+   "en": "The typical exit size barely depends on where you start.",
+   "dice": "Migran desde lugares muy distintos y llegan casi al mismo sitio. Lo midieron en el modelo y en la cadena real.",
+   "exacto": "En V2, la mediana del valor absoluto al terminar una excursión larga se acerca a 17,50. En la cadena real, la mediana de log₁₀|u| al volver va de 1,195 a 1,263 para arranques de 997 a 999 999 937.",
+   "arbol": "Compara excursiones que nacen en estados muy alejados.",
+   "sellos": [
+    [
+     "medido",
+     "Las dos medianas."
+    ]
+   ],
+   "limite": "Es una medición. Falta el control uniforme para convertirla en teorema.",
+   "historia": "Formaba parte del programa **Lurrus**, con las Truchas.",
+   "vecinas": [
+    "truchas",
+    "gacelas"
+   ]
+  },
+  {
+   "id": "efimeras",
+   "nombre": "Efímeras",
+   "nombre_en": "Mayflies",
+   "emoji": "🪰",
+   "sala": "granja",
+   "patio": "puente",
+   "lema": "Un efecto de 7 sigmas que duró un día.",
+   "en": "A seven-sigma effect that lived only one day.",
+   "dice": "Viven un día. Un sesgo muy llamativo, de 7 sigmas, desapareció al mirar más tarde: venía de las cifras del número inicial.",
+   "exacto": "La cadena real desde (2, c₀). La primera racha queda decidida por las últimas cifras de c₀. En las rachas que cierran después del paso 100, la diferencia entre los dos bits de apertura se anula.",
+   "arbol": "El efecto vive en las primeras generaciones y se borra en las siguientes.",
+   "sellos": [
+    [
+     "medido",
+     "260 000 excursiones, dos arranques."
+    ]
+   ],
+   "limite": "Vale para esas ventanas y esos arranques.",
+   "vecinas": [
+    "mangostas",
+    "viboras",
+    "cigarras"
+   ]
+  },
+  {
+   "id": "mangostas",
+   "nombre": "Mangostas",
+   "nombre_en": "Mongooses",
+   "emoji": "🦡",
+   "sala": "vecinos",
+   "lema": "La ley exacta de cuánto dura una racha.",
+   "en": "The exact law for how long a run of shared steps lasts.",
+   "dice": "Se enfrentan a la víbora: dicen exactamente cuánto dura una racha de pasos compartidos.",
+   "exacto": "En (k, c) con k ≥ 2, sean A = v₂(3^k − 1) y r el menor entre v₂(c) y A, con r = A si c = 0. Si r < A, la racha dura exactamente r. Si r = A, dura A más un número geométrico de media moneda.",
+   "arbol": "Cuenta cuántas generaciones seguidas pasa la pareja sin cambiar de altura.",
+   "sellos": [
+    [
+     "escrita",
+     "La ley de la racha."
+    ],
+    [
+     "lean",
+     "Los ingredientes y el reloj de la excursión (`Reloj.lean`)."
+    ]
+   ],
+   "limite": "v₂ cuenta los factores 2. La parte al azar supone que los bits futuros son justos.",
+   "vecinas": [
+    "viboras",
+    "gacelas",
+    "lagartijas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "gacelas",
+   "nombre": "Gacelas",
+   "nombre_en": "Gazelles",
+   "emoji": "🦌",
+   "sala": "vecinos",
+   "lema": "Escapadas largas, con regreso controlado.",
+   "en": "Long excursions are common enough, and end in a controlled window.",
+   "dice": "Escapan durante mucho rato, pero no para siempre. Dan un mínimo garantizado de escape y una ventana de tiempo para el regreso.",
+   "exacto": "Excursión desde (2, c₀) hasta la altura k = 1. La función k − 1 se conserva en promedio, y la probabilidad de seguir fuera a los t pasos es al menos 1/(t+1). Hay además una ventana explícita de regreso con |c| acotado.",
+   "arbol": "Una excursión: sale de las alturas bajas y vuelve varias generaciones después.",
+   "sellos": [
+    [
+     "lean",
+     "La supervivencia y la ventana conjunta (`Supervivencia.lean`, `Ventana.lean`)."
+    ]
+   ],
+   "limite": "Cada ventana tiene sus hipótesis. No se mezclan entre sí.",
+   "vecinas": [
+    "mangostas",
+    "hormigas",
+    "lagartijas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "lagartijas",
+   "nombre": "Lagartijas",
+   "nombre_en": "Lizards",
+   "emoji": "🦎",
+   "sala": "vecinos",
+   "lema": "Casi siempre hay muchísimas oportunidades de fusionar.",
+   "en": "With high probability the chain gets many chances to merge.",
+   "dice": "Pierden la cola y vuelven a intentarlo. Demuestran que casi siempre habrá muchísimas oportunidades de fusionar.",
+   "exacto": "Con N = 2^m, h = N^6 y m ≥ 10, la probabilidad de no haber fusionado a los h pasos y haber tenido menos de N oportunidades es a lo sumo 3/N + 66/h + 1/(4h³).",
+   "arbol": "Cuenta entradas a las alturas bajas durante h generaciones.",
+   "sellos": [
+    [
+     "lean",
+     "La cota (`Lagartijas.lean`)."
+    ]
+   ],
+   "limite": "Es una cota finita. El límite lo ponen las Martas. Falta revisión humana.",
+   "vecinas": [
+    "gacelas",
+    "martas",
+    "hormigas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "martas",
+   "nombre": "Martas",
+   "nombre_en": "Martens",
+   "emoji": "🐾",
+   "sala": "vecinos",
+   "lema": "Casi todas las parejas de vecinos se juntan.",
+   "en": "Almost every pair of neighbours merges.",
+   "dice": "Aquí se cerró la puerta grande de septiembre: la probabilidad de que dos vecinos sigan sin juntarse tiende a cero.",
+   "exacto": "En la cadena que sale de (0, 1) con bits justos, para todo ε > 0 hay un h₀ tal que la probabilidad de no haber fusionado a los h pasos es menor que ε para todo h ≥ h₀.",
+   "arbol": "La raíz de las parejas: casi todas las clases acaban fusionadas al bajar generaciones.",
+   "sellos": [
+    [
+     "lean",
+     "φ = 1 (`Martas.lean`)."
+    ]
+   ],
+   "limite": "«Casi todas» deja sitio para excepciones, y juntarse no es llegar a 1. Falta revisión humana.",
+   "historia": "La prueba es correcta pero lentísima: garantiza algo útil sólo para alturas enormes. Los números reales van mucho más rápido.",
+   "vecinas": [
+    "lagartijas",
+    "tejonas",
+    "hienas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "tejonas",
+   "nombre": "Tejonas",
+   "nombre_en": "Badgers",
+   "emoji": "🦡",
+   "sala": "vecinos",
+   "lema": "El túnel entre las monedas y los enteros.",
+   "en": "The bridge from random coins back to actual integers.",
+   "dice": "Excavan el túnel entre el azar y los números de verdad. Lo que vale para las monedas vale, contando, para las parejas de enteros.",
+   "exacto": "Para todo t, los estados de las parejas (n, n+1) con n recorriendo un sistema completo de restos módulo 2^t se reparten exactamente como los de las 2^t palabras de t bits.",
+   "arbol": "Identifica cada palabra de t bits con una clase de restos de la generación t.",
+   "sellos": [
+    [
+     "lean",
+     "El transporte exacto (`Tejonas.lean`)."
+    ]
+   ],
+   "limite": "Es una igualdad de conteos completos. No dice qué hará un número concreto. Falta revisión humana.",
+   "vecinas": [
+    "martas",
+    "leonas",
+    "hienas"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "hienas",
+   "nombre": "Hienas",
+   "nombre_en": "Hyenas",
+   "emoji": "🐺",
+   "sala": "vecinos",
+   "lema": "La conjetura de Gao de 1993, en su forma literal.",
+   "en": "Gao’s 1993 conjecture, in its literal form.",
+   "dice": "Llegan al final y se quedan con el premio: la conjetura de Gao de 1993, escrita tal como él la escribió.",
+   "exacto": "Mapa clásico C. Dos vecinos coalescen si llegan al mismo valor en el mismo paso, con igual número de divisiones y sin haber pasado por 1. La proporción de n que coalescen con n+1 tiende a 1.",
+   "arbol": "La raíz: casi todos los enteros positivos, en densidad.",
+   "sellos": [
+    [
+     "lean",
+     "La forma literal (`Hienas.lean`, `GaoLiteral.lean`)."
+    ]
+   ],
+   "limite": "Densidad 1 no significa todos. Falta revisión humana.",
+   "historia": "Omar consiguió el texto original de Gao cuando no había manera de consultarlo. Con él se fijó qué significa exactamente «coalescer».",
+   "vecinas": [
+    "martas",
+    "tejonas",
+    "alpacas",
+    "condoras"
+   ],
+   "doi": [
+    "23003524"
+   ]
+  },
+  {
+   "id": "alpacas",
+   "nombre": "Alpacas",
+   "nombre_en": "Alpacas",
+   "emoji": "🦙",
+   "sala": "vecinos",
+   "lema": "Filas de vecinos con la misma altura, tan largas como se quiera.",
+   "en": "Arbitrarily long runs of consecutive numbers with the same height.",
+   "dice": "Caminan en fila, todas a la misma altura. Hay filas de números seguidos, tan largas como se quiera, que tardan exactamente lo mismo en llegar a 1.",
+   "exacto": "Mapa clásico C. Para cada L y cada N hay un n ≥ N tal que n, n+1, …, n+L llegan a 1 con el mismo número de pasos y de divisiones. Es una conjetura de Garner de 1985.",
+   "arbol": "Bloques de vecinos que comparten el mismo destino.",
+   "sellos": [
+    [
+     "lean",
+     "La conjetura de Garner (`Alpacas.lean`)."
+    ],
+    [
+     "condicional",
+     "Los resultados sobre cargas usan teoremas de Leen y de Mazur."
+    ]
+   ],
+   "limite": "Son filas construidas. No se prueba que cada entero dado llegue a 1. Falta revisión humana.",
+   "vecinas": [
+    "condoras",
+    "hienas",
+    "pinguinas"
+   ],
+   "doi": [
+    "23003526"
+   ]
+  },
+  {
+   "id": "condoras",
+   "nombre": "Cóndoras",
+   "nombre_en": "Condors",
+   "emoji": "🦅",
+   "sala": "vecinos",
+   "lema": "Una conjetura de Wu demostrada, la otra reformulada.",
+   "en": "One conjecture of Wu proved, the other shown equivalent to an open question.",
+   "dice": "Planean sobre dos conjeturas de Wu de 1992. Una la demuestran. De la otra explican exactamente qué falta.",
+   "exacto": "Mapa clásico C. Sea L la racha más larga de números seguidos con la misma altura por debajo de M. Entonces L tiende a infinito (Wu 2). Que casi todos los números estén en alguna racha (Wu 1) equivale a que casi todos lleguen a 1.",
+   "arbol": "Mira la raíz completa, hasta un tope M.",
+   "sellos": [
+    [
+     "lean",
+     "Wu 2 y la equivalencia de Wu 1 (`Condoras.lean`)."
+    ],
+    [
+     "condicional",
+     "Un puente con las cotas de Nashida, bajo su hipótesis."
+    ]
+   ],
+   "limite": "Que casi todos los números lleguen a 1 sigue abierto. Falta revisión humana.",
+   "vecinas": [
+    "alpacas",
+    "hienas"
+   ],
+   "doi": [
+    "23003528"
+   ]
+  },
+  {
+   "id": "cigarras",
+   "nombre": "Cigarras",
+   "nombre_en": "Cicadas",
+   "emoji": "🦗",
+   "sala": "vecinos",
+   "lema": "Qué despacio desaparecen las últimas parejas.",
+   "en": "How slowly the last unmerged pairs disappear.",
+   "dice": "Cantan mucho después de que el resto calla. Miden lo despacio que desaparecen las últimas parejas sin juntarse.",
+   "exacto": "Para una distancia fija distinta de cero, la probabilidad de que la pareja siga sin juntarse a los h pasos tiene orden 1/√h: queda entre dos constantes positivas divididas por √h.",
+   "arbol": "La cola de la raíz: lo que queda abierto al bajar h generaciones.",
+   "sellos": [
+    [
+     "escrita",
+     "El orden 1/√h y sus versiones para distancias que crecen."
+    ],
+    [
+     "medido",
+     "En 3 860 014 rachas reales, la ley de las rachas quedó un poco por debajo de la moneda ideal."
+    ]
+   ],
+   "limite": "El orden vale para la ley y los arranques indicados. Las rachas medidas en agosto no prueban una dominación general.",
+   "historia": "El nombre tuvo dos etapas: las rachas de agosto y la cola de diciembre.",
+   "vecinas": [
+    "martas",
+    "luciernagas",
+    "mangostas"
+   ]
+  },
+  {
+   "id": "pinguinas",
+   "nombre": "Pingüinas",
+   "nombre_en": "Penguins",
+   "emoji": "🐧",
+   "sala": "vecinos",
+   "lema": "La carga E − 2O baja sin límite.",
+   "en": "The load E − 2O goes further south without end.",
+   "dice": "Siempre más al sur. Restan a las divisiones el doble de los pasos impares, y ese número baja sin límite.",
+   "exacto": "Mapa T. Sea λ = E − 2O, con E las divisiones y O los pasos impares hasta la primera llegada a 1. Bajo la ley gaussiana de Leen, λ toma todos los valores enteros negativos.",
+   "arbol": "Etiqueta cada número que llega a 1 con su carga.",
+   "sellos": [
+    [
+     "condicional",
+     "Usa la ley de Leen, un resultado externo."
+    ]
+   ],
+   "limite": "Sólo habla de los números que llegan a 1. Falta revalidar el resultado externo.",
+   "vecinas": [
+    "flamencas",
+    "alpacas"
+   ]
+  },
+  {
+   "id": "flamencas",
+   "nombre": "Flamencas",
+   "nombre_en": "Flamingos",
+   "emoji": "🦩",
+   "sala": "vecinos",
+   "lema": "Cada carga vuelve en toda ventana suficientemente alta.",
+   "en": "Every load comes back in every high enough window.",
+   "dice": "Vuelven a la misma laguna cada temporada. Cada carga reaparece una y otra vez, sin saltarse ninguna ventana lo bastante alta.",
+   "exacto": "Mapa T, λ como en Pingüinas. Fijada una carga, todo intervalo [Y, 1,065·Y) suficientemente alto contiene números con esa carga, incluso dentro de una progresión fija módulo 2^b·3^a.",
+   "arbol": "Encuentra miembros de cada carga dentro de cualquier subfamilia fijada.",
+   "sellos": [
+    [
+     "condicional",
+     "Usa la ley local de Leen y la densidad de predecesores de Mazur."
+    ]
+   ],
+   "limite": "No se sabe a partir de qué Y empieza a cumplirse.",
+   "vecinas": [
+    "pinguinas",
+    "alpacas"
+   ]
+  },
+  {
+   "id": "luciernagas",
+   "nombre": "Luciérnagas",
+   "nombre_en": "Fireflies",
+   "emoji": "🪲",
+   "sala": "vecinos",
+   "lema": "Nueva lectura de las simulaciones de Ladin.",
+   "en": "Fresh light on somebody else’s data.",
+   "dice": "Ponen luz en datos ajenos. Volvieron a analizar las simulaciones publicadas por Ladin y sacaron intervalos con garantía.",
+   "exacto": "Sea M el número de salidas futuras de una pareja desde el nivel cero. Con las cadenas de Ladin y bits independientes, los intervalos conjuntos del 99 % para la media de M se muestran abajo.",
+   "arbol": "Compara la raíz de las parejas con dos de sus ramas, (2, 1) y (2, −1).",
+   "sellos": [
+    [
+     "medido",
+     "Reanálisis de 20 millones de cadenas simuladas."
+    ]
+   ],
+   "limite": "Son intervalos de muestreo. Dependen del modelo de bits independientes.",
+   "vecinas": [
+    "cigarras",
+    "martas"
+   ]
+  },
+  {
+   "id": "perdices",
+   "nombre": "Perdices",
+   "nombre_en": "Partridges",
+   "emoji": "🐦",
+   "sala": "casa",
+   "lema": "Cuánto tarda la cadena en olvidar su origen.",
+   "en": "How quickly the chain forgets where it started, modulo powers of 3.",
+   "dice": "Tienen mala memoria, y eso ayuda. Módulo 3^m, después de m pasos impares ya no se nota desde dónde se salió.",
+   "exacto": "Mapa T sobre los restos módulo 3^m. Leer una palabra con s unos multiplica las diferencias por 3^s. Con s ≥ m, el resultado no depende del arranque. Además, si una órbita positiva nunca repite, la suma de los inversos de sus valores converge.",
+   "arbol": "Trabaja en las generaciones ternarias.",
+   "sellos": [
+    [
+     "escrita",
+     "El olvido."
+    ],
+    [
+     "lean",
+     "La suma de inversos y los mínimos futuros (`COLISIONES.md`, `MINIMOS.md`)."
+    ]
+   ],
+   "limite": "Estrecha el retrato de una excepción. No la excluye: la fuga y los ciclos siguen abiertos.",
+   "historia": "La convergencia de la suma tiene un antecedente en García y Tal (1999). No se reclama prioridad.",
+   "vecinas": [
+    "corzas",
+    "jinetas",
+    "chinchillas"
+   ],
+   "doi": [
+    "25071970"
+   ]
+  },
+  {
+   "id": "jinetas",
+   "nombre": "Jinetas",
+   "nombre_en": "Genets",
+   "emoji": "🐱",
+   "sala": "casa",
+   "lema": "Un orden tentador que tres palabras rompieron.",
+   "en": "A tempting ordering of words, broken by three short examples.",
+   "dice": "Saltan de una palabra a otra cambiando 01 por 10. Parecía que cada salto movía la cuenta siempre en la misma dirección. No es así.",
+   "exacto": "Mapa T. Al cambiar un 01 por 10 en una palabra, su término aditivo baja exactamente 2^i·3^q. El margen D·n − B de la semilla mínima, en cambio, puede bajar y luego subir.",
+   "arbol": "Compara clases de restos vecinas de una misma generación.",
+   "sellos": [
+    [
+     "escrita",
+     "La ley del intercambio."
+    ],
+    [
+     "lean",
+     "Prefijos y rachas (`JinetasPrefijos.lean`, `JinetasRachas.lean`)."
+    ],
+    [
+     "refutado",
+     "Que el margen cambie siempre en la misma dirección."
+    ]
+   ],
+   "limite": "Que los prefijos sean compatibles no obliga a que exista una semilla positiva fija.",
+   "historia": "**Qué enseñó:** cambiar la palabra cambia también la semilla. Tres palabras de ocho bits bastaron para verlo.",
+   "vecinas": [
+    "perdices",
+    "corzas"
+   ]
+  },
+  {
+   "id": "corzas",
+   "nombre": "Corzas",
+   "nombre_en": "Roe Deer",
+   "emoji": "🦌",
+   "sala": "casa",
+   "lema": "El retrato del número que escaparía para siempre.",
+   "en": "A portrait of the number that would escape forever.",
+   "dice": "Dibujan al fugitivo sin haberlo visto nunca. Si existiera, tendría que ser rarísimo, y aquí están sus rasgos.",
+   "exacto": "Mapa T. Un fugitivo cumple 3^(impares hasta k) ≥ 2^k para todo k. Entonces su órbita no está acotada, nunca repite, no vuelve bajo su inicio, deja resto 3 módulo 4 y sube en más de 63 de cada 100 pasos. Los fugitivos tienen densidad 0.",
+   "arbol": "Sobrevive en una parte cada vez más pequeña de cada generación binaria.",
+   "sellos": [
+    [
+     "lean",
+     "El retrato completo (`CasaFugitivo.lean`)."
+    ]
+   ],
+   "limite": "Es un retrato. No demuestra que no haya fugitivos.",
+   "vecinas": [
+    "chinchillas",
+    "perdices",
+    "ocelotas"
+   ]
+  },
+  {
+   "id": "chinchillas",
+   "nombre": "Chinchillas",
+   "nombre_en": "Chinchillas",
+   "emoji": "🐭",
+   "sala": "casa",
+   "lema": "Casi todos los números bajan mucho.",
+   "en": "Almost every number drops well below its starting point.",
+   "dice": "Son suaves pero firmes: casi todos los números bajan mucho, no sólo un poco. Recuperan en Lean un teorema de Korec.",
+   "exacto": "Mapa T. Para p ≤ q con 3^q < 4^p, casi todo n tiene algún valor de su órbita por debajo de n^(p/q). Cubre todo exponente mayor que log 3/log 4 ≈ 0,79248.",
+   "arbol": "La raíz, en densidad.",
+   "sellos": [
+    [
+     "lean",
+     "El teorema de Korec y versiones con ahorro (`CasaKorec.lean`, `CasaPotencia.lean`)."
+    ]
+   ],
+   "limite": "«Casi todo» no es «todo». El resultado es de Korec (1994); lo del laboratorio es la formalización.",
+   "vecinas": [
+    "corzas",
+    "perdices",
+    "ocelotas"
+   ]
+  },
+  {
+   "id": "ocelotas",
+   "nombre": "Ocelotas",
+   "nombre_en": "Ocelots",
+   "emoji": "🐆",
+   "sala": "casa",
+   "lema": "El pronóstico de bajada acierta con pocas rachas.",
+   "en": "The forecast and the real descent agree when there are few odd runs.",
+   "dice": "Acechan el momento de la bajada. El pronóstico dice cuándo debería bajar un número, y ellas demuestran que acierta si hubo pocas rachas de subida.",
+   "exacto": "Mapa T. Sea τ el primer paso en que 3^impares < 2^pasos. La conjetura de Terras dice que n baja de sí mismo justo en el paso τ. Aquí vale si hasta τ hay a lo sumo 83 rachas de pasos impares.",
+   "arbol": "Acompaña a cada n en su propia fecha de bajada.",
+   "sellos": [
+    [
+     "condicional",
+     "83 rachas: usa una cota externa (LMN o Rhin) y el cálculo de Roosendaal hasta 46 645 791 847 966 786 687."
+    ],
+    [
+     "lean",
+     "Las implicaciones, con esas hipótesis a la vista."
+    ]
+   ],
+   "limite": "Supone que τ existe. No prueba Collatz. Falta revisión humana.",
+   "historia": "El camino fue largo: 2 rachas, 10, 17, 24, 46 y 83. Cada salto dice qué hipótesis nueva usa.",
+   "vecinas": [
+    "corzas",
+    "chinchillas",
+    "pandas"
+   ],
+   "doi": [
+    "25028197"
+   ]
+  },
+  {
+   "id": "pandas",
+   "nombre": "Pandas",
+   "nombre_en": "Pandas",
+   "emoji": "🐼",
+   "sala": "casa",
+   "lema": "Misma altura y residuo pequeño: mismas divisiones.",
+   "en": "Same height usually means the same number of halvings.",
+   "dice": "Blanco y negro: si dos vecinos tardan lo mismo en llegar a 1, ¿hicieron las mismas divisiones? Si el residuo es pequeño, sí.",
+   "exacto": "Mapa clásico C. El residuo es Res(n) = 2^divisiones/(3^impares·n). Si n y n+1 tienen igual altura y los dos residuos son menores que 3, también coinciden sus divisiones. Las excepciones a esa pregunta de Gao tienen densidad 0.",
+   "arbol": "Compara vecinos que llegan juntos a la raíz.",
+   "sellos": [
+    [
+     "lean",
+     "El criterio y la versión en densidad (`Pandas.lean`)."
+    ]
+   ],
+   "limite": "No responde la pregunta de Gao para todos los números. Falta revisión humana.",
+   "historia": "Una versión antigua igualaba dos densidades sin justificarlo. Se corrigió y se conserva el contraejemplo.",
+   "vecinas": [
+    "marmotas",
+    "alpacas",
+    "hienas"
+   ],
+   "doi": [
+    "25058809"
+   ]
+  },
+  {
+   "id": "marmotas",
+   "nombre": "Marmotas",
+   "nombre_en": "Marmots",
+   "emoji": "🐹",
+   "sala": "casa",
+   "lema": "Los pasos altos casi no mueven el residuo.",
+   "en": "High steps barely change the residue.",
+   "dice": "Duermen tranquilas allá arriba: mientras el camino va por números grandes, el residuo casi no se mueve.",
+   "exacto": "Mapa clásico C. Si en un tramo todos los pasos impares ocurren en valores de al menos B, ese tramo multiplica el residuo por a lo sumo (1 + 1/(3B))^S, con S el número de pasos impares.",
+   "arbol": "Parte un camino en dos: lo que pasa arriba y lo que pasa abajo.",
+   "sellos": [
+    [
+     "lean",
+     "El transporte entre escalas (`Pandas.lean`)."
+    ],
+    [
+     "exacto",
+     "La base finita por debajo de 2^20."
+    ]
+   ],
+   "limite": "Con esa base, un contraejemplo a la pregunta de Gao necesitaría más de 2^21 pasos impares por encima de 2^20. No lo excluye.",
+   "vecinas": [
+    "pandas",
+    "ocelotas"
+   ],
+   "doi": [
+    "25058809"
+   ]
+  },
+  {
+   "id": "vicunas",
+   "nombre": "Vicuñas",
+   "nombre_en": "Vicuñas",
+   "emoji": "🦙",
+   "sala": "casa",
+   "lema": "Alguien más pequeño pasó antes por aquí.",
+   "en": "Before a number descends, some smaller number may already have been there.",
+   "dice": "Miran quién pasó antes. A veces, cuando un número todavía va subiendo, uno más pequeño ya visitó el mismo sitio. Con eso basta.",
+   "exacto": "Mapa T. Para todo k ≥ 0, 64k+15 y el menor 54k+13 llegan a 81k+20, en 6 pasos y en 1. En esos 6 pasos el primero no ha bajado de su inicio.",
+   "arbol": "Regla de encuentro con un menor para una clase entera módulo 64.",
+   "sellos": [
+    [
+     "lean",
+     "Varias familias y sus costes."
+    ],
+    [
+     "exacto",
+     "Censos de clases sin visitantes, hasta 32 pasos y nueve impares."
+    ]
+   ],
+   "limite": "La cobertura de cada número sigue abierta en 3 y 7 módulo 12. La densidad de antepasados directos tiene antecedente en Weaver.",
+   "historia": "Son 66 afirmaciones en el registro, el tercer animal con más. Prepararon el terreno para el Ratón.",
+   "vecinas": [
+    "raton",
+    "zorro",
+    "perdices"
+   ],
+   "doi": [
+    "25075274",
+    "25075358"
+   ]
+  },
+  {
+   "id": "raton",
+   "nombre": "Ratón",
+   "nombre_en": "The Mouse",
+   "emoji": "🐭",
+   "sala": "raton",
+   "lema": "Collatz equivale a que cada número encuentre a uno menor.",
+   "en": "Collatz is the same as: every number meets a smaller one.",
+   "dice": "La idea de Omar que cambió el juego: no hace falta seguir a un número hasta el 1. Basta que en algún momento **se encuentre con uno más pequeño**, aunque lleguen a distinta hora.",
+   "exacto": "Collatz equivale a que cada n > 1 comparta algún valor de su camino con un entero positivo menor, con relojes independientes. Una tabla finita módulo 589824 = 9·2^16 da ese menor en 583009 familias.",
+   "arbol": "Es el tronco: raíz → 589824 familias. Deja 6815 abiertas.",
+   "sellos": [
+    [
+     "lean",
+     "La equivalencia (`IgualdadIdentitaria.lean`) y la tabla módulo 589824 (`Contraofensiva.lean`)."
+    ]
+   ],
+   "limite": "Falta un encuentro para cada número de las familias abiertas. La equivalencia no es una prueba de Collatz.",
+   "historia": "Omar la propuso el 11 de diciembre de 2026, como una copa donde las ramas se unen. Es una relación de igualdad: si dos caminos se tocan, comparten todo su futuro.",
+   "vecinas": [
+    "zorro",
+    "tritonas",
+    "camaleonas",
+    "murcielagas",
+    "vicunas"
+   ],
+   "doi": [
+    "25173189"
+   ]
+  },
+  {
+   "id": "zorro",
+   "nombre": "El Zorro de 3 Collatz",
+   "nombre_en": "The Fox",
+   "alias": [
+    "El Zorro"
+   ],
+   "emoji": "🦊",
+   "sala": "raton",
+   "lema": "La cacería de un padre entre 6800.",
+   "en": "The hunt for one parent family out of 6800.",
+   "dice": "Fue una cacería con una meta clara: de 6800 padres pendientes, cerrar uno. No se cerró ninguno. Al buscarlo se vio que la meta más fuerte, probar que un padre entero es idéntico a su base, ya vale tanto como el problema completo.",
+   "exacto": "Un padre es P(t) = r + 589824t, con t ≥ 0. Se cierra cuando cada uno de sus miembros se encuentra con un entero menor. Para el padre 212383, probar que todos son idénticos a su base bastaría para demostrar Collatz.",
+   "arbol": "Los padres: 589824 familias → 6800 padres. Empieza en el padre 212383.",
+   "sellos": [
+    [
+     "lean",
+     "Quince familias menos: de 6815 a 6800 (`QuinceMenos.lean`)."
+    ],
+    [
+     "escrita",
+     "El paper «Two rotations»."
+    ],
+    [
+     "abierto",
+     "Los 6800 padres siguen abiertos."
+    ]
+   ],
+   "limite": "Los miembros del ejemplo bajan, pero a horas distintas. Falta una regla que sirva para todos los t.",
+   "historia": "Idea y nombre de Omar, 13 de diciembre de 2026: observar a la vez la fórmula y la parte del árbol que conecta. En la fase 4 se probó que más del 99,99995 % de las subfamilias de 373 bits de cada padre están cerradas.",
+   "vecinas": [
+    "raton",
+    "avocetas",
+    "camaleonas",
+    "zorras"
+   ],
+   "doi": [
+    "25330581",
+    "25471307"
+   ],
+   "fuentes": [
+    "FASE_3_EL_ZORRO_DE_3_COLLATZ.md",
+    "depuracion/zorro20261213/QUINCE_MENOS.md",
+    "FASE_4_NIVELES_DE_ABSTRACCION.md"
+   ]
+  },
+  {
+   "id": "camaleonas",
+   "nombre": "Camaleonas",
+   "nombre_en": "Chameleons",
+   "emoji": "🦎",
+   "sala": "raton",
+   "lema": "Números que imitan a los ciclos negativos.",
+   "en": "Numbers that imitate the negative cycles for a while.",
+   "dice": "Se disfrazan. Durante un rato, un número positivo copia paso a paso a uno de los fantasmas: los ciclos de −1, −5 y −17. Después tiene que cambiar de disfraz.",
+   "exacto": "Mapa T. Un tramo copia una de las 15 fases de los ciclos de −1, −5 y −17 si tiene sus mismas paridades. Si j > 0 pasos acaban en un valor no mayor que el inicial, hacen falta más de j/352 tramos.",
+   "arbol": "Aparecen entre las familias abiertas más tercas de la tabla del Ratón.",
+   "sellos": [
+    [
+     "lean",
+     "Las cotas finitas y los 17 tramos del 27."
+    ],
+    [
+     "escrita",
+     "El paso al límite."
+    ],
+    [
+     "refutado",
+     "Una cota de Rozier con constante 1, aun con una sola entrada par en el tramo: falla en j = 643 918."
+    ]
+   ],
+   "limite": "Cada cambio de disfraz tiene un coste, y falta controlar muchos cambios seguidos.",
+   "historia": "Es el animal con más afirmaciones del registro: 220.",
+   "vecinas": [
+    "raton",
+    "zorro",
+    "murcielagas"
+   ]
+  },
+  {
+   "id": "tritonas",
+   "nombre": "Tritonas",
+   "nombre_en": "Mermaids",
+   "emoji": "🧜",
+   "sala": "raton",
+   "lema": "Collatz equivale a que cada número encuentre a su triple.",
+   "en": "Collatz is the same as: every n meets its triple.",
+   "dice": "Cantan en pareja. Collatz equivale a que cada número se encuentre con su triple.",
+   "exacto": "Collatz equivale a que n y 3n compartan algún valor para todo n ≥ 1, con relojes independientes. Basta pedir que t se encuentre con 729t para t = 18k + 4, k ≥ 0.",
+   "arbol": "Une cada número con otro que está fuera de su familia.",
+   "sellos": [
+    [
+     "lean",
+     "Las dos equivalencias (`EscalaTres.lean`, `CopaTritonas.lean`)."
+    ]
+   ],
+   "limite": "Es otra manera de decir lo mismo. Los encuentros en toda la progresión siguen sin probarse.",
+   "historia": "Roy Burson propuso antes una pregunta cercana: que n se encuentre con 3n + 2 para todo n impar (arXiv:1906.10566).",
+   "vecinas": [
+    "raton",
+    "zorro"
+   ]
+  },
+  {
+   "id": "murcielagas",
+   "nombre": "Murciélagas",
+   "nombre_en": "Bats",
+   "emoji": "🦇",
+   "sala": "raton",
+   "lema": "Los Mersenne suben mucho y se encuentran muy tarde.",
+   "en": "Mersenne numbers climb for a long time, then meet in the dark.",
+   "dice": "Salen de noche y vuelan alto. Los números 2^e − 1 suben e pasos seguidos. Van por parejas, y a veces encuentran a los anteriores muy tarde.",
+   "exacto": "Mapa T, M(e) = 2^e − 1. Para cada b ≥ 1, M(2b−1) y M(2b) llegan a (9^b − 1)/8 tres pasos después de sus cimas. Todos los M(e) llegan a 1 si y sólo si cada índice principal mayor que 1 se encuentra con uno anterior.",
+   "arbol": "Una familia muy delgada: un número por cada exponente.",
+   "sellos": [
+    [
+     "lean",
+     "La equivalencia para los Mersenne (`Representantes.lean`)."
+    ],
+    [
+     "exacto",
+     "El encuentro de 7093 y 7094 con los anteriores en 470."
+    ]
+   ],
+   "limite": "Sólo habla de los números de Mersenne, y las citas generales faltan.",
+   "vecinas": [
+    "raton",
+    "camaleonas",
+    "conejas"
+   ]
+  },
+  {
+   "id": "avocetas",
+   "nombre": "Avocetas",
+   "nombre_en": "Avocets",
+   "emoji": "🪶",
+   "sala": "mapa",
+   "lema": "Cuántas reglas necesita una rama.",
+   "en": "How many rules does one branch need? A finite decision for an infinite family.",
+   "dice": "Con su pico curvo separan lo que importa. A cada número le guardan una lista cortísima: las mejores citas posibles con uno menor. Y saben decidir cuántas reglas necesita una rama.",
+   "exacto": "Mapa T. La lista de n guarda los pares (d, k) sin mejora posible tales que T^d(n) = T^k(x) para algún x < n. Fijado un número de reglas de fechas fijas, una cuenta finita decide si bastan para una progresión. Con a lo sumo 16 pasos del origen, en cada uno de los 6800 padres hay una subfamilia que exige exactamente tres reglas y otra que exige cinco.",
+   "arbol": "Padres → subfamilias. Trabaja dentro de los 6800 padres, fijando t módulo potencias de 3.",
+   "sellos": [
+    [
+     "lean",
+     "La decisión y los mínimos de tres y cinco reglas."
+    ],
+    [
+     "exacto",
+     "Las listas de citas en rangos finitos."
+    ],
+    [
+     "abierto",
+     "Decidir sin fijar de antemano el número de reglas."
+    ]
+   ],
+   "limite": "No se cerró ningún padre. Collatz sigue abierto.",
+   "historia": "Es el último animal que entró. Codex B lo crió en la fase 5, dentro del ataque múltiple que propuso Omar, y cerró el cruce el 24 de diciembre de 2026.",
+   "vecinas": [
+    "zorro",
+    "raton",
+    "vicunas"
+   ],
+   "fuentes": [
+    "codexB/CodexBFase5/README.md",
+    "codexB/CodexBFase5/CodexBAvocetasNumeroDeReglas.md",
+    "codexB/CodexBFase5/CodexBAvocetasTresReglasNecesarias.md",
+    "codexB/CodexBFase5/CodexBAvocetasCincoReglasNecesarias.md"
+   ],
+   "doi": [
+    "25618137"
+   ]
+  },
+  {
+   "id": "cebras",
+   "nombre": "Cebras",
+   "nombre_en": "Zebras",
+   "emoji": "🦓",
+   "sala": "foso",
+   "lema": "Media afirmación en pie, media retirada.",
+   "en": "Half the lemma survived; the other half was wrong and is kept as a warning.",
+   "dice": "Tienen dos colores. La mitad blanca aguantó la revisión: una clasificación exacta con su umbral. La mitad negra era falsa y se retiró.",
+   "exacto": "Si una fracción q de los factores es 3/2 y el resto 1/2, el producto decae cuando q < log 2/log 3 ≈ 0,6309. Se había leído como la deriva de log|u| en la cadena real, y eso no es cierto.",
+   "arbol": "La parte válida habla de factores, no de una rama del árbol.",
+   "sellos": [
+    [
+     "escrita",
+     "La clasificación afín y el umbral de los factores."
+    ],
+    [
+     "refutado",
+     "La lectura como deriva de la cadena real."
+    ]
+   ],
+   "limite": "Cerca del fondo la parte que se suma pesa tanto como la que multiplica.",
+   "historia": "**Qué enseñó:** un umbral correcto para una parte de la fórmula no es un umbral para la fórmula entera. En el fondo |u| no puede bajar de 1/3, así que la bajada anunciada era imposible.",
+   "vecinas": [
+    "aranas",
+    "urracas",
+    "tigresas"
+   ]
+  },
+  {
+   "id": "queltehues",
+   "nombre": "Queltehues",
+   "nombre_en": "Lapwings",
+   "alias": [
+    "Focas"
+   ],
+   "emoji": "🐦",
+   "sala": "foso",
+   "lema": "Las monedas no eran libres. Antes se llamaban Focas.",
+   "en": "The coins were not free once the path was known.",
+   "dice": "Gritaron antes de tiempo. Se creía que, conocido el camino de alturas, las monedas restantes seguían siendo libres. No lo son.",
+   "exacto": "Afirmación caída: «dado el camino de alturas k₀, k₁, …, los bits de los pasos compartidos son justos e independientes».",
+   "arbol": "Miraba ramas enteras agrupadas por su camino de alturas.",
+   "sellos": [
+    [
+     "refutado",
+     "La independencia de las monedas dado el camino: 10 648 de 10 649 grupos la incumplen."
+    ],
+    [
+     "medido",
+     "La mezcla entre excursiones sin condicionar, con tres arranques."
+    ]
+   ],
+   "limite": "La medición sin condicionar se conserva como herramienta.",
+   "historia": "Antes se llamaban **Focas**. **Qué enseñó:** condicionar gasta información. Las Tórtolas mostraron por qué: la última cifra decide el paso siguiente, y el camino de alturas la delata.",
+   "vecinas": [
+    "tortolas",
+    "piranas"
+   ]
+  },
+  {
+   "id": "castoras",
+   "nombre": "Castoras",
+   "nombre_en": "Beavers",
+   "emoji": "🦫",
+   "sala": "foso",
+   "lema": "Un balance exacto que no basta para bajar.",
+   "en": "An exact balance sheet, and a small example that defeats the hoped-for shrinking.",
+   "dice": "Construyeron un dique con todas las corrientes anotadas. El balance es exacto, pero no obliga al agua a bajar.",
+   "exacto": "El exceso de choques tras un paso se escribe con cuatro corrientes exactas. Un reparto inventado en los ocho restos módulo 8 hace crecer el exceso por 48/25.",
+   "arbol": "Una sola generación, con un reparto elegido a mano.",
+   "sellos": [
+    [
+     "escrita",
+     "El balance y los contraejemplos."
+    ],
+    [
+     "lean",
+     "Sus ingredientes algebraicos."
+    ],
+    [
+     "refutado",
+     "Que el balance, solo, haga encoger cualquier reparto."
+    ]
+   ],
+   "limite": "El contraejemplo es un reparto inventado. No dice que la cadena real llegue a producirlo.",
+   "historia": "**Qué enseñó:** antes de buscar una prueba general conviene probar con el reparto más pequeño posible. Aquí bastaron ocho números.",
+   "vecinas": [
+    "erizas",
+    "piranas",
+    "suricatas"
+   ]
+  },
+  {
+   "id": "erizas",
+   "nombre": "Erizas",
+   "nombre_en": "Hedgehogs",
+   "emoji": "🦔",
+   "sala": "foso",
+   "lema": "No hay una velocidad de mezcla común a todas las escalas.",
+   "en": "No fixed start shrinks at one uniform geometric rate.",
+   "dice": "Se hacen bola y no dejan pasar. Demuestran que cierta velocidad de mezcla, la misma para todas las escalas y todas las horas, no existe.",
+   "exacto": "Para ningún arranque fijo hay un ρ < 1/2 que haga encoger el exceso de choques por ese factor en todas las escalas y todos los tiempos grandes.",
+   "arbol": "Vale para cada arranque, en todas las generaciones a la vez.",
+   "sellos": [
+    [
+     "escrita",
+     "La obstrucción (`Erizas.md`)."
+    ],
+    [
+     "lean",
+     "Algunos ingredientes."
+    ]
+   ],
+   "limite": "No descarta controles en una escala fija.",
+   "historia": "**Qué enseñó:** la mitad de las excursiones vivas cabe en una caja pequeña. En una caja pequeña los choques son inevitables. Con eso se cerró la versión uniforme de la ruta de Pirañas y Ballenas.",
+   "vecinas": [
+    "piranas",
+    "ballenas",
+    "castoras"
+   ]
+  },
+  {
+   "id": "piranas",
+   "nombre": "Pirañas",
+   "nombre_en": "Piranhas",
+   "emoji": "🐟",
+   "sala": "foso",
+   "lema": "El exceso de choques baja en promedio, no siempre.",
+   "en": "The collision excess shrinks on average, but not at every step.",
+   "dice": "Se comen el exceso a mordiscos. En promedio dejan 7 de cada 10 en cada paso, aunque algún día el plato crece.",
+   "exacto": "Se mide el exceso de choques de c módulo 2^m entre excursiones vivas. Con m = 8 baja de 255 a 0,025 en 26 pasos, con un factor medio cercano a 0,7.",
+   "arbol": "Una escala fija de restos, seguida durante varias generaciones.",
+   "sellos": [
+    [
+     "medido",
+     "Tres arranques, t hasta 26."
+    ]
+   ],
+   "limite": "Es una tendencia. En algunos pasos el exceso sube.",
+   "historia": "**Qué enseñó:** la tabla era tan bonita que parecía una ley. Las Erizas probaron que no podía serlo de manera uniforme.",
+   "vecinas": [
+    "ballenas",
+    "erizas",
+    "queltehues"
+   ]
+  },
+  {
+   "id": "ballenas",
+   "nombre": "Ballenas",
+   "nombre_en": "Whales",
+   "emoji": "🐋",
+   "sala": "foso",
+   "lema": "El mismo exceso, separado por alturas.",
+   "en": "The same excess, measured separately at each height.",
+   "dice": "Bajan a cada profundidad por separado, para que la mezcla entre alturas no disimule nada.",
+   "exacto": "Se calcula el exceso de choques dentro de cada altura k y se promedia. Nunca es menor que el exceso con todas las alturas mezcladas.",
+   "arbol": "Las mismas generaciones de Pirañas, separadas por altura.",
+   "sellos": [
+    [
+     "exacto",
+     "Conteos enteros de palabras, con tres arranques."
+    ],
+    [
+     "refutado",
+     "La contracción uniforme que se quería proponer."
+    ]
+   ],
+   "limite": "Las mediciones se conservan. La contracción uniforme queda descartada por Erizas.",
+   "historia": "**Qué enseñó:** separar por alturas limpia la medición, pero no crea una ley.",
+   "vecinas": [
+    "piranas",
+    "erizas"
+   ]
+  },
+  {
+   "id": "tortugas",
+   "nombre": "Tortugas",
+   "nombre_en": "Turtles",
+   "emoji": "🐢",
+   "sala": "foso",
+   "lema": "Un reloj condicional que otros reemplazaron.",
+   "en": "A clock that was only conditional, later replaced by a proven one.",
+   "dice": "Querían probar que cada excursión llega a tiempo. Lo consiguieron con una condición que nunca se demostró. Otros animales hicieron el reloj de otra forma.",
+   "exacto": "Si las rachas reales estuvieran dominadas como en el modelo, la excursión número i terminaría antes de i^(2+ε) desde cierto punto. La dominación quedó sin probar.",
+   "arbol": "Medía los tiempos entre excursiones, a lo largo de todas las generaciones.",
+   "sellos": [
+    [
+     "condicional",
+     "Depende de una dominación de rachas no demostrada."
+    ]
+   ],
+   "limite": "Sigue como conjetura en el registro. No se usa en los resultados publicados.",
+   "historia": "**Qué enseñó:** llegó tarde, pero dejó clara la pieza que faltaba. Mangostas y Gacelas construyeron después un reloj con prueba propia.",
+   "vecinas": [
+    "mangostas",
+    "gacelas",
+    "liebres"
+   ]
+  }
+ ]
+}

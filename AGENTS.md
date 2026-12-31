@@ -1,5 +1,8 @@
 # Session entry
 
+Visiting, or answering questions about the results? Start at
+[zoo/PARA_IA.md](zoo/PARA_IA.md). To work on the research, continue here.
+
 Read [PLAN_INVESTIGACION.md](PLAN_INVESTIGACION.md), then only the file
 needed for the task. Do not preload the laboratory or submission archives.
 Use [README.md](README.md) to locate papers and checks, and

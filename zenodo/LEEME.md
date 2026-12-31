@@ -82,6 +82,8 @@ carpeta los rehacen desde el commit del laboratorio.
 | 20 | Residuos relativos de los relojes | [relojes](cosecha_20261221/relojes/) | Publicado el 21-12, [10.5281/zenodo.25501594](https://doi.org/10.5281/zenodo.25501594) |
 | 21 | Muros de la Fase 5, cada uno con testigo (Codex B) | [muros](fase5_20261222/muros/) | Publicado el 22-12, [10.5281/zenodo.25530793](https://doi.org/10.5281/zenodo.25530793) |
 | 22 | Tres pisos de la igualdad identitaria: números, V y mapa (Codex B) | [pisos](fase5_20261222/pisos/) | Publicado el 22-12, [10.5281/zenodo.25530845](https://doi.org/10.5281/zenodo.25530845) |
+| 23 | Dicotomía exacta de los tiempos de encuentro módulo 589824 (Fase 4, Codex B) | [fase4](fase4_20261221/) | Publicado el 21-12, [10.5281/zenodo.25471307](https://doi.org/10.5281/zenodo.25471307) |
+| 24 | *The Same Integer*, edición de Navidad (Codex B) | [navidad](navidad_20261225/) | Publicado el 25-12 UTC, [10.5281/zenodo.25618137](https://doi.org/10.5281/zenodo.25618137) |
 
 El [registro del 21 de diciembre](cosecha_20261221/LEEME.md) reúne los cinco PDF,
 las fuentes de los suplementos y el cotejo de las descargas públicas.
@@ -99,7 +101,8 @@ de la Fase 5, su suplemento compartido y el chequeo de dependencias Lean.
    - correcciones de A398795, con [análisis](../drafts/CORRECCIONES_OEIS_20261210.md);
    - b-files de A398792, A398794 y A398795;
    - la secuencia nueva del primer encuentro de A078417, **enviada el 17-12
-     como A403798** (`proposed`).
+     como A403798** y rechazada el 20-12: OEIS pide ahora una referencia
+     con revisión por pares.
    - Todo está en [`drafts/oeis_20261210/`](../drafts/oeis_20261210/).
 3. **Versiones 2 posibles:**
    - Órbitas, con Pandas–fuga cuando Codex lo commitee;

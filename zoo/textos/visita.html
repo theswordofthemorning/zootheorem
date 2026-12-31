@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El zoológico de Collatz</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
+<style>
+:root {
+  --papel: #fffdf7; --caja: #ffffff; --tinta: #232019; --suave: #655f52; --borde: #ded6c3; --enlace: #1a5fb4;
+  --hierba: #e3f1dc; --arena: #fdf0cf; --cielo: #dce9f3; --codigo: #f6f1e6; --a: #257de0; --b: #d9581a; --rejilla: #ece6d8;
+  --redonda: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", Quicksand, Nunito, "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  --texto: system-ui, -apple-system, "Segoe UI", "Noto Sans", "DejaVu Sans", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel: #1b1a17; --caja: #25231f; --tinta: #f1ece0; --suave: #b3ab9a; --borde: #433f36; --enlace: #8ab8f0;
+    --hierba: #26352a; --arena: #3a3220; --cielo: #223240; --codigo: #2c2a25; --a: #4a94ea; --b: #e0702f; --rejilla: #38342c;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 76px; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 17px/1.6 var(--texto); }
+a { color: var(--enlace); text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--a); outline-offset: 2px; border-radius: 4px; }
+button, input, select { font: inherit; color: inherit; }
+header { position: sticky; top: 0; z-index: 5; background: var(--hierba); border-bottom: 1px solid var(--borde); }
+.barra { max-width: 1060px; margin: 0 auto; padding: 10px 20px; display: flex; gap: 12px; align-items: center; }
+.barra .casa { font: 700 19px var(--redonda); color: var(--tinta); text-decoration: none; white-space: nowrap; }
+.barra form { flex: 1; min-width: 0; display: flex; }
+.barra input { width: 100%; min-width: 0; padding: 8px 14px; border: 1px solid var(--borde); border-radius: 99px; background: var(--caja); }
+.boton { padding: 8px 16px; border: 1px solid var(--borde); border-radius: 99px; background: var(--caja); cursor: pointer; white-space: nowrap; }
+.boton:hover { background: var(--arena); }
+main { max-width: 1060px; margin: 0 auto; padding: 24px 20px 80px; }
+article { max-width: 780px; margin: 0 auto; overflow-wrap: break-word; }
+h1, h2, h3, h4 { font-family: var(--redonda); line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 32px; margin: 8px 0 12px; }
+h2 { font-size: 23px; margin: 40px 0 10px; }
+h3 { font-size: 19px; margin: 28px 0 8px; }
+p { margin: 0 0 14px; }
+blockquote { margin: 0 0 16px; padding: 10px 16px; background: var(--arena); border-radius: 12px; }
+blockquote p:last-child { margin: 0; }
+pre { background: var(--codigo); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font: 14px/1.5 ui-monospace, "Cascadia Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+code { font: .88em ui-monospace, "Cascadia Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; background: var(--codigo); padding: 1px 5px; border-radius: 5px; }
+pre code { padding: 0; background: none; font: inherit; }
+.frase, .columnas { display: block; } .frase { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ancha { overflow-x: auto; margin: 0 0 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borde); }
+th { color: var(--suave); font-weight: 600; }
+.der { text-align: right; font-variant-numeric: tabular-nums; }
+hr { border: 0; border-top: 1px solid var(--borde); margin: 32px 0 16px; }
+details { margin: 0 0 14px; } summary { cursor: pointer; }
+.dibujo { background: #fff; border-radius: 18px; margin: 0 0 16px; }
+.dibujo svg { display: block; width: 100%; height: auto; }
+.dibujo [data-ir] { cursor: pointer; }
+.dibujo rect[data-ir]:hover { filter: brightness(.95); }
+.dibujo text[data-ir]:hover { filter: drop-shadow(0 1px 2px rgba(0,0,0,.45)); }
+.intro { max-width: 68ch; }
+.panel { background: var(--caja); border: 1px solid var(--borde); border-radius: 18px; padding: 20px 22px; margin: 28px 0; }
+.panel h2 { margin-top: 0; }
+.fila { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 12px; }
+.fila label { display: grid; gap: 4px; font-size: 15px; color: var(--suave); }
+.fila input, .fila select { padding: 8px 12px; border: 1px solid var(--borde); border-radius: 10px; background: var(--papel); color: var(--tinta); }
+.fila input { width: 210px; max-width: 100%; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; margin: 6px 0; }
+.leyenda span::before { content: ""; display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 7px; vertical-align: 4px; background: var(--c); }
+.grafica { position: relative; }
+.grafica svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.grafica text { font: 13px var(--texto); fill: var(--suave); }
+.pista { position: absolute; top: 0; pointer-events: none; background: var(--tinta); color: var(--papel); font-size: 14px; line-height: 1.4; padding: 6px 10px; border-radius: 8px; max-width: 260px; overflow-wrap: anywhere; }
+.valores { max-height: 220px; overflow: auto; font-size: 14px; overflow-wrap: anywhere; }
+.resultado { padding: 12px 0; border-bottom: 1px solid var(--borde); }
+.resultado p { margin: 2px 0; } .menor { font-size: 15px; color: var(--suave); }
+mark { background: var(--arena); color: inherit; border-radius: 3px; }
+[hidden] { display: none; }
+@media (max-width: 640px) {
+  .mapa { overflow-x: auto; } .mapa svg { min-width: 760px; }
+  .barra { flex-wrap: wrap; } .barra form { order: 3; flex-basis: 100%; } .barra .casa { flex: 1; }
+  html { scroll-padding-top: 122px; } body { font-size: 16px; } h1 { font-size: 27px; } .panel { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<header><div class="barra">
+  <a class="casa" href="#">🦁 <span data-t="zoo"></span></a>
+  <form id="buscar" role="search"><input id="palabras" type="search" autocomplete="off"></form>
+  <button class="boton" id="idioma" type="button"></button>
+</div></header>
+<main id="sitio" tabindex="-1"></main>
+<noscript><main>Esta página necesita JavaScript. Todo está también en los archivos Markdown de la carpeta zoo/. · This page needs JavaScript. Everything is also in the Markdown files of the zoo/ folder.</main></noscript>
+<script type="application/json" id="datos">/*DATOS*/</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("datos").textContent);
+const TEXTOS = {
+  es: {
+    zoo: "El zoológico de Collatz", otro: "English", buscar: "Busca en todo el zoo: fantasma, Terras, 6800…",
+    intro: ["<strong>La conjetura de Collatz sigue abierta.</strong> Aquí viven 78 ideas que un laboratorio probó entre julio y diciembre de 2026. Cada una dice qué afirma, cómo se sabe y qué no demuestra.",
+      "Pulsa una sala, un animal o un pabellón. Si es tu primera vez, empieza por el <a href=\"#recorridos/diez-minutos.md\">recorrido de diez minutos</a>."],
+    vistas: (n) => n ? `Llevas ${n} de 78 fichas.` : "", indice: "Ver la lista completa",
+    camina: "Echa a andar un número", regla: "Si es par, se divide por 2. Si es impar, se multiplica por 3, se suma 1 y se divide por 2. ¿Llega a 1?",
+    uno: "Un número", dos: "Otro, para compararlos", anda: "Caminar", malo: "Necesito enteros positivos, como 27 o 2^61-1.",
+    eje: "pasos de T", alto: "tamaño del número (cada raya multiplica)", valores: (n) => `Todos los valores del ${n}`, y: "y",
+    tope: (n, t) => `No concluyente: el ${n} no llega a 1 en ${t} pasos. No es un contraejemplo.`,
+    cuenta: (n, d, i, c, p) => `<strong>El ${n}</strong> llega a 1 en ${d} pasos de T, con ${i} impares. Con la regla clásica son ${c}, y sube hasta ${p}.`,
+    baja: (k, v) => ` Baja de sí mismo en el paso ${k}, al llegar a ${v}.`,
+    familia: (r) => `Su familia es la del resto ${r} módulo 589824. `,
+    padre: "Es uno de los <a href=\"#fichas/zorro.md\">6800 padres</a>: nadie tiene todavía una regla para toda esa familia.",
+    quince: "Es una de las 15 que <a href=\"#fichas/zorro.md\">se cerraron en la fase 3</a>.",
+    cerrada: "La cierra la <a href=\"#fichas/raton.md\">tabla del Ratón</a>.",
+    toca: (v, a, i, b, j) => `Sus caminos se tocan por primera vez en el ${v}: el ${a} pasa por ahí en el paso ${i} y el ${b} en el ${j}. Desde ahí van juntos.`,
+    hora: (k) => ` Además llegan a la misma hora, así que se <a href="#fichas/vacas.md">juntan</a> de verdad en el paso ${k}.`,
+    antes: " Llegan con distinto número de pasos.", ya: "El 1 ya está en casa.",
+    hallado: (n) => `${n} ${n === 1 ? "sección" : "secciones"} del zoo`, nada: "No hay nada con todas esas palabras. Prueba con menos, o mira el <a href=\"#GLOSARIO.md\">glosario</a>.",
+    registro: (n) => `${n} ${n === 1 ? "afirmación" : "afirmaciones"} del archivo`, estado: "Estado", todos: "Todos", mas: "Ver más",
+    aviso: "Son los textos originales del laboratorio, escritos deprisa. «El usuario» es Omar.", flechas: "Las flechas de esta fase", noesta: "Esa página no está en la visita.",
+    describe: (a) => `Camino de ${a} con T, en escala logarítmica`,
+  },
+  en: {
+    zoo: "The Collatz zoo", otro: "Español", buscar: "Search the whole zoo: ghost, Terras, 6800…",
+    intro: ["<strong>The Collatz conjecture is still open.</strong> 78 ideas live here, tried by a laboratory between July and December 2026. Each one says what it claims, how it is known and what it does not prove.",
+      "Click on a room, an animal or a pavilion. If this is your first time, start with the <a href=\"#en/tours/ten-minutes.md\">ten-minute tour</a>."],
+    vistas: (n) => n ? `You have seen ${n} of 78 cards.` : "", indice: "See the full list",
+    camina: "Send a number for a walk", regla: "If it is even, divide by 2. If it is odd, multiply by 3, add 1 and divide by 2. Does it reach 1?",
+    uno: "A number", dos: "Another one, to compare", anda: "Walk", malo: "I need positive integers, such as 27 or 2^61-1.",
+    eje: "steps of T", alto: "size of the number (each line multiplies)", valores: (n) => `Every value of ${n}`, y: "and",
+    tope: (n, t) => `Inconclusive: ${n} does not reach 1 within ${t} steps. This is not a counterexample.`,
+    cuenta: (n, d, i, c, p) => `<strong>${n}</strong> reaches 1 in ${d} steps of T, ${i} of them odd. With the classical rule it takes ${c}, and climbs to ${p}.`,
+    baja: (k, v) => ` It drops below itself at step ${k}, on reaching ${v}.`,
+    familia: (r) => `Its family is that of remainder ${r} modulo 589824. `,
+    padre: "It is one of the <a href=\"#en/cards/zorro.md\">6800 parents</a>: nobody has a rule yet for that whole family.",
+    quince: "It is one of the 15 that <a href=\"#en/cards/zorro.md\">were closed in phase 3</a>.",
+    cerrada: "The <a href=\"#en/cards/raton.md\">Mouse’s table</a> closes it.",
+    toca: (v, a, i, b, j) => `Their paths first touch at ${v}: ${a} goes through it at step ${i} and ${b} at step ${j}. From there on they walk together.`,
+    hora: (k) => ` They also arrive at the same time, so they truly <a href="#en/cards/vacas.md">merge</a> at step ${k}.`,
+    antes: " They arrive after a different number of steps.", ya: "1 is already home.",
+    hallado: (n) => `${n} ${n === 1 ? "section" : "sections"} of the zoo`, nada: "Nothing has all those words. Try fewer, or look at the <a href=\"#en/GLOSSARY.md\">glossary</a>.",
+    registro: (n) => `${n} ${n === 1 ? "claim" : "claims"} in the archive`, estado: "Status", todos: "All", mas: "See more",
+    aviso: "These are the laboratory's original texts, in Spanish, written in haste. “El usuario” means Omar.", flechas: "The arrows of this phase", noesta: "That page is not part of the visit.",
+    describe: (a) => `Path of ${a} under T, on a logarithmic scale`,
+  },
+};
+const ESPANOLA = Object.fromEntries(Object.entries(D.gemelas).map(([a, b]) => [b, a]));
+const PADRES = new Set(); { let s = 0; for (const d of D.padres) PADRES.add(s += d); }
+const QUINCE = new Set(D.quince);
+const $ = (s, r = document) => r.querySelector(s);
+const sitio = $("#sitio");
+let lengua = "es", _ = TEXTOS.es;
+const memoria = { lee(k) { try { return localStorage.getItem(k); } catch { return null; } }, pon(k, v) { try { localStorage.setItem(k, v); } catch { /* sin memoria */ } } };
+const limpia = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const plano = (s) => s.normalize("NFD").replace(/\p{Mn}/gu, "").toLowerCase();
+const ancla = (s) => s.trim().toLowerCase().replace(/[^\p{L}\p{N}_\- ]/gu, "").replace(/ /g, "-");
+
+/* ── de Markdown a HTML: sólo lo que usan las páginas del zoo ── */
+function destino(url, pagina) {
+  if (/^https?:/.test(url)) return { href: url, fuera: true };
+  const [ruta, seccion] = url.split("#"), partes = pagina.split("/").slice(0, -1);
+  if (!ruta) return { href: `#${pagina}#${seccion}` };
+  for (const p of ruta.split("/")) p === ".." ? (partes.length ? partes.pop() : partes.unshift("..")) : p !== "." && partes.push(p);
+  const r = partes.join("/");
+  if (r === "visita.html") return { href: "#" };
+  if (D.paginas[r]) return { href: `#${r}${seccion ? "#" + seccion : ""}` };
+  return { href: r.startsWith("..") ? D.repo + r.replace(/^(\.\.\/)+/, "") : D.repo + "zoo/" + r, fuera: true, ruta: r };
+}
+function linea(s, pagina) {
+  const codigos = [];
+  s = limpia(s).replace(/`([^`]+)`/g, (_m, c) => `\u0001${codigos.push(c) - 1}\u0002`);
+  s = s.replace(/&lt;br&gt;/g, "<br>");
+  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_m, alt, u) => {
+    const partes = pagina.split("/").slice(0, -1); for (const p of u.split("/")) p === ".." ? partes.pop() : partes.push(p);
+    return D.dibujos[partes.join("/")] ? `<div class="dibujo">${D.dibujos[partes.join("/")]}</div>` : alt;
+  });
+  s = s.replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, (_m, t, u) => { const d = destino(u.replace(/&amp;/g, "&"), pagina); return `<a href="${limpia(d.href)}"${d.fuera ? ' target="_blank" rel="noopener"' : ""}>${t}</a>`; });
+  s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^\p{L}\p{N}*])\*(?=\S)([^*]*?\S)\*(?![\p{L}\p{N}*])/gu, "$1<em>$2</em>");
+  return s.replace(/\u0001(\d+)\u0002/g, (_m, i) => `<code>${codigos[i]}</code>`);
+}
+/* En un ejemplo, las frases se parten al llegar al borde y las tablas conservan sus columnas. */
+function renglones(c) {
+  const r = [];
+  for (const x of c) /^ {2}\S/.test(x) && r.length && !/\S {2,}\S/.test(x) && !/\S {2,}\S/.test(r.at(-1)) ? r.push(r.pop() + " " + x.trim()) : r.push(x);
+  return r.map((x) => `<span class="${/\S {2,}\S/.test(x) ? "columnas" : "frase"}">${limpia(x) || " "}</span>`).join("");
+}
+function html(md, pagina) {
+  const L = md.split("\n"), r = []; let i = 0;
+  const celdas = (x) => x.replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map((c) => c.trim());
+  while (i < L.length) {
+    const x = L[i]; let m;
+    if (!x.trim() || /^<!--.*-->$/.test(x)) { i++; continue; }
+    if ((m = /^```(\w*)/.exec(x))) {
+      const c = []; for (i++; i < L.length && !L[i].startsWith("```"); i++) c.push(L[i]); i++;
+      if (m[1] === "mermaid") {
+        const n = {}; for (const l of c) { const q = /^\s*(\w+)[(\[]+"([^"]+)"/.exec(l); if (q) n[q[1]] = q[2]; }
+        const f = c.map((l) => /^\s*(\w+) (-->|-\.->) (\w+)/.exec(l)).filter(Boolean);
+        if (f.length) r.push(`<details><summary>${_.flechas}</summary><ul>${f.map((q) => `<li>${limpia(n[q[1]])} ${q[2] === "-->" ? "→" : "⇢"} ${limpia(n[q[3]])}</li>`).join("")}</ul></details>`);
+      } else r.push(`<pre tabindex="0"><code>${m[1] === "text" ? renglones(c) : limpia(c.join("\n"))}</code></pre>`);
+    } else if ((m = /^(#{1,4}) (.+)$/.exec(x))) { r.push(`<h${m[1].length} id="${limpia(ancla(m[2]))}">${linea(m[2], pagina)}</h${m[1].length}>`); i++; }
+    else if (/^---+$/.test(x)) { r.push("<hr>"); i++; }
+    else if (/^<details>/.test(x)) { r.push("<details><summary>" + linea(x.replace(/<\/?details>|<\/?summary>/g, ""), pagina) + "</summary>"); i++; }
+    else if (/^<\/details>/.test(x)) { r.push("</details>"); i++; }
+    else if (x.startsWith("|")) {
+      const f = []; for (; i < L.length && L[i].startsWith("|"); i++) f.push(celdas(L[i]));
+      const der = (f[1] || []).map((c) => /^-+:$/.test(c)), fila = (c, t) => `<tr>${c.map((y, j) => `<${t}${der[j] ? ' class="der"' : ""}>${linea(y, pagina)}</${t}>`).join("")}</tr>`;
+      r.push(`<div class="ancha"><table>${f[0].some(Boolean) ? `<thead>${fila(f[0], "th")}</thead>` : ""}<tbody>${f.slice(2).map((c) => fila(c, "td")).join("")}</tbody></table></div>`);
+    } else if (x.startsWith(">")) { const c = []; for (; i < L.length && L[i].startsWith(">"); i++) c.push(L[i].replace(/^> ?/, "")); r.push(`<blockquote>${html(c.join("\n"), pagina)}</blockquote>`); }
+    else if ((m = /^(-|\d+\.) /.exec(x))) {
+      const orden = m[1] !== "-", c = [];
+      for (; i < L.length && (/^(-|\d+\.) /.test(L[i]) || /^ {2,}\S/.test(L[i])); i++) /^ /.test(L[i]) ? c.push(c.pop() + " " + L[i].trim()) : c.push(L[i].replace(/^(-|\d+\.) /, ""));
+      r.push(orden ? `<ol start="${parseInt(m[1])}">${c.map((y) => `<li>${linea(y, pagina)}</li>`).join("")}</ol>` : `<ul>${c.map((y) => `<li>${linea(y, pagina)}</li>`).join("")}</ul>`);
+    } else {
+      const c = []; for (; i < L.length && L[i].trim() && !/^(#{1,4} |```|\||>|- |\d+\. |---+$|<\/?details)/.test(L[i]); i++) c.push(L[i]);
+      if (!c.length) c.push(L[i++]);
+      const t = linea(c.join(" "), pagina); r.push(t.startsWith('<div class="dibujo">') ? t : `<p>${t}</p>`);
+    }
+  }
+  return r.join("\n");
+}
+
+/* ── caminar ── */
+const TOPE = 20000;
+const T = (n) => n & 1n ? (3n * n + 1n) >> 1n : n >> 1n;
+function entero(s) {
+  const m = /^(\d+)(?:(?:\^|\*\*)(\d+))?(?:([+\-−])(\d+))?$/.exec(s.replace(/[\s.,]/g, ""));
+  if (!m || m[1].length > 600 || Number(m[2] || 1) > 2000) return null;
+  const n = BigInt(m[1]) ** BigInt(m[2] || 1) + (m[3] ? (m[3] === "+" ? 1n : -1n) * BigInt(m[4]) : 0n);
+  return n > 0n ? n : null;
+}
+const log2 = (n) => { const h = n.toString(16), k = Math.max(0, h.length - 13); return Math.log2(parseInt(h.slice(0, 13), 16)) + 4 * k; };
+const corto = (n) => { const s = String(n); return s.length <= 18 ? s : `${s.slice(0, 7)}…${s.slice(-5)}`; };
+function camino(n) { const r = [n]; while (r.at(-1) !== 1n) { if (r.length > TOPE) return null; r.push(T(r.at(-1))); } return r; }
+function datosDe(n) {
+  const v = camino(n); if (!v) return null;
+  let i = 0n, alto = 1n;
+  for (const x of v.slice(0, -1)) { const y = x & 1n ? (i++, 3n * x + 1n) : x; if (y > alto) alto = y; }
+  const k = v.findIndex((x) => x < n), resto = Number(n % BigInt(D.modulo));
+  return { n, v, pasos: v.length - 1, impares: Number(i), alto, baja: k, resto, familia: PADRES.has(resto) ? "padre" : QUINCE.has(resto) ? "quince" : "cerrada" };
+}
+function encuentro(a, b) {
+  const donde = new Map(a.v.map((x, i) => [x, i])), j = b.v.findIndex((x) => donde.has(x));
+  return { valor: b.v[j], i: donde.get(b.v[j]), j };
+}
+function cuenta(d) {
+  if (d.n === 1n) return `<p>${_.ya}</p>`;
+  return `<p>${_.cuenta(corto(d.n), d.pasos, d.impares, d.pasos + d.impares, corto(d.alto))}${d.baja > 0 ? _.baja(d.baja, corto(d.v[d.baja])) : ""} ${_.familia(d.resto)}${_[d.familia]}</p>`;
+}
+function dibuja(caja, series, cita) {
+  const W = Math.max(280, Math.min(960, caja.clientWidth || 960)), H = W < 600 ? 260 : 340, x0 = W < 600 ? 48 : 64, x1 = W - 20, y0 = H - 42, y1 = 16, pasos = Math.max(1, ...series.map((s) => s.pasos));
+  const alturas = series.map((s) => s.v.map(log2)), techo = Math.max(1, ...alturas.map((a) => a.reduce((p, q) => Math.max(p, q), 0)));
+  const X = (i) => x0 + (x1 - x0) * i / pasos, Y = (h) => y0 - (y0 - y1) * h / techo;
+  const decimal = techo * Math.log10(2), salto = Math.max(1, Math.ceil(decimal / 6)), rayas = [];
+  for (let e = 0; e <= decimal; e += salto) rayas.push(e);
+  const escalon = [1, 2, 5].flatMap((m) => [0, 1, 2, 3, 4].map((e) => m * 10 ** e)).sort((p, q) => p - q).find((p) => pasos / p <= (W < 600 ? 4 : 8)) || pasos;
+  const marcas = []; for (let i = 0; i <= pasos; i += escalon) marcas.push(i);
+  const nombre = (e) => e < 4 ? String(10 ** e) : `10^${e}`, color = ["var(--a)", "var(--b)"];
+  caja.innerHTML = `${series.length > 1 ? `<div class="leyenda">${series.map((s, k) => `<span style="--c:${color[k]}">${corto(s.n)}</span>`).join("")}</div>` : ""}
+  <div class="menor">${_.alto}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${_.describe(series.map((s) => corto(s.n)).join(` ${_.y} `))}">
+  ${rayas.map((e) => `<line x1="${x0}" x2="${x1}" y1="${Y(e / Math.log10(2))}" y2="${Y(e / Math.log10(2))}" stroke="var(--rejilla)"/><text x="${x0 - 8}" y="${Y(e / Math.log10(2)) + 4}" text-anchor="end">${nombre(e)}</text>`).join("")}
+  ${marcas.map((i) => `<text x="${X(i)}" y="${H - 20}" text-anchor="middle">${i}</text>`).join("")}<text x="${x1}" y="${H - 4}" text-anchor="end">${_.eje}</text>
+  ${series.map((s, k) => `<polyline fill="none" stroke="${color[k]}" stroke-width="2" stroke-linejoin="round" points="${alturas[k].map((h, i) => `${X(i).toFixed(1)},${Y(h).toFixed(1)}`).join(" ")}"/>`).join("")}
+  ${cita ? [[cita.i, 0], [cita.j, 1]].map(([i, k]) => `<circle cx="${X(i)}" cy="${Y(log2(cita.valor))}" r="6" fill="${color[k]}" stroke="var(--caja)" stroke-width="2"/>`).join("") : ""}
+  <line class="regla" y1="${y1}" y2="${y0}" stroke="var(--suave)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${x0}" y="0" width="${x1 - x0}" height="${H}" fill="transparent"/></svg><div class="pista" hidden></div>`;
+  const svg = $("svg", caja), regla = $(".regla", caja), pista = $(".pista", caja);
+  svg.onpointermove = (e) => {
+    const c = svg.getBoundingClientRect(), i = Math.max(0, Math.min(pasos, Math.round(((e.clientX - c.left) * W / c.width - x0) / (x1 - x0) * pasos)));
+    regla.setAttribute("x1", X(i)); regla.setAttribute("x2", X(i)); regla.setAttribute("visibility", "visible");
+    pista.innerHTML = `${i} ${_.eje}` + series.map((s) => `<br>${series.length > 1 ? corto(s.n) + ": " : ""}${s.v[i] === undefined ? "1 ✓" : corto(s.v[i])}`).join("");
+    pista.hidden = false; const x = X(i) * c.width / W; pista.style.left = `${x > c.width / 2 ? Math.max(0, x - pista.offsetWidth - 12) : x + 12}px`; pista.style.top = `${svg.offsetTop + 8}px`;
+  };
+  svg.onpointerleave = () => { pista.hidden = true; regla.setAttribute("visibility", "hidden"); };
+}
+function camina(uno, dos) {
+  const sale = $("#sale"), n = entero(uno), m = dos.trim() ? entero(dos) : undefined;
+  if (!n || m === null) { sale.innerHTML = `<p>${_.malo}</p>`; return; }
+  const series = [], textos = [];
+  for (const x of m === undefined || m === n ? [n] : [n, m]) { const d = datosDe(x); d ? (series.push(d), textos.push(cuenta(d))) : textos.push(`<p>${_.tope(corto(x), TOPE)}</p>`); }
+  let cita = null;
+  if (series.length === 2) {
+    cita = encuentro(series[0], series[1]);
+    textos.push(`<p>${_.toca(corto(cita.valor), corto(n), cita.i, corto(m), cita.j)}${cita.i === cita.j ? _.hora(cita.i) : _.antes}</p>`);
+  }
+  sale.innerHTML = `${series.length ? '<div class="grafica"></div>' : ""}${textos.join("")}${series.map((s) => `<details><summary>${_.valores(corto(s.n))}</summary><div class="valores">${s.v.join(" → ")}</div></details>`).join("")}`;
+  if (series.length) dibuja($(".grafica", sale), series, cita);
+}
+
+/* ── buscar ── */
+const SECCIONES = {};
+const sinMarcas = (s) => s.replace(/<!--.*?-->|```\w*/gs, " ").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/^\|[-:| ]+\|$/gm, " ").replace(/<[^>]+>|\*\*|`|\||(?<!\w)\*|\*(?!\w)|^[>#-]+ /gm, " ").replace(/\s+/g, " ").trim();
+function secciones() {
+  if (SECCIONES[lengua]) return SECCIONES[lengua];
+  const r = [];
+  for (const [ruta, md] of Object.entries(D.paginas)) {
+    if ((lengua === "en") !== ruta.startsWith("en/")) continue;
+    const t = (lengua === "es" ? md.replace(/^\*[^*]+\*$/gm, "") : md).replace(/```mermaid[\s\S]*?```/g, "").split(/^(#+ .+)$/m), pagina = sinMarcas(t[1] || ruta);
+    for (let i = 1; i < t.length; i += 2) if (t[i + 1].trim()) { const cabeza = t[i].replace(/^#+ /, ""), cuerpo = sinMarcas(t[i + 1]); r.push({ ruta: `#${ruta}#${ancla(cabeza)}`, pagina, seccion: sinMarcas(cabeza), cuerpo, p: plano(pagina), s: plano(sinMarcas(cabeza)), c: plano(cuerpo) }); }
+  }
+  return SECCIONES[lengua] = r;
+}
+const patrones = (q) => q.trim().split(/\s+/).filter(Boolean).map((p) => new RegExp(`(?<![\\p{L}\\p{N}])${plano(p).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}${p.length < 4 ? "(?![\\p{L}\\p{N}])" : ""}`, "gu"));
+function busca(q) {
+  const ps = patrones(q), r = [];
+  for (const s of secciones()) {
+    let puntos = 0, todas = true;
+    for (const p of ps) { const v = 8 * (s.s.search(p) >= 0) + 4 * (s.p.search(p) >= 0) + Math.min(3, (s.c.match(p) || []).length); if (!v) { todas = false; break; } puntos += v; }
+    if (todas) r.push([puntos, s]);
+  }
+  return r.sort((a, b) => b[0] - a[0]).map((x) => x[1]);
+}
+function buscaArchivo(q, estado) {
+  const claves = plano(q).split(/\s+/).filter(Boolean), A = D.archivo;
+  A.planas ??= A.filas.map((f) => plano(`${f[4]} ${A.piezas[f[3]]} ${f[5]} ${f[0]}`));
+  return A.filas.filter((f, i) => (estado < 0 || f[1] === estado) && claves.every((k) => A.planas[i].includes(k)));
+}
+function trozo(s, ps) {
+  const c = plano(s.cuerpo), d = ps.map((p) => c.search(p)).filter((x) => x >= 0), en = c.length === s.cuerpo.length && d.length ? Math.max(0, Math.min(...d) - 60) : 0;
+  return (en ? "…" : "") + limpia(s.cuerpo.slice(en, en + 220)) + (s.cuerpo.length > en + 220 ? "…" : "");
+}
+function muestra(q, cuantas = 12) {
+  const r = busca(q), ps = patrones(q), en = lengua === "en" ? 2 : 1;
+  sitio.innerHTML = `<article><h1>${limpia(q)}</h1><h2>${_.hallado(r.length)}</h2>${r.length ? r.slice(0, cuantas).map((s) => `<div class="resultado"><p><a href="${limpia(s.ruta)}">${limpia(s.pagina)}${s.seccion !== s.pagina ? " › " + limpia(s.seccion) : ""}</a></p><p class="menor">${trozo(s, ps)}</p></div>`).join("") : `<p>${_.nada}</p>`}${r.length > cuantas ? `<p><button class="boton" id="mas">${_.mas}</button></p>` : ""}
+  <h2 id="total"></h2><p class="menor">${_.aviso}</p><div class="fila"><label>${_.estado}<select id="estado"><option value="-1">${_.todos}</option>${D.archivo.estados.map((e, i) => `<option value="${i}">${e[0]} ${e[en]}</option>`).join("")}</select></label></div><div id="filas"></div></article>`;
+  if ($("#mas")) $("#mas").onclick = () => muestra(q, r.length);
+  let tope = 15;
+  const filas = () => {
+    const f = buscaArchivo(q, Number($("#estado").value)), A = D.archivo;
+    $("#total").textContent = _.registro(f.length);
+    $("#filas").innerHTML = f.slice(0, tope).map((x) => `<div class="resultado"><p class="menor">${A.estados[x[1]][0]} ${x[0]} · ${A.estados[x[1]][en]} ${A.alcances[x[2]][en - 1]}${A.piezas[x[3]] ? " · " + limpia(A.piezas[x[3]]) : ""}</p><p>${limpia(x[4])}</p>${x[5] && !x[5].startsWith("..") ? `<p class="menor"><a href="${limpia(D.lab + x[5])}" target="_blank" rel="noopener">${limpia(x[5].split("/").pop())}</a></p>` : ""}</div>`).join("") + (f.length > tope ? `<p><button class="boton" id="otras">${_.mas}</button></p>` : "");
+    if ($("#otras")) $("#otras").onclick = () => { tope += 50; filas(); };
+  };
+  $("#estado").onchange = () => { tope = 15; filas(); }; filas();
+}
+
+/* ── las páginas ── */
+const vistas = new Set((memoria.lee("zoo-fichas") || "").split(",").filter(Boolean));
+function portada() {
+  const mapa = lengua === "en" ? "dibujos/map.svg" : "dibujos/mapa.svg", indice = lengua === "en" ? "en/README.md" : "README.md";
+  sitio.innerHTML = `<h1>${_.zoo}</h1><div class="intro">${_.intro.map((p) => `<p>${p}</p>`).join("")}<p><a href="#${indice}">${_.indice}</a>. ${_.vistas(vistas.size)}</p></div>
+  <div class="dibujo mapa">${D.dibujos[mapa]}</div>
+  <section class="panel"><h2>${_.camina}</h2><p>${_.regla}</p><form class="fila" id="andar"><label>${_.uno}<input id="uno" value="27" inputmode="text" autocomplete="off"></label><label>${_.dos}<input id="dos" value="" placeholder="41" autocomplete="off"></label><button class="boton">${_.anda}</button></form><div id="sale" aria-live="polite"></div></section>`;
+  $("#andar").onsubmit = (e) => { e.preventDefault(); camina($("#uno").value, $("#dos").value); };
+  camina("27", "");
+}
+function pon(codigo) { lengua = codigo; _ = TEXTOS[codigo]; memoria.pon("zoo-lengua", codigo); document.documentElement.lang = codigo; $("[data-t=zoo]").textContent = _.zoo; $("#idioma").textContent = _.otro; $("#palabras").placeholder = _.buscar; $("#palabras").setAttribute("aria-label", _.buscar); }
+const aqui = () => { const h = decodeURIComponent(location.hash.slice(1)), i = h.indexOf("#"); return i < 0 ? [h, ""] : [h.slice(0, i), h.slice(i + 1)]; };
+let ultima = null;
+function ve() {
+  const [ruta, seccion] = aqui();
+  if (ruta !== ultima) {
+    if (!ruta.startsWith("?")) $("#palabras").value = "";
+    if (!ruta) portada();
+    else if (ruta.startsWith("?")) { const q = ruta.slice(1); $("#palabras").value = q; muestra(q); }
+    else if (D.paginas[ruta]) {
+      if (ruta.startsWith("en/") !== (lengua === "en")) pon(ruta.startsWith("en/") ? "en" : "es");
+      sitio.innerHTML = `<article>${html(D.paginas[ruta], ruta)}</article>`;
+      const ficha = /^(?:fichas|en\/cards)\/(.+)\.md$/.exec(ruta); if (ficha) { vistas.add(ficha[1]); memoria.pon("zoo-fichas", [...vistas].join(",")); }
+    } else sitio.innerHTML = `<article><p>${_.noesta}</p></article>`;
+    document.title = $("h1", sitio)?.textContent || _.zoo;
+    ultima = ruta;
+  }
+  const h = seccion && document.getElementById(seccion);
+  h ? h.scrollIntoView() : window.scrollTo(0, 0);
+}
+sitio.addEventListener("click", (e) => { const d = e.target.closest?.("[data-ir]"); if (d) location.hash = lengua === "en" ? D.gemelas[d.dataset.ir] || d.dataset.ir : d.dataset.ir; });
+$("#buscar").onsubmit = (e) => { e.preventDefault(); const q = $("#palabras").value.trim(); if (q) location.hash = "?" + encodeURIComponent(q); };
+$("#idioma").onclick = () => {
+  const [ruta] = aqui(), otra = lengua === "es" ? "en" : "es", gemela = otra === "en" ? D.gemelas[ruta] : ESPANOLA[ruta];
+  pon(otra); ultima = null; gemela ? location.hash = gemela : ve();
+};
+window.addEventListener("hashchange", ve);
+pon(memoria.lee("zoo-lengua") || ((navigator.language || "es").startsWith("es") ? "es" : "en"));
+ve();
+</script>
+</body>
+</html>

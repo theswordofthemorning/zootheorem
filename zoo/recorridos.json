@@ -1,0 +1,183 @@
+{
+ "recorridos": [
+  {
+   "id": "diez-minutos",
+   "nombre": "Diez minutos",
+   "emoji": "⏱️",
+   "para": "Para cualquiera que sepa multiplicar por 3.",
+   "intro": [
+    "Cinco paradas: una familia, un teorema, una idea, una pared y un error. En cada una hay una pregunta. Piénsala antes de abrir la respuesta.",
+    "La regla es siempre la misma, **T**: si el número es par, se divide por 2; si es impar, se multiplica por 3, se suma 1 y se divide por 2."
+   ],
+   "etapas": [
+    {
+     "nombre": "",
+     "paradas": [
+      {
+       "animal": "conejas",
+       "mira": "El 14 y el 15 salen a caminar. El 15 sube hasta 80 y el 14 no pasa de 26, pero en el paso 6 los dos pisan el 20. Desde ahí hacen el mismo camino.",
+       "pregunta": "¿Ya sabemos que el 14 y el 15 llegan a 1?",
+       "respuesta": "Por el encuentro solo, no. Sabemos que les pasará lo mismo: si uno llega, el otro también."
+      },
+      {
+       "animal": "hienas",
+       "mira": "Lo que les pasó al 14 y al 15 les pasa a casi todos los vecinos. Gao lo conjeturó en 1993 y las Hienas lo tienen demostrado en Lean. Falta la revisión humana.",
+       "pregunta": "Si casi todos los vecinos se juntan, ¿está demostrado Collatz?",
+       "respuesta": "No. «Casi todos» deja sitio para excepciones, y juntarse no es llegar a 1. Además va despacio: entre los primeros 30000 números sólo se ha juntado con su vecino el 43 %."
+      },
+      {
+       "animal": "raton",
+       "mira": "Omar cambió la pregunta. No hace falta seguir a un número hasta el 1: basta con que **se encuentre con uno más pequeño**, aunque lleguen a distinta hora. Una tabla finita lo consigue para 583009 de 589824 familias.",
+       "pregunta": "¿Por qué basta con uno más pequeño?",
+       "respuesta": "Porque se repite. Ese menor se encuentra con otro menor, y así sucesivamente. Entre enteros positivos no se puede bajar para siempre, así que se acaba en 1."
+      },
+      {
+       "animal": "zorro",
+       "mira": "Con otras 15 familias cerradas quedaron 6800 pendientes, los **padres**. El Zorro salió a cerrar una sola, la del 212383. Sus ocho primeros miembros bajan todos, pero cada uno a su hora.",
+       "pregunta": "¿Cuántos padres se cerraron?",
+       "respuesta": "Ninguno. Haría falta una regla que sirva para los infinitos miembros a la vez. Ésa es la pared."
+      },
+      {
+       "animal": "cebras",
+       "mira": "El zoo guarda también sus errores. Las Cebras tenían una cuenta correcta para una parte de la fórmula y la leyeron como si valiera para toda. La cuenta daba −0,13 por paso y la medición dio +0,02.",
+       "pregunta": "¿Para qué guardar un error?",
+       "respuesta": "Para no repetirlo. En el foso viven siete animales y cada ficha cuenta qué enseñó el suyo."
+      }
+     ]
+    }
+   ],
+   "cierre": [
+    "Eso es el zoo en pequeño. La conjetura de Collatz sigue abierta.",
+    "¿Te quedaste con ganas? Sigue con el [recorrido matemático](matematico.md), pasea por las [salas](../README.md#las-salas) o mira [de dónde salió cada idea](../pabellones/ideas.md)."
+   ]
+  },
+  {
+   "id": "matematico",
+   "nombre": "El matemático",
+   "emoji": "📐",
+   "para": "Para quien quiere los enunciados y sus pruebas.",
+   "intro": [
+    "Un camino con orden lógico, en cuatro etapas. Cada parada dice en pocas palabras qué aporta. El enunciado exacto, la fuente en Lean y los límites están en la ficha.",
+    "Las pruebas en Lean esperan revisión humana independiente."
+   ],
+   "etapas": [
+    {
+     "nombre": "Etapa 1 · De una pareja de vecinos a un teorema",
+     "paradas": [
+      {
+       "animal": "leonas",
+       "mira": "Toda pareja viva se escribe {v, 3^k·v + c}. El estado (k, c) se mueve con seis reglas, según su valor y la paridad de v. La única fusión de clase está en (1, 1) con v impar. El resto de esta etapa habla de ese estado."
+      },
+      {
+       "animal": "jirafas",
+       "mira": "Separa la coincidencia de dos números del encuentro de toda su clase módulo 2^t. La señal es tener el mismo número de pasos impares."
+      },
+      {
+       "animal": "mangostas",
+       "mira": "La ley exacta de cuánto dura una racha de pasos compartidos. Se lee en v₂(c) y en v₂(3^k − 1)."
+      },
+      {
+       "animal": "gacelas",
+       "mira": "La función k − 1 se conserva en promedio. La probabilidad de seguir fuera a los t pasos es al menos 1/(t+1), y hay una ventana explícita de regreso."
+      },
+      {
+       "animal": "lagartijas",
+       "mira": "Junta muchas excursiones. No haber fusionado y haber tenido pocas oportunidades a la vez tiene probabilidad pequeña, con una cota escrita."
+      },
+      {
+       "animal": "martas",
+       "mira": "Con bits justos, la probabilidad de no haber fusionado tiende a 0. Dicho de otro modo, φ = 1.",
+       "pregunta": "¿Es rápida esa convergencia?",
+       "respuesta": "La prueba garantiza algo útil sólo para alturas enormes. En los conteos, a los 36 pasos todavía queda sin juntarse el 55,6 %."
+      },
+      {
+       "animal": "tejonas",
+       "mira": "El paso del azar a los enteros: los estados de las parejas (n, n+1) módulo 2^t se reparten exactamente como los de las 2^t palabras de t bits."
+      },
+      {
+       "animal": "hienas",
+       "mira": "El resultado en el lenguaje de Gao: mapa clásico, mismo paso, igual número de divisiones y sin haber pasado por 1."
+      },
+      {
+       "animal": "alpacas",
+       "mira": "La conjetura de Garner de 1985: hay filas de números seguidos, tan largas como se quiera, con la misma altura."
+      },
+      {
+       "animal": "condoras",
+       "mira": "Dos conjeturas de Wu de 1992. La segunda está demostrada. La primera equivale a que casi todos los números lleguen a 1, y eso sigue abierto."
+      }
+     ]
+    },
+    {
+     "nombre": "Etapa 2 · ¿Y si un número no bajara nunca?",
+     "paradas": [
+      {
+       "animal": "corzas",
+       "mira": "El retrato de un fugitivo. Su órbita no estaría acotada, no se repetiría y subiría en más de 63 de cada 100 pasos. Los fugitivos tienen densidad 0.",
+       "pregunta": "¿Densidad 0 quiere decir que no hay?",
+       "respuesta": "No. Podría haber infinitos y seguir teniendo densidad 0."
+      },
+      {
+       "animal": "chinchillas",
+       "mira": "El teorema de Korec de 1994, formalizado: casi todo n baja de n^θ para cada θ > log 3/log 4 ≈ 0,79248."
+      },
+      {
+       "animal": "ocelotas",
+       "mira": "¿Baja el número cuando lo dice el pronóstico? Sí, si hubo a lo sumo 83 rachas de pasos impares. Usa dos apoyos externos, y la ficha los nombra."
+      }
+     ]
+    },
+    {
+     "nombre": "Etapa 3 · La igualdad identitaria",
+     "paradas": [
+      {
+       "animal": "raton",
+       "mira": "Collatz equivale a que todo n > 1 comparta algún valor de su camino con un menor, con relojes independientes. Una tabla finita módulo 589824 = 9·2^16 da ese menor en 583009 familias."
+      },
+      {
+       "animal": "vicunas",
+       "mira": "Un ejemplo de menor que pasó antes: 64k+15 y 54k+13 se ven en 81k+20, y el primero todavía no había bajado."
+      },
+      {
+       "animal": "tritonas",
+       "mira": "La misma pregunta de otra manera: Collatz equivale a que n y 3n se encuentren para todo n."
+      },
+      {
+       "animal": "camaleonas",
+       "mira": "Cuánto puede un entero positivo imitar a los ciclos de −1, −5 y −17. Bajar en j pasos cuesta más de j/352 cambios de disfraz."
+      },
+      {
+       "animal": "zorro",
+       "mira": "Los 6800 padres r + 589824t. Probar que el padre 212383 entero es idéntico a su base ya bastaría para demostrar Collatz."
+      },
+      {
+       "animal": "avocetas",
+       "mira": "Fijado un número de reglas de fechas fijas, una cuenta finita decide si bastan para una progresión. Con a lo sumo 16 pasos del origen, en cada padre hay una subfamilia que exige tres y otra que exige cinco."
+      }
+     ]
+    },
+    {
+     "nombre": "Etapa 4 · Dónde se paran los métodos",
+     "paradas": [
+      {
+       "animal": "erizas",
+       "mira": "Ninguna velocidad geométrica de mezcla sirve a la vez para todas las escalas y todos los tiempos grandes."
+      },
+      {
+       "animal": "castoras",
+       "mira": "Un balance exacto no obliga a encoger. Un reparto inventado en ocho restos hace crecer el exceso por 48/25."
+      },
+      {
+       "animal": "queltehues",
+       "mira": "Conocer el camino de alturas delata los bits: 10 648 de 10 649 grupos incumplen la independencia que se suponía."
+      }
+     ]
+    }
+   ],
+   "cierre": [
+    "Los artículos, uno a uno y en sencillo, están en [la biblioteca](../pabellones/biblioteca.md). Dónde se detuvo cada método, en [los ocho muros](../pabellones/muros.md). La red de 45 pasos y el mapa, en [la casa de los tres pisos](../pabellones/pisos.md).",
+    "Para leer sólo uno: [The Same Integer](https://doi.org/10.5281/zenodo.25618137) cuenta toda la historia."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "diez-minutos": {
+  "archivo": "ten-minutes",
+  "nombre": "Ten minutes",
+  "para": "For anyone who can multiply by 3.",
+  "intro": [
+   "Five stops: a family, a theorem, an idea, a wall and a mistake. Each one has a question. Think about it before you open the answer.",
+   "The rule is always the same, **T**: if the number is even, divide it by 2; if it is odd, multiply it by 3, add 1 and divide by 2."
+  ],
+  "etapas": [
+   {"nombre": "", "paradas": [
+    {"mira": "14 and 15 set out for a walk. 15 climbs to 80 and 14 never passes 26, but at step 6 both of them step on 20. From there on they follow the same path.", "pregunta": "Do we now know that 14 and 15 reach 1?", "respuesta": "From the meeting alone, no. We know that the same will happen to both: if one arrives, so does the other."},
+    {"mira": "What happened to 14 and 15 happens to almost all neighbours. Gao conjectured it in 1993 and the Hyenas have it proved in Lean. Human review is pending.", "pregunta": "If almost all neighbours meet, is Collatz proved?", "respuesta": "No. “Almost all” leaves room for exceptions, and meeting is not reaching 1. Besides, it is slow: among the first 30000 numbers only 43% have met their neighbour."},
+    {"mira": "Omar changed the question. There is no need to follow a number down to 1: it is enough that it **meets a smaller one**, even if they arrive at different times. A finite table achieves it for 583009 of 589824 families.", "pregunta": "Why is one smaller number enough?", "respuesta": "Because it repeats. That smaller number meets another smaller one, and so on. Among positive integers you cannot go down for ever, so you end at 1."},
+    {"mira": "With another 15 families closed, 6800 were left pending: the **parents**. The Fox set out to close just one, that of 212383. Its first eight members all come down, but each at its own time.", "pregunta": "How many parents were closed?", "respuesta": "None. It would take a rule that works for its infinitely many members at once. That is the wall."},
+    {"mira": "The zoo keeps its mistakes too. The Zebras had a correct computation for one part of the formula and read it as if it held for the whole. The computation said −0.13 per step and the measurement gave +0.02.", "pregunta": "Why keep a mistake?", "respuesta": "So as not to repeat it. Seven animals live in the moat, and each card tells what its mistake taught."}
+   ]}
+  ],
+  "cierre": [
+   "That is the zoo in miniature. The Collatz conjecture is still open.",
+   "Would you like more? Go on with the [mathematical tour](matematico.md), stroll through the [rooms](../README.md#the-rooms) or see [where each idea came from](../pabellones/ideas.md)."
+  ]
+ },
+ "matematico": {
+  "archivo": "mathematician",
+  "nombre": "The mathematician",
+  "para": "For those who want the statements and their proofs.",
+  "intro": [
+   "A road in logical order, in four stages. Each stop says in a few words what it contributes. The exact statement, the Lean source and the limits are on the card.",
+   "The Lean proofs await independent human review."
+  ],
+  "etapas": [
+   {"nombre": "Stage 1 · From a pair of neighbours to a theorem", "paradas": [
+    {"mira": "Every live pair can be written {v, 3^k·v + c}. The state (k, c) moves by six rules, according to its value and the parity of v. The only merge of a class is at (1, 1) with v odd. The rest of this stage is about that state."},
+    {"mira": "They separate the coincidence of two numbers from the meeting of their whole class modulo 2^t. The sign is having the same number of odd steps."},
+    {"mira": "The exact law for how long a run of shared steps lasts. It is read from v₂(c) and v₂(3^k − 1)."},
+    {"mira": "The function k − 1 is preserved on average. The probability of still being out after t steps is at least 1/(t+1), and there is an explicit return window."},
+    {"mira": "They put many excursions together. Not having merged and having had few chances, both at once, has small probability, with a written bound."},
+    {"mira": "With fair bits, the probability of not having merged tends to 0. In other words, φ = 1.", "pregunta": "Is that convergence fast?", "respuesta": "The proof guarantees something useful only at enormous heights. In the counts, after 36 steps 55.6% have still not merged."},
+    {"mira": "The passage from chance to integers: the states of the pairs (n, n+1) modulo 2^t are distributed exactly like those of the 2^t words of t bits."},
+    {"mira": "The result in Gao's language: classical map, same step, same number of halvings and without having passed through 1."},
+    {"mira": "Garner's 1985 conjecture: there are runs of consecutive numbers, as long as you like, with the same height."},
+    {"mira": "Two conjectures of Wu from 1992. The second is proved. The first is equivalent to almost all numbers reaching 1, and that is still open."}
+   ]},
+   {"nombre": "Stage 2 · What if a number never came down?", "paradas": [
+    {"mira": "The portrait of a fugitive. Its orbit would be unbounded, would not repeat and would climb in more than 63 of every 100 steps. Fugitives have density 0.", "pregunta": "Does density 0 mean that there are none?", "respuesta": "No. There could be infinitely many and the density would still be 0."},
+    {"mira": "Korec's theorem of 1994, formalised: almost every n drops below n^θ for each θ > log 3/log 4 ≈ 0.79248."},
+    {"mira": "Does the number come down when the forecast says so? Yes, if there were at most 83 runs of odd steps. It rests on two external results, and the card names them."}
+   ]},
+   {"nombre": "Stage 3 · Identity equality", "paradas": [
+    {"mira": "Collatz is equivalent to this: every n > 1 shares some value of its path with a smaller number, with independent clocks. A finite table modulo 589824 = 9·2^16 gives that smaller number in 583009 families."},
+    {"mira": "An example of a smaller number that passed before: 64k+15 and 54k+13 meet at 81k+20, and the first had not come down yet."},
+    {"mira": "The same question in another way: Collatz is equivalent to n and 3n meeting for every n."},
+    {"mira": "How far a positive integer can imitate the cycles of −1, −5 and −17. Coming down in j steps costs more than j/352 changes of disguise."},
+    {"mira": "The 6800 parents r + 589824t. Proving that the whole of parent 212383 is identical to its base would already be enough to prove Collatz."},
+    {"mira": "Once a number of fixed-date rules is set, a finite computation decides whether they are enough for a progression. With at most 16 steps of the origin, each parent has a subfamily that requires three and another that requires five."}
+   ]},
+   {"nombre": "Stage 4 · Where the methods stop", "paradas": [
+    {"mira": "No geometric mixing speed works at once for all scales and all large times."},
+    {"mira": "An exact balance does not force shrinking. An invented distribution on eight residues makes the excess grow by 48/25."},
+    {"mira": "Knowing the path of heights gives the bits away: 10 648 of 10 649 groups violate the independence that was assumed."}
+   ]}
+  ],
+  "cierre": [
+   "The papers, one by one and in plain words, are in [the library](../pabellones/biblioteca.md). Where each method stopped, in [the eight walls](../pabellones/muros.md). The 45-step network and the map, in [the house of three floors](../pabellones/pisos.md).",
+   "To read just one: [The Same Integer](https://doi.org/10.5281/zenodo.25618137) tells the whole story."
+  ]
+ }
+}

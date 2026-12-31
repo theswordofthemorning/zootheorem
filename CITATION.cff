@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the paper you use by its DOI. To cite the zoo itself, use this entry."
+title: "zootheorem: a guided zoo of 78 ideas about the Collatz conjecture"
+type: dataset
+authors:
+  - family-names: "Said Duran"
+    given-names: "Omar Javier"
+    orcid: "https://orcid.org/0009-0009-1418-2558"
+repository-code: "https://github.com/theswordofthemorning/zootheorem"
+keywords:
+  - Collatz conjecture
+  - 3x+1 problem
+  - Lean 4
+  - orbit coalescence

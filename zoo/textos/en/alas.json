@@ -1,0 +1,1836 @@
+{
+ "pabellones": {
+  "fases": {
+   "archivo": "phases",
+   "intro": [
+    "The laboratory drew the tree of its questions: where the work branched and where an idea came back. Here is that tree, phase by phase, with what each stop contributed and what it left unsolved.",
+    "In the drawings, a solid arrow says that one stop **uses** another, **takes it up again** or **grows** out of it. A dotted arrow only says that Omar or the laboratory **read** them side by side: it is a resemblance, not a dependency.",
+    "The names and arrows of phases 1 to 4 are those of the [map of contributions](LAB:MapaDeAportacionesEInvestigaciones.md). The stops of phase 5 are the ones that got published."
+   ]
+  },
+  "lean": {
+   "archivo": "lean",
+   "intro": [
+    "Lean is a program that checks proofs step by step. If a step is missing, it does not compile. These are the laboratory's literal statements, copied from its files.",
+    "Lean guarantees that the conclusion follows from what is written. It does not guarantee that what is written says what one believes: that has to be read. That is why each statement comes with its translation and with what it leaves out.",
+    "Two signs for reading them. A double arrow, `↔`, is an equivalence: both sides are the same question, and it does not say what the answer is. A name in brackets before the colon, like `(h : …)`, is a condition."
+   ]
+  },
+  "visitantes": {
+   "archivo": "visitors",
+   "intro": [
+    "Hardly anything starts from zero. Here are the works that the laboratory used, crossed paths with, or that came first. For each one we say what it contributed and where it appears in the zoo.",
+    "Each note sums up what the laboratory's papers say about that work. To cite it, go to the original."
+   ]
+  },
+  "constantes": {
+   "archivo": "constants",
+   "intro": [
+    "Anyone who plays with Collatz keeps running into the same numbers. Here we say where each one comes from and how people go wrong when using it. More than once, those people were us.",
+    "**T** is the shortcut, (3n + 1)/2 on odd numbers. **C** is the classical map, 3n + 1. Each constant says which one it is counted with."
+   ]
+  },
+  "metodo": {
+   "archivo": "method",
+   "intro": [
+    "It is good for two things: to understand why a result in the zoo should be trusted, and to copy the way of working on another problem.",
+    "The second half is the most useful part: twelve things that were believed and were false."
+   ]
+  },
+  "herramientas": {
+   "archivo": "toolbox",
+   "intro": [
+    "The laboratory did not solve Collatz, but it did build tools. Here are the ones you can take to another problem: what each one does, an example that computes itself and where it falls short.",
+    "The list comes from a note of 9 August, [maquinaria.txt](LAB:maquinaria.txt), which describes the method without mentioning 3n + 1."
+   ]
+  },
+  "senderos": {
+   "archivo": "trails",
+   "intro": [
+    "Not everything fits on the main road. These walks were tried, left something behind and were closed. Almost all of them fit in an afternoon.",
+    "They are here so that nobody repeats them blindly. If you enter one again, start where it stopped."
+   ]
+  },
+  "archivo": {
+   "archivo": "archive",
+   "intro": [
+    "The laboratory wrote down everything it claimed, with its status and the file that supports it. Here is the whole register, one claim per line, in [`archivo.jsonl`](../archivo.jsonl).",
+    "These are the original texts, in Spanish, written in haste and for internal use. Many have no accents, and where they say `el usuario` they mean Omar. The cards of the zoo tell the same more calmly: start with them, and come here for the detail.",
+    "A line is worth what its seal is worth. `demostrado` means that there is a proof, in Lean or written. `medido` is a count within a range."
+   ]
+  },
+  "abiertas": {
+   "archivo": "open-questions",
+   "intro": [
+    "None of these questions is answered here. Each one says what is known, what is missing and which paper asks it.",
+    "Closing a small door does not close the big one. If you are going to try, read [the eight walls](muros.md) first: they tell which roads were already tried and where they stopped."
+   ]
+  }
+ },
+ "fases": {
+  "fase1": {
+   "titulo": "Phase 1 · The fourth road",
+   "cuando": "29 July to 10 December",
+   "pregunta": "How can we tell where a whole family goes without following every number?",
+   "cuenta": "Almost the whole zoo was born here: the farm of neighbours, the theorems of Gao, Garner and Wu, and the House. The laboratory's map keeps the eight pieces that were used again later."
+  },
+  "fase2": {
+   "titulo": "Phase 2 · Mouse with Collatz",
+   "cuando": "11 to 13 December",
+   "pregunta": "Where do the paths meet, and what changes afterwards?",
+   "cuenta": "Omar proposes identity equality: two numbers are equal if their paths touch. One question opens three fronts and gives one table."
+  },
+  "fase3": {
+   "titulo": "Phase 3 · The Fox of 3 Collatz",
+   "cuando": "13 to 18 December",
+   "pregunta": "What happens to the treetop when a rule changes?",
+   "cuenta": "The hunt for one parent. Fifteen families are closed and no parent is, and three things that looked like one are separated: that the meeting exists, who it is with, and when it comes."
+  },
+  "fase4": {
+   "titulo": "Phase 4 · Levels of abstraction",
+   "cuando": "18 to 21 December",
+   "pregunta": "What changes when we look at a pair, a family or all the parents?",
+   "cuenta": "Coverage improves less and less. In exchange we learn why: covering a lot, having a deadline and following the same number are three different problems."
+  },
+  "fase5": {
+   "titulo": "Phase 5 · Highway to Hell",
+   "cuando": "From 21 December",
+   "pregunta": "If Collatz were false, what would the road have to look like to respect everything already proved?",
+   "cuenta": "The reduction of parents stops and the whole road is examined. Only what was published is shown here. It ends on 25 December with The Same Integer."
+  }
+ },
+ "rutas": {
+  "camino": {
+   "titulo": "The fourth road",
+   "aporta": "Omar proposed looking for short rules that explain what happens in whole families, without walking through every number.",
+   "limite": "It remains to prove that everybody reaches 1. That was the goal.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "leonas": {
+   "titulo": "Lionesses",
+   "aporta": "A local rule says when two different numbers land on the same place at the next step.",
+   "limite": "It recognises the merge. It does not say which of the two started lower.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "conejas": {
+   "titulo": "Rabbits",
+   "aporta": "A single formula brings together 14 and 15, 62 and 63, and their whole infinite family.",
+   "limite": "It holds for that family, and the deadline grows with it.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "casa": {
+   "titulo": "The House",
+   "aporta": "It splits the problem into rooms: those that go down, those that go round another cycle, and those that never repeat.",
+   "limite": "It is not enough for the forecast to say “it will go down”. What gets added along the way must be controlled too.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "perdices": {
+   "titulo": "Partridges",
+   "aporta": "If a number never repeated, the sum of the reciprocals of its values would be finite. It would very rarely come back to small places.",
+   "limite": "It does not forbid that number from existing.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "jinetas": {
+   "titulo": "Genets",
+   "aporta": "Swapping 01 for 10 in a word seemed to move the count always the same way. Counterexamples say otherwise.",
+   "limite": "Changing the word also changes the number that follows it.",
+   "respaldo": [
+    "The expected order."
+   ]
+  },
+  "pandas": {
+   "titulo": "Pandas",
+   "aporta": "It puts a ceiling on what the “+1” of the odd steps can add up to along a stretch without repeats.",
+   "limite": "The ceiling only holds under the hypotheses of that stretch.",
+   "respaldo": [
+    "",
+    "The computation that goes with it."
+   ]
+  },
+  "vicunas": {
+   "titulo": "Vicuñas",
+   "aporta": "It is enough that every number in the families 3 and 7 modulo 12 is visited by a smaller one.",
+   "limite": "It has to be proved for all their members. If the visitor is larger, it does not count.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "copa": {
+   "titulo": "The treetop and the V's",
+   "aporta": "Omar proposed looking at the points where two branches join, the V's, and at the line that connects them.",
+   "limite": "That two branches join does not say that they reach 1.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "identidad": {
+   "titulo": "Identity equality",
+   "aporta": "Two numbers are equal if their paths touch. That every number above 1 is equal to a smaller one is the same as Collatz.",
+   "limite": "It says what has to be proved. It does not prove it.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "raton": {
+   "titulo": "The Mouse's fronts",
+   "aporta": "The same question seen from three places: the parities, the triple and the Mersenne numbers.",
+   "limite": "Each front gets to a different place. Not all of them speak about the whole of Collatz.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "certificado": {
+   "titulo": "The Mouse's certificate",
+   "aporta": "A table of rules gives a smaller partner to 583009 of the 589824 families. That leaves 6815.",
+   "limite": "A family being left out does not say that it hides a counterexample.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "camaleonas": {
+   "titulo": "Chameleons",
+   "aporta": "A positive number can imitate the negative cycles stretch by stretch. Here we count how many stretches it takes.",
+   "limite": "Stretches from different numbers do not make one path.",
+   "respaldo": [
+    "One case and several finite bounds."
+   ]
+  },
+  "tritonas": {
+   "titulo": "Mermaids",
+   "aporta": "That every number meets its triple is equivalent to Collatz.",
+   "limite": "That meeting, for everybody, is still unproved.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "murcielagas": {
+   "titulo": "Bats",
+   "aporta": "For the Mersenne numbers, 2^b − 1, it is enough to connect every principal index with an earlier one.",
+   "limite": "It speaks only about the Mersenne numbers.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "desfases": {
+   "titulo": "Mersenne clocks",
+   "aporta": "Once a block and a difference between clocks are fixed, the possible indices fit in a single class.",
+   "limite": "It does not say what the difference between the clocks will be.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "copatritonas": {
+   "titulo": "The Mermaids' treetop",
+   "aporta": "Crossing the tables of Mermaids and Rabbits revealed meetings that were already guaranteed.",
+   "limite": "One end can be smaller while the other falls outside what is already proved.",
+   "respaldo": [
+    "It is a local result."
+   ]
+  },
+  "zorro": {
+   "titulo": "The Fox",
+   "aporta": "Compare two things at once: what changes in the formula, and which branches that change connects.",
+   "limite": "Getting better at one question can leave the others as they were.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "quinta": {
+   "titulo": "The fifth exit",
+   "aporta": "In a family that imitates the cycle of −5, two visitors together cover the trial, even though which of the two works keeps changing.",
+   "limite": "The family and the clocks are fixed in advance.",
+   "respaldo": [
+    "With a separate numerical check."
+   ]
+  },
+  "tres": {
+   "titulo": "Three Summits",
+   "aporta": "Choosing between two neighbours according to the exit gives a smaller partner to a whole progression, even if the deadline grows without bound.",
+   "limite": "It asks for a specific remainder and a long enough imitation.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "quince": {
+   "titulo": "Fifteen fewer",
+   "aporta": "From 6815 pending families to 6800. Each of the fifteen is closed for all its members.",
+   "limite": "Each of the 6800 that remain has infinitely many members.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "intercambios": {
+   "titulo": "The right-hand neighbour",
+   "aporta": "Two families of pairs repeat the same question with the sides swapped.",
+   "limite": "Repeating the question does not make it smaller.",
+   "respaldo": [
+    "With a separate numerical check."
+   ]
+  },
+  "fechas": {
+   "titulo": "One date per origin",
+   "aporta": "Giving every pending number a certified meeting date is equivalent to Collatz. The date can be different for each one.",
+   "limite": "In every parent, and with that kind of certificate, some numbers exceed any common deadline.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "base": {
+   "titulo": "Back to the base",
+   "aporta": "Joining every member of the parent 212383 to its base would be equivalent to Collatz.",
+   "limite": "Managing it for part of the parent is not enough.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "subfamilias": {
+   "titulo": "Cells of each parent",
+   "aporta": "Fixing more digits of the parameter gives subfamilies in which everybody has a smaller partner.",
+   "limite": "Measuring how much is covered is not covering everything.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "permanente": {
+   "titulo": "The permanent one",
+   "aporta": "A group of numbers that never repeated would have a single representative, and it would be on the list of parents.",
+   "limite": "It does not say that such a group exists. Foreign cycles are left aside.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "ley": {
+   "titulo": "The law of minima",
+   "aporta": "Each group of numbers that touch takes up the same proportion of every progression.",
+   "limite": "How much falls to each parent is still unknown.",
+   "respaldo": [
+    "It uses results by others."
+   ]
+  },
+  "bandas": {
+   "titulo": "Complete bands",
+   "aporta": "In one specific progression it would be enough to find whole intervals, farther and farther away, where every pair meets.",
+   "limite": "The whole band is needed. Almost all of it will not do.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "fallos": {
+   "titulo": "Simultaneous failures",
+   "aporta": "If a single number failed to reach 1, more and more meetings would be missing in the far bands.",
+   "limite": "A search running out does not prove that the pair never meets.",
+   "respaldo": [
+    "One variant uses an external bound."
+   ]
+  },
+  "niveles": {
+   "titulo": "Changing level",
+   "aporta": "Omar's method: look at the same question from a pair, a family, all the parents or other maps.",
+   "limite": "On the way back we must still be talking about the same number.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "regresos": {
+   "titulo": "Returns under a ceiling",
+   "aporta": "It bounds how many times a number that never repeats can come back under a ceiling.",
+   "limite": "It lets through visits that are farther and farther apart.",
+   "respaldo": [
+    "",
+    "A finite rule."
+   ]
+  },
+  "criba": {
+   "titulo": "The same candidate",
+   "aporta": "Collatz is equivalent to every candidate in every parent ending up discarded by the sieve. What is discarded does not come back.",
+   "limite": "What is pending can tend to zero and still always contain the same number.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "hueco": {
+   "titulo": "The first gap",
+   "aporta": "At each precision, it looks for the first number that no rule covers.",
+   "limite": "Resisting those rules does not prevent a meeting by another road.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "espera": {
+   "titulo": "The wait in each parent",
+   "aporta": "It measures, parent by parent, what proportion is still waiting after a deadline.",
+   "limite": "It is a proportion with the deadline fixed.",
+   "respaldo": [
+    "It uses an external lemma."
+   ]
+  },
+  "reloj": {
+   "titulo": "The natural clock",
+   "aporta": "It carries that proportion over to intervals of actual numbers.",
+   "limite": "A proportion does not decide each one's story.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "tope": {
+   "titulo": "The limit of deadlines",
+   "aporta": "In the five hardest parents there are too many cells where the wait has no bound. With one deadline per cell the goal of the phase cannot be reached.",
+   "limite": "The one still waiting can change with the deadline.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "doble": {
+   "titulo": "Double date",
+   "aporta": "There are solved families in which everybody finds a partner and, even so, the wait has no maximum.",
+   "limite": "That somebody is always waiting does not say that somebody waits forever.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "cimas": {
+   "titulo": "Price summits",
+   "aporta": "There is a number that never repeats if and only if there is a fixed centre surrounded, at every precision, by waits as long as we like.",
+   "limite": "It is not known whether that centre exists. Foreign cycles are left aside.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "flechas": {
+   "titulo": "Changing the arrows",
+   "aporta": "It builds other maps with the same waiting statistics and with new groups.",
+   "limite": "They are maps other than Collatz. They show what statistics cannot see.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "primero": {
+   "titulo": "The first integer",
+   "aporta": "It finds the smallest number still waiting at the cut studied, and where its meeting came later.",
+   "limite": "It is the first for one specific deadline.",
+   "respaldo": [
+    "",
+    "In part."
+   ]
+  },
+  "clase": {
+   "titulo": "The class and the clock",
+   "aporta": "Knowing how long a number waits says nothing, in proportion, about which group it belongs to.",
+   "limite": "It is independence in density and allows exceptions.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "puente": {
+   "titulo": "The change of scale",
+   "aporta": "Two progressions contain parallel subfamilies that join one step apart.",
+   "limite": "It picks subfamilies. It does not cover every pair.",
+   "respaldo": [
+    "",
+    "In part."
+   ]
+  },
+  "gemelos": {
+   "titulo": "Twin intervals",
+   "aporta": "If there were a second group, there would be extremely long intervals with the same clocks and different groups.",
+   "limite": "It starts from an assumption: that such a group exists.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "precio": {
+   "titulo": "The first price",
+   "aporta": "It compares two clocks: the first meeting with a smaller number and the first defeat when slopes are compared.",
+   "limite": "They agree in the range checked. That they always agree is not proved.",
+   "respaldo": [
+    "",
+    "On a finite range."
+   ]
+  },
+  "saldo": {
+   "titulo": "The parents' balance",
+   "aporta": "The final count of the phase: 446 parents were still below the coverage goal.",
+   "limite": "Passing the goal does not close a parent. The 6800 are still open.",
+   "respaldo": [
+    "",
+    "In part."
+   ]
+  },
+  "nueves": {
+   "titulo": "The highway of nines",
+   "aporta": "Omar asked to stop moving earth and look at the whole road, from the first phase to the last.",
+   "limite": "It organises the work. It proves nothing by itself.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "red45": {
+   "titulo": "The 45-step network",
+   "aporta": "With links of up to 45 steps per side the whole equality between members of the 6800 parents is recovered. With 44 it is not.",
+   "limite": "That this network has a single group is equivalent to Collatz.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "mapauves": {
+   "titulo": "The map of the V's",
+   "aporta": "Every meeting gets two coordinates: the difference in steps and the difference in odd steps. That way two different routes can be compared.",
+   "limite": "The map copies the meetings that already exist. It does not invent others.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "murosf5": {
+   "titulo": "The eight walls",
+   "aporta": "It collects where each method stopped, with a number that shows it.",
+   "limite": "A wall stops one method. It does not prove that the problem is impossible.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  },
+  "avocetas": {
+   "titulo": "The Avocets",
+   "aporta": "It keeps the list of dates of each number and decides how many fixed-date rules a branch needs.",
+   "limite": "No parent was closed.",
+   "respaldo": [
+    ""
+   ]
+  },
+  "cuaderno": {
+   "titulo": "The same integer",
+   "aporta": "Seven different procedures share their first failure. If there were a least counterexample, they would all stop at that same integer.",
+   "limite": "It does not say that this integer exists, nor that it does not.",
+   "respaldo": [
+    "",
+    ""
+   ]
+  }
+ },
+ "teoremas": {
+  "lean_vortice": {
+   "titulo": "The Lionesses' shortcut",
+   "dice": "If v is odd, v and 3v + 1 land on the same number after a single step of T. Here v is written 2u + 1.",
+   "limite": "It says that they merge. It does not say where they go."
+  },
+  "lean_conejas": {
+   "titulo": "The family of the Rabbits",
+   "dice": "For each m, the two numbers just before 2^(2m+2) reach the same place in 2m + 4 steps, and the theorem says which. With m = 1 they are 14 and 15, which reach 20 in 6 steps.",
+   "limite": "Nothing about the other pairs. It only speaks about that family."
+  },
+  "lean_komodo": {
+   "titulo": "The 3 does not come back",
+   "dice": "If a number is not a multiple of 3, nothing later on its path will be.",
+   "limite": "It does not forbid starting at a multiple of 3. It forbids arriving at one."
+  },
+  "lean_cabras": {
+   "titulo": "No threes above the ground",
+   "dice": "A chain that starts on the ground and climbs never has an offset that is a multiple of 3.",
+   "limite": "It speaks about the offset c of the chain, not about the numbers that walk."
+  },
+  "lean_panteras": {
+   "titulo": "Going up two floors",
+   "dice": "That 4t + 1 and 4t + 2 are together after k + 2 steps, with the same number of odd steps, is the same as 3t + 1 and 3t + 2 being together after k.",
+   "limite": "It passes the question to another pair. It does not answer it."
+  },
+  "lean_espejo": {
+   "titulo": "The mirror of signs",
+   "dice": "Counting the residues that merge with their neighbour gives the same with 3n + 1 as with 3n − 1, for any number of steps.",
+   "limite": "That is why this count cannot tell Collatz apart from a map that does have other cycles."
+  },
+  "lean_martas": {
+   "titulo": "The probability runs out",
+   "dice": "For any margin ε, from some number of steps on, the probability that two neighbours are still apart is at most ε.",
+   "limite": "It is a probability over residues. The step to actual numbers is the next theorem."
+  },
+  "lean_tejonas": {
+   "titulo": "Almost all neighbours merge",
+   "dice": "`gao_encuentro n` means that n and n + 1 agree at the same step of C, within log₂ n steps. The theorem says that the proportion of numbers that do so gets as close to 1 as we like.",
+   "limite": "It does not say “all”. There are exceptions, and it does not say which."
+  },
+  "lean_gao": {
+   "titulo": "Gao, word for word",
+   "dice": "The two quantities that Gao defined in 1993 tend to 1. The definitions are in `Hienas.lean`, copied from his paper.",
+   "limite": "The statement is short because the definitions are elsewhere. They have to be read."
+  },
+  "lean_alpacas": {
+   "titulo": "Runs as long as you like",
+   "dice": "For each length L and each N there is n ≥ N such that n, n + 1, …, n + L reach 1 in exactly h steps and with d halvings, the same h and d for all of them.",
+   "limite": "It guarantees that the runs exist. It does not say where the first one is."
+  },
+  "lean_wu": {
+   "titulo": "Wu's two questions",
+   "dice": "The longest run below M grows without limit. And that almost every number is in some run is equivalent to almost every number reaching 1.",
+   "limite": "The second one is an equivalence. Neither of its two sides is proved."
+  },
+  "lean_korec": {
+   "titulo": "Almost everybody goes far down",
+   "dice": "For every exponent θ above log 3 / log 4, almost every n passes through a number below n^θ within log₂ n steps of T.",
+   "limite": "The theorem is Korec's, from 1994. The laboratory's part is the formalisation."
+  },
+  "lean_perdices": {
+   "titulo": "Whoever never repeats moves away",
+   "dice": "If the path of n never repeats a value, the sum of the reciprocals of all its values converges.",
+   "limite": "It does not say that such a number exists. Garcia and Tal had an antecedent of this idea in 1999."
+  },
+  "lean_ocelotas": {
+   "titulo": "The forecast, with its condition in plain sight",
+   "dice": "If the first crossing of n comes at step k and there are at most 24 runs up to there, then n goes down for the first time exactly at that step.",
+   "limite": "`LMNDebil` is a hypothesis: a bound on logarithms published by other authors. Lean checks what follows from it, not the bound itself."
+  },
+  "lean_pandas": {
+   "titulo": "A residue below 4 would do",
+   "dice": "If every residue were below 4, two neighbours with the same height would also have the same number of halvings.",
+   "limite": "`hR` is the condition. Leen later proved, in separate papers, a bound that meets it."
+  },
+  "lean_ley": {
+   "titulo": "Omar's law",
+   "dice": "`LeyDeOmar` says that every number above 1 is equal, in the sense of paths that touch, to a smaller one. The theorem says that this is exactly Collatz.",
+   "limite": "It is an equivalence. It proves that the two questions are the same one and leaves both open."
+  },
+  "lean_tabla": {
+   "titulo": "The Mouse's table",
+   "dice": "Only the numbers whose remainder modulo 589824 is on a list of 6815 need to be looked at. `MF` is 589824.",
+   "limite": "Being on the list means that the table has no rule for that family."
+  },
+  "lean_quince": {
+   "titulo": "From 6815 to 6800",
+   "dice": "The same reduction with fifteen fewer families. `pendientes` is the list of the 6800 parents.",
+   "limite": "Each family on the list still has infinitely many members."
+  },
+  "lean_vicunas": {
+   "titulo": "Two classes are enough",
+   "dice": "Every number reaches 1 if and only if every number in the classes 3 and 7 modulo 12 shares some point of its path with a smaller one.",
+   "limite": "They are two classes, and each one is infinite."
+  },
+  "lean_tritonas": {
+   "titulo": "Everybody with their triple",
+   "dice": "`Triple` says that the path of every number meets the path of its triple. That is equivalent to everybody reaching 1.",
+   "limite": "Finding 27 and 81 is not enough. All of them are needed."
+  },
+  "lean_fechas": {
+   "titulo": "No deadline works for a whole family",
+   "dice": "In each of the 6800 parents, and for any deadline L, there are members as large as we like that do have a smaller partner and that no direct rule of L steps or fewer detects.",
+   "limite": "It speaks about one kind of rule, `Directa`. Those numbers are solved: what fails is the deadline."
+  },
+  "lean_criba": {
+   "titulo": "Emptying the sieve",
+   "dice": "Collatz is equivalent to this: for any bound B there is a precision K at which the sieve discards, in every parent, all the parameters below B.",
+   "limite": "K may depend on B, and nobody knows how it grows."
+  },
+  "lean_red45": {
+   "titulo": "The number 45",
+   "dice": "Links of up to D steps per side recover the whole equality between travellers exactly when D is 45 or more. With D = 45, there being a single group is equivalent to Collatz.",
+   "limite": "Each link is short. The theorem does not say how many have to be chained."
+  },
+  "lean_entero": {
+   "titulo": "The same integer",
+   "dice": "`E` is any procedure that meets three simple conditions, those of `Admisible`. The first number that `E` fails to solve is the first one that does not reach 1.",
+   "limite": "It holds whether that number exists or not. The theorem does not decide it."
+  }
+ },
+ "temas": {
+  "cimientos": {
+   "titulo": "The foundations"
+  },
+  "altura": {
+   "titulo": "Neighbours of the same height"
+  },
+  "residuo": {
+   "titulo": "How much the +1 weighs"
+  },
+  "ciclos": {
+   "titulo": "Cycles and logarithms"
+  },
+  "menor": {
+   "titulo": "Meeting another number"
+  },
+  "casi": {
+   "titulo": "Almost all numbers"
+  },
+  "maquinas": {
+   "titulo": "Checking by computer"
+  },
+  "mapas": {
+   "titulo": "Walls and maps"
+  },
+  "taller": {
+   "titulo": "The tools"
+  }
+ },
+ "visitantes": {
+  "V01": {
+   "quien": "R. Terras",
+   "fecha": "1976",
+   "aporta": "Defined the moment when a number drops below itself and proved that almost all of them have one. Conjectured that a simple forecast always gets that moment right.",
+   "aqui": "That parity argument holds up half the farm, and that conjecture is the one of the Ocelots."
+  },
+  "V02": {
+   "quien": "C. J. Everett",
+   "fecha": "1977",
+   "aporta": "Proved, like Terras, that almost every number drops below itself.",
+   "aqui": "That condition for going down left one of the constants in the cabinet, and also one of our mistakes."
+  },
+  "V03": {
+   "quien": "L. E. Garner",
+   "fecha": "1981",
+   "aporta": "Studied, along with Terras, the coefficient stopping time: the forecast that only looks at multiplications and divisions.",
+   "aqui": "The “go down” rule in the Mouse's table is that forecast."
+  },
+  "V04": {
+   "quien": "C. C. Cadogan",
+   "fecha": "1984",
+   "aporta": "Proved that it is enough to prove the conjecture for the numbers with remainder 1 modulo 4.",
+   "aqui": "It is an antecedent of the reductions to a few classes, like the one of the Vicuñas."
+  },
+  "V05": {
+   "quien": "I. Korec and Š. Znám",
+   "fecha": "1987",
+   "aporta": "Did the same with any class r modulo p^n, if p is an odd prime that does not divide r and 2 is a primitive root modulo p.",
+   "aqui": "Another antecedent of “one class is enough”."
+  },
+  "V06": {
+   "quien": "J. C. Lagarias",
+   "fecha": "1985, 2010 and 2021",
+   "aporta": "Put in order what was known about the problem. Named the coefficient conjecture and saw that it would rule out other cycles.",
+   "aqui": "It is the background reference of almost every paper here. That version of Gao's conjecture is one of the two that were proved."
+  },
+  "V07": {
+   "quien": "L. E. Garner",
+   "fecha": "1985",
+   "aporta": "Gave conditions for two consecutive numbers to take the same time to reach 1, and conjectured that there are runs as long as we like.",
+   "aqui": "That conjecture is the theorem of the Alpacas. In the laboratory, the pair 8k + 4 and 8k + 5 carries that name."
+  },
+  "V08": {
+   "quien": "Wu Jiabang (邬家邦)",
+   "fecha": "1992",
+   "aporta": "Counted what part of the numbers lies in a run of equal height and left two conjectures.",
+   "aqui": "The Condors prove one and translate the other."
+  },
+  "V09": {
+   "quien": "Gao Guo-Gang",
+   "fecha": "1993",
+   "aporta": "Conjectured that almost all neighbours merge, and asked whether equal height forces equal halvings.",
+   "aqui": "The conjecture led to the first paper. The question led to the Pandas."
+  },
+  "V10": {
+   "quien": "M. D. LaDue",
+   "fecha": "2018",
+   "aporta": "Gave, like Garner, sufficient conditions for two neighbours to take the same time.",
+   "aqui": "Goes with the Alpacas and the Pandas."
+  },
+  "V11": {
+   "quien": "K. Frinkle and others",
+   "fecha": "2025",
+   "aporta": "Found, by computer, long runs of consecutive numbers with the same height.",
+   "aqui": "They show the examples. The Alpacas prove that they never run out."
+  },
+  "V12": {
+   "quien": "D. Leen",
+   "fecha": "2026",
+   "aporta": "Worked on the same conjecture of Gao and determined how fast the neighbours merge.",
+   "aqui": "Several papers cite those rates when they speak about clocks and other maps."
+  },
+  "V13": {
+   "quien": "A. Petojević and S. Tamura",
+   "fecha": "2026",
+   "aporta": "Classified, for the maps 3x + r, at which distances almost all pairs merge and at which it is impossible.",
+   "aqui": "It is the next-door work of Eagles and Owls."
+  },
+  "V14": {
+   "quien": "Z. S. Ladin",
+   "fecha": "2026",
+   "aporta": "Computed meeting constants and rates for Collatz-like maps.",
+   "aqui": "The Fireflies read those simulations again."
+  },
+  "V15": {
+   "quien": "E. Roosendaal",
+   "fecha": "undated",
+   "aporta": "Defined the residue, the weight of all the “+1” together, and found none larger than that of 993.",
+   "aqui": "The page was not consulted directly: it is cited through the OEIS and Luo."
+  },
+  "V16": {
+   "quien": "Ş. Andrei, M. Kudlek and R. Niculescu; K. G. Monks",
+   "fecha": "2000 and 2002",
+   "aporta": "According to Luo, they are the source of the fact that the residue never drops below 1.",
+   "aqui": "It is the floor of every computation of the Pandas."
+  },
+  "V17": {
+   "quien": "Y. Luo",
+   "fecha": "2026",
+   "aporta": "Collected Roosendaal's searches and proposed a weaker conjecture: that every residue is below 2.",
+   "aqui": "It is one of the questions still open."
+  },
+  "V18": {
+   "quien": "D. Leen",
+   "fecha": "2026",
+   "aporta": "Proved that the residue is always below (10/9)·e^(5/3), about 5.88276. With that, answered Gao's question affirmatively.",
+   "aqui": "The Pandas give a criterion. The complete answer is Leen's."
+  },
+  "V19": {
+   "quien": "R. P. Steiner",
+   "fecha": "1978",
+   "aporta": "Ruled out cycles with a single run of climbing, using Baker's theory of logarithms.",
+   "aqui": "It is the beginning of the road that the Ocelots' paper follows."
+  },
+  "V20": {
+   "quien": "G. Rhin",
+   "fecha": "1987",
+   "aporta": "Gave an effective bound on logarithms.",
+   "aqui": "The first runs of the Ocelots were obtained with it. The constant was checked again in the laboratory."
+  },
+  "V21": {
+   "quien": "M. Laurent, M. Mignotte and Yu. Nesterenko",
+   "fecha": "1995",
+   "aporta": "Gave the lower bound that says how close a power of 2 and a power of 3 can get.",
+   "aqui": "It is `LMN` in Lean: the external hypothesis of the 24-run theorem."
+  },
+  "V22": {
+   "quien": "J. L. Simons and B. M. M. de Weger",
+   "fecha": "2005",
+   "aporta": "Ruled out cycles with up to 68 runs of climbing.",
+   "aqui": "The Ocelots' method is theirs, applied to the first crossing instead of a full turn."
+  },
+  "V23": {
+   "quien": "C. Hercher",
+   "fecha": "2023",
+   "aporta": "Got up to 91 runs.",
+   "aqui": "One idea from that paper lets high runs count for less. Its bounds for cycles are stronger than ours."
+  },
+  "V24": {
+   "quien": "O. Rozier and C. Terracol",
+   "fecha": "2026",
+   "aporta": "Checked Terras's conjecture up to 2.8·10^19 and proposed studying it by number of local maxima.",
+   "aqui": "The way of counting by runs comes from there."
+  },
+  "V25": {
+   "quien": "K. M. Monks",
+   "fecha": "2006",
+   "aporta": "Proved that every arithmetic progression is sufficient: the path of every number touches that of some member.",
+   "aqui": "It is the reason why there is no place in the integers to hide from Collatz."
+  },
+  "V26": {
+   "quien": "K. Monks, K. G. Monks, K. M. Monks and M. Monks",
+   "fecha": "2013",
+   "aporta": "Counted how many backward odd steps are needed to land in a given class.",
+   "aqui": "It is the direct antecedent of “Arriving on time”."
+  },
+  "V27": {
+   "quien": "R. Burson",
+   "fecha": "2019",
+   "aporta": "Already used the same relation between numbers, and saw that joining every odd n with 3n + 2 would be enough.",
+   "aqui": "It is an antecedent of identity equality."
+  },
+  "V28": {
+   "quien": "M. Ansari",
+   "fecha": "2025",
+   "aporta": "Published the criterion: Collatz holds if every number merges with a smaller one.",
+   "aqui": "It is the Mouse's law under another name, and it is cited as such."
+  },
+  "V29": {
+   "quien": "MIMISAMA156 and 1337isnot1337",
+   "fecha": "2026",
+   "aporta": "Published, a few days earlier, an obstacle of the same kind for individual numbers with bounded deadlines.",
+   "aqui": "The Mouse's paper compares the two."
+  },
+  "V30": {
+   "quien": "lyapunov_weaver and others, on rStation",
+   "fecha": "2026",
+   "aporta": "Studied the first meeting with a smaller orbit when the visitor has all the time in the world.",
+   "aqui": "Several December papers cite it as the neighbouring result."
+  },
+  "V31": {
+   "quien": "I. Korec",
+   "fecha": "1994",
+   "aporta": "Proved that almost every number goes below n^θ, for each θ above log 3 / log 4.",
+   "aqui": "The Chinchillas formalise it in Lean."
+  },
+  "V32": {
+   "quien": "M. Garcia and F. Tal",
+   "fecha": "1999",
+   "aporta": "Saw that the values of an infinite path cannot collide later on, and what that forces.",
+   "aqui": "It is the principle behind the Partridges. It was found through a question on MathOverflow."
+  },
+  "V33": {
+   "quien": "O. Rozier",
+   "fecha": "2017 and 2025",
+   "aporta": "Proposed a bound on how small a number can be, given how many odd steps its path has. That hypothesis would imply Collatz.",
+   "aqui": "The Chameleons find where the version with constant 1 fails."
+  },
+  "V34": {
+   "quien": "T. Tao",
+   "fecha": "2022",
+   "aporta": "Proved that almost all paths reach almost bounded values.",
+   "aqui": "The papers cite it as the background result about “almost all numbers”."
+  },
+  "V35": {
+   "quien": "R. Banthia",
+   "fecha": "2026",
+   "aporta": "Formalised in Lean that each group of numbers that touch takes up the same proportion of every progression.",
+   "aqui": "It is the external piece in “At what time do they arrive?” and in other papers."
+  },
+  "V36": {
+   "quien": "J.-L. Verger-Gaugry",
+   "fecha": "2026",
+   "aporta": "Studied the prime factors of the minima of a path that escaped.",
+   "aqui": "It looks at the same character as the Roe Deer, with other tools."
+  },
+  "V37": {
+   "quien": "G. T. Leavens and M. Vermeulen",
+   "fecha": "1992",
+   "aporta": "Wrote programs that skip the numbers that merge with a smaller one.",
+   "aqui": "They already used the affine forms of the Mouse's table."
+  },
+  "V38": {
+   "quien": "D. Bařina",
+   "fecha": "2021 and 2025",
+   "aporta": "Checked the conjecture for every number below 2^71.",
+   "aqui": "Any counterexample is higher up. Those sieves remove the remainders 2, 4, 5 and 8 modulo 9, the same ones the Mouse's table removes in the classes of −1."
+  },
+  "V39": {
+   "quien": "V. Angeltveit",
+   "fecha": "2026",
+   "aporta": "Improved the checking algorithm, with much deeper sieves.",
+   "aqui": "A reminder that the Mouse's percentages are not a record."
+  },
+  "V40": {
+   "quien": "T. Laarhoven and B. de Weger",
+   "fecha": "2013",
+   "aporta": "Saw that the Collatz graph modulo powers of 2 is a De Bruijn graph, with a 2-adic limit.",
+   "aqui": "The paper of the eight walls cites it when it speaks about residue tables."
+  },
+  "V41": {
+   "quien": "N. A. K. Doan",
+   "fecha": "2026",
+   "aporta": "Wrote five walls as theorems: density, local data, size, counting and finite certificates.",
+   "aqui": "The paper of the eight walls sets them next to ours."
+  },
+  "V42": {
+   "quien": "A. Novgorodtsev",
+   "fecha": "2026",
+   "aporta": "Studied first returns, with points similar to the deep points of the house.",
+   "aqui": "It is a neighbour of the third floor."
+  },
+  "V43": {
+   "quien": "erichou, svenullrich and mali, on Principia",
+   "fecha": "2026",
+   "aporta": "Found on their own that no common deadline works, following the shadows of −1 and −17.",
+   "aqui": "The second wall cites them as antecedents."
+  },
+  "V44": {
+   "quien": "L. de Moura and S. Ullrich",
+   "fecha": "2021",
+   "aporta": "Lean is the program that checks proofs step by step.",
+   "aqui": "Everything with the “Proved in Lean” seal went through it."
+  },
+  "V45": {
+   "quien": "The Mathlib community",
+   "fecha": "2020",
+   "aporta": "A library of already checked mathematics, built in common.",
+   "aqui": "The density theorems rest on it."
+  },
+  "V46": {
+   "quien": "The OEIS",
+   "fecha": "online",
+   "aporta": "The encyclopedia of integer sequences.",
+   "aqui": "It keeps the laboratory's eight sequences."
+  }
+ },
+ "constantes": {
+  "c_equilibrio": {
+   "titulo": "The balance point",
+   "valor": "log₂ 3 = 1.584962500721…",
+   "mide": "How many divisions by 2 are needed for each multiplication by 3 to stay level. A path goes down if it divides more, and up if it divides less.",
+   "aviso": "Passing the balance point is not enough to go down: the “+1” also weighs. 7 passes it and still ends up at 8.",
+   "sellos": [
+    "It is an elementary identity."
+   ]
+  },
+  "c_paso": {
+   "titulo": "What one step multiplies by",
+   "valor": "√3/2 = 0.866025…",
+   "mide": "Each step of T multiplies by 1/2 or 3/2, almost half and half. The geometric mean is √3/2: on average, numbers go down.",
+   "aviso": "An average does not forbid exceptions. In 5n + 1 the mean is above 1 and there are cycles all the same.",
+   "sellos": [
+    "The coin model."
+   ]
+  },
+  "c_escalera": {
+   "titulo": "The 1 : 2 : 3 ladder",
+   "valor": "1/ln(4/3) = 3.476…, 2/ln(4/3) = 6.952… and 3/ln(4/3) = 10.428…",
+   "mide": "How many steps are taken, on average, per unit of ln n: odd steps, steps of T and steps of C. It is the same constant counted in three ways.",
+   "aviso": "Always say which map is being counted. Mixing up T and C gives an error of 50%, and it happened here.",
+   "sellos": [
+    "It was measured as the slope of a line."
+   ]
+  },
+  "c_wagon": {
+   "titulo": "Wagon's constant",
+   "valor": "9.477955556559…",
+   "mide": "How many steps of C an odd number takes, on average, to drop below itself. Even numbers always go down in one step.",
+   "aviso": "The mean exists even though some take a very long time: 27 takes 96. A printed formula in circulation has a misprint, according to the OEIS.",
+   "sellos": [
+    "The sum is computed here from the definition."
+   ]
+  },
+  "c_dos": {
+   "titulo": "Two halvings per odd number",
+   "valor": "2",
+   "mide": "After a 3n + 1 one can divide by 2 once, twice, three times… The mean is 2. The balance point is 1.58, so there is room to spare.",
+   "aviso": "The mean of each path's quotient gives something else, 2.17. One must divide sums, not average quotients.",
+   "sellos": [
+    "A half, a quarter, an eighth… of the odd numbers."
+   ]
+  },
+  "c_993": {
+   "titulo": "The weight of 993",
+   "valor": "Res(993) = 2^61 / (3^32 · 993) = 1.253142144395…",
+   "mide": "The residue measures how much all the “+1” of a path weigh together. That of 993 is the largest known.",
+   "aviso": "That nobody beats it is a conjecture by Roosendaal. What is proved is that it always stays below 2.392260, and that is due to Leen.",
+   "sellos": [
+    "That it is the maximum.",
+    "The value."
+   ]
+  },
+  "c_everett": {
+   "titulo": "Everett's bar",
+   "valor": "log 2 / log(10/3) = 0.575716…",
+   "mide": "If the share of odd steps of T stays below this bar, Everett guarantees that the number has gone down.",
+   "aviso": "It is a guarantee, not the exact limit. One can also go down above the bar.",
+   "sellos": [
+    "Everett, 1977."
+   ]
+  },
+  "c_mitad": {
+   "titulo": "The half and the third",
+   "valor": "1/2 and 1/3",
+   "mide": "The share of odd steps: a half with T and a third with C. It is the same thing, because C counts separately the halving that T does at once.",
+   "aviso": "On complete paths it comes out a little lower: in the end, the path goes down to 1.",
+   "sellos": [
+    "Over all the residues of 2^k."
+   ]
+  },
+  "c_43": {
+   "titulo": "The 43.57%",
+   "valor": "1871137623 / 2^32 = 0.435658…",
+   "mide": "The share of neighbouring pairs that merge within their first 32 steps. It was the laboratory's best exact bound before the Martens.",
+   "aviso": "It looked as if the count would stop around a half. The limit turned out to be 1: 100%, without being everybody.",
+   "sellos": [
+    "The count.",
+    "The limit, in the Martens."
+   ]
+  },
+  "c_criba": {
+   "titulo": "The slowness of the sieve",
+   "valor": "H(log₃ 2) = 0.949955…",
+   "mide": "It measures how many residues survive when the ones that already went down are removed. Of 2^k residues about 2 to the power 0.95·k remain. As a share of the total they are fewer and fewer, very slowly.",
+   "aviso": "It is the value in the limit. At ordinary sizes the count behaves differently, as the example shows.",
+   "sellos": [
+    "The limiting value.",
+    "The counts."
+   ]
+  },
+  "c_filo": {
+   "titulo": "Why 3",
+   "valor": "q < 4",
+   "mide": "Replace the 3 by another odd q. The mean per step is √q/2. With q = 3 numbers go down on average, and with q = 5 or more they go up.",
+   "aviso": "It is another way of saying that half of the steps are odd. It proves nothing new.",
+   "sellos": [
+    "It is a mean, not a theorem about each number."
+   ]
+  },
+  "c_familias": {
+   "titulo": "The house numbers",
+   "valor": "589824, 6800 and 45",
+   "mide": "589824 is 9 · 2^16: the families into which the numbers are sorted. Of these, 6800 remain open. And 45 is the reach the network needs to see them all.",
+   "aviso": "They are the numbers of this table. Another family size would give others.",
+   "sellos": [
+    ""
+   ]
+  }
+ },
+ "metodo": {
+  "equipo": {
+   "titulo": "Who did what",
+   "texto": [
+    "Omar Said brought the questions, the images and the direction. The programs and the proofs were written with the help of artificial intelligence: Claude, by Anthropic, and ChatGPT and Codex, by OpenAI. Every paper declares it.",
+    "In the December documents, Codex signs as **Astra**. From 20 December there were two: Codex A and **Codex B**, which ran phase 5.",
+    "That is why the zoo keeps two things apart. [Omar's ideas](ideas.md) carry his name. What was proved with them carries its seal and its file."
+   ]
+  },
+  "miradas": {
+   "titulo": "Three looks at each computation",
+   "texto": [
+    "A result is contrasted in three ways: with a **deduction**, with a **separate computation** and with a **comparison**.",
+    "The three fail in different ways. A deduction can forget a hypothesis. A program can have a bug. A comparison can mix up two maps. It is rare for all three to go wrong in the same way."
+   ]
+  },
+  "preguntas": {
+   "titulo": "Three questions before celebrating",
+   "texto": [
+    "They date from 15 December. They are answered together at every step:",
+    "- **Are we always talking about the same number?** Putting together properties of different numbers does not make one number that has them all.",
+    "- **Where would it be enough to close?** We say which bound would be needed, with which constants and from where on.",
+    "- **If it worked, which infinite families would be solved?** If the answer is “none”, that is what gets written."
+   ]
+  },
+  "niveles": {
+   "titulo": "Six levels",
+   "texto": [
+    "The same question can be seen from six heights. One is chosen, and on the way back we must still be talking about the same number.",
+    "| Level | What we look at | What we ask |",
+    "|---|---|---|",
+    "| 0 · Drawer | A pair | Where do they meet? |",
+    "| 1 · House | A parent | What holds for all its members? |",
+    "| 2 · Neighbourhood | Parents with something in common | What can be carried from one to another? |",
+    "| 3 · City | The 6800 parents | Where is the worst one? |",
+    "| 4 · Planet | Negative and 2-adic numbers | What is lost by looking at only a piece? |",
+    "| 5 · Species | Sister maps: 3n − 1 and 5n + 1 | What is special about 3n + 1? |"
+   ]
+  },
+  "marchas": {
+   "titulo": "The gearbox",
+   "texto": [
+    "Not everything needs the same effort. Omar proposed five gears:",
+    "| Gear | What is done |",
+    "|---|---|",
+    "| 1st | A proof in Lean |",
+    "| 2nd | Two exact counts, made separately |",
+    "| 3rd | A broad trial |",
+    "| 4th | A brief exploration |",
+    "| 5th | Reading and analogy |",
+    "And three rules. After 3 walls in a row, go up a level. A surprise forces 3rd gear at the next step. And 1st gear is only engaged with a favourable trial in hand."
+   ]
+  },
+  "clave": {
+   "titulo": "The question of phase 5",
+   "texto": [
+    "Omar wrote it like this (translated from Spanish):",
+    "> If Collatz were false, what would our road have to look like in order to respect, all at once, everything we have already proved?",
+    "It became five steps: fix the number *m* that would fail, follow what it is forced to satisfy, work backwards from what would rule it out, look at where the two lists cross, and try to refute the link. To refute means to look in the laboratory itself for a case that meets the assumptions and not the conclusion."
+   ]
+  },
+  "registro": {
+   "titulo": "The register",
+   "texto": [
+    "Every claim was written down with its status and with the program or proof that supports it. The register of 20 December has 3342 claims: 2511 proved, 807 measured, 13 conjectured and 11 refuted. Another table keeps 87 corrections: what was believed, why it was false and what was learnt.",
+    "The roads that were tried were classified too. There are fifteen methods: parities and the affine formula, meeting a smaller number, reformulations, imitation of negative cycles, repetition and escape, positive cycles, density and coverage, excursions and inverse continuations, comparison of multipliers, rewriting and satisfiability, control maps, the network of meetings, deadlines and coverage, finiteness and transport, and comparison with other work."
+   ]
+  }
+ },
+ "correcciones": {
+  "N04": {
+   "titulo": "The coral's constant",
+   "creia": "The coral drawing gave 1.7345 halvings per multiplication, and it looked like a constant.",
+   "falso": "It was the value of a single sample. When the sample grew, the figure moved.",
+   "leccion": "Before calling a measured number a constant, change the size of the sample."
+  },
+  "N06": {
+   "titulo": "The other map's constant",
+   "creia": "6.952 was the stopping constant of the classical map.",
+   "falso": "It is the one of the shortcut T. That of C is 10.428.",
+   "leccion": "Every constant goes with the name of its map."
+  },
+  "N07": {
+   "titulo": "The missing patterns",
+   "creia": "Each residue modulo 2^k has its own pattern of evens and odds, with the classical map C as well.",
+   "falso": "It only happens with T. With C an odd step is always followed by an even one, and there are far fewer patterns: the Fibonacci numbers.",
+   "leccion": "The checks come before the picture."
+  },
+  "N14": {
+   "titulo": "The limit that kept moving",
+   "creia": "A fit said that the share of neighbours that merge would stop at 0.594.",
+   "falso": "With one more data point the same fit said 0.606. The true limit turned out to be 1.",
+   "leccion": "A fit that changes every time a data point arrives measures the sample, not the limit."
+  },
+  "N16": {
+   "titulo": "10 does not reach 20",
+   "creia": "An inequality about the highest point of a path held for every n.",
+   "falso": "The words “n odd” were missing. 10 climbs to 16, and would need to reach 20. All 243 published records satisfied it.",
+   "leccion": "Extremes confirm. Controls refute."
+  },
+  "N25": {
+   "titulo": "A bar set too low",
+   "creia": "Everett's condition asked for more than 0.7369 halvings per multiplication.",
+   "falso": "It asks for more than 1.73697. And passing the balance point is not enough either: 7 passes it and ends at 8.",
+   "leccion": "A condition that guarantees something must be stricter than the exact limit, never looser."
+  },
+  "N26": {
+   "titulo": "The number that suited us",
+   "creia": "A new cycle would have at least 217976794617 steps, according to a refereed paper.",
+   "falso": "It was copied correctly, and the figure required a checked range that nobody has. With the actual record it comes to 114208327604.",
+   "leccion": "Check the numbers that suit you just as hard as the rest."
+  },
+  "N30": {
+   "titulo": "4 arrives first",
+   "creia": "8k + 4 and 8k + 5 take the same time to reach 1, for every k.",
+   "falso": "With k = 0 it fails: 4 reaches 1 before meeting 5. They do always meet, though.",
+   "leccion": "Statements that say “for every” break at the small numbers."
+  },
+  "N34": {
+   "titulo": "A record with an owner",
+   "creia": "The run of 120 consecutive numbers with the same height was a finding of the laboratory.",
+   "falso": "Wu had published it decades earlier.",
+   "leccion": "Before claiming a record, look at how far others got."
+  },
+  "N41": {
+   "titulo": "The lemma was already Gao's",
+   "creia": "The lemma that extends the meetings was “elementary, proved here”.",
+   "falso": "It is Gao's, from 1993, down to the same letter. An outside review found it.",
+   "leccion": "Elementary things are looked up in the literature too."
+  },
+  "N42": {
+   "titulo": "The program that never ran",
+   "creia": "A program was publishing its results.",
+   "falso": "It had two unclosed quotation marks. That version had never been run.",
+   "leccion": "A written result is not a run result."
+  },
+  "N81": {
+   "titulo": "Running out of time",
+   "creia": "If a search exhausts its step limit, it has found a counterexample.",
+   "falso": "3 reaches 1, and with a limit of a single step it exhausts it too.",
+   "leccion": "Running out of time is called “inconclusive”."
+  }
+ },
+ "abiertas": {
+  "raiz": {
+   "titulo": "The big question",
+   "pregunta": "Does every number reach 1?",
+   "precisa": "For each n > 1, is there a smaller positive number whose path touches that of n? It is enough to answer it in the 6800 parents.",
+   "sabe": "It is checked for every number below 2^71. No parent is closed."
+  },
+  "tau": {
+   "titulo": "Does the forecast always cross?",
+   "pregunta": "Count multiplications and halvings. Does a step always come when the halvings win?",
+   "precisa": "Is τ(n) finite for every n? τ(n) is the first step of T at which 3^odds < 2^steps.",
+   "sabe": "It is finite for almost all. A number with infinite τ would have an unbounded path."
+  },
+  "rachas": {
+   "titulo": "Is the forecast always right?",
+   "pregunta": "When the halvings win for the first time, has the number already gone down?",
+   "precisa": "Does n drop below itself exactly at step τ(n), for every n ≥ 2? This is Terras's conjecture.",
+   "sabe": "With up to 24 runs of climbing, only a published bound on logarithms is needed. Beyond 24, checks made by others are needed too, and the general case is open."
+  },
+  "residuo": {
+   "titulo": "Does 993 always rule?",
+   "pregunta": "Is there a number whose “+1” weigh more than those of 993?",
+   "precisa": "Is Res(993) the largest residue? Weaker, and also open: is Res(n) < 2 always?",
+   "sabe": "The best that is proved is Leen's: Res(n) ≤ 2.392260. None larger has been found up to 3·10^19, as reported by Luo."
+  },
+  "wu": {
+   "titulo": "Is almost everybody in a run?",
+   "pregunta": "Does almost every number have a neighbour with the same height?",
+   "precisa": "Does the proportion of numbers that share their height with n − 1 or n + 1 tend to 1? This is Wu's first conjecture.",
+   "sabe": "It is equivalent to almost every number reaching 1, and that is not known."
+  },
+  "fantasmas": {
+   "titulo": "Are the other ghosts as tough?",
+   "pregunta": "−1 beats every table of rules. Do −5 and −17 do so too?",
+   "precisa": "The classes x modulo 2^a that resist for x = −5 and x = −17: do they resist for every a and any number of moves D?",
+   "sabe": "It is checked up to a = 34 and with six moves D. For −1 it is proved."
+  },
+  "cambios": {
+   "titulo": "What does it cost to change disguise many times?",
+   "pregunta": "27 imitates the ghosts, switching 16 times. Can anyone keep switching without paying?",
+   "precisa": "How can chains of copies of the cycles −1, −5 and −17 with many switches of cycle or phase be controlled?",
+   "sabe": "With few switches, the number has to be large. With many, the bound no longer bites."
+  },
+  "q25": {
+   "titulo": "Is there a map with no meetings?",
+   "pregunta": "Replace the 3 by another odd number. Is there one for which neighbours never merge?",
+   "precisa": "Is there an odd q ≥ 5 with a(q,1) = 0 at every level? Up to level 36 the candidates are 25 and 29.",
+   "sabe": "With 3 almost all merge. With 5, 7 and 9 there are meetings, but few."
+  },
+  "mersenneq": {
+   "titulo": "How many merge with 7, 15, 31…?",
+   "pregunta": "When q is a power of 2 minus 1, does the share that merges follow a simple rule?",
+   "precisa": "For q = 2^j − 1, is the limiting proportion equal to 2^(−j−1), up to a factor that tends to 1?",
+   "sabe": "The counts with j = 3, 4 and 5 point that way."
+  },
+  "q5": {
+   "titulo": "Can we prove that with 5 they do not all merge?",
+   "pregunta": "The counts suggest that in 5n + 1 many neighbours never merge. The proof is missing.",
+   "precisa": "Can L(5,1) < 1 be proved by a Lyapunov function for the pair chain?",
+   "sabe": "No finite count proves it: one would have to control what merges later on."
+  },
+  "techo": {
+   "titulo": "And if the ceiling is different?",
+   "pregunta": "The exact deadlines of “Four steps earlier” were computed with a specific ceiling. How do they change with another?",
+   "precisa": "How do the sharp deadlines vary when 17/2 is replaced by another ceiling?",
+   "sabe": "With 17/2 the deadlines are sharp."
+  },
+  "primera": {
+   "titulo": "Does the first visit give notice?",
+   "pregunta": "When a smaller number first crosses your path, is there already a rule that holds for the whole family?",
+   "precisa": "At the very first individual visit, must a certificate of the form (cert) already hold?",
+   "sabe": "The worst-case deadlines agree. Point by point it is not known."
+  },
+  "radio": {
+   "titulo": "How close is the good neighbour?",
+   "pregunta": "For almost everybody there is a useful neighbour near half of their path. What is the shortest distance that works?",
+   "precisa": "What is the smallest growing radius that is enough in the theorem on blocks?",
+   "sabe": "No fixed distance always works."
+  },
+  "transporte": {
+   "titulo": "Can the exception be packed up?",
+   "pregunta": "It is the question that closes The Same Integer: can each exception be carried, without changing the traveller, to a finite list of cases or to a smaller case?",
+   "precisa": "Can each exception be transported, preserving what is asserted of the traveller, to a finite list of settled cases or to cases of strictly smaller natural rank?",
+   "sabe": "If those rules were built and proved to cover everything, it would be enough to look at the smallest failure."
+  }
+ },
+ "herramientas": {
+  "h_estado": {
+   "titulo": "Two travellers, one state",
+   "sirve": "Follow two paths at once without keeping both numbers.",
+   "modo": "Write the pair as *v* and *q^k·v + c*. At each step one new bit, the parity of *v*, is enough to know the new *k* and *c*. There are six rules, and they work for any rule (*qn + r*)/2 with *q* and *r* odd. If a pair of quantities changes by similar rules, try writing one in terms of the other.",
+   "limite": "It describes pairs. It does not say whether a given number reaches 1.",
+   "sellos": [
+    "The six rules for 3n + 1, and the version with any odd coefficient.",
+    "For other rules, checked in 53400 cases per map."
+   ]
+  },
+  "h_momentos": {
+   "titulo": "A bound even when the mean does not drop",
+   "sirve": "Control a process that multiplies by 1/2 or by 3/2 at random.",
+   "modo": "If on average you multiply by 1, the mean does not help: it can grow without end. But the mean of a power below 1, such as the square root, does stay bounded. All it takes is the inequality (*a + b*)^θ ≤ *a*^θ + *b*^θ and the mean of *m*^θ being less than 1.",
+   "limite": "It speaks about genuine randomness. A given number does not toss coins.",
+   "sellos": [
+    "Three lines, for any power between 0 and 1. The laboratory noted that nobody had yet searched for who wrote it before."
+   ]
+  },
+  "h_diferencias": {
+   "titulo": "The table of distances",
+   "sirve": "Know when two different inputs end up the same, and in the same time.",
+   "modo": "In cryptography people ask how often two inputs at distance *d* give the same output. In security they ask whether two inputs take the same time, so that timing gives nothing away. The chain answers both questions for this rule, and it answers with integers.",
+   "limite": "The resemblance to those fields is an idea of the laboratory. Their papers were located and not read.",
+   "sellos": [
+    "Distances 1 to 12 and 16, up to 20 steps."
+   ]
+  },
+  "h_contar": {
+   "titulo": "Count them all instead of drawing lots",
+   "sirve": "Swap an estimate for an exact number.",
+   "modo": "The first *k* steps of a number depend only on its remainder modulo 2^k. So there is no need to draw lots: go through every remainder and the result holds for every number. See whether your problem also has finitely many cases that decide everything.",
+   "limite": "The work doubles with every extra step. And it is exact only for that number of steps.",
+   "sellos": [
+    "With integers, no decimals."
+   ]
+  },
+  "h_espejo": {
+   "titulo": "The mirror control",
+   "sirve": "Find out whether an argument is about what you think.",
+   "modo": "The rule 3*n* − 1 is almost the same as 3*n* + 1, but it has several loops. If a count comes out the same for both, that count cannot prove that everyone reaches 1. Before trusting a method, give it to a twin that you already know fails.",
+   "limite": "If the control tells the two rules apart, that proves nothing by itself.",
+   "sellos": [
+    "The counts of neighbours are equal for both signs, at every level.",
+    "The destinations of the numbers 1 to 1000."
+   ]
+  },
+  "h_cuadre": {
+   "titulo": "The sum that has to balance",
+   "sirve": "Catch an error that no review sees.",
+   "modo": "Count the same thing in two ways: all at once, and in heaps. If they disagree, there is a false premise somewhere. That is how a family of pairs that did not exist came to light. Earlier reviews had passed it, because they were measuring that very family.",
+   "limite": "A balanced sum does not prove everything: two errors can cancel out. It happened with correction 51.",
+   "sellos": [
+    "The split into heaps holds at every level.",
+    "Here, from 4 to 14 steps."
+   ]
+  },
+  "h_rango": {
+   "titulo": "The range is part of the number",
+   "sirve": "Do not take for a constant what depends on how far you looked.",
+   "modo": "A minimum or a maximum taken from a sweep is published together with its range. Before calling it a constant, repeat the count with a range four times larger, and sixteen. If it moves, look for the formula.",
+   "limite": "Not moving across three ranges does not prove that it is constant either.",
+   "sellos": [
+    "The formula for the slack takes one line."
+   ]
+  }
+ },
+ "programas": {
+  "collatz.py": {
+   "hace": "The engine: paths, heights and peaks."
+  },
+  "mallaresiduos.py": {
+   "hace": "What the remainder of a number modulo 2^k decides, with both maps."
+  },
+  "clasesfusion.py": {
+   "hace": "Count the classes of neighbours that always merge."
+  },
+  "cadenaqnr.py": {
+   "hace": "The chain for any rule (qn + r)/2."
+  },
+  "diferenciales.py": {
+   "hace": "The pairs at distance d that end up the same."
+  },
+  "descensoresto.py": {
+   "hace": "How long a number takes to drop below itself, by remainder."
+  },
+  "pisoaltitud.py": {
+   "hace": "How high a number climbs, at the very least."
+  },
+  "elmasuno.py": {
+   "hace": "The weight of all the “+1” of a path, with exact fractions."
+  },
+  "pinzaciclos.py": {
+   "hace": "Rule out cycles: one candidate per remainder."
+  },
+  "certificadocw.py": {
+   "hace": "Certify a growth rate with integers."
+  },
+  "coralprimos.py": {
+   "hace": "Tell whether two sums of turns land on the same point, without decimals."
+  },
+  "mallascerradas.py": {
+   "hace": "Wheels of remainders that close by themselves."
+  },
+  "verificar_terras.py": {
+   "hace": "Redo Terras's 1976 article from scratch."
+  },
+  "verificar_everett.py": {
+   "hace": "The same with Everett's 1977 article."
+  },
+  "verificar_fusiones.py": {
+   "hace": "The same with Garner, 1985, and Gao, 1993."
+  },
+  "verificar_ciclos.py": {
+   "hace": "Redo the bounds on the length of cycles."
+  },
+  "registroafirmaciones.py": {
+   "hace": "Keep claims and corrections in a database."
+  }
+ },
+ "senderos": {
+  "s_coral": {
+   "titulo": "The coral",
+   "cuando": "29 and 30 Jul",
+   "pregunta": "Can anything be seen if the paths are drawn?",
+   "cuenta": "It came before anything else: draw each path as a branch that turns a little to one side when halving and to the other when multiplying. It is Harriss's coral. Its branches seemed to prefer certain directions.",
+   "final": "The final direction depends only on how many multiplications and how many halvings there are. It is pretty, but it brings nothing that is not in those two counts. Two different branches first collide at depth 31 of the tree.",
+   "limite": "A drawing suggests questions. It answers none.",
+   "sellos": [
+    "The direction, from the two counts.",
+    "The first collision, with integers."
+   ]
+  },
+  "s_espejo": {
+   "titulo": "The mirror",
+   "cuando": "29 Jul to 9 Aug",
+   "pregunta": "Does Collatz have a hidden symmetry?",
+   "cuenta": "Numbers were reflected: *n* was swapped for 2^k − *n*. On even numbers, the reflection of a step is the step of the reflection. If that always happened, every path would bring another one for free.",
+   "final": "On odd numbers a 2 is left over and the symmetry is lost at the first odd one. The mirror of signs, 3*n* − 1 against 3*n* + 1, did give a theorem: they have the same counts of neighbours.",
+   "limite": "A reflection that breaks after one step is no use for a whole path.",
+   "sellos": [
+    "Both equalities, one line each.",
+    "That the reflection reaches beyond one step."
+   ]
+  },
+  "s_red": {
+   "titulo": "A neural network",
+   "cuando": "30 Jul",
+   "pregunta": "Can a machine learn the next step?",
+   "cuenta": "A small network was written by hand and given 40000 examples. It had to guess whether the next number would be even or odd by looking at the previous ones.",
+   "final": "It did not get past 50.5%, like tossing a coin. That is what Terras predicted: *k* binary digits tell you the first *k* steps, and nothing at all about the next one.",
+   "limite": "Not being predictable this way does not mean there is chance. Every path is fixed from the start.",
+   "sellos": [
+    "The network, between 49.3% and 50.5%.",
+    "The sharp cut between knowing everything and knowing nothing."
+   ]
+  },
+  "s_ciclos": {
+   "titulo": "Is there another loop?",
+   "cuando": "30 Jul to 12 Oct",
+   "pregunta": "Can a number return to itself without passing through 1?",
+   "cuenta": "A cycle can be looked for with a division, without walking. The bounds of other authors were also redone from scratch. With Barina's verification up to 2^71, a new cycle would have at least 114208327604 steps of T.",
+   "final": "The Ocelots gave a road of our own: if the forecast is right for every path with up to *R* runs of odd numbers, every cycle has more than *R* runs. Under its hypotheses it reaches 81. Hercher had already reached 91 by another road, so it serves to show that the method is consistent.",
+   "limite": "It does not rule out another cycle. It says it would be enormously long.",
+   "sellos": [
+    "More than *R* runs, if the forecast is right up to *R*.",
+    "The cases 24, 42, 46 and 81 use a bound by others. 42 and 46 also use a census of our own, and 81 a verification by Rozier and Terracol.",
+    "The minimum length, from Barina's verification."
+   ]
+  },
+  "s_antepasados": {
+   "titulo": "The ancestors",
+   "cuando": "30 Sep",
+   "pregunta": "Does every number have enough ancestors?",
+   "cuenta": "In 2003 Wirsching proposed a chain of conditions which, if they held, would give each number a fixed share of ancestors among all numbers. His programme was read and the first condition was computed, level by level.",
+   "final": "The condition, as written, fails at every level computed. 34 is an example: no path reaches it with *ℓ* odd and *ℓ* even steps, for *ℓ* between 2 and 16. The share of remainders that fail drops from 37% to 6.8%, but there are more and more of them. The trail was closed after two sessions.",
+   "limite": "It does not refute Wirsching's conjecture. That would need one and the same case failing at infinitely many levels.",
+   "sellos": [
+    "Every remainder, at levels 2 to 16.",
+    "Whether one of them fails for ever."
+   ]
+  },
+  "s_mahler": {
+   "titulo": "Mahler's numbers",
+   "cuando": "7 Oct",
+   "pregunta": "Is there a sister problem to copy from?",
+   "cuenta": "In 1968 Mahler asked whether there is a real number whose fractional parts always stay below 1/2 when it is multiplied by 3/2 again and again. Its integer part would walk through a machine very much like Collatz's, dodging one remainder for ever.",
+   "final": "The originals were read. The best that is known there uses the fact that the fractional part lives shut in a narrow corridor, and a Collatz fugitive lives in none. Part of what was going to be proposed had already been written by Mahler, and that was noted down.",
+   "limite": "It is a resemblance, not an equivalence. And dodging the remainder is necessary, not sufficient. Mahler's question remains open.",
+   "sellos": [
+    "The equalities in the dictionary between the two problems.",
+    "Both questions."
+   ]
+  },
+  "s_judas": {
+   "titulo": "The Judas route",
+   "cuando": "16 to 19 Oct",
+   "pregunta": "Can a program prove by itself that a machine stops?",
+   "cuenta": "Omar chose the name “for the betrayal between AIs”: on this trail, one artificial intelligence disagreed with the other. A piece of Collatz was taken, the paths built from the blocks 1 and 110, and translated into rules for replacing letters. There are programs that prove that such rules come to an end.",
+   "final": "Each block on its own is proved in seconds. With both mixed, the programs ran out of time or gave no answer, even in the narrowest version. That they always stop would follow from a conjecture by Yolcu, Aaronson and Heule that is still open.",
+   "limite": "A program not finding a proof with a given time and given shapes does not mean there is none.",
+   "sellos": [
+    "Staying on those paths for ever is equivalent to the machine in the example never stopping.",
+    "What the programs tried, with their limits.",
+    "Whether the machine always stops."
+   ]
+  },
+  "s_lecturas": {
+   "titulo": "Reading others",
+   "cuando": "16 Oct",
+   "pregunta": "Is there an idea in proofs from other fields?",
+   "cuenta": "OpenAI had published a catalogue of 719 mathematics manuscripts, in 372 families. All the titles were looked at and technical parts of 11 families were read, searching for mechanisms rather than results.",
+   "final": "The search did not find Collatz in any of them. Two ideas were left to try, and no lemma. Along the way came a filter for accepting a new road: say what it would prove, how it avoids the known walls and what is missing.",
+   "limite": "Nobody checked whether those manuscripts are correct.",
+   "sellos": [
+    "A reading, with no result of our own."
+   ]
+  },
+  "s_llevadas": {
+   "titulo": "Collatz without carrying",
+   "cuando": "22 Nov",
+   "pregunta": "Which part of Collatz is the hard one?",
+   "cuenta": "In November a note about the proof of Riemann announced that month was read, looking for ways of seeing. A toy came out of it: the same game, adding in binary without carrying. Hicks, Mullen, Yucas and Zavislak had studied it in 2008.",
+   "final": "In the toy everyone reaches 1, and the laboratory proved it in Lean. The proof uses two things. One also holds in the real Collatz. The other is that without carrying nothing grows, and that one does not. All the difficulty is in the carrying.",
+   "limite": "It points to where the difficulty is. It does not say how to remove it. No result was adopted from the note on Riemann.",
+   "sellos": [
+    "The toy reaches 1 in at most *d*² + 2*d* steps, where *d* + 1 is its number of binary digits."
+   ]
+  },
+  "s_destinos": {
+   "titulo": "How many destinations are left?",
+   "cuando": "10 Dec",
+   "pregunta": "If many consecutive numbers set off, how many places do they reach?",
+   "cuenta": "Paths keep merging, so fewer and fewer different ends are left. The question is how many, at most, wherever you start.",
+   "final": "For 65536 consecutive numbers and 16 steps, the exact answer is 19283. And there is a bound for any quantity *m* of consecutive numbers: after 24·*k* steps, with *k* = log₂ *m* rounded up, at most 12·*m*^(97/100) are left. García and Tal, Leen and Weaver had earlier results of this kind.",
+   "limite": "Few ends being left does not say that one of them is 1.",
+   "sellos": [
+    "The bound for any quantity.",
+    "The maximum of 19283, which holds anywhere on the line."
+   ]
+  }
+ },
+ "ramas": {
+  "fundamentos": {
+   "titulo": "Roots: map, remainders and paths",
+   "resumen": "How a number changes and what can be known about a finite stretch.",
+   "limite": "Those equalities do not ensure that every path ends."
+  },
+  "fusion": {
+   "titulo": "Meetings and classes",
+   "resumen": "How two paths merge, with families and counts. These are the first animals: Dogs, Cats and Giraffes.",
+   "limite": "To merge is to share the future. That future might still not reach 1."
+  },
+  "cadena": {
+   "titulo": "One chain for every pair",
+   "resumen": "A common description, that of the Lionesses, for studying returns, probabilities and growth.",
+   "limite": "The randomness belongs to classes. A fixed number has none."
+  },
+  "transferencia": {
+   "titulo": "Excursions, bias and obstacles",
+   "resumen": "The attempts to go from a model to the real chain. They left tools and limits.",
+   "limite": "Some routes were replaced and some claims withdrawn. What was valid is kept."
+  },
+  "gao": {
+   "titulo": "Gao, Garner and Wu",
+   "resumen": "Density, families and visits: from finite trials to Martens and Badgers.",
+   "limite": "Density 1 does not mean every number. Human review is still pending."
+  },
+  "descenso": {
+   "titulo": "When the drop is real",
+   "resumen": "Ocelots: the first drop of the forecast is compared with the real drop.",
+   "limite": "It is assumed that the forecast drops at some point. The results carry limits and premises by others."
+  },
+  "fuga": {
+   "titulo": "The possible fugitive",
+   "resumen": "House, Roe Deer and Chinchillas: how an exception would have to behave.",
+   "limite": "Describing the exceptions does not prove that there are none."
+  },
+  "perdices": {
+   "titulo": "Collisions, parities and returns",
+   "resumen": "Partridges and Genets narrow down what could happen.",
+   "limite": "Escape and cycles remain open."
+  },
+  "otras": {
+   "titulo": "The other explorations",
+   "resumen": "Everything about the Mouse and the Fox, and also Wirsching, Mahler, the mirrors and the measurements.",
+   "limite": "A resemblance, a measurement or a conditional reduction does not close Collatz."
+  }
+ },
+ "tipos": {
+  "t_otra": {
+   "titulo": "The number was measuring something else"
+  },
+  "t_rango": {
+   "titulo": "One sample, one range or one scale"
+  },
+  "t_condicion": {
+   "titulo": "A missing condition"
+  },
+  "t_prueba": {
+   "titulo": "A proof with a gap"
+  },
+  "t_autor": {
+   "titulo": "Whose it is and where it is"
+  },
+  "t_copia": {
+   "titulo": "Copied, written or programmed wrong"
+  },
+  "t_causa": {
+   "titulo": "An explanation that did not explain"
+  }
+ },
+ "tropiezos": {
+  "N01": {
+   "texto": "The correlation of a pair of branches was said to be about 0.5. That number belonged to another pair. Its own was 0.19, and negative from level 3 on."
+  },
+  "N05": {
+   "texto": "One row of a table seemed to tell 3n + 1 from other rules. It gave 33.3% for 3n − 1 as well: it was measuring the chosen range."
+  },
+  "N12": {
+   "texto": "The path of 221 had 11 mirror pairs against 1.48 expected. With chance computed properly there are 5 and 4.53 are expected: nothing special."
+  },
+  "N13": {
+   "texto": "Halvings per multiplication were averaged path by path and gave 2.174. The quotient of the sums gives 2.014."
+  },
+  "N15": {
+   "texto": "A grid crossing 221 with 1276 seemed to prove that Collatz is circular. 1276 lies on the path of 221: the closing was built in from the start."
+  },
+  "N20": {
+   "texto": "Two numbers looked alike, 0.2286 and 0.225654, and were taken to be the same. One was in bits and the other in natural logarithms, and they measured different things."
+  },
+  "N33": {
+   "texto": "A table of constants mixed two ways of estimating and two ranges without saying so."
+  },
+  "N35": {
+   "texto": "A family of pairs (w, 6w + 2) was studied that does not exist. The right one is (w, 9w + 2). A sum that did not balance gave it away."
+  },
+  "N38": {
+   "texto": "The +16 landing was taken to be accidental. It was an effect of two filters: once removed, it shows up in 7 classes below 2^16."
+  },
+  "N39": {
+   "texto": "Earlier it had been said that the form 3s + 17 is never reached. It is reached plenty of times, and 23 of them end in a pair of neighbours."
+  },
+  "N57": {
+   "texto": "A count was assigned to step t and belonged to step t − 1. The first automatic comparison saw it."
+  },
+  "N64": {
+   "texto": "An effect seemed to fade away for large starting points. It was the horizon, too short for them."
+  },
+  "N71": {
+   "texto": "A constant seemed to confirm a mechanism. It is 2/√π and appears in any fair walk: it said nothing about that mechanism."
+  },
+  "N02": {
+   "texto": "A theorem was proposed that relied on a certain correlation being negative. The sign changes with the scale: +0.127 at one and −0.259 at another."
+  },
+  "N03": {
+   "texto": "In the coral no two branches overlapped, after looking at 3000 seeds. With the whole tree they collide from depth 31 on."
+  },
+  "N17": {
+   "texto": "A minimum slack of 0.000002 was published as if it were a constant. It depends on the range examined: it drops when larger numbers are examined."
+  },
+  "N23": {
+   "texto": "The long-run rate of a sieve, 0.050, was quoted for the stretch where it is used. There it is 0.108, a little over twice as much."
+  },
+  "N27": {
+   "texto": "Terras's 2592 was quoted as today's frontier for ruling out cycles. It was that of 1976. With Barina's verification, the same argument reaches 114208327603."
+  },
+  "N46": {
+   "texto": "A constant of 2.5 was the maximum over 2000 random cases. Looking at every case in a range, it rises to about 2.729."
+  },
+  "N48": {
+   "texto": "It was predicted that with 5x + 1 and 7x + 1 merging would die out. The program's own table said the opposite: it rises for both."
+  },
+  "N53": {
+   "texto": "It was written that 99% of the cases had k ≤ 3. The table said 95.75%."
+  },
+  "N56": {
+   "texto": "A formula was right at one point because it had a free constant. At two others it was off by factors of 2.7 and 3."
+  },
+  "N58": {
+   "texto": "A formula read off a table had only been looked at in the even cases, and it failed in the odd ones. The attempt to prove it found that out."
+  },
+  "N62": {
+   "texto": "A result was celebrated that fell inside the tie band fixed before looking. It was a tie."
+  },
+  "N63": {
+   "texto": "A model was claimed to be right within 0.03. In the first row of its own table it was off by 0.049."
+  },
+  "N75": {
+   "texto": "An excess was said to shrink by a ratio of 0.7 at every step. That was the average ratio: at some steps it grows."
+  },
+  "N28": {
+   "texto": "It was written that k steps of T rearrange the remainders modulo 2^k. That is not even well defined: 0 and 2 are the same remainder modulo 2, and they go to 0 and to 1. What does correspond is each remainder with its word of evens and odds."
+  },
+  "N29": {
+   "texto": "A theorem of Garner's was copied without its hypotheses, and without them it fails. 3 and 20 both go through 10 with C, but with different numbers of odd steps, and their meeting does not carry over to the whole family."
+  },
+  "N31": {
+   "texto": "A criterion was stated for every member of a class and it fails at the first one: 5 and 6 have heights 5 and 8. The program never looked at that case."
+  },
+  "N32": {
+   "texto": "A list by Terras was identified with the fractions that best approximate log₂ 3. It is only half of them: those that approximate it from above."
+  },
+  "N37": {
+   "texto": "A formula for the density dropped a term without saying so. Followed to the end it gave a bound, 21/23, that was false."
+  },
+  "N43": {
+   "texto": "It was stated that every entry into the core of the chain leaves remainder 2 when divided by 3. That holds for one door. The other, measured without its sign, leaves remainder 1."
+  },
+  "N50": {
+   "texto": "It was said that there is only one way to merge. That holds for whole classes. Two single numbers, such as 7 and 8, merge at step 10 in another way."
+  },
+  "N52": {
+   "texto": "One part of a sum was compared with the limit of the whole sum. Fixing it gave a better bound, for the entire sum."
+  },
+  "N60": {
+   "texto": "A bound was called uniform although, at the first visit, it depends on the starting point."
+  },
+  "N74": {
+   "texto": "An equality held for what is forced to happen and was stated for what does happen. Out of 423299 runs, 9.12% went beyond it."
+  },
+  "N78": {
+   "texto": "It said “in every cell” and the program was skipping some. They were precisely the delicate ones."
+  },
+  "N79": {
+   "texto": "The density of a growing union was believed to be the limit of the densities. There are unions that never exceed 1/4 at any step and end up covering every number."
+  },
+  "N80": {
+   "texto": "It was believed that if the risk of each step tends to 0, somebody survives. With risks of 1/(i + 1) nobody does."
+  },
+  "N82": {
+   "texto": "It was said that only the door that flips the pair leads to a merge. The direct one does too: (0,1), (1,2), (1,1) and merge."
+  },
+  "N87": {
+   "texto": "A law was listed without saying that it depends on two preprints by others, and a W = 20 from another source looked like a check of our own."
+  },
+  "N40": {
+   "texto": "Certain meetings were said to weigh nothing because they can be listed. Being able to list them is not enough: in the census they weighed about 0.39."
+  },
+  "N45": {
+   "texto": "A conjecture was reduced to an inequality that turned out to be impossible. Before reducing, check that what is asked for can happen at all."
+  },
+  "N47": {
+   "texto": "Two theorems were true and their written proofs were not. The proofs were redone."
+  },
+  "N54": {
+   "texto": "Some bits were assumed to be free although they depended on the rest of the path. The lemma that contradicted it was in the laboratory itself, proved that very day."
+  },
+  "N55": {
+   "texto": "A prediction seemed to close because its constant came from fitting the same data. Computed for real, it gave 3.2 times what was measured."
+  },
+  "N66": {
+   "texto": "A bound carried the label “already proved”. No Lean proof stated it, and the program itself had measured cases beyond it."
+  },
+  "N67": {
+   "texto": "It was announced that a single gap remained. There were at least two."
+  },
+  "N68": {
+   "texto": "A step was justified with “it follows from Stirling”, and it did not. The bound was true and an exact identity repaired it."
+  },
+  "N69": {
+   "texto": "A constant was copied from another lemma: 0.028 instead of 0.014. The conclusion holds with the right one."
+  },
+  "N72": {
+   "texto": "It said “no fine print”, and there was some: the step from the truncated model to the full one was missing."
+  },
+  "N73": {
+   "texto": "An argument was cited as waiting to be redone. It was broken from the start. Another one replaced it, with exact ratio 2^(−1/2)."
+  },
+  "N83": {
+   "texto": "A bound proportional to n was announced. What had been proved was n·log n."
+  },
+  "N09": {
+   "texto": "The pair 8k + 4 and 8k + 5 was attributed to Lagarias. It is Garner's, from 1985."
+  },
+  "N10": {
+   "texto": "A 2001 article by Wu and Huang was put in doubt because a search engine did not list it. It exists: it is in Lagarias's annotated bibliography."
+  },
+  "N11": {
+   "texto": "“The literature” was cited for the minimum length of a cycle. That bound was 5.86 times weaker than the best one known."
+  },
+  "N22": {
+   "texto": "Hercher's theorem 23 was said to have been reproduced without differences. There were two: one does not change the result and the other was noted down as a suspicion about a table."
+  },
+  "N44": {
+   "texto": "Two of LaTourette's tables were matched with the wrong doors of the chain. The key was whether the pair keeps its order or flips."
+  },
+  "N86": {
+   "texto": "A card presented the existence of a density without saying that Weaver had already given it."
+  },
+  "N19": {
+   "texto": "A constant typed by hand was wrong in its tenth digit. The program now computes it: 2^61/(3^32·993)."
+  },
+  "N21": {
+   "texto": "A box in the register was called “class modulo 2^k” and also held classes modulo 3^j. It was renamed."
+  },
+  "N59": {
+   "texto": "One cell held the value of another and gave a share of 1.70. A share cannot exceed 1."
+  },
+  "N61": {
+   "texto": "A program claimed to repeat the same random choices, and Python was changing them at every run. It was fixed and the conclusions held."
+  },
+  "N65": {
+   "texto": "The words of an example were written from memory: 011 and 1011. They were 001 and 0101."
+  },
+  "N70": {
+   "texto": "A law carried false constants. A measurement by the same program had already contradicted it, and nobody noticed."
+  },
+  "N76": {
+   "texto": "Of three numbers copied by hand, the first was wrong: it was 1.042, not 1.038."
+  },
+  "N77": {
+   "texto": "Three averages ended up in each other's places in a commit message."
+  },
+  "N84": {
+   "texto": "A formula finder claimed to rule out all of them up to degree 8. It only ruled out those of a certain shape, and sometimes it lacked data."
+  },
+  "N85": {
+   "texto": "The meeting was confused with the step before it. For even j, 2^j − 2 and 2^j − 1 merge at (3^j − 1)/4."
+  },
+  "N08": {
+   "texto": "It was announced as a finding that the share of merging classes grows with k. It was bound not to drop: each good class gives two at the next level."
+  },
+  "N18": {
+   "texto": "The +1 seemed to get in the way in three different places. There were two: the thickness of the sheet and the surplus of the sum are the same thing in other coordinates."
+  },
+  "N24": {
+   "texto": "With a prime number of directions, the coral was supposed to collide much later. The two primes next to 45 collide earlier: two branches can use the same pieces in another order."
+  },
+  "N36": {
+   "texto": "A law about powers of −2 was announced as new. One half was the definition and the other, a law modulo 3 that was already known."
+  },
+  "N49": {
+   "texto": "A threshold was explained as a downward drift. The measured drift was upward, +0.023. The threshold survives under another reading."
+  },
+  "N51": {
+   "texto": "An identity was trusted to detect a counting error, and it balanced just as well with the wrong count. A second program, written separately, saw it."
+  }
+ }
+}

@@ -52,13 +52,13 @@ slots and no block.
 
 | Entry | Last observed state | Data indices | Full offset |
 |---|---|---|---|
-| A398792–A398795 | A398793 #19 and A398794 #16 published 17-12 with our corrections; A398792 published #11, draft #18 `proposed`; A398795 #6, correction waits | See entries | — |
+| A398792–A398795 | A398793 #19 and A398794 #16 published 17-12 with our corrections; A398792 #19 published 20-12; A398795 #6, correction waits | See entries | — |
 | A400486 | Published 27-09, #12; a(29)–a(32) added by Irvine and Yunjae Lee | 1..32 | 1,5 |
 | A400487 | Published 27-09, #13; a(27)–a(32) added by Irvine and Yunjae Lee | 1..32 | 1,4 |
 | A400983 | Published 11-10; #12 (10-12) adds the b-file n = 1..10000 | 1..87 shown | 1,1 |
 | A400985 | Published 11-10, #9; a(32) added by Yunjae Lee | 1..32 | 1,4 |
-| A403797 | Submitted 17-12; 20-12 Jason Yuen trimmed DATA to 911 and the PROG call to `A(911)`, #6 `proposed`; b-file n = 1..6240 | 1..54 shown | 1,1 |
-| A403798 | Submitted 17-12; 20-12 Jason Yuen trimmed DATA to a(51) = 9949, #6 `proposed`; b-file n = 3..435 | 3..51 shown | 3,1 |
+| A403797 | **Rejected 20-12** (needs a peer-reviewed reference), number recycled. Submitted 17-12; 20-12 Jason Yuen trimmed DATA to 911 and the PROG call to `A(911)`; b-file n = 1..6240 | 1..54 shown | 1,1 |
+| A403798 | **Rejected 20-12** (needs a peer-reviewed reference). Submitted 17-12; 20-12 Jason Yuen trimmed DATA to a(51) = 9949; b-file n = 3..435 | 3..51 shown | 3,1 |
 | e8 (was A399819) | **Rejected 24-09, number recycled** | 9..29 | 9,2 |
 | e10 (was A399820) | **Rejected 24-09, number recycled** | 11..29 | 11,2 |
 | e12 (was A399821) | **Rejected 24-09, number recycled** | 13..29 | 13,2 |
